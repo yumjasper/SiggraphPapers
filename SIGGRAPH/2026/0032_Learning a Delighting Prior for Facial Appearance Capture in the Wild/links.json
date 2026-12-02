@@ -1,0 +1,30 @@
+{
+  "id": "0032",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Learning a Delighting Prior for Facial Appearance Capture in the Wild",
+  "authors": "Yuxuan Han , Xin Ming , Tianxiao Li , \nZhuofan Shen \n( Tsinghua University ), \nQixuan Zhang, Lan Xu ( ShanghaiTech Unviersity ), Feng Xu ( Tsinghua University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811303"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yxuhan.github.io/OpenDelight/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yxuhan.github.io/OpenDelight/index.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://yxuhan.github.io/OpenDelight/index.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/yxuhan/OpenDelight"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0066",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "NAM: Neural Adjoint Maps for refining shape correspondences",
+  "authors": "Giulio Vigano \n( University of Milano-Bicocca ), Maks Ovsjanikov ( LIX, Ecole Polytechnique ), Simone Melzi ( University of Milano-Bicocca )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730943"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.lix.polytechnique.fr/~maks/publications.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.lix.polytechnique.fr/~maks/publications.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/gviga/NAM-NeuralAdjointMaps"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0064",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "AGILE: Hand-object Interaction Reconstruction from Video via Agentic Generation",
+  "authors": "Jin-Chuan Shi *, \nBinhong Ye*, \nTao Liu, \nXiaoyang Liu, \nYangjinhui Xu, \nJunzhe He, \nZeju Li Hao Chen ( State Key Lab of CAD and CG, Zhejiang University ), Chunhua Shen ( State Key Lab of CAD and CG, Zhejiang University and Zhejiang University of Technology ), \n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811134"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://agile-hoi.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://agile-hoi.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://agile-hoi.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://agile-hoi.github.io/"
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="renderer" content="webkit" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VCC</title>
+    <link rel="stylesheet" href="../../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../../fonts/css/font-awesome.css" />
+    <link rel="stylesheet" href="../../css/index.css" />
+    <link rel="stylesheet" href="../../css/education.css" />
+    <link rel="stylesheet" href="../../css/swiper.min.css" />
+    <link rel="shortcut icon" href="../..//image/favicon.png" />
+
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/bootstrap.min.js"></script>
+    <script src="../../js/swiper.min.js"></script>
+    <script src="../../js/common.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <style>
+    .downloads{
+      opacity: 0;
+    }
+    .people_content > .research {
+      display: block;
+    }
+    .rd_title {
+      font-size: 26px;
+      font-weight: 500;
+      text-align: center;
+      color: #930040;
+      line-height: 30px;
+      margin: 40px 0 20px 0;
+    }
+    .td_text {
+      font-size: 18px;
+      font-weight: 300;
+      text-align: center;
+      color: #000000;
+      line-height: 20px;
+    }
+    .rd_ct {
+      margin-top: 40px;
+      word-wrap: break-word;
+    }
+    .rd_ct table,
+    table th,
+    table td {
+      padding: 20px !important;
+    }
+    .downloads{
+      opacity: 0;
+    }
+    .down {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .down-title {
+      font-size: 20px;
+      color: #333333;
+      font-family: arial;
+      margin: 30px 0 10px;
+      font-weight: bold;
+      opacity: 0;
+    }
+    .down_item img {
+      width: 48px;
+      height: 48px;
+    }
+    .down_item {
+      display: flex;
+      cursor: pointer;
+      font-size: 14px;
+      /* width: 140px; */
+      margin-right: 10px;
+      /* overflow: hidden; */
+    }
+    .down_item_right {
+      /* display: flex; */
+      /* flex-direction: column; */
+      /* justify-content: center; */
+      /* overflow: hidden; */
+      padding-left: 15px;
+    }
+
+    .detail_ct {
+      width: 1300px;
+      margin: 0 auto;
+    }
+    .detail_ct img {
+      /* width: 100% !important; */
+      height: auto !important;
+    }
+
+    @media only screen and (max-width: 1000px) {
+      .detail_ct {
+        width: 100%;
+        padding: 10px;
+      }
+    }
+    @media only screen and (max-width: 700px) {
+      .p img {
+        width: 100% !important;
+      }
+      .detail_ct .rd_ct img {
+        width: 100% !important;
+        height: auto !important;
+      }
+    }
+
+
+progress {
+    width: 120px;
+}
+	.download-class {
+		display:none;
+          margin-left: 20px;
+          margin-right: 20px;
+	}
+	.text {
+          text-align: center;;
+	}
+  </style>
+  <body>
+    <header>
+      <div class="row header_logo">
+        <div class="m_width">
+          <div class="btn_div">
+            <div class="col-md-6 col-xs-8 logo_img">
+              <a href="../../index"><img src="../../image/logo.png" alt="" /></a>
+            </div>
+            <div class="col-md-6 text-right wel_right">
+              <img
+                class="wx_icon"
+                src="../../image/qrcode1.png"
+                alt=""
+              />
+              <!-- <img class="wx_qrd" src="./image/wx_qrd.jpg" alt="" /> -->
+            </div>
+          </div>
+          <div class="min_nav">
+            <div class="mini_right">
+              <img class="menu_min" src="../../image/menu_min.png" alt="" />
+              <img class="close_min" src="../../image/close_min.png" alt="" />
+            </div>
+            <div class="mini_left">
+              <a href="../../index">
+                <div class="ml_logo">
+                  <img src="../../image/vcc_logo.png" alt="" />
+                </div>
+                <div class="ml_txt">
+                  <p>深圳大学可视计算研究中心</p>
+                  <p>visual computing research center</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row header_row">
+        <div class="m_width">
+          <nav class="navbar">
+            <a class="navbar-brand" href="../../index"><span>HOME</span></a>
+            <a class="navbar-brand" href="../../people"><span>PEOPLE</span></a>
+            <a class="navbar-brand active" href="../../research"
+              ><span>RESEARCH</span></a
+            >
+            <a class="navbar-brand" href="../../education"
+              ><span>EDUCATION</span></a
+            >
+            <a class="navbar-brand" href="../../technology"
+              ><span>TECHNOLOGY</span></a
+            >
+            <a class="navbar-brand" href="../../download"
+              ><span>DOWNLOAD</span></a
+            >
+            <a class="navbar-brand" href="../../position"
+              ><span>POSITION</span></a
+            >
+            <a class="navbar-brand" href="../../contact"><span>CONTACT</span></a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <div class="row mb_distance">
+      <div class="detail_ct">
+        <h2 class="rd_title"></h2>
+        <p class="td_text"></p>
+        <div class="rd_ct"></div>
+        <div class="downloads">
+          <div class="down-title">
+            <strong
+              style="font-family: Arial, Helvetica, sans-serif; font-size: 18px"
+              >Downloads</strong
+            >
+          </div>
+          <div class="down">
+            <!--<p class="down_item"><img  src="image/file-pdf-icon.png" alt="">123</p>-->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="row footer">
+        <div class="foot_ct">
+          <div class="foot_link">
+            <p class="text">ADDRESS: L6-806, SZU</p>
+            <p class="shu">|</p>
+            <p class="text">ZIPCODE: 518060</p>
+            <p class="shu">|</p>
+            <p class="text">TEL: +86-755-26530832</p>
+            <p class="shu">|</p>
+            <p class="text">EMAIL: vcc@szu.edu.cn</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <a target="_blank" href="#" class="copyright-imgs">
+            <img class="copyright-img" src="../../image/vcc_logo.png" alt="" />
+          </a>
+          <span>
+            © Visual Computing Research Center
+            <br />
+            Shenzhen University, China
+          </span>
+          <a target="_blank" href="#" class="copyright-imgs">
+            <img
+              class="copyright-img"
+              src="../../image/szu_logo.png"
+              alt=""
+            />
+          </a>
+        </div>
+      </div>
+      <div class="row footer1">
+        <div class="foot_ct">
+          <div class="foot-img">
+            <img src="../../image/qrcode.png" alt="" />
+          </div>
+          <div class="foot_link">
+            <p class="title">Contact Us</p>
+            <p class="text">ADDRESS: L6-806, SZU</p>
+            <p class="text">ZIPCODE: 518060</p>
+            <p class="text">TEL: +86-755-26530832</p>
+            <p class="text">EMAIL: vcc@szu.edu.cn</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <a target="_blank" href="#" class="copyright-imgs">
+            <img class="copyright-img" src="../../image/mobilevcc.png" alt="" />
+          </a>
+          <span>
+            © Visual Computing Research Center
+            <br />
+            Shenzhen University, China
+          </span>
+          <a target="_blank" href="#" class="copyright-imgs">
+            <img
+              class="copyright-img"
+              src="../../image/mobilesz.png"
+              alt=""
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="bg_modal"></div>
+    <div class="min_bar">
+      <nav class="min_navbar">
+        <a class="min_bar_item" href="../../index">HOME</a>
+        <a class="min_bar_item" href="javascript:void(0)"
+          >PEOPLE
+          <img class="bar_more" src="../../image/bot_active.png" alt="" />
+          <div class="sub_ct peo_sub"></div>
+        </a>
+        <a class="min_bar_item" href="../../research">RESEARCH</a>
+        <a class="min_bar_item" href="javascript:void(0)"
+          >EDUCATION
+          <img class="bar_more" src="../../image/bot_active.png" alt="" />
+          <div class="sub_ct edu_sub"></div>
+        </a>
+        <a class="min_bar_item" href="../../technology">TECHNOLOGY</a>
+        <a class="min_bar_item" href="../../download">DOWNLOAD</a>
+        <a class="min_bar_item" href="javascript:void(0)"
+          >POSITION
+          <img class="bar_more" src="../../image/bot_active.png" alt="" />
+          <div class="sub_ct pos_sub"></div>
+        </a>
+        <a class="min_bar_item" href="../../contact">CONTACT</a>
+      </nav>
+    </div>
+  </body>
+  <script>
+    function GetRequest() {
+      var url = location.search;
+
+      //获取url中"?"符后的字串
+
+      var theRequest = new Object();
+
+      if (url.indexOf('?') != -1) {
+        var str = url.substr(1);
+
+        strs = str.split('&');
+
+        for (var i = 0; i < strs.length; i++) {
+          theRequest[strs[i].split('=')[0]] = unescape(strs[i].split('=')[1]);
+        }
+      }
+      return theRequest;
+    }
+    //文件icon
+    function findFileIcon(fileType) {
+      if (['zip', '7z', 'rar'].includes(fileType)) {
+        return 'file-zip-icon';
+      }
+      if (['ppt', 'pptx'].includes(fileType)) {
+        return 'file-ppt-icon';
+      }
+      if (['mp4'].includes(fileType)) {
+        return 'file-mov-icon';
+      }
+      if (['pdf'].includes(fileType)) {
+        return 'file-pdf-icon';
+      }
+      return 'file-file-icon';
+    }
+    // c 参数：表示要被转化的容量大小，以字节为单
+    // b 参数：表示如果转换时出小数，四舍五入保留多少位 默认为2位小数
+    function formatBytes(a, b) {
+      if (0 == a) return '0 B';
+      var c = 1024,
+        d = b || 2,
+        e = ['B', 'KB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'],
+        f = Math.floor(Math.log(a) / Math.log(c));
+      return parseFloat((a / Math.pow(c, f)).toFixed(d)) + '' + e[f];
+    }
+    function getFile(id) {
+      $.ajax({
+        type: 'get',
+        url: config + '/file/list',
+        headers: {},
+        data: {
+          ids: id,
+        },
+        success: function (data) {
+          if (data.code == '0000') {
+            var fileData = data.data;
+            $('.down').empty();
+            var ele = '';
+            fileData.map(function (item, index) {
+              const fileType = item.originalName.substring(
+                item.originalName.lastIndexOf('.') + 1
+              );
+              const fileIcon = findFileIcon(fileType);
+              const fileName = item.originalName.split('.')[0];
+              const fileSize = formatBytes(item.fileSize);
+              // file-file-icon 文件
+              // file-mov-icon mp4
+              // file-ppt-icon ppt pptx
+              // file-zip-icon 7z zip rar
+              ele +=
+                // ' <p class="down_item" data-id="' +
+                // item.id +
+                // `"><img  src="image/${fileIcon}.png" alt="">` +
+                // ' ' +
+                // fileName +
+                // ' [' +
+                // fileSize +
+                // ']' +
+                // '</p>';
+                `
+				      <div class="down_item" data-id=${item.id} data-fizeSize=${item.fileSize} >
+                  <div>
+                  <img src="../../image/${fileIcon}.png" alt="img" />
+                  </div>
+                  <div class="down_item_right">
+                    <div>
+                      ${fileName}
+                    </div>
+                    <div>
+                      [${fileSize}]
+                    </div>				      
+                  </div>
+	         <div class="download-class" id=${item.id} >
+				      <div class="text">Downloading…</div>
+                                      <p>
+   					 <progress max="100"  value="0"> 10% </progress>
+				      </p>
+                    </div>
+                </div>
+                `;
+            });
+            $('.down').append(ele);
+            $('.downloads').css('opacity','1')
+            $('.down-title').css('opacity','1')
+          } else {
+            //alert("查询错误" + data.message)
+          }
+        },
+        error: function (jqXHR) {
+          //alert("发生错误：" + jqXHR.status);
+        },
+      });
+    }
+    function getDetail() {
+      let id = GetRequest().id;
+      if (id) {
+        $.ajax({
+          type: 'get',
+          url: config + '/research/detail',
+          headers: {},
+          data: {
+            id: id,
+          },
+          success: function (data) {
+            if (data.code == '0000') {
+              let researchData = data.data;
+              $('.rd_title').text(researchData.articalTitle);
+              // $(".td_text").text(researchData.meetingName)
+              $('.rd_ct').html(researchData.content);
+              // 触发 MathJax 渲染
+              MathJax.typesetPromise().then(() => {
+                console.log('MathJax rendering complete');
+              });
+              if (researchData.attachment) {
+                getFile(researchData.attachment);
+              }
+            } else {
+              //alert("查询错误" + data.message)
+            }
+          },
+          error: function (jqXHR) {
+            //alert("发生错误：" + jqXHR.status);
+          },
+        });
+      } else {
+        let linkUrl = location.href.substr(location.href.indexOf("research")+8);
+        console.log(linkUrl)
+        $.ajax({
+          type: 'get',
+          url: config + '/research/link' + linkUrl,
+          headers: {},
+          data: {},
+          success: function (data) {
+            if (data.code == '0000') {
+              let researchData = data.data;
+              $('.rd_title').text(researchData.articalTitle);
+              // $(".td_text").text(researchData.meetingName)
+              $('.rd_ct').html(researchData.content);
+              // 触发 MathJax 渲染
+              MathJax.typesetPromise().then(() => {
+                console.log('MathJax rendering complete');
+              });
+              if (researchData.attachment) {
+                getFile(researchData.attachment);
+              }
+            } else {
+              //alert("查询错误" + data.message)
+            }
+          },
+          error: function (jqXHR) {
+            //alert("发生错误：" + jqXHR.status);
+          },
+        });
+      }
+    }
+    getDetail();
+    function downFile(id,fileSize) {
+      var url = config + '/file/download?fileId=' + id;
+      var xhr = new XMLHttpRequest();
+      xhr.open('GET', url, true); //get请求，请求地址，是否异步
+      xhr.responseType = 'blob'; // 返回类型blob
+      xhr.onprogress = function (e) {
+//			alert(100*e.loaded/fileSize)
+		       var father = document.getElementById(id);
+		       father.style.display = 'block';
+		       var pro= father.lastElementChild.lastElementChild;	
+		      // var pro = document.getElementsByTagName("progress")[0];
+                       var percent = (100*e.loaded / fileSize);
+		       pro.value = percent;
+	              if(percent >= 100 ){
+		         father.style.display = 'none';
+				}
+      };
+       xhr.onload = function () {
+        // 请求完成处理函数
+        if (this.status === 200) {
+          var fileName = xhr.getResponseHeader('content-disposition');
+          var downName = decodeURIComponent(fileName.split('filename=')[1]);
+          var blob = this.response; // 获取返回值
+          var a = document.createElement('a');
+          a.download = downName;
+		  a.setAttribute('download', downName)
+          a.href = window.URL.createObjectURL(blob);
+          var ele = document.getElementsByTagName('body')[0];
+          ele.appendChild(a);
+          a.click();
+	      ele.removeChild(a);
+        }
+      };
+      // 发送ajax请求
+      xhr.send();
+    }
+    $('.down').on('click', '.down_item', function () {
+      var id = $(this).attr('data-id');
+		      var fileSize = $(this).attr('data-fizeSize');
+      downFile(id,fileSize)
+		      
+    });
+  </script>
+</html>

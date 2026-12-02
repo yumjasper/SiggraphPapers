@@ -1,0 +1,22 @@
+{
+  "id": "0049",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "SAND: Spatially Adaptive Network Depth for Fast Sampling of Neural Implicit Surfaces",
+  "authors": "Chuanxiang Yang \n( Shandong University ), Junhui Hou ( City University of Hong Kong ), \nYuan Liu \n( Hong Kong University of Science and Technology ), \nSiyu Ren \n( City University of Hong Kong ), Guangshun Wei ( Shandong University ), Taku Komura ( The University of Hong Kong ), \nYuanfeng Zhou \n( Shandong University ), Wenping Wang ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811341"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2604.25936"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2604.25936"
+    }
+  ]
+}

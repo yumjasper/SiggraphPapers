@@ -1,0 +1,26 @@
+{
+  "id": "0099",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Sparse-to-Complete: From Sparse Image Captures to Complete 3D Scenes",
+  "authors": "Yiyang Shen \n( State Key Lab of CAD and CG, Zhejiang University ), Yin Yang ( University of Utah ), Kun Zhou , Tianjia Shao ( State Key Lab of CAD and CG, Zhejiang University and Hangzhou Research Institute of Holographic and AI Technology)",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811099"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://gapszju.github.io/S2C-3D/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://gapszju.github.io/S2C-3D/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/yyyoungs/S2C-3D"
+    }
+  ]
+}

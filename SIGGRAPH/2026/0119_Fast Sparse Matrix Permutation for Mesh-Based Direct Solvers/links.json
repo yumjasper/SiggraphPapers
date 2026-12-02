@@ -1,0 +1,22 @@
+{
+  "id": "0119",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Fast Sparse Matrix Permutation for Mesh-Based Direct Solvers",
+  "authors": "Behrooz Zarebavani * \n( University of Toronto ), Ahmed H. Mahmoud *, Ana Dodik ( Massachusetts Institute of Technology ), Changcheng Yuan ( Texas A&M University ), Serban D. Porumbescu , John D. Owens ( University of California, Davis ), Maryam Mehri Dehnavi ( University of Toronto and NVIDIA Research ), Justin Solomon ( Massachusetts Institute of Technology ) \n* indicate joint 1st author",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811189"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2602.00898"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2602.00898"
+    }
+  ]
+}

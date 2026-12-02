@@ -1,0 +1,22 @@
+{
+  "id": "0001",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "AssetDropper: Asset Extraction via Diffusion Models with Reward-Driven Optimization",
+  "authors": "Lanjiong Li* \n( The Hong Kong University of Science and Technology (Guangzhou) ), \nGuanhua Zhao* \n( Peking University ), Lingting Zhu * \n( The University of Hong Kong ), Zeyu Cai ( The Hong Kong University of Science and Technology (Guangzhou) ), Lequan Yu ( The University of Hong Kong ), Jian Zhang ( Peking University ), Zeyu Wang ( The Hong Kong University of Science and Technology (Guangzhou) and The Hong Kong University of Science and Technology )\n* Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://assetdropper.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://assetdropper.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://assetdropper.github.io/"
+    }
+  ]
+}

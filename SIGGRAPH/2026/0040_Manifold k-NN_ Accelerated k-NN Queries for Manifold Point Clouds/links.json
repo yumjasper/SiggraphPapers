@@ -1,0 +1,26 @@
+{
+  "id": "0040",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Manifold k-NN: Accelerated k-NN Queries for Manifold Point Clouds",
+  "authors": "Pengfei Wang, \nQinghao Guo, Haisen Zhao , Shiqing Xin ( Shandong University ), Shuangmin Chen ( Qingdao University of Science and Technology ), Changhe Tu ( Shandong University ), Wenping Wang ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811271"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2605.02224"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2605.02224"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/sssomeone/manifold-knn"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0080",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "PixTex: Consistent 3D Texturing via Pixel-Space Multi-View Diffusion",
+  "authors": "Yuqing Zhang ( State Key Lab of CAD and CG, Zhejiang University ), Yan-Pei Cao (VAST), Hao Xu Yiqian Wu Sirui Lin, \nYuqing Wang \n( State Key Lab of CAD and CG, Zhejiang University ), \nDing Liang \nYuan-Chen Guo  \n(VAST), Xiaogang Jin ( State Key Lab of CAD and CG, Zhejiang University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811120"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://youtu.be/GFDOeS_vmuI"
+    }
+  ]
+}

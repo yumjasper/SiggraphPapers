@@ -1,0 +1,22 @@
+{
+  "id": "0017",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Dynamic Concepts Personalization from Single Videos",
+  "authors": "Rameen Abdal , Or Patashnik , Ivan Skorokhodov , Willi Menapace , Aliaksandr Siarohin , Sergey Tulyakov , Daniel Cohen-Or , Kfir Aberman ( Snap Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://snap-research.github.io/dynamic_concepts/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://snap-research.github.io/dynamic_concepts/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://snap-research.github.io/dynamic_concepts/"
+    }
+  ]
+}

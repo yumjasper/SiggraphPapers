@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Gabor Fields: Orientation-Selective Level-of-Detail for Volume Rendering</title>
+  <meta content="Gabor Fields — orientation-selective level-of-detail for volumetric rendering with Gabor kernel mixtures." name="description">
+  <meta content="volume rendering, Gabor, level of detail, SIGGRAPH" name="keywords">
+
+  <link href="../assets/data/images/NeRFLum/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <script src="https://kit.fontawesome.com/9e38703a07.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../assets/academicons-1.9.4/css/academicons.min.css"/>
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="../assets/css/style.css" rel="stylesheet">
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      document.querySelector('.copy-button').addEventListener('click', function() {
+        const codeElement = document.getElementById('codeBox');
+        const textToCopy = codeElement.innerHTML.replace(/&nbsp;/g, ' ')
+                                                .replace(/<br\s*\/?>/mg, "\n")
+                                                .replace(/&amp;/g, "&")
+                                                .replace(/&lt;/g, "<")
+                                                .replace(/&gt;/g, ">");
+                navigator.clipboard.writeText(textToCopy)
+          .then(() => {
+            alert('Text successfully copied to clipboard');
+          })
+          .catch(err => {
+            alert('Unable to copy text');
+            console.error('Unable to copy text', err);
+          });
+      });
+    });
+  </script>
+</head>
+
+<body>
+
+  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+
+  <header id="header">
+    <div class="d-flex flex-column">
+      <div class="profile">
+        <img src="../assets/data/images/photoshoot_webQ_square.jpg" alt="" class="img-fluid rounded-circle">
+        <h1 class="text-light"><a href="/index.html">Jorge Condor</a></h1>
+        <div class="social-links mt-3 text-center">
+          <a href="https://github.com/Arcanous98" class="github"><i class="bi bi-github"></i></a>
+          <a href="https://scholar.google.com/citations?user=xaYzz0AAAAAJ&hl=en"><svg style=" margin-bottom: -10px; ;" xmlns="http://www.w3.org/2000/svg" aria-label="Google Scholar" role="img" viewBox="0 100 512 512" width="32px" height="32px" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path fill="#ffffff" d="M213 111l-107 94h69c5 45 41 64 78 67-7 18-4 27 7 39-43 1-103 26-103 67 4 45 63 54 92 54 38 1 81-19 90-54 4-35-10-54-31-71-23-18-28-28-21-40 15-17 35-27 39-51 2-17-2-28-6-43l45-38-1 16c-3 2-5 6-5 9v103c2 13 22 11 23 0V160c0-3-2-7-5-8v-25l16-16zm58 141c-61 10-87-87-38-99 56-11 83 86 38 99zm-5 73c60 13 61 63 10 78-44 9-82-4-81-30 0-25 35-48 71-48z"></path></g></svg></a>
+          <a href="https://www.instagram.com/arcanous98/" class="instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/jorge-condor-9898621b7/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+          <a href="https://twitter.com/Arcanous98" class="twitter"><i class="bi bi-twitter "></i></a>
+        </div>
+      </div>
+
+      <nav id="navbar" class="nav-menu navbar">
+        <ul>
+          <li><a href="/index.html#about" class="nav-link scrollto"><i class="bi bi-person-vcard"></i> <span>About</span></a></li>
+          <li><a href="/index.html#publications" class="nav-link scrollto"><i class="bi bi-file-earmark"></i> <span>Publications</span></a></li>
+          <li><a href="/index.html#workexperience" class="nav-link scrollto"><i class="bi bi-building"></i> <span>Experience</span></a></li>
+          <li><a href="/index.html#education" class="nav-link scrollto"><i class="bi bi-mortarboard"></i> <span>Education</span></a></li>
+          <li><a href="/index.html#portfolio" class="nav-link scrollto"><i class="bi bi-camera2"></i> <span>Photography</span></a></li>
+          <li><a href="/index.html#contact" class="nav-link scrollto"><i class="bi bi-envelope-at"></i> <span>Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="breadcrumbs">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <h2>Projects</h2>
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li>Gabor Fields: Orientation-Selective Level-of-Detail for Volume Rendering</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-page">
+      <div id="content" class="wrap project-page-fixed">
+        <div class="paperTitle">
+          <h1>Gabor Fields: Orientation-Selective Level-of-Detail for Volume Rendering</h1>
+          <div class="conf-name">
+            ACM Transactions on Graphics (SIGGRAPH 2026)
+          </div>
+          <div class="authors">
+            <a href="https://arcanous98.github.io/">Jorge Condor</a><sup>1,*</sup><span class="space"></span>
+            <a href="https://nihermann.github.io/">Nicolai Hermann</a><sup>1,*</sup><span class="space"></span>
+            <a href="https://scholar.google.com/citations?user=7_yFEQIAAAAJ&amp;hl=en">Mehmet Ata Yurtsever</a><sup>1</sup><span class="space"></span>
+            <a href="https://www.pdf.inf.usi.ch/people/piotr/">Piotr Didyk</a><sup>1</sup>
+          </div>
+          <div class="universities">
+            <sup>*</sup>Equal effort.<span class="smallspace"></span>
+            <sup>1</sup><a href="https://www.usi.ch/en">Università della Svizzera italiana (USI), Lugano, Switzerland</a>
+          </div>
+        </div>
+
+        <img class="paper-figure-png" src="../projects/GaborFields/figures/png/teaser_v4.png" alt="Teaser: Gabor Field level-of-detail decomposition on the volumetric Bunny"/>
+        <fig_sub class="teaser-caption">Level-of-detail decomposition of a Gabor Field: frequency- and orientation-selectivity lets us mask particle collections at render time for continuous LOD, faster rendering, and a controllable bias–variance trade-off when sample cost matters. OpenVDB volumetric Bunny.</fig_sub>
+        <br/><br/>
+
+        <div class="paper-link-row">
+          <a href="https://arxiv.org/abs/2602.05081" class="paper-link-button"><i class="ai ai-arxiv"></i><span>arXiv</span></a>
+          <a href="../assets/data/papers/gabor_fields_arxiv_final.pdf" class="paper-link-button"><i class="bi bi-file-earmark-pdf"></i><span>Paper PDF</span></a>
+          <a href="https://github.com/Arcanous98/gabor_fields" class="paper-link-button"><i class="bi bi-github"></i><span>Code</span></a>
+          <a href="../projects/GaborFields/slides/" class="paper-link-button"><i class="bi bi-file-slides"></i><span>Slides</span></a>
+        </div>
+        <br/>
+
+        <div style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.5rem 0 0;">
+          <div style="flex:1 1 340px; min-width:280px;">
+            <p style="margin:0;">Gaussian-based volumetric representations make physically based rendering
+              practical at a fraction of the memory and runtime cost of dense voxel grids,
+              but level-of-detail (LOD) remains inefficient: prefiltering or
+              mipmap-style Gaussians costs extra memory, requires re-fitting per level, and
+              can produce harsh transitions between LODs. We introduce <b>Gabor Fields</b>:
+              mixtures of primitive <b>anisotropic Gabor kernels</b> (Gaussian envelopes with
+              harmonic modulation). Since each kernel lives in a known frequency band,
+              filtering becomes a matter of <b>pruning primitives</b>. Combined with analytic line integrals and a
+              hierarchical fitting procedure, this yields continuous LOD, stochastic masking
+              along rays for cheaper single- and multiple-scattering traversal, and easy
+              integration within volumetric path tracing frameworks.</p>
+          </div>
+          <div class="video-container" style="flex:1 1 300px; min-width:260px;">
+            <video class="autoplay-on-scroll" muted loop playsinline preload="metadata">
+              <source src="../projects/GaborFields/videos/disney_takeaway.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+        <div style="border-left:4px solid #149ddd; background:#f2f8fc; padding:0.85rem 1.15rem; margin:0.8rem 0 0; border-radius:0 8px 8px 0;">
+          <b>TL;DR</b>: an alternative to Gaussian kernels that achieves <b>~2&nbsp;dB higher PSNR</b>
+          at equal primitive count and renders up to <b>~1.4&times; faster</b> at equal variance, provides
+          <b>free runtime level-of-detail</b>, and plugs into <b>control-variate theory</b> for even further
+          acceleration (an extra &nbsp;~2&times; or more), all while keeping the <b>two orders of magnitude</b> compression
+          over voxel grids of <i>Don't Splat your Gaussians</i>.
+        </div>
+        <br/><br/>
+
+        <h2p>The anisotropic Gabor kernel</h2p>
+        <br/><br/>
+        <p>Each anisotropic Gabor primitive is a Gaussian envelope with a cosine planar wave. A plain 
+          Gaussian is a special case of the anisotropic Gabor where the
+          modulation frequency &omega; is zero. In the Fourier domain the kernel is two
+          symmetric lobes at &plusmn;&omega;, so unlike a Gaussian its spectrum is
+          concentrated in a specific frequency band and a specific orientation rather than
+          spilling across all frequencies.</p>
+        <br/><br/>
+        <div class="video-pair">
+          <div class="video-container">
+            <video class="autoplay-on-scroll" muted loop playsinline preload="metadata">
+              <source src="../projects/GaborFields/videos/gabor_kernel_light.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="video-container">
+            <video class="autoplay-on-scroll" muted loop playsinline preload="metadata">
+              <source src="../projects/GaborFields/videos/gabor_space_fourier_light.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+        <br/><br/>
+
+        <h2p>Gabor Fields<Fieldset:d></Fieldset:d></h2p>
+        <br/><br/>
+        <p>A Gabor Field is a single continuous decomposition: a low-pass, high-density
+          volume of <b>Gaussians</b> (zero-&omega; Gabors), plus a <b>residual</b> of Gabor
+          kernels carrying the higher frequencies. Since we can analytically compute each kernel's power spectrum, filtering
+          becomes simply removing the kernels that do not contribute meaningfully at the desired cutoff frequency.</p>
+        <br/><br/>
+        <img class="paper-figure-png" src="../projects/GaborFields/figures/residual_triptych_white.png" alt="Gaussian base, Gabor residual, and their sum"/>
+        <br/><br/>
+
+        <h2p>Continuous LOD from a single asset</h2p>
+        <br/><br/>
+        <p>Gabor Fields enable filtering volumes in a completely continuous manner: as the frequency cutoff
+          shrinks, kernels are masked before tracing, making rendering faster, with 
+          no popping, no re-fitting, and no extra storage (no mipmaps, no pyramids).</p>
+        <br/><br/>
+        <div class="video-container">
+          <video class="autoplay-on-scroll" muted loop playsinline preload="metadata">
+            <source src="../projects/GaborFields/videos/bunny_continuous_tomo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <br/><br/>
+
+        <h2p>Orientation selectivity and ray-space masking</h2p>
+        <br/><br/>
+        <p>Gabors are also directional. As a ray aligns with a kernel's wave direction, its
+          positive and negative lobes cancel and the contribution collapses. We exploit this
+          by splitting each frequency band into oriented, <b>steerable</b> sub-bands, so
+          kernels that cannot contribute to a ray are masked before any intersection.</p>
+        <br/><br/>
+        <div class="video-pair">
+          <div class="video-container">
+            <video class="autoplay-on-scroll" muted loop playsinline preload="metadata">
+              <source src="../projects/GaborFields/videos/gabor_selectivity.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="video-container">
+            <video class="autoplay-on-scroll" muted loop playsinline preload="metadata">
+              <source src="../projects/GaborFields/videos/steerable_decomp_light.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+        <fig_sub>Contribution collapses as the ray aligns with &omega; (left); each frequency band splits into steerable, oriented sub-bands (right).</fig_sub>
+        <br/><br/>
+
+        <h2p>Gaussians as control variates</h2p>
+        <br/><br/>
+        <p>A Gabor Field stacks a low-frequency <b>Gaussian base</b> and a series of
+          higher-frequency <b>Gabor residuals</b> that layer together into the full signal, and the
+          base alone already carries most of the density. We can leverage this to accelerate rendering.</p>
+        <br/>
+        <div style="max-width:760px; margin:0 auto;">
+          <video class="autoplay-on-scroll" muted loop playsinline preload="metadata" style="width:100%; height:auto; display:block;">
+            <source src="../projects/GaborFields/videos/control_variate_slice_light.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <br/><br/>
+        <p>The low-pass base is an ideal <b>control variate</b>. We develop a series of stochastic-analytic estimators,
+          where we <b>always trace and analytically integrate the Gaussian base</b> (~2% of the total primitives),
+          and at each sample <b>stochastically select which Gabor residuals to include</b>. Crucially,
+          every selected Gabor is <b>still integrated in closed form</b>: variance only comes from selecting
+          <i>which</i> kernels we trace against. That choice is free: we can
+          prioritise by frequency band, by contribution, or by perceptual importance (foveation-aware
+          or blue-noise style), accelerating rendering with little variance (absorbing mediums) or bias (scattering mediums).</p>
+          The objective in the end is reducing the main bottleneck of primitive volume rendering: the 
+          number of intersections per ray. 
+          <br/>
+        <div style="max-width:760px; margin:0 auto;">
+          <video class="autoplay-on-scroll" muted loop playsinline preload="metadata" style="width:100%; height:auto; display:block;">
+            <source src="../projects/GaborFields/videos/control_variate_sampling_light.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <br/><br/>
+        <img class="paper-figure-png" src="../projects/GaborFields/figures/ablation_biased_zeronee.png" alt="Control-variate acceleration on the Disney cloud: unbiased and two accelerated variants"/>
+        <fig_sub>Disney Cloud, using the Gaussian base as a control variate. Our unbiased reference renders in 977&nbsp;s. <b>Control Variate PLA</b> (power-law accumulating) accelerates the <b>primary camera paths</b>: we always integrate the Gaussian base and stochastically include the Gabor residuals with a power-law probability over frequency (a parameter &beta; trades a little high-frequency error for speed), giving 623&nbsp;s. <b>Zero NEE</b> additionally accelerates the <b>shadow rays</b> (next-event estimation towards the light): since almost all of the field's density lives in the Gaussian base, these rays trace against the base only (~2% of total primitives) and skip the Gabors entirely, reaching 522&nbsp;s; close to the same appearance at nearly 2&times; the speed.</fig_sub>
+        <br/><br/>
+
+        <h2p>Other applications</h2p>
+        <br/><br/>
+        <div style="display:flex; flex-wrap:wrap; gap:1.8rem; align-items:center; margin:0.5rem 0 0;">
+          <div style="flex:1 1 440px; min-width:300px;">
+            <ul style="margin:0; padding-left:1.2rem; line-height:1.9;">
+              <li><b>Efficient motion blur</b>, by removing the primitives that destructively interfere with themselves along the direction of travel.</li>
+              <li><b>Foveated rendering</b>, through eccentricity-aware level-of-detail, and by shifting the error into high frequencies, blue-noise style.</li>
+              <li><b>Procedural cloud generation</b> without any regression, just layered, natural-looking Gabor kernel noise.</li>
+            </ul>
+          </div>
+          <div style="flex:0 1 250px; min-width:190px; max-width:270px; margin:0 auto;">
+            <video class="autoplay-on-scroll" muted loop playsinline preload="metadata" style="width:100%; height:auto; display:block;">
+              <source src="../projects/GaborFields/videos/foveation_bunny.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+        <br/><br/>
+
+        <div>
+          <h2p>Citation</h2p>
+          <br/><br/>
+          Jorge Condor, Nicolai Hermann, Mehmet Ata Yurtsever, and Piotr Didyk.
+          <b>Gabor Fields: Orientation-Selective Level-of-Detail for Volume Rendering</b>,
+          ACM Transactions on Graphics (SIGGRAPH 2026).
+          <br/><br/>
+          <div class="code-box">
+            <button class="copy-button">Copy</button>
+            <code id="codeBox">
+              @article{10.1145/3811369,<br/>
+              &nbsp;&nbsp;author = {Condor, Jorge and Hermann, Nicolai and Yurtsever, Mehmet Ata and Didyk, Piotr},<br/>
+              &nbsp;&nbsp;title = {Gabor Fields: Orientation-Selective Level-of-Detail for Volume Rendering},<br/>
+              &nbsp;&nbsp;year = {2026},<br/>
+              &nbsp;&nbsp;issue_date = {July 2026},<br/>
+              &nbsp;&nbsp;publisher = {Association for Computing Machinery},<br/>
+              &nbsp;&nbsp;address = {New York, NY, USA},<br/>
+              &nbsp;&nbsp;volume = {45},<br/>
+              &nbsp;&nbsp;number = {4},<br/>
+              &nbsp;&nbsp;issn = {0730-0301},<br/>
+              &nbsp;&nbsp;url = {https://doi.org/10.1145/3811369},<br/>
+              &nbsp;&nbsp;doi = {10.1145/3811369},<br/>
+              &nbsp;&nbsp;journal = {ACM Trans. Graph.},<br/>
+              &nbsp;&nbsp;month = jul,<br/>
+              &nbsp;&nbsp;articleno = {62},<br/>
+              &nbsp;&nbsp;numpages = {20}<br/>
+              }
+            </code>
+          </div>
+        </div>
+        <br/><br/>
+
+        <h2p>Acknowledgements</h2p>
+        <br/><br/>
+        <div style="text-align:justify">
+          This project has received funding from the Swiss National Science Foundation (SNSF, Grant 200502) and an academic gift from Meta. We acknowledge access to Alps at the Swiss National Supercomputing Centre, Switzerland under USI's share (project ID u6).
+        </div>
+        <br/><br/>
+        <h2p>Affiliation</h2p>
+        <br/><br/>
+        <div id="collaborations">
+          <a href="https://www.usi.ch/"><img src="../projects/ColorGloss/images/usi_logo.png" alt="USI"/></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/vendor/typed.js/typed.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/autoplay-videos.js"></script>
+
+</body>
+
+</html>

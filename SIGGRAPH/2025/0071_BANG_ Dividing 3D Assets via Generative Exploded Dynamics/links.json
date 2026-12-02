@@ -1,0 +1,26 @@
+{
+  "id": "0071",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "BANG: Dividing 3D Assets via Generative Exploded Dynamics",
+  "authors": "Longwen Zhang, \nQixuan Zhang, \nHaoran Jiang, \nYinuo Bai \n( ShanghaiTech University and Deemos Technology ), \nWei Yang \n( Huazhong University of Science and Technology ), \nLan Xu, Jingyi Yu ( ShanghaiTech University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730840"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://sites.google.com/view/bang7355608"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://sites.google.com/view/bang7355608"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://sites.google.com/view/bang7355608"
+    }
+  ]
+}

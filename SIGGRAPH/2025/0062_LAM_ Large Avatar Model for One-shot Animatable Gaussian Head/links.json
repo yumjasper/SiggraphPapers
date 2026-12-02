@@ -1,0 +1,30 @@
+{
+  "id": "0062",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "LAM: Large Avatar Model for One-shot Animatable Gaussian Head",
+  "authors": "Yisheng He *, \nXiaodong Gu*, \nXiaodan Ye, \nChao Xu, \nZhengyi Zhao, \nYuan Dong, Weihao Yuan , \nZilong Dong, \nLiefeng Bo \n( Tongyi Lab, Alibaba Group ) \n* Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730706"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://aigc3d.github.io/projects/LAM/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://aigc3d.github.io/projects/LAM/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://aigc3d.github.io/projects/LAM/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/aigc3d/LAM"
+    }
+  ]
+}

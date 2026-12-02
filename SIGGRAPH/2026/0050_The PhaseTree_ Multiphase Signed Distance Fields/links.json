@@ -1,0 +1,22 @@
+{
+  "id": "0050",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "The PhaseTree: Multiphase Signed Distance Fields",
+  "authors": "Eric Galin , Pierre Hubert-Brierre ( Universite Claude Bernard Lyon 1 and LIRIS ), Marie-Paule Cani ( LIX - Laboratoire d'Informatique de l'Ecole Polytechnique ), Adrien Peytavie ( Universite Claude Bernard Lyon 1 and LIRIS ), Eric Guerin , Hugo Schott ( INSA, Lyon and LIRIS )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811379"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://h-schott.github.io/p/multiphasesdf/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://h-schott.github.io/p/multiphasesdf/"
+    }
+  ]
+}

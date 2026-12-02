@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8"/>
+	<title>Lifting the Winding Number: Precise Discontinuities in Neural Fields for Physics Simulation</title>
+	<meta name="author" content="Yue Chang, Mengfei Liu, Zhecheng Wang, Peter Yichen Chen, Eitan Grinspun"/>
+<meta property="og:image" content="assets/teaser.png" />
+<meta property="og:description" content="We present Wind Lifter, a novel neural representation designed to accurately model complex cuts in thin-walled deformable structures. 
+    Our approach constructs neural fields that reproduce discontinuities precisely at specified locations, without ``baking in'' the position of the cut line. Our method achieves real-time simulation speeds and supports dynamic updates to cut line geometry during the simulation. Moreover, the explicit representation of discontinuities makes our neural field intuitive to control and edit, offering a significant advantage over traditional neural fields, where discontinuities are embedded within the network’s weights, and enabling new applications that rely on general cut placement."/>
+<meta name="twitter:card" content="summary_large_image"></meta>
+<meta name="og:title" content="Lifting the Winding Number: Precise Discontinuities in Neural Fields for Physics Simulation"></meta>
+	<link type="text/css" rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<h1>
+  Lifting the Winding Number: Precise Discontinuities in Neural Fields for Physics Simulation <br>
+  <em>SIGGRAPH North America 2025</em> <br>
+  <span style="font-size: 0.75em; font-weight: bold"> Best Paper Honorable Mention </span>
+</h1>
+<div class=authors>
+
+<p>Yue Chang<sup>1</sup>, Mengfei Liu<sup>1</sup>, Zhecheng Wang<sup>1</sup>, Peter Yichen Chen<sup>1</sup>, Eitan Grinspun<sup>1</sup></p>
+
+<p><sup>1</sup>University of Toronto, <sup>2</sup>MIT CSAIL</p>
+</div>
+
+<figure>
+<img src="assets/teaser.png" alt="" />
+</figure>
+
+<h2 id="abstract">Abstract</h2>
+<div class="abstract-expandable">
+  <p>
+    We present <em>Wind Lifter</em>, a novel neural representation designed to accurately model complex cuts in thin-walled deformable structures. 
+    Our approach constructs neural fields that reproduce discontinuities precisely at specified locations, without ``baking in'' the position of the cut line. 
+    To achieve this, we augment the input coordinates of the neural field with the generalized winding number of any given cut line, effectively lifting the input from two to three dimensions. 
+    <span class="abstract-extra-inline" style="display:none;">
+      Lifting allows the network to focus on the easier problem of learning a 3D everywhere-<em>continuous</em> volumetric field, while a corresponding restriction operator enables the final output field to precisely resolve <em>strict</em> discontinuities. Crucially, our approach does not embed the discontinuity in the neural network's weights, opening avenues to generalization of cut placement.
+    </span>
+  </p>
+  <div class="abstract-extra">
+  <p>
+      Our method achieves real-time simulation speeds and supports dynamic updates to cut line geometry during the simulation. Moreover, the explicit representation of discontinuities makes our neural field intuitive to control and edit, offering a significant advantage over traditional neural fields, where discontinuities are embedded within the network’s weights, and enabling new applications that rely on general cut placement.
+  </p>
+  </div>
+  <div class="abstract-toggle-wrapper">
+    <button class="abstract-toggle" onclick="toggleAbstract()" title="Expand/collapse abstract">
+      <img src="assets/chevron-down.svg" alt="expand/collapse" class="icon" style="width:1em;height:1em;vertical-align:middle;" />
+      <span class="toggle-text">Show more</span>
+    </button>
+  </div>
+</div>
+
+<script>
+function toggleAbstract() {
+  var extraInline = document.querySelector('.abstract-extra-inline');
+  var extra = document.querySelector('.abstract-extra');
+  var btn = document.querySelector('.abstract-toggle');
+  var text = btn.querySelector('.toggle-text');
+  var expanded = extraInline.style.display !== 'none' && extra.style.maxHeight !== '0px' && extra.style.maxHeight !== '';
+
+  if (!expanded) {
+    extraInline.style.display = 'inline';
+    extra.style.maxHeight = extra.scrollHeight + 'px';
+    text.textContent = 'Show less';
+    btn.classList.add('expanded');
+  } else {
+    extraInline.style.display = 'none';
+    extra.style.maxHeight = '0';
+    text.textContent = 'Show more';
+    btn.classList.remove('expanded');
+  }
+}
+</script>
+
+
+<section>
+  <h2 id="downloads">Downloads</h2>
+  <div class="downloads-wrapper"></div>
+  <ul>
+  <li><a href="assets/windlifter.pdf">Paper (Author's Version)</a></li>
+  <li><a href="assets/windlifter.mp4">Video</a></li>
+  <li><a href="https://github.com/Changy1506/WindLifter">Code</a></li>
+  </ul>
+</section>
+
+
+<script>
+  function copyText() {
+    var text = document.getElementById("citation-content")
+    navigator.clipboard.writeText(text.innerText)
+  }
+</script>
+
+<section>
+  <h2>BibTeX</h2>
+  <div class="bibtex-wrapper">
+    <button class="copy" onclick="copyText()" title="Copy BibTeX">
+      <img src="assets/clipboard.svg" alt="Copy icon" class="icon" /> Copy BibTeX
+    </button>
+    <pre><code id="citation-content">@inproceedings{Chang2025Winding,
+  title     = {Lifting the Winding Number: Precise Discontinuities in Neural Fields for Physics Simulation},
+  author    = {Yue Chang and Mengfei Liu and Zhecheng Wang and Peter Yichen Chen and Eitan Grinspun},
+  booktitle = {ACM SIGGRAPH 2025 Conference Papers},
+  year      = {2025}
+}</code></pre>
+  </div>
+</section>
+
+<h2 id="acknowledgements">Acknowledgements</h2>
+
+<p>We would like to thank our lab system administrator, John Hancock, and our financial officer, Xuan Dam, for their invaluable administrative support in making this research possible. We acknowledge the support of the Natural Sciences and Engineering Research Council of Canada (NSERC) grant RGPIN-2021-03733. </p>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "id": "0023",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "A Neural Particle Level Set Method for Dynamic Interface Tracking",
+  "authors": "Duowen Chen ( Georgia Institute of Technology ), Junwei Zhou ( University of Michigan ), Bo Zhu ( Georgia Institute of Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cdwj.github.io/projects/neural-pls-project-page/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cdwj.github.io/projects/neural-pls-project-page/index.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://cdwj.github.io/projects/neural-pls-project-page/index.html"
+    }
+  ]
+}

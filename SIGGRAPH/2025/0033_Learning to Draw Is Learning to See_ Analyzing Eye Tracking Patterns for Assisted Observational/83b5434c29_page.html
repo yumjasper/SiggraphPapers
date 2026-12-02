@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5F844C2R');</script>
+    <!-- End Google Tag Manager -->
+    <title>
+        
+        
+        Learning to Draw Is Learning to See: Analyzing Eye Tracking Patterns for Assisted Observational Drawing
+        
+        
+        
+        | CIS Lab @HKUST(GZ)
+        
+    </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/static/img/favicon.23b4ecac0cf9.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="/static/css/font-muli.d12343b4f699.css">
+    <link rel="stylesheet" href="/static/css/font-marcellus.30b862fbc140.css">
+    <link rel="stylesheet" href="/static/css/font-open-sans.7e071fe73119.css">
+    <link rel="stylesheet" href="/static/css/main.dd0f75750af2.css">
+    <script type="module" src="/static/js/main.c868c225039e.js"></script>
+    <script src="/static/font-awesome/all.min.d4504a167252.js"></script>
+    <script src="/static/font-awesome/v4-shims.min.1ef92b725dad.js"></script>
+</head>
+
+<body class="template-publication-page">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5F844C2R" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+
+    
+    
+
+    
+
+    
+    
+
+<div class="header clearfix">
+    <div class="container">
+        <div class="navigation" data-navigation>
+            <!-- <a href="/" class="navigation__logo" style="text-align: center;">Creative Intelligence and Synergy Lab</a> -->
+          
+
+            <a class="col-5 col-xl-2" href="/"><img  src="/static/img/hkust-gz_logo.bc8075319449.svg"></a>
+
+            <nav class="navigation__desktop flex-grow-1" aria-label="Main">
+
+                <ul class="navigation__items nav-pills">
+
+                    
+                    
+                    
+
+
+
+<li
+    class="nav-item presentation members">
+    
+    
+    <a href="/members/">Members</a>
+    
+    
+</li>
+
+<li
+    class="nav-item presentation publications active">
+    
+    
+    <a href="/publications/tags/selected">Publications</a>
+    
+    
+</li>
+
+<li
+    class="nav-item presentation teaching">
+    
+    
+    <a href="/teaching/">Teaching</a>
+    
+    
+</li>
+
+<li
+    class="nav-item presentation opening">
+    
+    
+    <a href="/openings/">Opening</a>
+    
+    
+</li>
+
+
+                </ul>
+                
+            </nav>
+            <a class="col-5 col-xl-2" style="justify-content:flex-end" href="https://cma.hkust-gz.edu.cn/" target="_blank"><img src="/static/img/cma_logo.ae56c25f985b.png"></a>
+
+            <!-- <form action="/search" method="get" class="navigation__search" role="search">
+                <label for="search-input" class="u-sr-only">Search the bakery</label>
+                <input class="navigation__search-input" id="search-input" type="text" placeholder="Search" autocomplete="off" name="q">
+                <div aria-hidden="true" class="navigation__search-icon">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z" fill="#333" />
+                    </svg>
+                </div>
+            </form> -->
+
+            <!-- mobile -->
+            <button type="button" class="navigation__mobile-toggle" aria-label="Toggle mobile menu"
+                aria-expanded="false" data-mobile-navigation-toggle>
+                <span class="navigation__toggle-icon-bar"></span>
+                <span class="navigation__toggle-icon-bar"></span>
+                <span class="navigation__toggle-icon-bar"></span>
+            </button>
+            <nav class="navigation__mobile" data-mobile-navigation hidden>
+                <a href="/" class="navigation__logo">Creative Intelligence and Synergy Lab</a>
+                <ul class="navigation__items nav-pills">
+                    
+                    
+                    
+
+
+
+<li
+    class="nav-item presentation members">
+    
+    
+    <a href="/members/">Members</a>
+    
+    
+</li>
+
+<li
+    class="nav-item presentation publications active">
+    
+    
+    <a href="/publications/tags/selected">Publications</a>
+    
+    
+</li>
+
+<li
+    class="nav-item presentation teaching">
+    
+    
+    <a href="/teaching/">Teaching</a>
+    
+    
+</li>
+
+<li
+    class="nav-item presentation opening">
+    
+    
+    <a href="/openings/">Opening</a>
+    
+    
+</li>
+
+                </ul>
+                <!-- <form action="/search" method="get" class="navigation__mobile-search" role="search">
+                            <label for="mobile-search-input" class="u-sr-only">Search the bakery</label>
+                            <input class="navigation__search-input" id="mobile-search-input" type="text" placeholder="Search" autocomplete="off" name="q">
+                            <div aria-hidden="true" class="navigation__search-icon">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z" fill="#333" />
+                                </svg>
+                            </div>
+                        </form> -->
+            </nav>
+
+        </div>
+    </div>
+</div>
+<!-- 
+<div class="homepage">
+    
+    <div class="container-fluid hero" style="background-image:url('/media/images/1.2e16d0ba.fill-6000x1280-c100.png')">
+        <div class="hero-gradient-mask"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-lg-5 home-hero">
+                    <h1>Creative Intelligence and Synergy Lab</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> -->
+    
+
+    
+    
+    
+
+
+<nav class="breadcrumb-container" aria-label="Breadcrumb">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <ol class="breadcrumb">
+                    
+                    
+                    <li><a href="/">Home</a></li>
+                    <li> <svg aria-hidden="true" class="breadcrumb__chevron-icon" viewBox="0 0 11 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2.41669 23.2091L7.76243 17L11 17L4.13954 25L0.302327 25C0.453036 24.9651 0.617043 24.8867 0.794348 24.7647C0.971652 24.6427 1.15339 24.4989 1.33956 24.3333C1.52573 24.1678 1.7119 23.9891 1.89807 23.7974C2.08424 23.5969 2.25711 23.4009 2.41669 23.2091Z" fill="#C55302"/>
+    <path d="M2.41669 10.7908L7.76243 17L11 17L4.13954 9L0.302327 9C0.453036 9.03486 0.617043 9.11329 0.794348 9.23529C0.971652 9.3573 1.15339 9.50109 1.33956 9.66667C1.52573 9.83224 1.7119 10.0109 1.89807 10.2026C2.08424 10.403 2.25711 10.5991 2.41669 10.7908Z" fill="#C55302"/>
+</svg> </li>
+                    
+                    
+                    
+                    <li><a href="/publications/">Publications</a></li>
+                    <li> <svg aria-hidden="true" class="breadcrumb__chevron-icon" viewBox="0 0 11 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2.41669 23.2091L7.76243 17L11 17L4.13954 25L0.302327 25C0.453036 24.9651 0.617043 24.8867 0.794348 24.7647C0.971652 24.6427 1.15339 24.4989 1.33956 24.3333C1.52573 24.1678 1.7119 23.9891 1.89807 23.7974C2.08424 23.5969 2.25711 23.4009 2.41669 23.2091Z" fill="#C55302"/>
+    <path d="M2.41669 10.7908L7.76243 17L11 17L4.13954 9L0.302327 9C0.453036 9.03486 0.617043 9.11329 0.794348 9.23529C0.971652 9.3573 1.15339 9.50109 1.33956 9.66667C1.52573 9.83224 1.7119 10.0109 1.89807 10.2026C2.08424 10.403 2.25711 10.5991 2.41669 10.7908Z" fill="#C55302"/>
+</svg> </li>
+                    
+                    
+                    
+                    <li aria-current="page">Learning to Draw Is Learning to See: Analyzing Eye Tracking Patterns for Assisted Observational Drawing</li>
+                    
+                    
+                </ol>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    
+
+    <main>
+        
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-10 publication-page">
+            <div class="row publication-page__header">
+                <h1>Learning to Draw Is Learning to See: Analyzing Eye Tracking Patterns for Assisted Observational Drawing</h1>
+                <div>
+                    
+                        
+                        <a href="https://cislab.hkust-gz.edu.cn/members/fengqi-liu/">Fengqi Liu<sup>1</sup></a>, 
+                        
+                    
+                        
+                        <a href="https://cislab.hkust-gz.edu.cn/members/longji-huang/">Longji Huang<sup>1</sup></a>, 
+                        
+                    
+                        
+                        <a href="https://cislab.hkust-gz.edu.cn/members/zhengyu-huang/">Zhengyu Huang<sup>1</sup></a>, 
+                        
+                    
+                        
+                        <a href="https://cislab.hkust-gz.edu.cn/members/zeyu-wang/">Zeyu Wang<sup>1,2</sup></a>
+                        
+                    
+                </div>
+                <div>
+                    
+                        
+                        The Hong Kong University of Science and Technology (Guangzhou)<sup>1</sup>, 
+                        
+                    
+                        
+                        The Hong Kong University of Science and Technology<sup>2</sup>
+                        
+                    
+                </div>
+            </div>
+
+            <div>
+                <h2> Abstract </h2>
+                <p> Drawing is an artistic process involving extensive observation. Understanding how professional artists observe as they draw has significant value because it offers insight into their perception patterns and acquired skills. While previous studies used eye tracking to analyze the drawing process, they fell short in aligning gaze data with drawing actions due to the spatial and temporal gaps between observation and drawing in a model-to-paper setup. This paper presents a study in an image-to-image setup, in which artists observe a reference image and draw on a blank canvas on a tablet, capturing a clearer mapping between eye movements and drawn strokes. Our analysis demonstrates a strong spatial correlation between observed regions and corresponding strokes. We further find that artists initially follow a more structured region-by-region approach and then switch to a less constrained sequence for details. Based on these findings, we develop an assistive interface that integrates real-time visual guidance from professional artists&#x27; eye tracking data, enabling novices to emulate their observation and drawing strategies. A user study shows that novices can draw significantly more accurate shapes using our assistive interface, highlighting the importance of modeling observation and the potential of leveraging eye tracking data in future educational and creativity support tools. </p>
+            </div>
+
+            <div class="publication-page__btn-list">
+                
+                <a class="publication-page__btn" href="https://cislab.hkust-gz.edu.cn/media/documents/_SIGGRAPH_2025__Learning_to_Draw_Is_Learning_to_See_4.pdf"
+                    target="_blank">PDF</a>
+                
+                
+                <a class="publication-page__btn"
+                    onclick="copyBibTeX('@inproceedings{LIU2024:LDisLS,\u000D\u000Aauthor \u003D {Liu, Fengqi and Huang, Longji and Huang, Zhengyu and Wang, Zeyu},\u000D\u000Atitle \u003D {Learning to Draw Is Learning to See: Analyzing Eye Tracking Patterns for\u000D\u000AAssisted Observational Drawing},\u000D\u000Ayear \u003D {2025},\u000D\u000Aisbn \u003D {79\u002D8\u002D4007\u002D1540\u002D2/2025/08},\u000D\u000Apublisher \u003D {Association for Computing Machinery},\u000D\u000Aaddress \u003D {New York, NY, USA},\u000D\u000Aurl \u003D {https://doi.org/10.1145/3721238.3730734},\u000D\u000Adoi \u003D {10.1145/3721238.3730734},\u000D\u000Abooktitle \u003D {ACM SIGGRAPH 2025 Conference Papers},\u000D\u000Anumpages \u003D {11},\u000D\u000Akeywords \u003D {drawing process, eye tracking, assistive interface},\u000D\u000Alocation \u003D {Vancouver, BC, Canada},\u000D\u000Aseries \u003D {SIGGRAPH \u002725}\u000D\u000A}')">BibTeX</a>
+                    <div id="toast" class="">BibTeX copied to clipboard</div>
+                
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+    </main>
+
+    <hr>
+
+    
+
+<footer>
+    <div class="container text-center">
+        <div class="row">
+            <!-- <ul class="list-inline">
+                <li class="footer__icon list-inline-item">
+                    <a href="https://github.com/CISLab-HKUST" target="_blank" rel="noreferrer"
+                        aria-label="CIS on GitHub">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li class="footer__icon list-inline-item">
+                    <a href="https://twitter.com/wagtailcms" target="_blank" rel="noreferrer"
+                        aria-label="CIS on Twitter">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li> -->
+                <!-- <li class="footer__icon">
+                    <a href="https://wagtail.org/" target="_blank" rel="noreferrer" aria-label="Wagtail's official website">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-link fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li> -->
+            <!-- </ul> -->
+        </div>
+        <div class="copyright">
+		<p>Copyright &#169; CIS Lab @HKUST(GZ). All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+
+</html>

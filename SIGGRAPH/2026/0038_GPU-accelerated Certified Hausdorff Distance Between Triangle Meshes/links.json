@@ -1,0 +1,30 @@
+{
+  "id": "0038",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes",
+  "authors": "Haopeng Fan ( Zhejiang University ), Min Tang ( Zhejiang University and Zhejiang Sci-Tech University ), Leonardo Sacht ( Universidade Federal de Santa Catarina ), Qiang Zou , Ruofeng Tong , Peng Du ( Zhejiang University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811287"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://min-tang.github.io/GCHD/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://min-tang.github.io/GCHD/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://min-tang.github.io/GCHD/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/fhp-transient/gpu-hausdorff"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Nicole Feng</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <link rel="stylesheet" href="../../style/project.css"/>
+    
+        <script type="application/javascript">
+        var doNotTrack = false;
+        if (!doNotTrack) {
+        	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        	(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        	m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+        	})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+        	ga('create', 'UA-171822081-1', 'auto');
+        	
+        	ga('send', 'pageview');
+        }
+        </script>
+
+        <script>
+            MathJax = {
+              tex: {
+                macros: {
+                  textsc: ['\\style{font-variant-caps: small-caps}{\\text{#1}}', 1]
+                }
+              }
+            }
+        </script>
+        <!-- <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script> -->
+        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    </head>
+
+    <body>
+
+    <div style="width: 85%; margin-left: auto; margin-right: auto; padding-top: 5em;">
+        <a style="float: right; text-decoration-line: underline" href="../../index.html">Back to home</a>
+        <br>
+    </div>
+
+    <hr/>
+
+    <div class="body">
+        <div class="paper-header">
+            <h1 class="paper-title">Points as Tori: Fast Pointwise Signed Distance for Point Clouds</h1>
+
+            <p class="journal">ACM Transactions On Graphics (SIGGRAPH 2026)</p>
+
+            <div class="author-boxes">
+                <div>
+                <a class="paper-author" href="https://nzfeng.github.io">Nicole Feng</a>
+                <p class="author-affiliation">Carnegie Mellon University</p>
+                </div>
+
+                <div>
+                <a class="paper-author" href="https://www.cs.cmu.edu/~igkioule/">Ioannis Gkioulekas\(^\dagger\)</a>
+                <p class="author-affiliation">Carnegie Mellon University</p>
+                </div>
+
+                <div>
+                <a class="paper-author" href="https://www.cs.cmu.edu/~kmcrane/">Keenan Crane\(^\dagger\)</a>
+                <p class="author-affiliation">Carnegie Mellon University</p>
+                </div>
+            </div>
+
+            <p><i>\(^\dagger\) indicates equal contribution</i></p>
+
+        </div>
+
+        <img style="float: center; width: 50%; box-shadow: 0px 2px 9px 0px rgba(0, 0, 0, 0.3);" src="./RepresentativeImage.png" alt="Teaser image for 'Points as Tori: Fast Pointwise Signed Distance for Point Clouds'">
+
+        <div class="paper-abstract">
+            <h1 class="section-title">Abstract</h1>
+
+            <p>We describe a method for computing signed distance to point clouds that allows fast pointwise evaluation at arbitrary spatial resolution. As input, our method takes a point cloud with normals; as output, it provides an analytical parameterization that allows queries of signed distance to the approximate underlying surface at arbitrary points &mdash; simultaneously providing reconstruction and distance. Our key idea is to reconstruct shapes by locally fitting point clouds with tori, which have closed-form signed distance functions. Tori are fitted in a feed-forward manner, using a pre-trained network to output per-point curvature and shift parameters. Importantly, our method does not require costly global optimization or spatial discretization, and is easily parallelizable. Underlying our method is a new theory that unifies signed distance with the classic reconstruction methods of winding numbers and Poisson surface reconstruction. We use our method to compute signed distance to point clouds arising from photogrammetry, meshes, 3D Gaussians, and neural implicits. Our method allows point clouds to be used directly in applications, without explicit surface reconstruction: as examples, we take offsets of point clouds, apply morphological and Boolean operations, and directly visualize offset surfaces using sphere tracing.</p>
+        </div>
+
+        <div class="WNoDS-module-boxes">
+            <div class="paper-thumbnail-box">
+                <img id="paper-thumbnail" src="./PaperThumbnail.png" alt="thumbnail for full paper"></img>
+                <a style="text-align: left; text-decoration: underline;" href="./PointsAsTori.pdf">Paper (28.3mb)</i></a>
+            </div>
+
+            <div class="paper-thumbnail-box">
+                <img id="paper-thumbnail" src="./PosterThumbnail.png" alt="poster"></img>
+                <div style="text-align: left; font-size:0.8rem;">
+                <p style="margin-bottom: -0.7rem"><a style="text-decoration: underline;" href="./PosterReduced.pdf">poster PDF (11.9mb)</a></p>
+                <p style="margin-bottom: -0.5rem"><a style="text-decoration: underline;" href="./Poster.png">poster PNG (6.2mb)</a></p>
+                <p style="margin-bottom: 0.1rem">For SIGGRAPH poster session.</p>
+                </div>
+            </div>
+
+            <div class="acknowledgements-box">
+                <p style="text-align: left; font-size: 0.8rem; font-weight: bold; margin: 0rem 0rem 0.2rem 0rem">Social media</p>
+                <p><a style="text-decoration: underline;" href="https://x.com/nicolefeng_/status/2082182653856608624">X (Twitter) thread</a></p>
+                <p><a style="text-decoration: underline;" href="https://bsky.app/profile/nicole--f.bsky.social/post/3mrq5sdbduc2y">Bluesky thread</a></p>
+            </div>
+
+            <div class="paper-thumbnail-box">
+                <img id="paper-thumbnail" src="../../images/github.png" alt="code release"></img>
+                <div style="text-align: left; font-size:0.8rem;">
+                    <p style="margin-bottom: -0.7rem"><a href="https://github.com/nzfeng/points-as-tori">GitHub repository</a></p>
+                    <p>Python API, demo visualization, training scripts and data.</p>
+                </div>
+            </div>
+
+            <div class="acknowledgements-box">
+                <p style="text-align: left; font-size: 0.8rem; font-weight: bold; margin: 0rem 0rem 0.2rem 0rem">Acknowledgements</p>
+                This work was funded by NSF awards 2047341, 2212290 and 2504890, and a gift from nTopology. The authors thank Alexander Belyaev and Pierre Fayolle for inspiring conversations about distance computation; Chris Wojtan, Christian Hafner, Samara Ren, Aleksei Kalinov, and Mikaël Ly for helpful discussion; Rohan Sawhney and Josua Sassen for discussion of early ideas; and Hanyu Chen and Benran Hu for providing point cloud data.
+            </div>
+
+            <div class="bibtex-box">
+                <div class="bibentry">@article{Feng:2026:PAT,
+    author = {Feng, Nicole and Gkioulekas, Ioannis and Crane, Keenan},
+    title = {Points as Tori: Fast Pointwise Signed Distance for Point Clouds},
+    year = {2026},
+    issue_date = {July 2026},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    volume = {45},
+    number = {4},
+    issn = {0730-0301},
+    url = {https://doi.org/10.1145/3811385},
+    doi = {10.1145/3811385},
+    journal = {ACM Trans. Graph.},
+    month = {jul},
+    articleno = {53},
+    numpages = {24}
+}</div>
+
+            </div>
+            
+        </div>
+
+        <div class="section">
+            <h1 class="section-title">Fast Forward</h1>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/LVVkT5QUZjY?si=0sLr78sL888hMeRr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" alt="20s Fast Forward video for 'Points as Tori: Fast Pointwise Signed Distance for Point Clouds'" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="section">
+            <h1 class="section-title">Talk at SIGGRAPH 2026</h1>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/iCSrsX4camM?si=l1w3uyD8qz5YRk_D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" alt="Ten-minute SIGGRAPH presentation" allowfullscreen></iframe>
+        </div>
+
+        <div class="WNoDS-module-boxes">
+            <div class="paper-thumbnail-box" style="width:50%; margin:auto;">
+                <img style="max-width: 100%; box-shadow: -10px 10px 10px -10px rgba(0, 0, 0, 0.6);" src="./SIGGRAPHThumbnail.png" alt="thumbnail for 10-min talk"></img>
+                <a style="text-align: left; text-decoration: underline;" href="./SIGGRAPHSlidesReducedSize.pdf">Slides for 10-minute SIGGRAPH talk (17.8mb)</a>
+            </div>
+<!--             <div class="paper-thumbnail-box">
+                <img style="max-width: 100%; box-shadow: -10px 10px 10px -10px rgba(0, 0, 0, 0.6);" src="./SlidesThumbnail.png" alt="thumbnail for 20-min talk"></img>
+                <a style="text-align: left; text-decoration: underline;" href="">Slides for 50-minute talk <i>(coming soon!)</i></a>
+            </div> -->
+        </div>
+
+<!--         <div class="section">
+            <h1 class="section-title">Extended 20-min talk (director's cut)</h1>
+            <p><i>Video coming soon!</i></p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/QnMx3s4_4WY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" alt="Ten-minute SIGGRAPH presentation" allowfullscreen></iframe>
+        </div> -->
+
+        <div class="paper-abstract">
+            <h1 class="section-title">Errata</h1>
+            In the original version of the paper, I unfortunately misspelled Anand Rangarajan's name in Figures 5 and 6. This has been corrected in the version on my website. 
+        </div>
+
+        <div class="paper-abstract">
+            <h1 class="section-title">What is this paper about?</h1>
+
+            <p>This paper introduces a method called <i>points as tori (PAT)</i> for computing signed distance to point clouds, that allows fast pointwise evaluation of signed distance at arbitrary spatial resolution, without requiring discretization, global optimization, or explicit reconstruction.</p> 
+
+            <img id="" style="width:70%; display:block; margin:auto;" src="./images/TeaserExamples.png" alt=""></img>
+
+            <p>In a nutshell, signed distance computation has been either fast or robust (i.e. able to generalize from imperfect shape observations like point clouds) &mdash; but not both. We explain why, and develop a simple algorithm that directly estimates signed distance from point clouds.
+            </p>
+
+            <p>In the end, given a point cloud with normals \(P = \{(\mathbf{p}_i, \mathbf{n}_i)\}_{i=1}^{|P|}\), our method evaluates signed distance \(\phi(\mathbf{x})\) at a given point \(\mathbf{x}\in\mathbb{R}^3\) simply using the <i>kernel density estimator</i> \[\phi(\mathbf{x}) = \frac{\sum_{i=1}^{|P|} g_i(\mathbf{x}) \exp\left(-\lambda_{\mathbf{x}}\|\mathbf{x}-\mathbf{p}_i\|\right)}{\sum_{i=1}^{|P|} \exp\left(-\lambda_{\mathbf{x}}\|\mathbf{x}-\mathbf{p}_i\|\right)}, \hspace{1cm} (1)\]
+            giving an exponentially-weighted average of per-point functions \(g_i\) associated with each point. <strong>We define \(g_i\) as signed distance functions (SDFs) of tori</strong>, because torus SDFs have efficient closed-form expressions, and tori can locally approximate surfaces up to second order. The parameter \(\lambda_{\mathbf{x}}\) is automatically chosen with a simple expression. Variants of Equation 1 have been used as heuristics in other point set methods, but were underexplored for signed distance.
+            </p>
+
+            <img id="" style="width:60%; display:block; margin:auto;" src="./images/TorusFitting.png" alt=""></img>
+
+            <p>The main challenge in our method is fitting tori to a given point cloud \(P\), and we determine these tori by pre-training a neural network to learn surface parameters that give good signed distance to point clouds. This network takes as input a size-\(k\) neighborhood of a point \(\mathbf{p}_i\), and returns parameters yielding a "best-fit" torus intended to provide a good signed distance reconstruction of the point cloud. Once this network is trained, one can infer signed distance from *any* point cloud.
+            </p>
+
+            <h2 class="subsection-title">Why this formulation?</h2>
+
+            <p>In a rare instance, I actually think the explanation is best understood by reading the paper (specifically Section 2).</p>
+
+            <p>But in summary, we show that there are two deterministic, single-pass formulas for approximating distance to a surface \(\Omega\), called <i>convolutional distance formulas</i>: the first has the general form
+            \[
+                \widetilde{d^\lambda}(\mathbf{x}) = -\frac{1}{\lambda}\log\left(\int_\Omega h(\mathbf{x}, \mathbf{z})\exp\left(-\lambda\|\mathbf{x}-\mathbf{z}\|\right)\ \mathrm{d} A(\mathbf{z})\right) \hspace{1cm} (2)
+            \]
+            and can be derived either via a <i>Hopf-Cole transformation</i> of an eikonal equation, or via Laplace's method. This formula subsumes many (unsigned) distance approximations such as <i>LogSumExp distance</i> [<a href="https://www.dgp.toronto.edu/projects/smooth-distances/">Madan and Levin 2022</a>], the <i>Kreisselmeier-Steinhauser function</i> [<a href="https://www.sciencedirect.com/science/article/pii/S1474667017655848">Kreisselmeier and Steinhauser 1980</a>], <i>Varadhan's formula</i> [<a href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/cpa.3160200210">Varadhan 1967</a>], and the <i>Schrödinger distance transform</i> [<a href="https://www.cise.ufl.edu/~anand/pdf/SSVM2009_webpage_final.pdf">Gurumoorthy and Rangarajan 2009</a>] as special cases. <strong>We also show how this formula unifies signed distance with the popular reconstruction methods of <i> (regularized) winding numbers</i> [<a href="https://igl.ethz.ch/projects/winding-number/">Jacobson et al. 2013</a>, <a href="https://imaging.cs.cmu.edu/fast_dipole_sums/">Chen et al. 2024</a>] and <i>Poisson surface reconstruction</i> [<a href="https://hhoppe.com/proj/poissonrecon/">Kazhdan et al. 2006</a>]</strong>.
+            </p>
+
+            <img id="" style="width:60%; display:block; margin:auto;" src="./images/JumpScreenedLaplaceConverges.png" alt=""></img>
+            <br>
+            <span style="width:80%; display:block; margin:auto; text-align: left; line-height: 0.9rem; font-size: 0.7rem;">As \(\lambda\to 0\), the function \(w\) converges to a jump harmonic function describing inside-outside (left). As \(\lambda\) increases, \(w\) converges to a signed distance function via a log transformation (right). <strong>However, we also show this formula works only for closed geometry, and fails for sampled geometry like point clouds.</strong></span>
+
+            <p>Unfortunately, convolutional distance approximations are essentially single-point approximations, which makes them not capable of generalization by nature:
+
+            <img id="" style="width:70%; display:block; margin:auto;" src="./images/NaiveConvolutionalDistance.png" alt=""></img>
+
+            In particular, one obtains a distance function whose level sets are to the <i>sampled</i> geometry, rather than to the underlying surface from which the discrete geometry is sampled. And, as discussed further in the paper, there is little one can do to regularize this function while still preserving distance properties. <strong>So while the derivations are elegant and unify decades of geometry processing algorithms</strong> (in reconstruction, implicit modeling, distance, point set methods, etc.), <strong>the analysis also shows that none of these many dozens of past approaches can provide <i>generalized distance from point clouds</i></strong> (no matter how beautiful the story would have sounded!)</p>
+
+            <p>Under this framework, one can also derive a <i>self-normalized convolutional formula</i> (terminology we take from <a href="https://arxiv.org/abs/2412.09200">Belyaev and Fayolle [2024])</a>
+            \[
+                \widehat{d^\lambda}(\mathbf{x}) = \frac{\int_\Omega g(\mathbf{x},\mathbf{z})\exp\left(-\lambda\|\mathbf{x}-\mathbf{z}\|\right) \ \mathrm{d} A(\mathbf{z})}{\int_\Omega \exp\left(-\lambda\|\mathbf{x}-\mathbf{z}\|\right)\ \mathrm{d} A(\mathbf{z})} \hspace{1cm} (3)
+            \]
+            that gives a smooth approximation of the minimum of \(g\) as \(\lambda\to\infty\). Uses of this formula include kernel regression, partition-of-unity methods, the <i>induced exponential function</i>, the <i>softmax function</i>, etc. Naively, this formula also exhibits similar drawbacks as Equation 2. But the self-normalized variant holds more promise because we can control the estimated manifold's landscape at the closest point via the functions \(g\), whose effective design space is much larger. In particular, we use the SDFs of tori, which, unlike other second-order surfaces like quadratic polynomial patches or quadric surfaces, admit inexpensive, closed-form signed distance queries.</p>
+
+            <p>In the end, the most effective approach (out of many that we tried) boiled down to this deceptively simple idea of interpolating local estimates.</p>
+
+            <h2 class="subsection-title">Why learning?</h2>
+
+            <p>Fitting a torus to a given (smooth) surface is easy; the hard part is getting the surface in the first place. Inferring the true surface underlying a point cloud, even locally within a small neighborhood is difficult, because just figuring out what this neighborhood should be is really difficult. Classic methods are extremely dependent on heuristics for neighborhood size and shape. For example, a classic paradigm is to use a Gaussian kernel to determine neighborhood size, which we find incredibly brittle: there's no one kernel bandwidth that yields good results, and so the downstream SDF breaks down.</p>
+
+            <img id="" style="width:50%; display:block; margin:auto;" src="./images/NaiveWeightedLeastSquares.png" alt=""></img>
+
+            <p>Because of how difficult this problem is, there has been a *huge* amount of literature proposing endless variations of similar kernel-based methods for (local) reconstruction. Unfortunately, there often is no easy answer: especially around edges, corners, etc., defining neighborhoods is a chicken-and-egg problem, and classical hierarchical approaches/anisotropic kernels still proved brittle; robust estimators/iterative solvers are expensive (see Section 4.4 of the paper for more discussion). So, rather than than manually tweak the parameters of one particular surface-fitting model, we decided to simply use <i>fixed-size</i> neighborhoods with a <i>data-driven</i> approach that can fit to large sets of (easy-to-generate) examples &mdash; a far more sophisticated data-fitting model than we could ever craft purely by hand.</p>
+
+            <p>Still, the network is fairly lightweight by modern standards: pre-training took about 45 hours on a single GPU (NVIDIA RTX 3090), and the network takes about 6.4MB on disk. We can design and train this network easily, precisely because we've broken down the problem into one that is dominated by local surface behavior. 
+            </p>
+
+            <h2 class="subsection-title">Why not end-to-end learning?</h2>
+
+            <p>In contrast to other learning-based approaches that try to directly learn SDFs from entire point clouds, we intentionally invoke the minimum amount of learning needed. We rely on classical results for convergence to true signed distance, and using learning only for the one component with no easy analytical solution.</p>
+
+            <p>In practice, learning SDFs end-to-end is also difficult because the eikonal equation \(\|\nabla\phi\|^2=1\) is nonlinear and has many local minima, and function values depend nonlinearly on neural network parameters. Many neural SDF-based methods also fit a neural network to a given shape; in other words, they must train a new network for every shape. In contrast, our method completely sidesteps the difficulties of fitting neural fields to the eikonal equation &mdash; and the issues of expensive per-shape training, expensive inference, and limited scalability &mdash; by formulating signed distance reconstruction as a purely local problem, before applying a simple analytical formula to produce distance. The result is less training (the network shares weights across point neighborhoods, across all shapes, so needs only one-time pretraining), and ultimately, faster inference time.
+            </p>
+<!-- 
+            <h2 class="subsection-title">Why tori?</h2>
+
+            <p>There's a huge amount of classical point set literature about reconstructing point clouds as (piecewise) smooth surfaces by fitting geometric proxies; these geometric proxies including everything from planes, cylinders, spheres, quadric surfaces, splines, to polynomial patches. We pick tori, because they are expressive enough to reconstruct most shapes, and also admit efficient distance queries.</p> -->
+        </div>
+
+<!--         <div class="paper-abstract">
+            <h1 class="section-title">Retrospectives</h1>
+
+            <p>In the paper, and above, we show that naive convolutional distance formulas produce inaccurate distance fields with artifacts. Beyond the applications we show in the paper, these artifacts have consequences for other algorithms that use distance fields: the 2026 paper "Extremum-Sum Proximity Potential" shows how, when used as distance-based barrier functions in physics simulation, cause spurious forces that significantly affect simulation quality.
+            </p>
+        </div> -->
+
+        <div class="paper-abstract">
+            <h1 class="section-title">Discussion</h1>
+
+            <p>Commentary that didn't fit in the paper. This section is "for experts only": this section discusses finer technical details, and you certainly don't need to understand this section to understand the paper.</p>
+
+            <h2 class="subsection-title">Connection to the <i>signed heat method</i></h2>
+
+            <p>My previous project developed the <a href="https://nzfeng.github.io/research/SignedHeatMethod/index.html">signed heat method (SHM)</a> for "generalized" signed distance: the method computes distance to a nice surface reconstruction (completion) of a noisy, hole-y, etc. set of shape observations, including point clouds. </p>
+
+            <p>The signed heat method (and its sibling, the <a href="https://nmwsharp.com/research/vector-heat-method/">vector heat method</a>) actually already implements a version of Equation 3 on surfaces, where the function \(g\) corresponds to vector-valued data. (The signed heat method, because it diffuses normal vectors, in principle can also exhibit the same artifacts as naive linear, "pseudonormal"-based completion, but its discretization and global integration step helps smooth/average this out.)
+            </p>
+
+            <p>Naive convolutional distance formulas (Equations 2 and 3) cannot give both a good reconstruction and good distance, because the parameter \(\lambda\) is coupled to both in opposite directions. The signed heat method essentially decouples these two things by diffusing vectors (rather than scalar-valued data) and its intermediate normalization step. Actually, the diffused vectors before normalization still exhibit the short-time diffusion-based phenomenon of being really concentrated around the points (see figure below) but the method works because the concentration is instead happening in the magnitude of the vectors &mdash; the vectors still have the right direction. This behavior is significantly different than diffusing scalar data, where it's hard to get a generalized distance function because the concentration is happening directly in the scalar function that we care about.
+            </p>
+
+            <img id="" style="width:50%; display:block; margin:auto;" src="./images/ScalarVsVectorDiffusion.png" alt=""></img>
+
+            <p>Unfortunately, directly adapting the signed heat method to support efficient pointwise queries proves extremely difficult. At first, it appears the signed heat method boils down to solving the Poisson problem \(\Delta\phi=\nabla\cdot Y_t\) , where \(Y_t := X_t/\|X_t\|\) is the normalized version of the vector field solution obtained from the SHM's initial vector diffusion step. It’s tempting to turn this Poisson equation into its corresponding integral equation to gain the computational flexibility we ask for, but the resulting integral is ill-posed.</p>
+
+            <p>As a concrete demonstration, consider a sphere of radius \(R\) centered at the origin in \(\mathbb{R}^3\), which has signed distance function \(\phi(x)=\|x\|-R\). The gradient of \(\phi\) is \(Y(x)=x/\|x\|\), and the divergence of \(Y\) is \((\nabla\cdot Y)(x)=2/\|x\|\).</p>
+
+            <img id="" style="width:50%; display:block; margin:auto;" src="./images/SphereIntegrationFailure.png" alt=""></img>
+
+            <p>One can verify that attempting to integrate \[\phi(x)\overset{!}{=}\int_{\mathbb{R}^3} G(x,y)(\nabla\cdot Y)(y)\mathrm{d}y\] yields \(\infty\). The divergence \(\nabla\cdot Y\) decays too slowly, and Green's representation formula can only be extended to infinite regions if the solution decays to zero at infinity [<a href="https://link.springer.com/book/10.1007/978-3-642-48860-3">Brebbia et al. 1984</a>, §2.10] &mdash; whereas a distance function goes to infinity at infinity.</p>
+
+            <p>Likewise, the integral equation corresponding a to a finite domain \(M\) \[\phi(x) = \int_{\partial M} \left[\frac{\partial G_M(x,z)}{\partial n(z)}\phi(z) - G(x,z)\frac{\partial\phi}{\partial n(z)}\right]\mathrm{d}z + \int_M G(x,y)(\nabla\cdot Y_t)(y)\mathrm{d}y,\] using an appropriate fundamental solution \(G_M(x,y)\), is recursive in \(\phi\): the first term requires we know the value of the solution \(\phi\) on the domain boundary \(\partial M\). (In contrast, convolutional distance formulas <u>do</u> exist as boundary integrals, because through exponentiation the solution does have proper decay at infinity.) 
+            <!-- The insights across my last few projects took me a few years to fully put together; contrary to my publication order, my research history actually went signed distance -> pointwise signed distance (get stuck for a few years) -> winding numbers -> back to pointwise signed distance. -->
+            </p>
+
+            <p>So in summary, it is not easily possible to remove or change the integration step of the signed heat method (mapping a vector field to a scalar function). The SHM does well across a broad range of shapes and input, and in contrast to data-driven approaches will not have issues with input data that is severely "out of distribution" (different than data seen in training) &mdash; but you pay more with each application of the method. In this method, you pay more upfront (via pretraining), and get much better performance on in-distribution data.
+            </p>
+
+            <h2 class="subsection-title">Connection to kernel methods</h2>
+
+            <p>Section 3.2 of the paper extensively discusses the connection of our method to other kernel methods, including past convolutional distance formulas, implicit modeling, and manifold learning techniques. A theme of our analysis is that while <i>exponential asymptotics are useful for clustering problems, they are often detrimental in regression problems.</i></p>
+
+            <p>One class of regression problems where exponential asymptotics really hurt are generative models. "Flow-based" generative models in particular aim to sample from a target probability distribution by transforming samples from some easy-to-sample distribution. This transformation is usually parameterized as a time-dependent differential equation, and actually has a simple, closed-form solution that gradually pushes samples towards the closest datapoint seen in training. Hence flow-based generative models such as diffusion models and flow matching amount to simple kernel regression formulas based on Equation 3 [<a href="https://arxiv.org/abs/2310.12395">Scarvelis et al. 2023</a>; <a href="https://arxiv.org/abs/2410.23594">Gao and Li 2024</a>; <a href="https://arxiv.org/abs/2412.20292">Kamb and Ganguli 2025</a>]. This means they can only "memorize" their training data, simply reproducing the discrete training distribution rather than the true distribution from which the training data is sampled &mdash; exactly the phenomenon underlying the fundamental limitation of naive convolutional distance formulas.</p>
+
+            <img id="" style="width:80%; display:block; margin:auto;" src="./images/GenerativeModelsMeme.png" alt=""></img>
+            <br>
+            <span style="width:80%; display:block; margin:auto; text-align: center; line-height: 0.9rem; font-size: 0.7rem;">Flow-based models simply reproduce the distribution represented by the discrete training data, rather than the true distribution that we hope to approximate. This is exactly the reason why naive convolutional distance formulas all fail to generalize.</span>
+
+            <p>The observation about the "memorization-generalization tradeoff" in the context of generative models has been made by many authors [<a href="https://arxiv.org/abs/2209.03003">Liu et al. 2022</a>; <a href="https://arxiv.org/abs/2212.03860">Somepalli et al. 2022</a>; <a href="https://arxiv.org/abs/2206.01018">Pidstrigach 2022</a>; <a href="https://openreview.net/forum?id=shciCbSk9h">Yoon et al. 2023</a>; <a href="https://arxiv.org/abs/2301.13188">Carlini et al. 2023</a>; <a href="https://arxiv.org/abs/2411.16738">Jain et al. 2024</a>; <a href="https://arxiv.org/abs/2310.02664">Gu et al. 2025</a>; <a href="https://arxiv.org/abs/2402.18491">Biroli et al. 2024</a>]. The current state-of-the-art achieves generalization by instead training expensive neural networks to approximate the score function, rather than using the closed-form formula: generalization doesn't come from the actual flow model, but rather from the neural network (over)regularizing the score function. <a href="https://arxiv.org/abs/2310.12395">Scarvelis et al. 2023</a> develop a closed-form generative model by regularizing the kernel in a manner reminiscent of <a href="https://imaging.cs.cmu.edu/fast_dipole_sums/">Chen et al. 2024</a>, though adding noise to the model can easily lead to lower-quality output [<a href="https://dl.acm.org/doi/10.5555/3305381.3305404">Arjovsky et al. 2017</a>]. Recent geometry-based approaches to generative modeling include <a href="https://arxiv.org/abs/2510.05930">Bamberger et al. 2025</a> and <a href="https://arxiv.org/abs/2602.02928">Wang et al. 2026</a>.</p>
+        </div>
+
+        <div class="paper-abstract">
+            <h1 class="section-title">Limitations and next steps</h1>
+
+            <p>Section 6 of <a href="./PointsAsTori.pdf">the paper</a> discusses eight or nine possible lines of future work and improvement, ranging from accelerating precomputation, to further developing our points-as-tori shape representation as a tool for differentiable optimization or compression.</p>
+
+<!--             <h2 class="subsection-title">Accelerating precomputation</h2>
+            network engineering, gradient-based updates, non-neural methods (fit tori to NN-VIPSS, etc.)
+
+            <h2 class="subsection-title">Torus signed distance as a differentiable shape representation</h2>
+
+            <h2 class="subsection-title">Closed-form expressions for screened winding numbers?</h2> -->
+        </div>
+
+    </div>
+
+    <div class="footer">
+    </div>
+
+    </body>
+</html>

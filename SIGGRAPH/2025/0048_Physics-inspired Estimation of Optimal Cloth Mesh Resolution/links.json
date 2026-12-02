@@ -1,0 +1,22 @@
+{
+  "id": "0048",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Physics-inspired Estimation of Optimal Cloth Mesh Resolution",
+  "authors": "Diyang Zhang, \nZhendong Wang, \nZegao Liu \n( Style3D Research ), \nXinming Pei \n( State Key Lab of CAD and CG, Zhejiang University and Style3D Research ), Weiwei Xu ( State Key Lab of CAD and CG, Zhejiang University ), Huamin Wang ( Style3D Research ),",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://wanghmin.github.io/publication/zhang-2025-pie/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://wanghmin.github.io/publication/zhang-2025-pie/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://wanghmin.github.io/publication/zhang-2025-pie/"
+    }
+  ]
+}

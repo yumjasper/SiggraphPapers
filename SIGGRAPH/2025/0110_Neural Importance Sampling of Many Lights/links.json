@@ -1,0 +1,18 @@
+{
+  "id": "0110",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Neural Importance Sampling of Many Lights",
+  "authors": "Pedro Figueiredo , Qihao He ( Texas A&M University ), Steve Bako (Aurora Innovation), Nima Khademi Kalantari ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://pedrovfigueiredo.github.io/projects/manylights/SIGGRAPH_2025_Importance_Sampling/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://pedrovfigueiredo.github.io/projects/manylights/SIGGRAPH_2025_Importance_Sampling/index.html"
+    }
+  ]
+}

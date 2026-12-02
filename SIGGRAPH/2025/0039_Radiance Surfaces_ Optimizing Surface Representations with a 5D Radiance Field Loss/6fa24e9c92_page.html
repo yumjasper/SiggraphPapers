@@ -1,0 +1,397 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Wenzel Jakob">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://d38rqfq1h7iukm.cloudfront.net/static/css/rgl-screen-v5.css?v=631e25385e9d" integrity="sha384-Yx4lOF6docUAorQgkbu0s0mrnZzzG96LlLeQSNMvzn0yAYIFkK14ZIar84C3IWR/" crossorigin="anonymous" media="screen" type="text/css">
+    <link rel="icon" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon.ico">
+    <link rel="icon" sizes="32x32" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-32.png">
+    <link rel="icon" sizes="48x48" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-48.png">
+    <link rel="icon" sizes="96x96" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-96.png">
+    <link rel="icon" sizes="144x144" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-144.png">
+    <link rel="icon" sizes="192x192" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-192.png">
+    <link rel="icon" sizes="256x256" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-256.png">
+    <link rel="icon" sizes="512x512" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="https://d38rqfq1h7iukm.cloudfront.net/static/images/favicon-192.png">
+    <script type="text/javascript" src="https://d38rqfq1h7iukm.cloudfront.net/static/js/rgl-combined-v5.js?v=f5a90ad51213" integrity="sha384-9akK1RITr8jnqijtqBC1a0TUchWwe3Js+dKXIUjmbr/x9R8dmXmofhw16JjJADtq" crossorigin="anonymous" defer></script>
+    
+    
+    
+
+    <title> Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss | RGL </title>
+    <meta name="title" content="Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss | RGL">
+    <meta name="description" content="We present a fast and simple technique to convert images into a radiance surface-based scene representation. Building on existing radiance volume reconstruction algorithms, we introduce a subtle yet impactful modification of the loss function requiring changes to only a few lines of code: instead ...">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rgl.epfl.ch/publications/Zhang2025Radiance">
+    <meta property="og:title" content="Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss | RGL">
+    <meta property="og:description" content="We present a fast and simple technique to convert images into a radiance surface-based scene representation. Building on existing radiance volume reconstruction algorithms, we introduce a subtle yet impactful modification of the loss function requiring changes to only a few lines of code: instead ...">
+    <meta property="og:image" content="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/a6/a6a9dc43c6414d2e7eb19afe4bfbed6c.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://rgl.epfl.ch/publications/Zhang2025Radiance">
+    <meta property="twitter:title" content="Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss | RGL">
+    <meta property="twitter:text:title" content="Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss | RGL">
+    <meta property="twitter:description" content="We present a fast and simple technique to convert images into a radiance surface-based scene representation. Building on existing radiance volume reconstruction algorithms, we introduce a subtle yet impactful modification of the loss function requiring changes to only a few lines of code: instead ...">
+    <meta property="twitter:image" content="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/a6/a6a9dc43c6414d2e7eb19afe4bfbed6c.jpg">
+
+</head>
+<body>
+        
+
+<header>
+    <div class="logo-bar">
+        <div class="rgl-abbrev"> <a href="/" style="color: unset; text-decoration: unset;">RGL</a> </div>
+        <div class="rgl-full"> <a href="/" style="color: unset; text-decoration: unset;">Realistic Graphics Lab</a></div>
+        <img srcset="https://d38rqfq1h7iukm.cloudfront.net/static/images/epfl%401x.png 1x, https://d38rqfq1h7iukm.cloudfront.net/static/images/epfl%402x.png 2x, https://d38rqfq1h7iukm.cloudfront.net/static/images/epfl%404x.png 4x" alt="EPFL Logo">
+    </div>
+    <nav>
+        <label for="nav-visibility" onclick></label>
+        <input type="checkbox" id="nav-visibility">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/people">People</a></li>
+            <li><a href="/students">For Students</a></li>
+            <li><a href="/publications">Publications</a></li>
+            <li><a href="/resources">Resources</a></li>
+            <li class="nav-right">
+                
+                <a href="/login?next=/publications/Zhang2025Radiance">Login</a>
+                
+            </li>
+
+            
+        </ul>
+    </nav>
+</header>
+
+        <div id="content">
+            
+
+<div class="publication">
+<div class="header">
+<h2 class="title">Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field&nbsp;Loss</h2>
+
+<div class="authors">
+    
+    <span class="author">
+        
+        <a href="https://ziyi-zhang.github.io">Ziyi Zhang</a>
+        
+    </span>
+    
+    <span class="author">
+        
+        <a href="https://rgl.epfl.ch/people/nroussel">Nicolas Roussel</a>
+        
+    </span>
+    
+    <span class="author">
+        
+        <a href="https://tom94.net">Thomas Müller</a>
+        
+    </span>
+    
+    <span class="author">
+        
+        <a href="https://tizianzeltner.com">Tizian Zeltner</a>
+        
+    </span>
+    
+    <span class="author">
+        
+        <a href="https://merlin.nimierdavid.fr">Merlin Nimier-David</a>
+        
+    </span>
+    
+    <span class="author">
+        
+        <a href="https://research.nvidia.com/person/fabrice-rousselle">Fabrice Rousselle</a>
+        
+    </span>
+    
+    <span class="author">
+        
+        <a href="https://rgl.epfl.ch/people/wjakob">Wenzel Jakob</a>
+        
+    </span>
+    
+    
+</div>
+
+
+<div class="venue">
+    <span class="status">
+        In
+    </span>
+    SIGGRAPH 2025 (Conference Track)
+</div>
+
+
+
+<div class="teaser">
+<figure>
+<a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/images/papers/Zhang2025Radiance_teaser.jpg">
+    <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/15/157afaa5ff4421e0238ba05f5d122b9d.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/15/157afaa5ff4421e0238ba05f5d122b9d.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/8f/8ffd98bb27bb7fab270c4b26ffa52859.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/2d/2d4971f258d9710502e0d4bc3e0efcbd.jpg 4x"
+         data-caption="&lt;p&gt;Our method reconstructs surfaces with the speed and robustness of NeRF-style methods. &lt;strong&gt;Left:&lt;/strong&gt; In contrast to volume-based methods that minimize 2D image losses, as shown in (a), we adopt a spatio-directional radiance field loss formulation, as shown in (b). At each step, our method considers a distribution of optically independent surfaces, increasing the confidence of candidates that agree with the reference imagery. &lt;strong&gt;Right:&lt;/strong&gt; A meaningful surface can be extracted at any iteration during&amp;nbsp;optimization.&lt;/p&gt;">
+</a>
+<figcaption>
+    <p>Our method reconstructs surfaces with the speed and robustness of NeRF-style methods. <strong>Left:</strong> In contrast to volume-based methods that minimize 2D image losses, as shown in (a), we adopt a spatio-directional radiance field loss formulation, as shown in (b). At each step, our method considers a distribution of optically independent surfaces, increasing the confidence of candidates that agree with the reference imagery. <strong>Right:</strong> A meaningful surface can be extracted at any iteration during&nbsp;optimization.</p>
+</figcaption>
+</figure>
+</div> <!-- teaser -->
+
+</div> <!-- header -->
+
+<div class="attachments">
+    <h3>Resources</h3>
+
+
+    
+        
+            
+                
+                    <a href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_2.pdf" target="_blank">
+                        <div class="attachment"><i class="pdf"></i>Paper
+                            <span class="size">(19.0 MB)</span>
+                        </div>
+                    </a>
+                
+            
+        
+    
+
+    
+        
+            
+                
+                    <a href="https://github.com/ziyi-zhang/INGP-RFL" target="_blank">
+                        <div class="attachment">
+                            <i class="link_github"></i>Code
+                        </div>
+                    </a>
+                
+            
+        
+    
+
+    
+        
+            
+                
+                    <a href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance.mp4" target="_blank">
+                        <div class="attachment"><i class="video"></i>Video
+                            <span class="size">(40.9 MB)</span>
+                        </div>
+                    </a>
+                
+            
+        
+            
+                
+                    <a href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_1.mp4" target="_blank">
+                        <div class="attachment"><i class="video"></i>Talk
+                            <span class="size">(49.6 MB)</span>
+                        </div>
+                    </a>
+                
+            
+        
+    
+
+    
+
+    
+        
+            
+        
+    
+
+
+
+    <a href="http://dx.doi.org/10.1145/3721238.3730713" target="_blank">
+        <div class="attachment"><i class="doi"></i>Publisher version</div>
+    </a>
+
+
+<a href="#citation" class="attachment cite"><i class="cite"></i>Cite</a>
+
+</div> <!-- attachments -->
+
+
+<h3>Abstract</h3>
+<div class="abstract">
+<p>We present a fast and simple technique to convert images into a radiance surface-based scene representation. Building on existing radiance volume reconstruction algorithms, we introduce a subtle yet impactful modification of the loss function requiring changes to only a few lines of code: instead of integrating the radiance field along rays and supervising the resulting images, we project the training images into the scene to directly supervise the spatio-directional radiance&nbsp;field.</p>
+
+<p>The primary outcome of this change is the complete removal of alpha blending and ray marching from the image formation model, instead moving these steps into the loss computation. In addition to promoting convergence to surfaces, this formulation assigns explicit semantic meaning to 2D subsets of the radiance field, turning them into well-defined radiance surfaces. We finally extract a level set from this representation, which results in a highquality radiance surface&nbsp;model.</p>
+
+<p>Our method retains much of the speed and quality of the baseline algorithm. For instance, a suitably modified variant of Instant <span class="caps">NGP</span> maintains comparable computational efficiency, while achieving an average <span class="caps">PSNR</span> that&nbsp;is only 0.1 dB lower. Most importantly, our method generates explicit surfaces in place of an exponential volume, doing so with a level of simplicity not seen in prior&nbsp;work.</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Author&#39;s Note:</strong>&nbsp;All performance timings in the paper were measured using an older version of Instant <span class="caps">NGP</span>. A just-in-time (<span class="caps">JIT</span>) compilation feature for training and rendering was added to Instant <span class="caps">NGP</span> on July 8, 2025, resulting in approximately 5x faster rendering speeds. We have implemented a <span class="caps">JIT</span>-compatible version of our core algorithm, available at: <a href="https://github.com/NVlabs/instant-ngp/pull/1601">NVlabs/instant-ngp#1601</a>.</p>
+</div>
+
+
+    
+    
+
+    
+    
+
+    
+    
+        <h3>Video</h3>
+        
+            
+                <video preload="none" controls="controls" poster="https://d38rqfq1h7iukm.cloudfront.net/media/images/papers/Zhang2025Radiance_attachment_thumb.jpg" style="margin-bottom: 2em;">
+                    <source src="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance.mp4" type="video/mp4"/>
+                    <p>Your browser does not support playing this video. Please download the video below.</p>
+                </video>
+            
+        
+            
+                <video preload="none" controls="controls" poster="https://d38rqfq1h7iukm.cloudfront.net/media/images/papers/Zhang2025Radiance_attachment_thumb_3.jpg" style="margin-bottom: 2em;">
+                    <source src="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_1.mp4" type="video/mp4"/>
+                    <p>Your browser does not support playing this video. Please download the video below.</p>
+                </video>
+            
+        
+    
+
+    
+    
+
+    
+    
+
+
+
+    
+
+    
+
+    
+
+    
+        <h3>Figures</h3>
+        <div class="tiles tiles-figures">
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/c3/c3557c385b06953334d2aef6653c7b70.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/c3/c3557c385b06953334d2aef6653c7b70.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/bd/bd0c234b721fa1424bd1986e3b60e615.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/c9/c9d20f817f60a5412d83d1a521c2da0e.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_1.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/23/2382e3b6c84c1091f89cbf8684f02e9e.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/23/2382e3b6c84c1091f89cbf8684f02e9e.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/ae/ae2ba160d4b8df4a3d9ea20d3e80a36b.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/b7/b7208fa9ef42160b12e3ab39cdef4009.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_2.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/bc/bce0f908851c12cebaebd7a431314580.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/bc/bce0f908851c12cebaebd7a431314580.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/b0/b04176ddc807200f680a29a2787c79b8.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/0e/0e849b65548a985a608209563748c8ce.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_3.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/3e/3e272cfda8c3bd3305be64061912434b.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/3e/3e272cfda8c3bd3305be64061912434b.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/b7/b77542e9a99d59a2ec78e63efde16ab3.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/89/89a2a8a44bc538f5286ef7443159870f.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_4.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/ef/ef3ca17306830483cd1706e2be1e92b9.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/ef/ef3ca17306830483cd1706e2be1e92b9.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/98/98a36c1c8a9f2553145f4ed25093083b.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/3e/3eab230146c028161630473089fd0927.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_5.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/db/db89d37bacebd318d634610e494eae5c.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/db/db89d37bacebd318d634610e494eae5c.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/47/4785be07de52636bcd43128371e70ca6.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/34/34ac46dc5620e5c8f01dbf5a09692857.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_6.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/d2/d2e04078fd28d9be8ae780dcca48d1b8.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/d2/d2e04078fd28d9be8ae780dcca48d1b8.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/1f/1fcb295c327957923b9da057c547f13c.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/fb/fbcd6023af7eb8dc9dcc635e7cb915fa.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+            
+                <div class="tile">
+                    <a class="fluidbox" href="https://d38rqfq1h7iukm.cloudfront.net/media/papers/Zhang2025Radiance_7.jpg">
+                        <img src="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/6d/6de847edf22dd427bdf69877b8d13a14.jpg" srcset="https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/6d/6de847edf22dd427bdf69877b8d13a14.jpg 1x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/ae/ae04deb23a7722197238649d4b5aeab2.jpg 2x, https://d38rqfq1h7iukm.cloudfront.net/media/thumbs/d6/d6cecc6ca2c17c559f19122cd2c27f67.jpg 4x" width="320"
+                             data-caption="">
+                    </a>
+                </div>
+            
+        
+        </div>
+    
+
+    
+
+
+
+<div class="citation">
+    
+    <h6>Text citation</h6>
+    <div class="citation-body"><p>Ziyi Zhang, Nicolas Roussel, Thomas M&uuml;ller, Tizian Zeltner, Merlin Nimier-David, Fabrice Rousselle, and Wenzel Jakob. 2025. Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss. In <em>SIGGRAPH (Conference Track)</em>.</p></div>
+    
+
+    
+    <h6>BibTeX</h6>
+    <pre class="citation-body">@article{Zhang2025Radiance,
+    author = {Ziyi Zhang and Nicolas Roussel and Thomas M{\&quot;u}ller and Tizian Zeltner and Merlin Nimier-David and Fabrice Rousselle and Wenzel Jakob},
+    title = {Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss},
+    journal = {Proceedings of the ACM SIGGRAPH Conference Papers (SIGGRAPH Conference Papers &#x27;25)},
+    year = {2025},
+    isbn = {979-8-4007-1540-2/2025/08},
+    location = {Vancouver, BC, Canada},
+    numpages = {10},
+    doi = {10.1145/3721238.3730713},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA}
+}</pre>
+    
+    <span id="citation"></span>
+</div> <!-- citation -->
+
+
+
+
+
+</div> <!-- publication -->
+
+        </div>
+        
+        
+</body>
+</html>

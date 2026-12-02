@@ -1,0 +1,26 @@
+{
+  "id": "0035",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "ForceGrip: Reference-Free Curriculum Learning for Realistic Grip Force Control in VR Hand Manipulation",
+  "authors": "DongHeun Han ( IIIXR LAB , Kyung Hee University), \nByungmin Kim\n( IIIXR LAB , Korea University), \nRoUn Lee \n( IIIXR LAB , Kyung Hee University), \nKyeongMin Kim \n( IIIXR LAB , Korea University), \nHyoseok Hwang \n( AIR Lab , Kyung Hee University), HyeongYeop Kang ( IIIXR LAB , Korea University)",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730738"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://han-dongheun.github.io/ForceGrip/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://han-dongheun.github.io/ForceGrip/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://han-dongheun.github.io/ForceGrip/"
+    }
+  ]
+}

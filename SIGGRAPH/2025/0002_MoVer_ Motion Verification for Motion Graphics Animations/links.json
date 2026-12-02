@@ -1,0 +1,26 @@
+{
+  "id": "0002",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "MoVer: Motion Verification for Motion Graphics Animations",
+  "authors": "Jiaju Ma , Maneesh Agrawala ( Stanford University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://mover-dsl.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://mover-dsl.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://mover-dsl.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/jama1017/MoVer"
+    }
+  ]
+}

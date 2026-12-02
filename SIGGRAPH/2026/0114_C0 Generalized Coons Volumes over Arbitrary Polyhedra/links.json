@@ -1,0 +1,14 @@
+{
+  "id": "0114",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "C0 Generalized Coons Volumes over Arbitrary Polyhedra",
+  "authors": "Kaikai Qin, Zeqi Ge, Peter Salvi, Chenhao Ying, Huibiao Wen, Kepeng Xu ( ), ( ), ( ), ( ), Shiqing Xin ( Shandong University ), \nChongyang Deng \n( )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811087"
+    }
+  ]
+}

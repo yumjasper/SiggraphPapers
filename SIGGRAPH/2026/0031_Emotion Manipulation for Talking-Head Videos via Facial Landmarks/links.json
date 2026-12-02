@@ -1,0 +1,22 @@
+{
+  "id": "0031",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Emotion Manipulation for Talking-Head Videos via Facial Landmarks",
+  "authors": "Kwanggyoon Seo \n( Flawless AI ), \nRene Jotham Culaway \n( Burt Intelligence ), \nByeongUk Lee \n( Amazon Robotics ), Junyong Noh ( Visual Media Lab, KAIST )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3770576"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://vml.kaist.ac.kr/main/international/individual/244"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://vml.kaist.ac.kr/main/international/individual/244"
+    }
+  ]
+}

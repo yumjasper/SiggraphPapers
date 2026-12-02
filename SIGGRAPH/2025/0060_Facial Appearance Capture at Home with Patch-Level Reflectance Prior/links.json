@@ -1,0 +1,22 @@
+{
+  "id": "0060",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Facial Appearance Capture at Home with Patch-Level Reflectance Prior",
+  "authors": "Yuxuan Han , Junfeng Lyu (School of Software and BNRist, Tsinghua University ), \nKuan Sheng \n( ShanghaiTech University and Deemos Technology Co., Ltd.), \nMinghao Que \n(School of Software and BNRist, Tsinghua University ), Qixuan Zhang ( ShanghaiTech University and Deemos Technology Co., Ltd.), Lan Xu ( ShanghaiTech University ), Feng Xu (School of Software and BNRist, Tsinghua University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yxuhan.github.io/DoRA/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yxuhan.github.io/DoRA/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://yxuhan.github.io/DoRA/"
+    }
+  ]
+}

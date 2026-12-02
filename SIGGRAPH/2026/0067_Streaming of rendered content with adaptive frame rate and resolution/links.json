@@ -1,0 +1,22 @@
+{
+  "id": "0067",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Streaming of rendered content with adaptive frame rate and resolution",
+  "authors": "Yaru Liu , Joseph March , Rafal K. Mantiuk ( University of Cambridge )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811136"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.cl.cam.ac.uk/research/rainbow/projects/adaptive_streaming/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.cl.cam.ac.uk/research/rainbow/projects/adaptive_streaming/"
+    }
+  ]
+}

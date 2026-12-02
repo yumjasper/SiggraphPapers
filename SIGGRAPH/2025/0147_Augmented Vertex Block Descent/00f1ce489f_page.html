@@ -1,0 +1,95 @@
+<html lang="en-US">
+<head>
+	<title>Utah Graphics Lab</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+	<link rel="shortcut icon" href="/_template/utah_graphics_icon.ico" type="image/x-icon">
+	<link type="text/css" rel="stylesheet" href="/_template/template.css">
+	<script type="text/javascript" language="JavaScript" src="/_template/jquery-3.1.1.min.js"></script>
+	<script type="text/javascript" language="JavaScript" src="/_template/template.js"></script>
+	</head>
+<body>
+<div id="u-page">
+	<div id="u-header-container">
+		<div id="u-header">
+			<div id="u-header-title">
+				<a href="/" id="u-header-logo"></a>
+			</div>
+			<div id="u-menu">
+				<div id="u-menu-button">Menu</div>
+				<ul>
+					<li><a href="#u">People</a>
+						<ul class="submenu">
+							<li><a href="/people/faculty.php">Faculty</a></li>
+							<!--<li><a href="/people/students.php">Students</a></li>
+							<li><a href="/people/alumni.php">Alumni</a></li>-->
+						</ul>
+					</li>
+					<li><a href="#u">Research</a>
+						<ul class="submenu">
+							<li><a href="/research/projects/">Recent Projects</a></li>
+							<li><a href="/research/publications/">Recent Publications</a></li>
+							<li><a href="/courses/cs7933/">Graphics Seminar</a></li>
+							<!--<li><a href="/links/">Related Research Groups</a></li>-->
+						</ul>
+					</li>
+					<li><a href="#u">Education</a>
+						<ul class="submenu">
+							<li><a href="/admissions/">Admissions</a></li>
+							<li><a href="/courses/">Courses</a></li>
+							<li><a href="/program/">Graduate Programs</a></li>
+							<li><a href="/courses/cs7933/">Graphics Seminar</a></li>
+						</ul>
+					</li>
+					<!--
+					<li><a href="#u">History</a>
+						<ul class="submenu">
+							<li><a href="/teapot/">The Utah Teapot</a></li>
+							<li><a href="/history/">The History of Computer <br />Graphics at Utah</a></li>
+						</ul>
+					</li>
+					-->
+					<li><a href="#u">Resources</a>
+						<ul class="submenu">
+							<li><a href="/teapot/">The Utah Teapot</a></li>
+							<li><a href="/trc/">Teapot Rendering <br />Competition</a></li>
+							<li><a href="/resources/templates/">Slide Templates</a></li>
+						</ul>
+					</li>
+					<li><a href="/contact/">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div id="u-header-background"></div>
+	<div class="u-breadcrumbs-container">
+		<ul class="u-breadcrumbs">
+<li><a href="/">Home</a></li><li><a href="/research/">Research</a></li><li><a href="/research/projects/">Projects</a></li><li><a href="/research/projects/avbd">Augmented Vertex Block Descent (AVBD)</a></li>		</ul>
+	</div>
+	<div id="u-content"><link type="text/css" rel="stylesheet" href="/research/projects/style.css"><link type="text/css" rel="stylesheet" href="/research/pubs.css"><script type="text/javascript" src="/research/projects/scripts.js"></script><script type="text/javascript" src="/research/bibtex.js"></script><h1>Augmented Vertex Block Descent (AVBD)</h1><div class="prjPeople"><span class="prjPerson"><a href="https://chris-giles.com/">Chris Giles</a></span> <span class="prjPerson"><a href="https://diaz-elie.com/">Elie Diaz</a></span> <span class="prjPerson"><a href="http://www.cemyuksel.com/">Cem Yuksel</a></span> </div><video width="100%" autoplay loop muted><source src="teaser.mp4" type="video/mp4"><img src="teaser.jpg"></video><p>Vertex Block Descent is a fast physics-based simulation method that is unconditionally stable, highly parallelizable, and capable of converging to the implicit Euler solution. We extend it using an augmented Lagrangian formulation to address some of its fundamental limitations. First, we introduce a mechanism to handle hard constraints with infinite stiffness without introducing numerical instabilities. Second, we substantially improve the convergence in the presence of high stiffness ratios. These changes we introduce allow simulating complex contact scenarios involving rigid bodies with stacking and friction, articulated bodies connected with hard constraints, including joints with limited degrees of freedom, and stiff systems interacting with soft bodies. We present evaluations using a parallel GPU implementation that can deliver real-time performance and stable simulations with low iteration counts for millions of objects interacting via collisions, various joint/attachment constraints, and springs of various stiffness. Our results show superior performance, convergence, and stability compared to the state-of-the-art alternatives.</p>
+<h2>Online Demo</h2><a href="avbd_demo2d.html"><img src="avbd_demo2d.png" title="Run the AVBD 2D Demo" border="1"></a>
+<p>You can run the <a href="avbd_demo2d.html">AVBD 2D Demo</a> on your browser by clicking <a href="avbd_demo2d.html">this link</a>.</p>
+<a href="avbd_demo3d.html"><img src="avbd_demo3d.png" title="Run the AVBD 3D Demo" border="1"></a>
+<p>You can run the <a href="avbd_demo3d.html">AVBD 3D Demo</a> on your browser by clicking <a href="avbd_demo3d.html">this link</a>.</p>
+<h2>Source Code</h2><p>The source codes for the <a href="https://github.com/savant117/avbd-demo2d">2D online demo</a> and the <a href="https://github.com/savant117/avbd-demo3d">3D online demo</a> are available on GitHub.</p><h2>Comparisons</h2><div class="nooutline"><video width="100%" autoplay loop muted><source src="chainmail.mp4" type="video/mp4"><img src="chainmail.jpg"></video></div><p>Our <b>AVBD</b> method can properly maintain contact constraints, while prior methods struggle with complex collisions, as can be seen in this example.</p><h2>Paper Video</h2>	<div class="videoDiv">
+		<img class="videoRatio" src="/images/16x9.png">
+		<iframe class="videoFrame" src="https://www.youtube.com/embed/bwJgifqvd5M?rel=0&hd=1" frameborder="0" allowfullscreen></iframe>
+	</div>
+	<h2>Project Publications</h2><div class="publication"><div class="pub-repimg-container"><a href="Augmented_VBD-SIGGRAPH25_RTL.pdf"><img class="pub-img" src="avbd1.jpg"></a></div><div class="pub-info"><span class="pub-authors"><a href="https://chris-giles.com/">Chris Giles</a>, <a href="https://diaz-elie.com/">Elie Diaz</a>, <a href="http://www.cemyuksel.com/">Cem Yuksel</a></span><span class="pub-title"><a href="Augmented_VBD-SIGGRAPH25_RTL.pdf">Crazy Fast Physics! Augmented Vertex Block Descent in Action!</a></span><span class="pub-venue">SIGGRAPH '25 Real-Time Live!</span>, 2025</div><div class="pub-links"><span class="pub-link"><a href="Augmented_VBD-SIGGRAPH25_RTL.pdf"><img src="/images/icon-pdf.svg">Extended Abstract</a></span><span class="pub-link"><a href="https://doi.org/10.1145/3721243.3735982"><img src="/images/icon-library.svg">Publisher&rsquo;s Page</a></span><span class="pub-link"><a href="javascript:ShowBibtex('@inproceedings{Giles2025,\n   author       = {Chris Giles and Elie Diaz and Cem Yuksel},\n   title        = {Crazy Fast Physics! Augmented Vertex Block Descent in Action!},\n   booktitle    = {SIGGRAPH \'25 Real-Time Live!},\n   series       = {SIGGRAPH 2025},\n   year         = {2025},\n   month        = {August},\n   isbn         = {979-8-4007-1545-7/2025/08},\n   url          = {https://doi.org/10.1145/3721243.3735982},\n   doi          = {10.1145/3721243.3735982},\n   publisher    = {ACM},\n   address      = {New York, NY, USA},\n}\n')"><img src="/images/icon-bibtex.svg">BibTeX</a></span></div></div>
+<div class="publication"><div class="pub-repimg-container"><a href="Augmented_VBD-SIGGRAPH25.pdf"><img class="pub-img" src="avbd2.jpg"></a></div><div class="pub-info"><span class="pub-authors"><a href="https://chris-giles.com/">Chris Giles</a>, <a href="https://diaz-elie.com/">Elie Diaz</a>, <a href="http://www.cemyuksel.com/">Cem Yuksel</a></span><span class="pub-title"><a href="Augmented_VBD-SIGGRAPH25.pdf">Augmented Vertex Block Descent</a></span><span class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH 2025)</span>, 44, 4, 2025</div><div class="pub-links"><span class="pub-link"><a href="Augmented_VBD-SIGGRAPH25.pdf"><img src="/images/icon-pdf.svg">Paper</a></span><span class="pub-link"><a href="https://doi.org/10.1145/3731195"><img src="/images/icon-library.svg">Publisher&rsquo;s Page</a></span><span class="pub-link"><a href="https://www.youtube.com/watch?v=bwJgifqvd5M"><img src="/images/icon-video.svg">Youtube Video</a></span><span class="pub-link"><a href="https://graphics.cs.utah.edu/research/projects/avbd/avbd_demo2d.html"><img src="/images/icon-gear.svg">2D Demo</a></span><span class="pub-link"><a href="https://graphics.cs.utah.edu/research/projects/avbd/avbd_demo3d.html"><img src="/images/icon-gear.svg">3D Demo</a></span><span class="pub-link"><a href="https://github.com/savant117/avbd-demo2d"><img src="/images/icon-cpp.svg">2D Source Code</a></span><span class="pub-link"><a href="https://github.com/savant117/avbd-demo3d"><img src="/images/icon-cpp.svg">3D Source Code</a></span><span class="pub-link"><a href="https://www.youtube.com/watch?v=TzIKbjuSy2A"><img src="/images/icon-video.svg">Two-Minute Papers</a></span><span class="pub-link"><a href="javascript:ShowBibtex('@article{Giles2025,\n   author       = {Chris Giles and Elie Diaz and Cem Yuksel},\n   title        = {Augmented Vertex Block Descent},\n   journal      = {ACM Transactions on Graphics (Proceedings of SIGGRAPH 2025)},\n   year         = {2025},\n   month        = {08},\n   volume       = {44},\n   number       = {4},\n   numpages     = {12},\n   location     = {Vancouver, Canada},\n   url          = {https://doi.org/10.1145/3731195},\n   doi          = {10.1145/3731195},\n   issn         = {0730-0301},\n   publisher    = {ACM Press},\n   address      = {New York, NY, USA},\n}\n')"><img src="/images/icon-bibtex.svg">BibTeX</a></span></div></div>
+	</div>
+	<div id="u-page-bottom"></div>
+	<div id="u-footer-container">
+		<div id="u-footer">
+			<div id="u-copyright">&copy; University of Utah</div>
+			<a href="http://www.cs.utah.edu" id="u-soc-logo"></a>
+			<div id="u-footer-content">
+				<b>Graphics Lab Location:</b> <a href="http://www.map.utah.edu/index.html?code=meb">MEB</a> 3335
+				<a href="http://www.map.utah.edu/index.html?code=meb">Merrill Engineering Building</a>, 3rd floor.
+			</div>
+		</div>
+	</div>
+	<div id="u-scroll-top"></div>
+</div>
+<div id="u-menu-bg"></div>
+</body>
+</html>

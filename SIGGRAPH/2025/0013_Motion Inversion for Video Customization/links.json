@@ -1,0 +1,22 @@
+{
+  "id": "0013",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Motion Inversion for Video Customization",
+  "authors": "Luozhou Wang *, Ziyang Mai *, \nGuibao Shen, Yixun Liang ( HKUST(GZ)), Xin Tao , \nPengfei Wan, \nDi Zhang \n( Kuaishou ), Yijun Li ( Adobe Research ), Yingcong Chen ( HKUST(GZ) and HKUST ) \n* Indicates Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://wileewang.github.io/MotionInversion/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://wileewang.github.io/MotionInversion/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/EnVision-Research/MotionInversion"
+    }
+  ]
+}

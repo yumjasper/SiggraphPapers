@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="position: relative;">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Homepage" />
+    <meta name="author" content="liu43" />
+    <link rel="shortcut icon" href="./img/icon.ico" />
+    <title>Shibo Liu's Homepage</title>
+    <link href="https://fastly.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://fastly.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="https://fastly.jsdelivr.net/npm/three@0.160.0"></script>
+    <link rel="stylesheet" href="css/document.css">
+    <script src="https://kit.fontawesome.com/651d424ef5.js" crossorigin="anonymous"></script>
+</head>
+<body id="page-top" data-bs-spy="scroll" data-bs-target="#sideNav" data-bs-offset="0">
+    <nav class="navbar navbar-expand-md navbar-light bg-light bg-gradient fixed-top" id="sideNav">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <span class="d-block d-lg-none">Shibo Liu</span>
+                <span class="d-none d-lg-block">
+                    <img class="img-fluid img-profile rounded-circle img-thumbnail shadow" src="img/profile.jpg" alt="">
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav ml-auto fw-bolder">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#biography">Education and Work Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#interests">Research Interests</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#publication">Publication</a>
+                    </li>
+                </ul>
+            </div>
+            <ul class="list-inline h3 d-lg-block d-none">
+                <li class="list-inline-item"><a href="https://scholar.google.com/citations?user=VNCW4DwAAAAJ" title="Google Scholar"><i class="fab fa-google"></i></a></li>
+                <li class="list-inline-item"><a href="https://www.researchgate.net/profile/Shibo_Liu" title="ResearchGate"><i class="fab fa-researchgate"></i></a></li>
+                <li class="list-inline-item"><a itemprop="sameAs" content="https://orcid.org/0000-0003-4372-1740" href="https://orcid.org/0000-0003-4372-1740" target="orcid.widget" rel="noopener noreferrer" style="vertical-align:top;" title="ORCID"><i class="fab fa-orcid"></i></a></li>
+                <li class="list-inline-item"><a href="https://github.com/liu43" title="GitHub"><i class="fab fa-github"></i></a></li>
+            </ul>
+            <span class="d-none d-lg-block text-muted">&copy;2024 <a class="text-decoration-none" href="http://liu43.github.io">Shibo Liu</a></span>
+            <span class="d-none d-lg-block text-muted">Last update: May 23, 2025</span>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <section id="about" class="p-lg-5 p-3">
+            <h2 class="display-6">Shibo Liu (柳士博)</h2>
+            <span class="d-block float-md-left d-lg-none p-3">
+                <img class="img-fluid img-profile rounded-circle img-thumbnail shadow" width="200" src="img/profile.jpg" alt="">
+            </span>
+            <p class="lead"><strong>Email</strong>: aa1758926168(AT)mail.ustc.edu.cn</p>
+            <ul class="list-inline h3 d-lg-none d-block">
+                <li class="list-inline-item"><a href="https://scholar.google.com/citations?user=VNCW4DwAAAAJ" title="Google Scholar"><i class="fab fa-google"></i></a></li>
+                <li class="list-inline-item"><a href="https://www.researchgate.net/profile/Shibo_Liu" title="ResearchGate"><i class="fab fa-researchgate"></i></a></li>
+                <li class="list-inline-item"><a itemprop="sameAs" content="https://orcid.org/0000-0002-9475-7906" href="https://orcid.org/0000-0002-9475-7906" target="orcid.widget" rel="noopener noreferrer" style="vertical-align:top;" title="ORCID"><i class="fab fa-orcid"></i></a></li>
+                <li class="list-inline-item"><a href="https://github.com/kfckfckf" title="GitHub"><i class="fab fa-github"></i></a></li>
+            </ul>
+        </section>
+        <section id="biography" class="p-lg-5 p-3">
+            <h3 class="mb-3">Education and Work Experience</h3>
+            <ul>
+                <li>PhD in Computational Mathematics, <a class="text-decoration-none" href="https://www.ustc.edu.cn/">University of Science and Technology of China</a>, 2021-now, supervised by <a class="text-decoration-none" href="http://staff.ustc.edu.cn/~lgliu">Prof. Ligang Liu</a> and <a class="text-decoration-none" href="https://ustc-gcl-f.github.io/">Prof. Xiao-Ming Fu</a>.</li>
+                <li>BSc in Information and Computing Science, <a class="text-decoration-none" href="https://www.ustc.edu.cn/">University of Science and Technology of China</a>, 2017-2021.</li>
+            </ul>
+        </section>
+        <section id="interests" class="p-lg-5 p-3">
+            <h3 class="mb-3">Research Interests</h3>
+            <ul>
+                <li>Digital geometry processing, including mesh modeling, parameterization, remesh, deformation, morphing, denoising, simplification, etc.</li>
+                <li>Computer-aided geometric design, including freeform surface modeling, subdivision surface modeling, implicit surface modeling, solid modeling, fairing, etc.</li>
+                <li>Computer-aided engineering, including structure analysis in 3D printing, shape optimization, finite element analysis, iso-geometric analysis, etc.</li>
+                <li>Optimization methods, inverse engineering, physics-base simulation, virtual reality, machine learning, and other related topics.</li>
+            </ul>
+        </section>
+        <section id="publication" class="p-lg-5 p-3">
+            <h3 class="mb-3">Publications</h3>
+            <div class="d-grid gap-3">
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/GWN.jpg" alt="curve shell" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">Closed-form Generalized Winding Numbers of Rational Parametric Curves for Robust Containment Queries</h5>
+                            <p class="card-text">
+                                <strong>Shibo Liu</strong>,  <a href="http://staff.ustc.edu.cn/~lgliu/" target="_blank" onClick="stc(this, 44)">Ligang Liu</a>, <a href="https://ustc-gcl-f.github.io/" target="_blank">Xiao-Ming Fu<br />
+                                ACM Transactions on Graphics (SIGGRAPH), 44(4), 2025.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/7b5b0a00-3bcb-11f0-8419-e9ae475dcc91">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/PolyBHC.jpg" alt="curve shell" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">Polynomial 2D Biharmonic Coordinates for High-order Cages</h5>
+                            <p class="card-text">
+                                <strong>Shibo Liu</strong>, Tielin Dai, <a href="http://staff.ustc.edu.cn/~lgliu/" target="_blank" onClick="stc(this, 44)">Ligang Liu</a>, <a href="https://ustc-gcl-f.github.io/" target="_blank">Xiao-Ming Fu<br />
+                                ACM Transactions on Graphics (SIGGRAPH), 44(4), 2025.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/d3fdba00-3bcb-11f0-870f-a7b19239e6c8">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/curvedshell.png" alt="curve shell" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">Smooth Bijective Projection in a High-order Shell</h5>
+                            <p class="card-text">
+                                <strong>Shibo Liu</strong>, Yang Ji, <a href="https://mangoleaves.github.io/" target="_blank" onClick="stc(this, 44)">Jia-Peng Guo</a>, <a href="http://staff.ustc.edu.cn/~lgliu/" target="_blank" onClick="stc(this, 44)">Ligang Liu</a>, <a href="https://ustc-gcl-f.github.io/" target="_blank">Xiao-Ming Fu<br />
+                                ACM Transactions on Graphics (SIGGRAPH), 43(4), 2024.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/685deda0-0627-11ef-90fd-95bdb91b3141">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/CurvedInter.png" alt="Rational Bézier" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">High-order Shape Interpolation</h5>
+                            <p class="card-text">
+                                Zhaobin Huang, <strong>Shibo Liu</strong>, <a href="https://ustc-gcl-f.github.io/" target="_blank">Xiao-Ming Fu<br />
+                                Computer-Aided Geometric Design (GMP), 2024.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/8d062f20-f81a-11ec-be8c-ffe0f28285df">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/MOGA4Curved.png" alt="Rational Bézier" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">Evolutionary Multi-objective High-order Tetrahedral Mesh Optimization</h5>
+                            <p class="card-text">
+                                Yang Ji, <strong>Shibo Liu</strong>, <a href="https://mangoleaves.github.io/" target="_blank" onClick="stc(this, 44)">Jia-Peng Guo</a>, <a href="https://jianpingsu.github.io/" target="_blank" onClick="stc(this, 44)">Jian-Ping Su</a>, <a href="https://ustc-gcl-f.github.io/" target="_blank">Xiao-Ming Fu.<br />
+                                Computer-Aided Geometric Design (GMP), 2024.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/8d062f20-f81a-11ec-be8c-ffe0f28285df">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://liu43.github.io/">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/HMRField.png" alt="Rational Bézier" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">Computing Smooth Preferred Feed Direction Fields with High Material Removal Rates for Efficient CNC Tool Paths</h5>
+                            <p class="card-text">
+                                Zirui Wang*, <strong>Shibo Liu</strong>*, <a href="http://staff.ustc.edu.cn/~lgliu/" target="_blank" onClick="stc(this, 44)">Ligang Liu</a>, <a href="https://qiang-zou.github.io/" target="_blank" onClick="stc(this, 44)">Qiang Zou</a>, <a href="https://ustc-gcl-f.github.io/" target="_blank">Xiao-Ming Fu</a> (*Joint first authors).<br />
+                                Computer-Aided Design, 2023.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/8d062f20-f81a-11ec-be8c-ffe0f28285df">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://rec.ustc.edu.cn/share/97fb4400-f81a-11ec-b758-77e0f3fc9750">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://rec.ustc.edu.cn/share/a225ea60-f81a-11ec-a242-c78a46cbe620">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card shadow">
+                    <div class="d-flex flex-column flex-md-row">
+                        <img class="img-fluid p-3 m-auto" src="img/RationalMesing.png" alt="Rational Bézier" style="width: 300px; height: auto;" />
+                        <div class="card-body">
+                            <h5 class="card-title">Precise High-order Meshing of 2D Domains with Rational Bézier Curves</h5>
+                            <p class="card-text">
+                                Jinlin Yang, <strong>Shibo Liu</strong>, Shuangming Chai, Ligang Liu, and Xiao-Ming Fu.<br />
+                                Computer Graphics Forum (SGP), 2022, 41(5): 79-88.
+                            </p>
+                            <div class="btn-group">
+                                <a class="btn btn-outline-primary" href="https://rec.ustc.edu.cn/share/8d062f20-f81a-11ec-be8c-ffe0f28285df">Paper <i class="fa fa-external-link"></i></a>
+                                <div class="btn-group">
+                                    <button id="btnsuppl" type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Supplementary</button>
+                                    <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                        <li><a class="dropdown-item" href="https://rec.ustc.edu.cn/share/97fb4400-f81a-11ec-b758-77e0f3fc9750">Code <i class="fa fa-external-link"></i></a></li>
+                                        <li><a class="dropdown-item" href="https://rec.ustc.edu.cn/share/a225ea60-f81a-11ec-a242-c78a46cbe620">Video <i class="fa fa-external-link"></i></a></li>
+                                    </ul>
+                                </div>
+                                <a class="btn btn-outline-primary" href="https://doi.org/10.1111/cgf.14604">DOI <i class="fa fa-external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="d-block d-lg-none text-muted py-3 text-center">
+            <p class="mb-1">&copy;2024 <a class="text-decoration-none" href="http://liu43.github.io">Shibo Liu</a></p>
+            <p class="mb-0">Last update: May 29, 2025</p>
+        </footer>
+    </div>
+    <script type="text/javascript">
+        const scene = new THREE.Scene();
+        const width = document.getElementById("sideNav").clientWidth - 1;
+        const height = document.getElementById("sideNav").clientHeight - 1;
+        const camera = new THREE.PerspectiveCamera( 45, width / height, 0.1, 1000 );
+
+        const renderer = new THREE.WebGLRenderer( { antialias: true } );
+        renderer.setSize( width, height );
+        renderer.domElement.style.position = "absolute";
+        renderer.domElement.style.zIndex = -1;
+        renderer.domElement.className = "d-none d-lg-block"
+        document.getElementById("sideNav").appendChild( renderer.domElement );
+
+        const geometry = new THREE.IcosahedronGeometry(1, 1);
+        const material = new THREE.MeshBasicMaterial( { color: 0x00ff00 } );
+        const wireMaterial = new THREE.MeshBasicMaterial( { color: 0xEEEEFF, wireframe: true } );
+        const cube = new THREE.Mesh( geometry, wireMaterial );
+        scene.add( cube );
+        scene.background = new THREE.Color( 0xF8F9FA );
+
+        camera.position.z = 10;
+
+        const animate = function () {
+            requestAnimationFrame( animate );
+
+            cube.rotation.x += 0.0052;
+            cube.rotation.y += 0.0033;
+            factor = 0.3 * Math.cos(cube.rotation.x) + 0.7 * Math.cos(2.0 * cube.rotation.y);
+            cube.scale.x += 0.005 * factor;
+            cube.scale.y += 0.001 * factor;
+            cube.scale.z -= 0.005 * factor;
+            renderer.render( scene, camera );
+        };
+
+        animate();
+    </script>
+</body>
+
+</html>

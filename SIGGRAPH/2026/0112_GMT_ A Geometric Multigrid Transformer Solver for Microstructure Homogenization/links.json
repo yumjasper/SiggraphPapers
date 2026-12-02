@@ -1,0 +1,26 @@
+{
+  "id": "0112",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "GMT: A Geometric Multigrid Transformer Solver for Microstructure Homogenization",
+  "authors": "Yu Xing \n( Shandong University ), Yang Liu ( Microsoft Research Asia ), Tianyang Xue ( The University of Hong Kong ), Lin Lu ( Shandong University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811333"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2604.26518"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2604.26518"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/xing-yuu/GMT"
+    }
+  ]
+}

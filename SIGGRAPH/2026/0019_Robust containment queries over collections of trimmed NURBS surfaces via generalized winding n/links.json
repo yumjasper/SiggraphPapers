@@ -1,0 +1,22 @@
+{
+  "id": "0019",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Robust containment queries over collections of trimmed NURBS surfaces via generalized winding numbers",
+  "authors": "Jacob Spainhour, Kenneth Weiss ( Lawrence Livermore National Laboratory )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3797957"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2504.11435"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2504.11435"
+    }
+  ]
+}

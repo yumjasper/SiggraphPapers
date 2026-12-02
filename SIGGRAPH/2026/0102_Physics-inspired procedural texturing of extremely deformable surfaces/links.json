@@ -1,0 +1,30 @@
+{
+  "id": "0102",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Physics-inspired procedural texturing of extremely deformable surfaces",
+  "authors": "Aleksei Kalinov , Mickael Ly , Christian Hafner , Chris Wojtan ( Institute of Science and Technology Austria (ISTA) )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811353"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://visualcomputing.ist.ac.at/publications/2026/DeformableTextures/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://visualcomputing.ist.ac.at/publications/2026/DeformableTextures/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://visualcomputing.ist.ac.at/publications/2026/DeformableTextures/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://git.ista.ac.at/wojtan-group/aleksei-kalinov/stdf_wavetextures"
+    }
+  ]
+}

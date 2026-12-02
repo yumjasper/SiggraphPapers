@@ -1,0 +1,22 @@
+{
+  "id": "0120",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Iskra: A System for Inverse Geometry Processing",
+  "authors": "Ana Dodik , Ahmed H. Mahmoud , Justin Solomon ( Massachusetts Institute of Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811371"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2602.12105"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2602.12105"
+    }
+  ]
+}

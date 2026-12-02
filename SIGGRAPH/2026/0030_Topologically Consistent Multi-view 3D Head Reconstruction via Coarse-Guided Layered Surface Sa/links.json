@@ -1,0 +1,22 @@
+{
+  "id": "0030",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Topologically Consistent Multi-view 3D Head Reconstruction via Coarse-Guided Layered Surface Sampling",
+  "authors": "Timo Bolkart , \nDaoye Wang, Prashanth Chandran ( Google )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811201"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://syntec-research.github.io/SHELLS/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://syntec-research.github.io/SHELLS/"
+    }
+  ]
+}

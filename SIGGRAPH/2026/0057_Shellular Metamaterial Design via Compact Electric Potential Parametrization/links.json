@@ -1,0 +1,22 @@
+{
+  "id": "0057",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Shellular Metamaterial Design via Compact Electric Potential Parametrization",
+  "authors": "Tianyi Huang, \nChang Liu, Bohan Wang ( National University of Singapore )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811075"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2511.04025"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2511.04025"
+    }
+  ]
+}

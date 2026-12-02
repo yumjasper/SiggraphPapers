@@ -1,0 +1,26 @@
+{
+  "id": "0048",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "SuperSDF:Sparse SDF Super-Resolution for Surface Extraction",
+  "authors": "Sagar Panwar*, Nissim Maruani * \n( INRIA ), Celine Loscos (L Research), Mathieu Desbrun , Pierre Alliez ( INRIA )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811176"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://github.com/Sagar160/SSU"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://github.com/Sagar160/SSU"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Sagar160/SSU"
+    }
+  ]
+}

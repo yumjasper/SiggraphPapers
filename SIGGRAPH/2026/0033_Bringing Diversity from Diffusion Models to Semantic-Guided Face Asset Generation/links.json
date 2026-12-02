@@ -1,0 +1,26 @@
+{
+  "id": "0033",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Bringing Diversity from Diffusion Models to Semantic-Guided Face Asset Generation",
+  "authors": "Yunxuan Cai, \nSitao Xiang, Zongjian Li , \nHaiwei Chen, \nYajie Zhao \n( University of Southern California Institute for Creative Technologies )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3793859"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://ict-vision-graphics-lab.github.io/text2avatar-page/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://ict-vision-graphics-lab.github.io/text2avatar-page/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://ict-vision-graphics-lab.github.io/text2avatar-page/"
+    }
+  ]
+}

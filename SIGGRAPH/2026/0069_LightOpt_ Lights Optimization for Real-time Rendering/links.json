@@ -1,0 +1,26 @@
+{
+  "id": "0069",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "LightOpt: Lights Optimization for Real-time Rendering",
+  "authors": "Tuo Chen \n( Tsinghua University ), \nLuyan Cao, Kui Wu ( LIGHTSPEED ), Shimin Hu ( Tsinghua University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811072"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://mirage-c.github.io/LightOpt/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://mirage-c.github.io/LightOpt/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://mirage-c.github.io/LightOpt/"
+    }
+  ]
+}

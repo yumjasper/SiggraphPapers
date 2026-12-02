@@ -1,0 +1,18 @@
+{
+  "id": "0115",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Structural MAT: Clean and Scalable Medial Axis Simplification via Explicit Surface Correspondence",
+  "authors": "Pengfei Wang, Shuangmin Chen, ( ), ( ), Dong-Ming Yan (MAIS, Institute of Automation, Chinese Academy of Sciences and School of Artificial Intelligence, University of Chinese Academy of Sciences ), \nYing He ( ), Shiqing Xin , Changhe Tu ( Shandong University ), Wenping Wang ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811291"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/sssomeone/structural-mat"
+    }
+  ]
+}

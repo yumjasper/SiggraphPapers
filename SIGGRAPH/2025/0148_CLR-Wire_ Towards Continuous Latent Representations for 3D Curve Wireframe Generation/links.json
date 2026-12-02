@@ -1,0 +1,22 @@
+{
+  "id": "0148",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "CLR-Wire: Towards Continuous Latent Representations for 3D Curve Wireframe Generation",
+  "authors": "Xueqi Ma , \nYilin Liu, \nTianlong Gao, \nQirui Huang, Hui Huang ( Shenzhen University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://vcc.tech/research/2025/CLRWire"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://vcc.tech/research/2025/CLRWire"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/qixuema/CLR-Wire"
+    }
+  ]
+}

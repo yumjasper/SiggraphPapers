@@ -1,0 +1,30 @@
+{
+  "id": "0125",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Mixwell: Sharp 2D Fluid Brushes for Progressive Physics-Based Mixing",
+  "authors": "Doug L. James ( Stanford University ), Ethan James (Independent Researcher)",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811312"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://dougjam.github.io/mixwell-2026/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://dougjam.github.io/mixwell-2026/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://dougjam.github.io/mixwell-2026/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://dougjam.github.io/mixwell-2026/"
+    }
+  ]
+}

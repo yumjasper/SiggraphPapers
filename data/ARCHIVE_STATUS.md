@@ -1,0 +1,1564 @@
+# 2024–2026 SIGGRAPH / SIGGRAPH Asia 资料目录
+
+此目录是两个第三方来源的交叉清单，不代表官方全部节目或所有论文已经下载。
+
+|会议|年份|会话目录论文数|公开下载索引条目数|会话目录未匹配条目数|
+|---|---:|---:|---:|---:|
+|SIGGRAPH|2024|252|92|170|
+|SIGGRAPH|2025|330|330|6|
+|SIGGRAPH|2026|0|125|0|
+|SIGGRAPH_Asia|2024|277|277|7|
+|SIGGRAPH_Asia|2025|318|318|2|
+|SIGGRAPH_Asia|2026|335|5|331|
+
+正文、附录和直接链接视频按会议/年份/论文存放。
+项目网页保存为 HTML 快照；这不保证网页图片和脚本可离线运行。
+代码仓库、流媒体视频、外部大型数据集保留在线链接，尚未完整镜像。
+Courses、Art Papers、Posters、Talks 等其他节目尚未完成全量归档。
+超过 1 GiB 的单文件或超过 180 秒的下载被跳过。
+失败网址与原因见 download_log.jsonl；最终批次统计见 summary.json。
+再次运行 python download_public.py 可跳过已下载文件并重试失败项。
+
+## 会话目录
+
+### SIGGRAPH 2024
+
+来源：[https://jiongchen.github.io/siggraph-2024-technical-papers](https://jiongchen.github.io/siggraph-2024-technical-papers)
+
+- [RTG-SLAM: Real-time 3D Reconstruction at Scale Using Gaussian Splatting](https://dl.acm.org/doi/10.1145/3641519.3657455)，会话：Fast Radiance Fields，公开索引匹配：待补齐
+- [BoostMVSNeRFs: Boosting MVS-based NeRFs to Generalizable View Synthesis in Large-scale Scenes](https://dl.acm.org/doi/10.1145/3641519.3657416)，会话：Fast Radiance Fields，公开索引匹配：待补齐
+- [A Hierarchical 3D Gaussian Representation for Real-time Rendering of Very Large Scenes](https://dl.acm.org/doi/10.1145/3658160)，会话：Fast Radiance Fields，公开索引匹配：待补齐
+- [SMERF: Streamable Memory Efficient Radiance Fields for Real-time Large-scene Exploration](https://dl.acm.org/doi/10.1145/3658193)，会话：Fast Radiance Fields，公开索引匹配：待补齐
+- [2D Gaussian Splatting for Geometrically Accurate Radiance Fields](https://dl.acm.org/doi/10.1145/3641519.3657428)，会话：Fast Radiance Fields，公开索引匹配：待补齐
+- [StopThePop: Sorted Gaussian Splatting for View-consistent Real-time Rendering](https://dl.acm.org/doi/10.1145/3658187)，会话：Fast Radiance Fields，公开索引匹配：待补齐
+- [A Vortex Particle-on-mesh Method for Soap Film Simulation](https://dl.acm.org/doi/10.1145/3658165)，会话：Fluids and Flows，公开索引匹配：待补齐
+- [Multi-material Mesh-based Surface Tracking With Implicit Topology Changes](https://dl.acm.org/doi/10.1145/3658223)，会话：Fluids and Flows，公开索引匹配：0007
+- [Kinetic Simulation of Turbulent Multifluid Flows](https://dl.acm.org/doi/10.1145/3658178)，会话：Fluids and Flows，公开索引匹配：0020
+- [An Induce-on-Boundary Magnetostatic Solver for Grid-based Ferrofluids](https://dl.acm.org/doi/10.1145/3658124)，会话：Fluids and Flows，公开索引匹配：待补齐
+- [Going With the Flow](https://dl.acm.org/doi/10.1145/3658164)，会话：Fluids and Flows，公开索引匹配：0008
+- [Efficient Debris-flow Simulation for Steep Terrain Erosion](https://dl.acm.org/doi/10.1145/3658213)，会话：Fluids and Flows，公开索引匹配：待补齐
+- [MaPa: Text-driven Photorealistic Material Painting for 3D Shapes](https://dl.acm.org/doi/10.1145/3641519.3657504)，会话：Material Texture Generation and Painting，公开索引匹配：待补齐
+- [Diffusion Texture Painting](https://dl.acm.org/doi/10.1145/3641519.3657458)，会话：Material Texture Generation and Painting，公开索引匹配：0070
+- [TexPainter: Generative Mesh Texturing With Multi-view Consistency](https://dl.acm.org/doi/10.1145/3641519.3657494)，会话：Material Texture Generation and Painting，公开索引匹配：待补齐
+- [TexSliders: Diffusion-based Texture Editing in CLIP Space](https://dl.acm.org/doi/10.1145/3641519.3657444)，会话：Material Texture Generation and Painting，公开索引匹配：0024
+- [DreamMat: High-quality PBR Material Generation With Geometry- and Light-aware Diffusion Models](https://dl.acm.org/doi/10.1145/3658170)，会话：Material Texture Generation and Painting，公开索引匹配：0010
+- [EASI-Tex: Edge-Aware Mesh Texturing from Single Image](https://dl.acm.org/doi/10.1145/3658222)，会话：Material Texture Generation and Painting，公开索引匹配：待补齐
+- [Text-to-vector Generation With Neural Path Representation](https://dl.acm.org/doi/10.1145/3658204)，会话：Vector Graphics，公开索引匹配：待补齐
+- [Deep Sketch Vectorization via Implicit Surface Extraction](https://dl.acm.org/doi/10.1145/3658197)，会话：Vector Graphics，公开索引匹配：待补齐
+- [QT-Font: High-efficiency Font Synthesis via Quadtree-based Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657451)，会话：Vector Graphics，公开索引匹配：待补齐
+- [Robust Containment Queries Over Collections of Rational Parametric Curves via Generalized Winding Numbers](https://dl.acm.org/doi/10.1145/3658228)，会话：Vector Graphics，公开索引匹配：0042
+- [Minkowski Penalties: Robust Differentiable Constraint Enforcement for Vector Graphics](https://dl.acm.org/doi/10.1145/3641519.3657495)，会话：Vector Graphics，公开索引匹配：0092
+- [GPU-accelerated Rendering of Vector Brush Strokes](https://dl.acm.org/doi/10.1145/3641519.3657418)，会话：Vector Graphics，公开索引匹配：待补齐
+- [Portrait3D: Text-guided High-quality 3D Portrait Generation Using Pyramid Representation and GANs Prior](https://dl.acm.org/doi/10.1145/3658162)，会话：3D Face Generator and Animation，公开索引匹配：待补齐
+- [HeadArtist: Text-conditioned 3D Head Generation With Self Score Distillation](https://dl.acm.org/doi/10.1145/3641519.3657512)，会话：3D Face Generator and Animation，公开索引匹配：待补齐
+- [Toonify3D: StyleGAN-based 3D Stylized Face Generator](https://dl.acm.org/doi/10.1145/3641519.3657480)，会话：3D Face Generator and Animation，公开索引匹配：0013
+- [DiffPoseTalk: Speech-driven Stylistic 3D Facial Animation and Head Pose Generation via Diffusion Models](https://dl.acm.org/doi/10.1145/3658221)，会话：3D Face Generator and Animation，公开索引匹配：待补齐
+- [S3: Speech, Script, and Scene Driven Head and Eye Animation](https://dl.acm.org/doi/10.1145/3658172)，会话：3D Face Generator and Animation，公开索引匹配：待补齐
+- [Media2Face: Co-speech Facial Animation Generation With Multi-modality Guidance](https://dl.acm.org/doi/10.1145/3641519.3657413)，会话：3D Face Generator and Animation，公开索引匹配：待补齐
+- [Coin3D: Controllable and Interactive 3D Assets Generation With Proxy-guided Conditioning](https://dl.acm.org/doi/10.1145/3641519.3657425)，会话：Generative 3D Geometry，公开索引匹配：待补齐
+- [BlockFusion: Expandable 3D Scene Generation Using Latent Tri-plane Extrapolation](https://dl.acm.org/doi/10.1145/3658188)，会话：Generative 3D Geometry，公开索引匹配：待补齐
+- [SketchDream: Sketch-based Text-to-3D Generation and Editing](https://dl.acm.org/doi/10.1145/3658120)，会话：Generative 3D Geometry，公开索引匹配：0012
+- [DreamFont3D: Personalized Text-to-3D Artistic Font Generation](https://dl.acm.org/doi/10.1145/3641519.3657476)，会话：Generative 3D Geometry，公开索引匹配：待补齐
+- [ThemeStation: Generating Theme-aware 3D Assets From Few Exemplars](https://dl.acm.org/doi/10.1145/3641519.3657471)，会话：Generative 3D Geometry，公开索引匹配：0076
+- [Spice-E: Structural Priors in 3D Diffusion Using Cross-Entity Attention](https://dl.acm.org/doi/10.1145/3641519.3657461)，会话：Generative 3D Geometry，公开索引匹配：待补齐
+- [Velocity-based Monte Carlo Fluids](https://dl.acm.org/doi/10.1145/3641519.3657405)，会话：Monte Carlo for PDEs，公开索引匹配：0061
+- [Walkin’ Robin: Walk on Stars With Robin Boundary Conditions](https://dl.acm.org/doi/10.1145/3658153)，会话：Monte Carlo for PDEs，公开索引匹配：0049
+- [Neural Monte Carlo Fluid Simulation](https://dl.acm.org/doi/10.1145/3641519.3657438)，会话：Monte Carlo for PDEs，公开索引匹配：待补齐
+- [Stochastic Computation of Barycentric Coordinates](https://dl.acm.org/doi/10.1145/3658131)，会话：Monte Carlo for PDEs，公开索引匹配：0019
+- [Neural Control Variates With Automatic Integration](https://dl.acm.org/doi/10.1145/3641519.3657395)，会话：Monte Carlo for PDEs，公开索引匹配：待补齐
+- [A Differential Monte Carlo Solver for the Poisson Equation](https://dl.acm.org/doi/10.1145/3641519.3657460)，会话：Monte Carlo for PDEs，公开索引匹配：0062
+- [Saccade-contingent Rendering](https://dl.acm.org/doi/10.1145/3641519.3657420)，会话：VR, Eye Tracking, Perception，公开索引匹配：待补齐
+- [Towards Motion Metamers for Foveated Rendering](https://dl.acm.org/doi/10.1145/3658141)，会话：VR, Eye Tracking, Perception，公开索引匹配：0047
+- [Cybersickness Reduction via Gaze-contingent Image Deformation](https://dl.acm.org/doi/10.1145/3658138)，会话：VR, Eye Tracking, Perception，公开索引匹配：0046
+- [Perceptual Evaluation of Steered Retinal Projection](https://dl.acm.org/doi/10.1145/3641519.3657486)，会话：VR, Eye Tracking, Perception，公开索引匹配：待补齐
+- [PEA-PODs: Perceptual Evaluation of Algorithms for Power Optimization in XR Displays](https://dl.acm.org/doi/10.1145/3658126)，会话：VR, Eye Tracking, Perception，公开索引匹配：0052
+- [Holographic Parallax Improves 3D Perceptual Realism](https://dl.acm.org/doi/10.1145/3658168)，会话：VR, Eye Tracking, Perception，公开索引匹配：待补齐
+- [Training-free Consistent Text-to-image Generation](https://dl.acm.org/doi/10.1145/3658157)，会话：Consistent Text-to-Image，公开索引匹配：待补齐
+- [Subject-Diffusion: Open Domain Personalized Text-to-image Generation Without Test-time Fine-tuning](https://dl.acm.org/doi/10.1145/3641519.3657469)，会话：Consistent Text-to-Image，公开索引匹配：待补齐
+- [The Chosen One: Consistent Characters in Text-to-image Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657430)，会话：Consistent Text-to-Image，公开索引匹配：待补齐
+- [Streetscapes: Large-scale Consistent Street View Generation Using Autoregressive Video Diffusion](https://dl.acm.org/doi/10.1145/3641519.3657513)，会话：Consistent Text-to-Image，公开索引匹配：待补齐
+- [Blue Noise for Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657435)，会话：Consistent Text-to-Image，公开索引匹配：0055
+- [Conditional Mixture Path Guiding for Differentiable Rendering](https://dl.acm.org/doi/10.1145/3658133)，会话：Differentiable Rendering，公开索引匹配：0035
+- [Path-space Differentiable Rendering of Implicit Surfaces](https://dl.acm.org/doi/10.1145/3641519.3657473)，会话：Differentiable Rendering，公开索引匹配：0064
+- [ZeroGrads: Learning Local Surrogates for Non-differentiable Graphics](https://dl.acm.org/doi/10.1145/3658173)，会话：Differentiable Rendering，公开索引匹配：待补齐
+- [Woven Fabric Capture With a Reflection-transmission Photo Pair](https://dl.acm.org/doi/10.1145/3641519.3657410)，会话：Differentiable Rendering，公开索引匹配：待补齐
+- [MVD^2: Efficient Multiview 3D Reconstruction for Multiview Diffusion](https://dl.acm.org/doi/10.1145/3641519.3657403)，会话：Geometry: Reconstruction，公开索引匹配：待补齐
+- [High-quality Surface Reconstruction Using Gaussian Surfels](https://dl.acm.org/doi/10.1145/3641519.3657441)，会话：Geometry: Reconstruction，公开索引匹配：待补齐
+- [Reach for the Arcs: Reconstructing Surfaces From SDFs via Tangent Points](https://dl.acm.org/doi/10.1145/3641519.3657419)，会话：Geometry: Reconstruction，公开索引匹配：待补齐
+- [NeuralTO: Neural Reconstruction and View Synthesis of Translucent Objects](https://dl.acm.org/doi/10.1145/3658186)，会话：Geometry: Reconstruction，公开索引匹配：0038
+- [Part123: Part-aware 3D Reconstruction From a Single-view Image](https://dl.acm.org/doi/10.1145/3641519.3657482)，会话：Geometry: Reconstruction，公开索引匹配：待补齐
+- [NeurCADRecon: Neural Representation for Reconstructing CAD Surfaces by Enforcing Zero Gaussian Curvature](https://dl.acm.org/doi/10.1145/3658171)，会话：Geometry: Reconstruction，公开索引匹配：待补齐
+- [Consistent Point Orientation for Manifold Surfaces via Boundary Integration](https://dl.acm.org/doi/10.1145/3641519.3657475)，会话：Shape Analysis，公开索引匹配：待补齐
+- [A Linear Method to Consistently Orient Normals of a 3D Point Cloud](https://dl.acm.org/doi/10.1145/3641519.3657429)，会话：Shape Analysis，公开索引匹配：待补齐
+- [Differentiable Geodesic Distance for Intrinsic Minimization on Triangle Meshes](https://dl.acm.org/doi/10.1145/3658122)，会话：Shape Analysis，公开索引匹配：待补齐
+- [A Heat Method for Generalized Signed Distance](https://dl.acm.org/doi/10.1145/3658220)，会话：Shape Analysis，公开索引匹配：0048
+- [Navigation-driven Approximate Convex Decomposition](https://dl.acm.org/doi/10.1145/3641519.3657479)，会话：Shape Analysis，公开索引匹配：0056
+- [Into the Portal: Directable Fractal Self-Similarity](https://dl.acm.org/doi/10.1145/3641519.3657466)，会话：Shape Analysis，公开索引匹配：0079
+- [DressCode: Autoregressively Sewing and Generating Garments From Text Guidance](https://dl.acm.org/doi/10.1145/3658147)，会话：Clothing Geometry，公开索引匹配：待补齐
+- [Proxy Asset Generation for Cloth Simulation in Games](https://dl.acm.org/doi/10.1145/3658177)，会话：Clothing Geometry，公开索引匹配：待补齐
+- [LayGA: Layered Gaussian Avatars for Animatable Clothing Transfer](https://dl.acm.org/doi/10.1145/3641519.3657501)，会话：Clothing Geometry，公开索引匹配：待补齐
+- [Singular Foliations for Knit Graph Design](https://dl.acm.org/doi/10.1145/3641519.3657487)，会话：Clothing Geometry，公开索引匹配：0080
+- [Automatic Digital Garment Initialization From Sewing Patterns](https://dl.acm.org/doi/10.1145/3658128)，会话：Clothing Geometry，公开索引匹配：待补齐
+- [LightFormer: Light-oriented Global Neural Rendering in Dynamic Scene](https://dl.acm.org/doi/10.1145/3658229)，会话：NeRFs and Lighting，公开索引匹配：待补齐
+- [NeRF as a Non-distant Environment Emitter in Physics-based Inverse Rendering](https://dl.acm.org/doi/10.1145/3641519.3657404)，会话：NeRFs and Lighting，公开索引匹配：0063
+- [3D Gaussian Splatting With Deferred Reflection](https://dl.acm.org/doi/10.1145/3641519.3657456)，会话：NeRFs and Lighting，公开索引匹配：待补齐
+- [Lite2Relight: 3D-aware Single Image Portrait Relighting](https://dl.acm.org/doi/10.1145/3641519.3657470)，会话：NeRFs and Lighting，公开索引匹配：待补齐
+- [EyeIR: Single Eye Image Inverse Rendering in the Wild](https://dl.acm.org/doi/10.1145/3641519.3657506)，会话：NeRFs and Lighting，公开索引匹配：待补齐
+- [Differentiable Voronoi Diagrams for Simulation of Cell-based Mechanical Systems](https://dl.acm.org/doi/10.1145/3658152)，会话：Simulating Nature，公开索引匹配：待补齐
+- [Scintilla: Simulating Combustible Vegetation for Wildfires](https://dl.acm.org/doi/10.1145/3658192)，会话：Simulating Nature，公开索引匹配：0002
+- [Cyclogenesis: Simulating Hurricanes and Tornadoes](https://dl.acm.org/doi/10.1145/3658149)，会话：Simulating Nature，公开索引匹配：0001
+- [Real-time Wing Deformation Simulations for Flying Insects](https://dl.acm.org/doi/10.1145/3641519.3657434)，会话：Simulating Nature，公开索引匹配：待补齐
+- [Modelling a Feather as a Strongly Anisotropic Elastic Shell](https://dl.acm.org/doi/10.1145/3641519.3657503)，会话：Simulating Nature，公开索引匹配：0085
+- [Neural Slicer for Multi-axis 3D Printing](https://dl.acm.org/doi/10.1145/3658212)，会话：3D Fabrication，公开索引匹配：0009
+- [FlexScale: Modeling and Characterization of Flexible Scaled Sheets](https://dl.acm.org/doi/10.1145/3658175)，会话：3D Fabrication，公开索引匹配：待补齐
+- [Modal Folding: Discovering Smooth Folding Patterns for Sheet Materials Using Strain-space Modes](https://dl.acm.org/doi/10.1145/3641519.3657401)，会话：3D Fabrication，公开索引匹配：待补齐
+- [Computational Homogenization for Inverse Design of Surface-based Inflatables](https://dl.acm.org/doi/10.1145/3658125)，会话：3D Fabrication，公开索引匹配：0032
+- [Solid Knitting](https://dl.acm.org/doi/10.1145/3658123)，会话：3D Fabrication，公开索引匹配：待补齐
+- [Fabric Tessellation: Realizing Freeform Surfaces by Smocking](https://dl.acm.org/doi/10.1145/3658151)，会话：3D Fabrication，公开索引匹配：0023
+- [Physics-based Scene Layout Generation From Human Motion](https://dl.acm.org/doi/10.1145/3641519.3657517)，会话：3D People and Their Habitats，公开索引匹配：待补齐
+- [Spatial and Surface Correspondence Field for Interaction Transfer](https://dl.acm.org/doi/10.1145/3658169)，会话：3D People and Their Habitats，公开索引匹配：待补齐
+- [CharacterGen: Efficient 3D Character Generation From Single Images With Multi-view Pose Canonicalization](https://dl.acm.org/doi/10.1145/3658217)，会话：3D People and Their Habitats，公开索引匹配：待补齐
+- [VRMM: A Volumetric Relightable Morphable Head Model](https://dl.acm.org/doi/10.1145/3641519.3657406)，会话：3D People and Their Habitats，公开索引匹配：待补齐
+- [Compressed Skinning for Facial Blendshapes](https://dl.acm.org/doi/10.1145/3641519.3657477)，会话：3D People and Their Habitats，公开索引匹配：待补齐
+- [Lagrangian Covector Fluid With Free Surface](https://dl.acm.org/doi/10.1145/3641519.3657514)，会话：Fluids，公开索引匹配：待补齐
+- [Fluid Control With Laplacian Eigenfunctions](https://dl.acm.org/doi/10.1145/3641519.3657468)，会话：Fluids，公开索引匹配：待补齐
+- [Eulerian-Lagrangian Fluid Simulation on Particle Flow Maps](https://dl.acm.org/doi/10.1145/3658180)，会话：Fluids，公开索引匹配：待补齐
+- [Lightning-fast Method of Fundamental Solutions](https://dl.acm.org/doi/10.1145/3658199)，会话：Fluids，公开索引匹配：0021
+- [Spin-It Faster: Quadrics Solve All Topology Optimization Problems That Depend Only on Mass Moments](https://dl.acm.org/doi/10.1145/3658194)，会话：Geometric Modeling & Analysis，公开索引匹配：0006
+- [X-SLAM: Scalable Dense SLAM for Task-aware Optimization Using CSFD](https://dl.acm.org/doi/10.1145/3658233)，会话：Geometric Modeling & Analysis，公开索引匹配：待补齐
+- [CWF: Consolidating Weak Features in High-quality Mesh Simplification](https://dl.acm.org/doi/10.1145/3658159)，会话：Geometric Modeling & Analysis，公开索引匹配：待补齐
+- [Alignment Conditions for NURBS-based Design of Mixed Tension-compression Grid Shells](https://dl.acm.org/doi/10.1145/3658142)，会话：Geometric Modeling & Analysis，公开索引匹配：0005
+- [Adaptive Grid Generation for Discretizing Implicit Complexes](https://dl.acm.org/doi/10.1145/3658215)，会话：Geometric Modeling & Analysis，公开索引匹配：待补齐
+- [MonoGaussianAvatar: Monocular Gaussian Point-based Head Avatar](https://dl.acm.org/doi/10.1145/3641519.3657499)，会话：3D Head Avatars From Data，公开索引匹配：待补齐
+- [InvertAvatar: Incremental GAN Inversion for Generalized Head Avatars](https://dl.acm.org/doi/10.1145/3641519.3657478)，会话：3D Head Avatars From Data，公开索引匹配：待补齐
+- [3D Gaussian Blendshapes for Head Avatar Animation](https://dl.acm.org/doi/10.1145/3641519.3657462)，会话：3D Head Avatars From Data，公开索引匹配：待补齐
+- [Universal Facial Encoding of Codec Avatars From VR Headsets](https://dl.acm.org/doi/10.1145/3658234)，会话：3D Head Avatars From Data，公开索引匹配：待补齐
+- [Learning a Generalized Physical Face Model From Data](https://dl.acm.org/doi/10.1145/3658189)，会话：3D Head Avatars From Data，公开索引匹配：待补齐
+- [Smooth Bijective Projection in a High-order Shell](https://dl.acm.org/doi/10.1145/3658207)，会话：Geometry: Mappings and Fields，公开索引匹配：待补齐
+- [Lifting Directional Fields to Minimal Sections](https://dl.acm.org/doi/10.1145/3658198)，会话：Geometry: Mappings and Fields，公开索引匹配：待补齐
+- [Seamless Parametrization in Penner Coordinates](https://dl.acm.org/doi/10.1145/3658202)，会话：Geometry: Mappings and Fields，公开索引匹配：待补齐
+- [Neural Geometry Fields for Meshes](https://dl.acm.org/doi/10.1145/3641519.3657399)，会话：Geometry: Mappings and Fields，公开索引匹配：0066
+- [Towards Unstructured Unlabeled Optical Mocap: A Video Helps!](https://dl.acm.org/doi/10.1145/3641519.3657522)，会话：Motion Capture，公开索引匹配：待补齐
+- [Physical Non-inertial Poser (PNP): Modeling Non-inertial Effects in Sparse-inertial Human Motion Capture](https://dl.acm.org/doi/10.1145/3641519.3657436)，会话：Motion Capture，公开索引匹配：待补齐
+- [Ultra Inertial Poser: Scalable Motion Capture and Tracking From Sparse Inertial Sensors and Ultra-Wideband Ranging](https://dl.acm.org/doi/10.1145/3641519.3657465)，会话：Motion Capture，公开索引匹配：待补齐
+- [Audio Matters Too! Enhancing Markerless Motion Capture With Audio Signals for String Performance Capture](https://dl.acm.org/doi/10.1145/3658235)，会话：Motion Capture，公开索引匹配：待补齐
+- [Hand-Object Interaction Controller (HOIC): Deep Reinforcement Learning for Reconstructing Interactions With Physics](https://dl.acm.org/doi/10.1145/3641519.3657505)，会话：Motion Capture，公开索引匹配：待补齐
+- [Physics-informed Learning of Characteristic Trajectories for Smoke Reconstruction](https://dl.acm.org/doi/10.1145/3641519.3657483)，会话：Motion Capture，公开索引匹配：待补齐
+- [Real-time Physically Guided Hair Interpolation](https://dl.acm.org/doi/10.1145/3658176)，会话：Real-Time Rendering: Hair, Fabrics, and Super-Resolution，公开索引匹配：待补齐
+- [Real-time Hair Rendering With Hair Meshes](https://dl.acm.org/doi/10.1145/3641519.3657521)，会话：Real-Time Rendering: Hair, Fabrics, and Super-Resolution，公开索引匹配：待补齐
+- [Modeling Hair Strands With Roving Capsules](https://dl.acm.org/doi/10.1145/3641519.3657450)，会话：Real-Time Rendering: Hair, Fabrics, and Super-Resolution，公开索引匹配：待补齐
+- [Real-time Neural Woven Fabric Rendering](https://dl.acm.org/doi/10.1145/3641519.3657496)，会话：Real-Time Rendering: Hair, Fabrics, and Super-Resolution，公开索引匹配：待补齐
+- [Mob-FGSR: Frame Generation and Super Resolution for Mobile Real-time Rendering](https://dl.acm.org/doi/10.1145/3641519.3657424)，会话：Real-Time Rendering: Hair, Fabrics, and Super-Resolution，公开索引匹配：0059
+- [Deep Fourier-based Arbitrary-scale Super-resolution for Real-time Rendering](https://dl.acm.org/doi/10.1145/3641519.3657439)，会话：Real-Time Rendering: Hair, Fabrics, and Super-Resolution，公开索引匹配：待补齐
+- [LGTM: Local-to-Global Text-driven Human Motion Diffusion Model](https://dl.acm.org/doi/10.1145/3641519.3657422)，会话：Character Animation From Data，公开索引匹配：待补齐
+- [Taming Diffusion Probabilistic Models for Character Control](https://dl.acm.org/doi/10.1145/3641519.3657440)，会话：Character Animation From Data，公开索引匹配：0077
+- [TEDi: Temporally-Entangled Diffusion for Long-term Motion Synthesis](https://dl.acm.org/doi/10.1145/3641519.3657515)，会话：Character Animation From Data，公开索引匹配：待补齐
+- [Flexible Motion In-betweening With Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657414)，会话：Character Animation From Data，公开索引匹配：待补齐
+- [WalkTheDog: Cross-morphology Motion Alignment via Phase Manifolds](https://dl.acm.org/doi/10.1145/3641519.3657508)，会话：Character Animation From Data，公开索引匹配：待补齐
+- [Iterative Motion Editing With Natural Language](https://dl.acm.org/doi/10.1145/3641519.3657447)，会话：Character Animation From Data，公开索引匹配：待补齐
+- [DiLightNet: Fine-grained Lighting Control for Diffusion-based Image Generation](https://dl.acm.org/doi/10.1145/3641519.3657396)，会话：Lighting and Matting With Image Generation，公开索引匹配：0089
+- [IntrinsicDiffusion: Joint Intrinsic Layers From Latent Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657472)，会话：Lighting and Matting With Image Generation，公开索引匹配：0084
+- [Transparent Image Layer Diffusion Using Latent Transparency](https://dl.acm.org/doi/10.1145/3658150)，会话：Lighting and Matting With Image Generation，公开索引匹配：待补齐
+- [RGB↔X: Image Decomposition and Synthesis Using Material- and Lighting-aware Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657445)，会话：Lighting and Matting With Image Generation，公开索引匹配：0054
+- [Matting by Generation](https://dl.acm.org/doi/10.1145/3641519.3657519)，会话：Lighting and Matting With Image Generation，公开索引匹配：待补齐
+- [Stylized Rendering as a Function of Expectation](https://dl.acm.org/doi/10.1145/3658161)，会话：Rendering, Sampling and Tracing，公开索引匹配：0017
+- [Proxy Tracing: Unbiased Reciprocal Estimation for Optimized Sampling in BDPT](https://dl.acm.org/doi/10.1145/3658216)，会话：Rendering, Sampling and Tracing，公开索引匹配：待补齐
+- [Area ReSTIR: Resampling for Real-time Defocus and Antialiasing](https://dl.acm.org/doi/10.1145/3658210)，会话：Rendering, Sampling and Tracing，公开索引匹配：0029
+- [Ray Tracing Harmonic Functions](https://dl.acm.org/doi/10.1145/3658201)，会话：Rendering, Sampling and Tracing，公开索引匹配：0051
+- [Quad-optimized Low-discrepancy Sequences](https://dl.acm.org/doi/10.1145/3641519.3657431)，会话：Rendering, Sampling and Tracing，公开索引匹配：0058
+- [Dragon's Path: Synthesizing User-centered Flying Creature Animation Paths for Outdoor Augmented Reality Experiences](https://dl.acm.org/doi/10.1145/3641519.3657397)，会话：Virtual Interaction and Real Devices，公开索引匹配：待补齐
+- [VR-GS: A Physical Dynamics-aware Interactive Gaussian Splatting System in Virtual Reality](https://dl.acm.org/doi/10.1145/3641519.3657448)，会话：Virtual Interaction and Real Devices，公开索引匹配：待补齐
+- [3D-Layers: Bringing Layer-based Color Editing to VR Painting](https://dl.acm.org/doi/10.1145/3658183)，会话：Virtual Interaction and Real Devices，公开索引匹配：待补齐
+- [NICER: A New and Improved Consumed Endurance and Recovery Metric to Quantify Muscle Fatigue of Mid-air Interactions](https://dl.acm.org/doi/10.1145/3658230)，会话：Virtual Interaction and Real Devices，公开索引匹配：待补齐
+- [Capacitive Touch Sensing on General 3D Surfaces](https://dl.acm.org/doi/10.1145/3658185)，会话：Virtual Interaction and Real Devices，公开索引匹配：0043
+- [Temporal Acoustic Point Holography](https://dl.acm.org/doi/10.1145/3641519.3657443)，会话：Virtual Interaction and Real Devices，公开索引匹配：待补齐
+- [DiffCAD: Weakly-supervised Probabilistic CAD Model Retrieval and Alignment From an RGB Image](https://dl.acm.org/doi/10.1145/3658236)，会话：3D Shape Analysis，公开索引匹配：待补齐
+- [3Doodle: Compact Abstraction of Objects With 3D Strokes](https://dl.acm.org/doi/10.1145/3658156)，会话：3D Shape Analysis，公开索引匹配：0015
+- [DAE-Net: Deforming Auto-Encoder for Fine-grained Shape Co-segmentation](https://dl.acm.org/doi/10.1145/3641519.3657528)，会话：3D Shape Analysis，公开索引匹配：待补齐
+- [Split-and-Fit: Learning B-Reps via Structure-aware Voronoi Partitioning](https://dl.acm.org/doi/10.1145/3658155)，会话：3D Shape Analysis，公开索引匹配：待补齐
+- [Variational Feature Extraction in Scientific Visualization](https://dl.acm.org/doi/10.1145/3658219)，会话：3D Shape Analysis，公开索引匹配：待补齐
+- [Implicit Swept Volume SDF: Enabling Continuous Collision-free Trajectory Generation for Arbitrary Shapes](https://dl.acm.org/doi/10.1145/3658181)，会话：3D Shape Analysis，公开索引匹配：待补齐
+- [A Fully-correlated Anisotropic Micrograin BSDF Model](https://dl.acm.org/doi/10.1145/3658224)，会话：Appearance Models，公开索引匹配：0030
+- [From Microfacets to Participating Media: A Unified Theory of Light Transport With Stochastic Geometry](https://dl.acm.org/doi/10.1145/3658121)，会话：Appearance Models，公开索引匹配：0039
+- [A Free-space Diffraction BSDF](https://dl.acm.org/doi/10.1145/3658166)，会话：Appearance Models，公开索引匹配：0025
+- [A Realistic Multi-scale Surface-based Cloth Appearance Model](https://dl.acm.org/doi/10.1145/3641519.3657426)，会话：Appearance Models，公开索引匹配：0078
+- [One Noise to Rule Them All: Learning a Unified Model of Spatially-Varying Noise Patterns](https://dl.acm.org/doi/10.1145/3658195)，会话：Appearance Models，公开索引匹配：0004
+- [Neural-assisted Homogenization of Yarn-level Cloth](https://dl.acm.org/doi/10.1145/3641519.3657411)，会话：Cloth Simulation，公开索引匹配：0081
+- [ContourCraft: Learning to Resolve Intersections in Neural Multi-garment Simulations](https://dl.acm.org/doi/10.1145/3641519.3657408)，会话：Cloth Simulation，公开索引匹配：待补齐
+- [Progressive Dynamics for Cloth and Shell Animation](https://dl.acm.org/doi/10.1145/3658214)，会话：Cloth Simulation，公开索引匹配：0016
+- [Super-resolution Cloth Animation With Spatial and Temporal Coherence](https://dl.acm.org/doi/10.1145/3658143)，会话：Cloth Simulation，公开索引匹配：待补齐
+- [ST-4DGS: Spatial-Temporally Consistent 4D Gaussian Splatting for Efficient Dynamic Scene Rendering](https://dl.acm.org/doi/10.1145/3641519.3657520)，会话：Dynamic Radiance Fields，公开索引匹配：待补齐
+- [GaussianPrediction: Dynamic 3D Gaussian Prediction for Motion Extrapolation and Free View Synthesis](https://dl.acm.org/doi/10.1145/3641519.3657417)，会话：Dynamic Radiance Fields，公开索引匹配：待补齐
+- [Factorized Motion Fields for Fast Sparse Input Dynamic View Synthesis](https://dl.acm.org/doi/10.1145/3641519.3657498)，会话：Dynamic Radiance Fields，公开索引匹配：待补齐
+- [Modeling Ambient Scene Dynamics for Free-view Synthesis](https://dl.acm.org/doi/10.1145/3641519.3657488)，会话：Dynamic Radiance Fields，公开索引匹配：待补齐
+- [4D-Rotor Gaussian Splatting: Towards Efficient Novel View Synthesis for Dynamic Scenes](https://dl.acm.org/doi/10.1145/3641519.3657463)，会话：Dynamic Radiance Fields，公开索引匹配：0091
+- [Controllable Neural Style Transfer for Dynamic Meshes](https://dl.acm.org/doi/10.1145/3641519.3657474)，会话：Dynamic Radiance Fields，公开索引匹配：待补齐
+- [BrepGen: A B-rep Generative Diffusion Model With Structured Latent Geometry](https://dl.acm.org/doi/10.1145/3658129)，会话：Generative 3D Geometry and Editing，公开索引匹配：待补齐
+- [GEM3D: GEnerative Medial Abstractions for 3D Shape Synthesis](https://dl.acm.org/doi/10.1145/3641519.3657415)，会话：Generative 3D Geometry and Editing，公开索引匹配：待补齐
+- [CLAY: A Controllable Large-scale Generative Model for Creating High-quality 3D Assets](https://dl.acm.org/doi/10.1145/3658146)，会话：Generative 3D Geometry and Editing，公开索引匹配：待补齐
+- [TIP-Editor: An Accurate 3D Editor Following Both Text-prompts and Image-prompts](https://dl.acm.org/doi/10.1145/3658205)，会话：Generative 3D Geometry and Editing，公开索引匹配：待补齐
+- [Mesh Neural Cellular Automata](https://dl.acm.org/doi/10.1145/3658127)，会话：Generative 3D Geometry and Editing，公开索引匹配：待补齐
+- [Theory of Human Tetrachromatic Color Experience and Printing](https://dl.acm.org/doi/10.1145/3658232)，会话：Perception, Image, Video，公开索引匹配：0044
+- [ColorVideoVDP: A Visual Difference Predictor for Image, Video, and Display Distortions](https://dl.acm.org/doi/10.1145/3658144)，会话：Perception, Image, Video，公开索引匹配：待补齐
+- [Versatile Vision Foundation Model for Image and Video Colorization](https://dl.acm.org/doi/10.1145/3641519.3657509)，会话：Perception, Image, Video，公开索引匹配：待补齐
+- [Analogist: Out-of-the-box Visual In-context Learning With Image Diffusion Model](https://dl.acm.org/doi/10.1145/3658136)，会话：Perception, Image, Video，公开索引匹配：待补齐
+- [Learning Images Across Scales Using Adversarial Training](https://dl.acm.org/doi/10.1145/3658190)，会话：Perception, Image, Video，公开索引匹配：待补齐
+- [Practical Error Estimation for Denoised Monte Carlo Image Synthesis](https://dl.acm.org/doi/10.1145/3641519.3657511)，会话：Rendering, Denoising & Path Guiding，公开索引匹配：0065
+- [Temporally Stable Metropolis Light Transport Denoising Using Recurrent Transformer Blocks](https://dl.acm.org/doi/10.1145/3658218)，会话：Rendering, Denoising & Path Guiding，公开索引匹配：0027
+- [Target-aware Image Denoising for Inverse Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3658182)，会话：Rendering, Denoising & Path Guiding，公开索引匹配：0040
+- [Real-time Path Guiding Using Bounding Voxel Sampling](https://dl.acm.org/doi/10.1145/3658203)，会话：Rendering, Denoising & Path Guiding，公开索引匹配：0026
+- [Specular Polynomials](https://dl.acm.org/doi/10.1145/3658132)，会话：Rendering, Denoising & Path Guiding，公开索引匹配：0034
+- [Spin-weighted Spherical Harmonics for Polarized Light Transport](https://dl.acm.org/doi/10.1145/3658139)，会话：Rendering, Denoising & Path Guiding，公开索引匹配：0018
+- [Position-based Nonlinear Gauss-Seidel for Quasistatic Hyperelasticity](https://dl.acm.org/doi/10.1145/3658154)，会话：Simulating Deformation，公开索引匹配：待补齐
+- [Vertex Block Descent](https://dl.acm.org/doi/10.1145/3658179)，会话：Simulating Deformation，公开索引匹配：待补齐
+- [Stabler Neo-Hookean Simulation: Absolute Eigenvalue Filtering for Projected Newton](https://dl.acm.org/doi/10.1145/3641519.3657433)，会话：Simulating Deformation，公开索引匹配：待补齐
+- [Simplicits: Mesh-free, Geometry-agnostic Elastic Simulation](https://dl.acm.org/doi/10.1145/3658184)，会话：Simulating Deformation，公开索引匹配：待补齐
+- [Efficient Position-based Deformable Colon Modeling for Endoscopic Procedures Simulation](https://dl.acm.org/doi/10.1145/3641519.3657454)，会话：Simulating Deformation，公开索引匹配：0090
+- [A Neural Network Model for Efficient Musculoskeletal-driven Skin Deformation](https://dl.acm.org/doi/10.1145/3658135)，会话：Simulating Deformation，公开索引匹配：待补齐
+- [Filter-Guided Diffusion for Controllable Image Generation](https://dl.acm.org/doi/10.1145/3641519.3657489)，会话：Controllable Image Generation and Completion，公开索引匹配：待补齐
+- [LOOSECONTROL: Lifting ControlNet for Generalized Depth Conditioning](https://dl.acm.org/doi/10.1145/3641519.3657525)，会话：Controllable Image Generation and Completion，公开索引匹配：待补齐
+- [Separate-and-Enhance: Compositional Finetuning for Text-to-image Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657527)，会话：Controllable Image Generation and Completion，公开索引匹配：待补齐
+- [RealFill: Reference-driven Generation for Authentic Image Completion](https://dl.acm.org/doi/10.1145/3658237)，会话：Controllable Image Generation and Completion，公开索引匹配：待补齐
+- [Object-level Scene Deocclusion](https://dl.acm.org/doi/10.1145/3641519.3657409)，会话：Controllable Image Generation and Completion，公开索引匹配：0086
+- [Primal-dual Non-smooth Friction for Rigid Body Animation](https://dl.acm.org/doi/10.1145/3641519.3657485)，会话：Simulation With Contact，公开索引匹配：0057
+- [Preconditioned Nonlinear Conjugate Gradient Method for Real-time Interior-point Hyperelasticity](https://dl.acm.org/doi/10.1145/3641519.3657490)，会话：Simulation With Contact，公开索引匹配：待补齐
+- [A Dynamic Duo of Finite Elements and Material Points](https://dl.acm.org/doi/10.1145/3641519.3657449)，会话：Simulation With Contact，公开索引匹配：待补齐
+- [Contact Detection Between Curved Fibres: High Order Makes a Difference](https://dl.acm.org/doi/10.1145/3658191)，会话：Simulation With Contact，公开索引匹配：0037
+- [fVDB : A Deep-learning Framework for Sparse, Large Scale, and High Performance Spatial Intelligence](https://dl.acm.org/doi/10.1145/3658226)，会话：Spatial Data Structures，公开索引匹配：待补齐
+- [Neural Bounding](https://dl.acm.org/doi/10.1145/3641519.3657442)，会话：Spatial Data Structures，公开索引匹配：0071
+- [N-BVH: Neural Ray Queries With Bounding Volume Hierarchies](https://dl.acm.org/doi/10.1145/3641519.3657464)，会话：Spatial Data Structures，公开索引匹配：0068
+- [ReFiNe: Recursive Field Networks for Cross-modal Multi-scene Representation](https://dl.acm.org/doi/10.1145/3641519.3657526)，会话：Spatial Data Structures，公开索引匹配：待补齐
+- [Neural Gaussian Scale-space Fields](https://dl.acm.org/doi/10.1145/3658163)，会话：Spatial Data Structures，公开索引匹配：待补齐
+- [Semantic Gesticulator: Semantics-aware Co-speech Gesture Synthesis](https://dl.acm.org/doi/10.1145/3658134)，会话：Character Animation: 2D, 3D, Robot，公开索引匹配：待补齐
+- [Text-guided Synthesis of Crowd Animation](https://dl.acm.org/doi/10.1145/3641519.3657516)，会话：Character Animation: 2D, 3D, Robot，公开索引匹配：待补齐
+- [Interactive Design of Stylized Walking Gaits for Robotic Characters](https://dl.acm.org/doi/10.1145/3658227)，会话：Character Animation: 2D, 3D, Robot，公开索引匹配：待补齐
+- [Soft Pneumatic Actuator Design Using Differentiable Simulation](https://dl.acm.org/doi/10.1145/3641519.3657467)，会话：Character Animation: 2D, 3D, Robot，公开索引匹配：0083
+- [SMEAR: Stylized Motion Exaggeration With ARt-direction](https://dl.acm.org/doi/10.1145/3641519.3657457)，会话：Character Animation: 2D, 3D, Robot，公开索引匹配：0074
+- [Tele-Aloha: A Telepresence System With Low-budget and High-authenticity Using Sparse RGB Cameras](https://dl.acm.org/doi/10.1145/3641519.3657491)，会话：Computational Cameras and Displays，公开索引匹配：待补齐
+- [Split-Aperture 2-in-1 Computational Cameras](https://dl.acm.org/doi/10.1145/3658225)，会话：Computational Cameras and Displays，公开索引匹配：待补齐
+- [Aperture-aware Lens Design](https://dl.acm.org/doi/10.1145/3641519.3657398)，会话：Computational Cameras and Displays，公开索引匹配：待补齐
+- [Scale-invariant Monocular Depth Estimation via SSI Depth](https://dl.acm.org/doi/10.1145/3641519.3657523)，会话：Computational Cameras and Displays，公开索引匹配：待补齐
+- [Deep Hybrid Camera Deblurring for Smartphone Cameras](https://dl.acm.org/doi/10.1145/3641519.3657507)，会话：Computational Cameras and Displays，公开索引匹配：0014
+- [Self-supervised Video Defocus Deblurring With Atlas Learning](https://dl.acm.org/doi/10.1145/3641519.3657524)，会话：Computational Cameras and Displays，公开索引匹配：0069
+- [Biharmonic Coordinates and Their Derivatives for Triangular 3D Cages](https://dl.acm.org/doi/10.1145/3658208)，会话：Geometry: Editing and Deformation，公开索引匹配：待补齐
+- [Curvature-driven Conformal Deformations](https://dl.acm.org/doi/10.1145/3658145)，会话：Geometry: Editing and Deformation，公开索引匹配：待补齐
+- [Repulsive Shells](https://dl.acm.org/doi/10.1145/3658174)，会话：Geometry: Editing and Deformation，公开索引匹配：0050
+- [Semantic Shape Editing With Parametric Implicit Templates](https://dl.acm.org/doi/10.1145/3641519.3657421)，会话：Geometry: Editing and Deformation，公开索引匹配：待补齐
+- [A Unified Differentiable Boolean Operator With Fuzzy Logic](https://dl.acm.org/doi/10.1145/3641519.3657484)，会话：Geometry: Editing and Deformation，公开索引匹配：待补齐
+- [CNS-Edit: 3D Shape Editing via Coupled Neural Shape Optimization](https://dl.acm.org/doi/10.1145/3641519.3657412)，会话：Geometry: Editing and Deformation，公开索引匹配：0087
+- [Motion-I2V: Consistent and Controllable Image-to-video Generation With Explicit Motion Modeling](https://dl.acm.org/doi/10.1145/3641519.3657497)，会话：Video Generation，公开索引匹配：待补齐
+- [I2V-Adapter: A General Image-to-Video Adapter for Diffusion Models](https://dl.acm.org/doi/10.1145/3641519.3657407)，会话：Video Generation，公开索引匹配：待补齐
+- [Direct-a-Video: Customized Video Generation With User-directed Camera Movement and Object Motion](https://dl.acm.org/doi/10.1145/3641519.3657481)，会话：Video Generation，公开索引匹配：待补齐
+- [MotionCtrl: A Unified and Flexible Motion Controller for Video Generation](https://dl.acm.org/doi/10.1145/3641519.3657518)，会话：Video Generation，公开索引匹配：待补齐
+- [X-Portrait: Expressive Portrait Animation With Hierarchical Motion Attention](https://dl.acm.org/doi/10.1145/3641519.3657459)，会话：Video Generation，公开索引匹配：待补齐
+- [Categorical Codebook Matching for Embodied Character Controllers](https://dl.acm.org/doi/10.1145/3658209)，会话：Character Control，公开索引匹配：待补齐
+- [Interactive Character Control With Auto-regressive Motion Diffusion Models](https://dl.acm.org/doi/10.1145/3658140)，会话：Character Control，公开索引匹配：待补齐
+- [MoConVQ: Unified Physics-based Motion Control via Scalable Discrete Representations](https://dl.acm.org/doi/10.1145/3658137)，会话：Character Control，公开索引匹配：待补齐
+- [SuperPADL: Scaling Language-directed Physics-based Control With Progressive Supervised Distillation](https://dl.acm.org/doi/10.1145/3641519.3657492)，会话：Character Control，公开索引匹配：待补齐
+- [Strategy and Skill Learning for Physics-based Table Tennis Animation](https://dl.acm.org/doi/10.1145/3641519.3657437)，会话：Character Control，公开索引匹配：待补齐
+- [Terrain Amplification Using Multi Scale Erosion](https://dl.acm.org/doi/10.1145/3658200)，会话：Procedural Geometry，公开索引匹配：待补齐
+- [Interactive Invigoration: Volumetric Modeling of Trees With Strands](https://dl.acm.org/doi/10.1145/3658206)，会话：Procedural Geometry，公开索引匹配：0003
+- [Surface-filling Curve Flows via Implicit Medial Axes](https://dl.acm.org/doi/10.1145/3658158)，会话：Procedural Geometry，公开索引匹配：待补齐
+- [Recompose Grammars for Procedural Architecture](https://dl.acm.org/doi/10.1145/3641519.3657400)，会话：Procedural Geometry，公开索引匹配：0075
+- [A Construct-optimize Approach to Sparse View Synthesis Without Camera Pose](https://dl.acm.org/doi/10.1145/3641519.3657427)，会话：Radiance Field Processing，公开索引匹配：0067
+- [Bilateral Guided Radiance Field Processing](https://dl.acm.org/doi/10.1145/3658148)，会话：Radiance Field Processing，公开索引匹配：待补齐
+- [Rip-NeRF: Anti-aliasing Radiance Fields With Ripmap-encoded Platonic Solids](https://dl.acm.org/doi/10.1145/3641519.3657402)，会话：Radiance Field Processing，公开索引匹配：0060
+- [N-Dimensional Gaussians for Fitting of High Dimensional Functions](https://dl.acm.org/doi/10.1145/3641519.3657502)，会话：Radiance Field Processing，公开索引匹配：0073
+- [Binary Opacity Grids: Capturing Fine Geometric Detail for Mesh-based View Synthesis](https://dl.acm.org/doi/10.1145/3658130)，会话：Radiance Field Processing，公开索引匹配：待补齐
+- [TensoSDF: Roughness-aware Tensorial Representation for Robust Geometry and Material Reconstruction](https://dl.acm.org/doi/10.1145/3658211)，会话：Radiance Field Processing，公开索引匹配：待补齐
+- [Cricket: A Self-powered Chirping Pixel](https://dl.acm.org/doi/10.1145/3658196)，会话：Sound, Light, Radiofrequency，公开索引匹配：待补齐
+- [AONeuS: A Neural Rendering Framework for Acoustic-optical Sensor Fusion](https://dl.acm.org/doi/10.1145/3641519.3657446)，会话：Sound, Light, Radiofrequency，公开索引匹配：待补齐
+- [DiffSound: Differentiable Modal Sound Rendering and Inverse Rendering for Diverse Inference Tasks](https://dl.acm.org/doi/10.1145/3641519.3657493)，会话：Sound, Light, Radiofrequency，公开索引匹配：待补齐
+- [Accelerating Saccadic Response Through Spatial and Temporal Cross-modal Misalignments](https://dl.acm.org/doi/10.1145/3641519.3657432)，会话：Sound, Light, Radiofrequency，公开索引匹配：待补齐
+- [Radar Fields: Frequency-space Neural Scene Representations for FMCW Radar](https://dl.acm.org/doi/10.1145/3641519.3657510)，会话：Sound, Light, Radiofrequency，公开索引匹配：待补齐
+- [Diffusion Illusions: Hiding Images in Plain Sight](https://dl.acm.org/doi/10.1145/3641519.3657500)，会话：Art, illusion, Fabrication，公开索引匹配：待补齐
+- [Cross-image Attention for Zero-shot Appearance Transfer](https://dl.acm.org/doi/10.1145/3641519.3657423)，会话：Art, illusion, Fabrication，公开索引匹配：待补齐
+- [Computational Illusion Knitting](https://dl.acm.org/doi/10.1145/3658231)，会话：Art, illusion, Fabrication，公开索引匹配：待补齐
+- [Generative Escher Meshes](https://dl.acm.org/doi/10.1145/3641519.3657452)，会话：Art, illusion, Fabrication，公开索引匹配：待补齐
+- [Fabricable 3D Wire Art](https://dl.acm.org/doi/10.1145/3641519.3657453)，会话：Art, illusion, Fabrication，公开索引匹配：0072
+- [Creating LEGO Figurines From Single Images](https://dl.acm.org/doi/10.1145/3658167)，会话：Art, illusion, Fabrication，公开索引匹配：0041
+
+### SIGGRAPH 2025
+
+来源：[https://jiongchen.github.io/siggraph-2025-technical-papers](https://jiongchen.github.io/siggraph-2025-technical-papers)
+
+- [AssetDropper: Asset Extraction via Diffusion Models with Reward-Driven Optimization](https://dl.acm.org/doi/10.1145/3721238.3730731)，会话：Linear & Non-Linear AI Designs，公开索引匹配：0001
+- [MoVer: Motion Verification for Motion Graphics Animations](https://dl.acm.org/doi/10.1145/3731209)，会话：Linear & Non-Linear AI Designs，公开索引匹配：0002
+- [EditDuet: A Multi-Agent System for Video Non-Linear Editing](https://dl.acm.org/doi/10.1145/3721238.3730761)，会话：Linear & Non-Linear AI Designs，公开索引匹配：0003
+- [Order Matters: Learning Element Ordering for Graphic Design Generation](https://dl.acm.org/doi/10.1145/3730858)，会话：Linear & Non-Linear AI Designs，公开索引匹配：0004
+- [DesignManager: An Agent-Powered Copilot for Designers to Integrate AI Design Tools into Creative Workflows](https://dl.acm.org/doi/10.1145/3730919)，会话：Linear & Non-Linear AI Designs，公开索引匹配：0005
+- [Hybrid Tours: A Clip-based System for Authoring Long-take Touring Shots](https://dl.acm.org/doi/10.1145/3731423)，会话：Linear & Non-Linear AI Designs，公开索引匹配：0006
+- [Multi-Dimensional Procedural Wave Noise](https://dl.acm.org/doi/10.1145/3730928)，会话：Sample and Simulate: Make Some Noise，公开索引匹配：0007
+- [Neurally Integrated Finite Elements for Differentiable Elasticity on Evolving Domains](https://dl.acm.org/doi/10.1145/3727874)，会话：Sample and Simulate: Make Some Noise，公开索引匹配：0008
+- [Lightning-fast Boundary Element Method](https://dl.acm.org/doi/10.1145/3731196)，会话：Sample and Simulate: Make Some Noise，公开索引匹配：0009
+- [Monte Carlo PDE simulation in participating media](https://dl.acm.org/doi/10.1145/3731152)，会话：Sample and Simulate: Make Some Noise，公开索引匹配：待补齐
+- [Conformal First Passage for Epsilon-free Walk-on-Spheres](https://dl.acm.org/doi/10.1145/3730942)，会话：Sample and Simulate: Make Some Noise，公开索引匹配：0011
+- [Guiding-Based Importance Sampling for Walk on Stars](https://dl.acm.org/doi/10.1145/3721238.3730593)，会话：Sample and Simulate: Make Some Noise，公开索引匹配：0012
+- [Motion Inversion for Video Customization](https://dl.acm.org/doi/10.1145/3721238.3730735)，会话：Stabilize and Personalize Your Pixels，公开索引匹配：0013
+- [GaVS: 3D-Grounded Video Stabilization via Temporally-Consistent Local Reconstruction and Rendering](https://dl.acm.org/doi/10.1145/3721238.3730757)，会话：Stabilize and Personalize Your Pixels，公开索引匹配：0014
+- [Nested Attention: Semantic-aware Attention Values for Concept Personalization](https://dl.acm.org/doi/10.1145/3721238.3730634)，会话：Stabilize and Personalize Your Pixels，公开索引匹配：0015
+- [TokenVerse: Versatile Multi-concept Personalization in Token Modulation Space](https://dl.acm.org/doi/10.1145/3730843)，会话：Stabilize and Personalize Your Pixels，公开索引匹配：0016
+- [Dynamic Concepts Personalization from Single Videos](https://dl.acm.org/doi/10.1145/3721238.3730644)，会话：Stabilize and Personalize Your Pixels，公开索引匹配：0017
+- [FlexiAct: Towards Flexible Action Control in Heterogeneous Scenarios](https://dl.acm.org/doi/10.1145/3721238.3730683)，会话：Stabilize and Personalize Your Pixels，公开索引匹配：0018
+- [Adaptive Phase-Field-FLIP for Very Large Scale Two-Phase Fluid Simulation](https://dl.acm.org/doi/10.1145/3730854)，会话：This is Fluid Simulation，公开索引匹配：0019
+- [Fast Subspace Fluid Simulation with a Temporally-Aware Basis](https://dl.acm.org/doi/10.1145/3730826)，会话：This is Fluid Simulation，公开索引匹配：0020
+- [Gaussian Fluids: A Grid-Free Fluid Solver based on Gaussian Spatial Representation](https://dl.acm.org/doi/10.1145/3721238.3730620)，会话：This is Fluid Simulation，公开索引匹配：0021
+- [Quadtree Tall Cells for Eulerian Liquid Simulation](https://dl.acm.org/doi/10.1145/3721238.3730652)，会话：This is Fluid Simulation，公开索引匹配：0022
+- [A Neural Particle Level Set Method for Dynamic Interface Tracking](https://dl.acm.org/doi/10.1145/3730399)，会话：This is Fluid Simulation，公开索引匹配：0023
+- [Motion Control via Metric-Aligning Motion Matching](https://dl.acm.org/doi/10.1145/3721238.3730665)，会话：All About Motion & Deformation，公开索引匹配：0024
+- [AutoKeyframe: Autoregressive Keyframe Generation for Human Motion Synthesis and Editing](https://dl.acm.org/doi/10.1145/3721238.3730664)，会话：All About Motion & Deformation，公开索引匹配：0025
+- [Kinematic Motion Retargeting for Contact-Rich Anthropomorphic Manipulations](https://dl.acm.org/doi/10.1145/3723872)，会话：All About Motion & Deformation，公开索引匹配：0026
+- [AnyTop: Character Animation Diffusion with Any Topology](https://dl.acm.org/doi/10.1145/3721238.3730621)，会话：All About Motion & Deformation，公开索引匹配：0027
+- [Advancing GPU IPC for Stiff Affine-Deformable Simulation](https://dl.acm.org/doi/10.1145/3735126)，会话：All About Motion & Deformation，公开索引匹配：待补齐
+- [JGS2: Near Second-order Converging Jacobi/Gauss-Seidel for GPU Elastodynamics](https://dl.acm.org/doi/10.1145/3731183)，会话：All About Motion & Deformation，公开索引匹配：0029
+- [Hyper-Dimensional Deformation Simulation](https://dl.acm.org/doi/10.1145/3721238.3730730)，会话：All About Motion & Deformation，公开索引匹配：0030
+- [Transformer IMU Calibrator: Dynamic On-body IMU Calibration for Inertial Motion Capture](https://dl.acm.org/doi/10.1145/3730937)，会话：Moving, Seeing, Touching & Eating in VR，公开索引匹配：0031
+- [A Platform for Interactive AI Character Experiences](https://dl.acm.org/doi/10.1145/3721238.3730762)，会话：Moving, Seeing, Touching & Eating in VR，公开索引匹配：0032
+- [Learning to Draw Is Learning to See: Analyzing Eye Tracking Patterns for Assisted Observational Drawing](https://dl.acm.org/doi/10.1145/3721238.3730734)，会话：Moving, Seeing, Touching & Eating in VR，公开索引匹配：0033
+- [HOIGaze: Gaze Estimation During Hand-Object Interactions in Extended Reality Exploiting Eye-Hand-Head Coordination](https://dl.acm.org/doi/10.1145/3721238.3730692)，会话：Moving, Seeing, Touching & Eating in VR，公开索引匹配：0034
+- [ForceGrip: Reference-Free Curriculum Learning for Realistic Grip Force Control in VR Hand Manipulation](https://dl.acm.org/doi/10.1145/3721238.3730738)，会话：Moving, Seeing, Touching & Eating in VR，公开索引匹配：0035
+- [VirCHEW Reality: On-Face Kinesthetic Feedback for Enhancing Food-Intake Experience in Virtual Reality](https://dl.acm.org/doi/10.1145/3721238.3730694)，会话：Moving, Seeing, Touching & Eating in VR，公开索引匹配：0036
+- [Splat and Replace: 3D Reconstruction with Repetitive Elements](https://dl.acm.org/doi/10.1145/3721238.3730727)，会话：Reconstruct it All，公开索引匹配：0037
+- [SpotLessSplats: Ignoring Distractors in 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3727143)，会话：Reconstruct it All，公开索引匹配：0038
+- [Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss](https://dl.acm.org/doi/10.1145/3721238.3730713)，会话：Reconstruct it All，公开索引匹配：0039
+- [Echoes of the Coliseum: Towards 3D Live streaming of Sports Events](https://dl.acm.org/doi/10.1145/3731214)，会话：Reconstruct it All，公开索引匹配：0040
+- [NeST: Neural Stress Tensor Tomography by leveraging 3D Photoelasticity](https://dl.acm.org/doi/10.1145/3723873)，会话：Reconstruct it All，公开索引匹配：0041
+- [Revisiting Tradition and Beyond: A Customized Bilateral Filtering Framework for Point Cloud Denoising](https://dl.acm.org/doi/10.1145/3730891)，会话：What's the Point?，公开索引匹配：0042
+- [A Closest Point Method for PDEs on Manifolds with Interior Boundary Conditions for Geometry Processing](https://dl.acm.org/doi/10.1145/3673652)，会话：What's the Point?，公开索引匹配：0043
+- [A Divide-and-Conquer Approach for Global Orientation of Non-Watertight Scene-Level Point Clouds with 0-1 Integer Optimization](https://dl.acm.org/doi/10.1145/3730923)，会话：What's the Point?，公开索引匹配：0044
+- [Faraday Cage Estimation of Normals for Point Clouds and Ribbon Sketches](https://dl.acm.org/doi/10.1145/3731212)，会话：What's the Point?，公开索引匹配：0045
+- [A Polyhedral Construction of Empty Spheres in Discrete Distance Fields](https://dl.acm.org/doi/10.1145/3721238.3730748)，会话：What's the Point?，公开索引匹配：0046
+- [Variable Shared Template for Consistent Non-rigid ICP](https://dl.acm.org/doi/10.1145/3731428)，会话：What's the Point?，公开索引匹配：0047
+- [Physics-inspired Estimation of Optimal Cloth Mesh Resolution](https://dl.acm.org/doi/10.1145/3721238.3730619)，会话：Cloth & Other Thin Things，公开索引匹配：0048
+- [Automated Task Scheduling for Cloth and Deformable Body Simulations in Heterogeneous Computing Environments](https://dl.acm.org/doi/10.1145/3721238.3730625)，会话：Cloth & Other Thin Things，公开索引匹配：0049
+- [High-performance CPU Cloth Simulation Using Domain-decomposed Projective Dynamics](https://dl.acm.org/doi/10.1145/3731182)，会话：Cloth & Other Thin Things，公开索引匹配：0050
+- [Real-Time Knit Deformation and Rendering](https://dl.acm.org/doi/10.1145/3731184)，会话：Cloth & Other Thin Things，公开索引匹配：0051
+- [Progressive Dynamics++: A Framework for Stable, Continuous, and Consistent Animation Across Resolution and Time](https://dl.acm.org/doi/10.1145/3731202)，会话：Cloth & Other Thin Things，公开索引匹配：0052
+- [Lifting the Winding Number: Precise Discontinuities in Neural Fields for Physics Simulation](https://dl.acm.org/doi/10.1145/3721238.3730597)，会话：Cloth & Other Thin Things，公开索引匹配：0053
+- [Light Pipe Holographic Display: Bandwidth-preserved Kaleidoscopic Guiding for AR Glasses](https://dl.acm.org/doi/10.1145/3731429)，会话：Computational Imaging, Lighting & Display，公开索引匹配：0054
+- [HoloChrome: Polychromatic Illumination for Speckle Reduction in Holographic Near-Eye Displays](https://dl.acm.org/doi/10.1145/3732935)，会话：Computational Imaging, Lighting & Display，公开索引匹配：0055
+- [Noise-Coded Illumination for Forensic and Photometric Video Analysis](https://dl.acm.org/doi/10.1145/3742892)，会话：Computational Imaging, Lighting & Display，公开索引匹配：0056
+- [Collaborative On-Sensor Array Cameras](https://dl.acm.org/doi/10.1145/3731200)，会话：Computational Imaging, Lighting & Display，公开索引匹配：0057
+- [A Monte Carlo Rendering Framework for Simulating Optical Heterodyne Detection](https://dl.acm.org/doi/10.1145/3731150)，会话：Computational Imaging, Lighting & Display，公开索引匹配：0058
+- [Gaussian Wave Splatting for Computer-Generated Holography](https://dl.acm.org/doi/10.1145/3731163)，会话：Computational Imaging, Lighting & Display，公开索引匹配：0059
+- [Facial Appearance Capture at Home with Patch-Level Reflectance Prior](https://dl.acm.org/doi/10.1145/3730825)，会话：Get a Head，公开索引匹配：0060
+- [Text-based Animatable 3D Avatars with Morphable Model Alignment](https://dl.acm.org/doi/10.1145/3721238.3730680)，会话：Get a Head，公开索引匹配：0061
+- [LAM: Large Avatar Model for One-shot Animatable Gaussian Head](https://dl.acm.org/doi/10.1145/3721238.3730706)，会话：Get a Head，公开索引匹配：0062
+- [SOAP: Style-Omniscient Animatable Portraits](https://dl.acm.org/doi/10.1145/3721238.3730691)，会话：Get a Head，公开索引匹配：0063
+- [3DGH: 3D Head Generation with Composable Hair and Face](https://dl.acm.org/doi/10.1145/3731211)，会话：Get a Head，公开索引匹配：0064
+- [Facial Microscopic Structures Synthesis from a Single Unconstrained Image](https://dl.acm.org/doi/10.1145/3721238.3730760)，会话：Get a Head，公开索引匹配：0065
+- [NAM: Neural Adjoint Maps for refinement of shape correspondences](https://dl.acm.org/doi/10.1145/3730943)，会话：Learning & Shapes，公开索引匹配：待补齐
+- [GenAnalysis: Joint Shape Analysis by Learning Man-Made Shape Generators with Deformation Regularizations](https://dl.acm.org/doi/10.1145/3731164)，会话：Learning & Shapes，公开索引匹配：0067
+- [MASH: Masked Anchored SpHerical Distances for 3D Shape Representation and Generation](https://dl.acm.org/doi/10.1145/3721238.3730610)，会话：Learning & Shapes，公开索引匹配：0068
+- [Unsupervised Decomposition of 3D Shapes into Expressive and Editable Extruded Profile Primitives](https://dl.acm.org/doi/10.1145/3721238.3730704)，会话：Learning & Shapes，公开索引匹配：0069
+- [OctGPT: Octree-based Multiscale Autoregressive Models for 3D Shape Generation](https://dl.acm.org/doi/10.1145/3721238.3730601)，会话：Learning & Shapes，公开索引匹配：0070
+- [BANG: Dividing 3D Assets via Generative Exploded Dynamics](https://dl.acm.org/doi/10.1145/3730840)，会话：Learning & Shapes，公开索引匹配：0071
+- [Spherical Lighting with Spherical Harmonics Hessian](https://dl.acm.org/doi/10.1145/3721238.3730689)，会话：Beautiful Effects，公开索引匹配：0072
+- [Guided Lens Sampling for Efficient Monte Carlo Circle-of-Confusion Rendering](https://dl.acm.org/doi/10.1145/3721238.3730608)，会话：Beautiful Effects，公开索引匹配：0073
+- [Bernstein Bounds for Caustics](https://dl.acm.org/doi/10.1145/3731145)，会话：Beautiful Effects，公开索引匹配：0074
+- [Reservoir Splatting for Temporal Path Resampling and Motion Blur](https://dl.acm.org/doi/10.1145/3721238.3730646)，会话：Beautiful Effects，公开索引匹配：0075
+- [Kernel Predicting Neural Shadow Maps](https://dl.acm.org/doi/10.1145/3721238.3730645)，会话：Beautiful Effects，公开索引匹配：0076
+- [Stroke Transfer for Participating Media](https://dl.acm.org/doi/10.1145/3721238.3730603)，会话：Beautiful Effects，公开索引匹配：0077
+- [Modeling and Rendering Glow Discharge](https://dl.acm.org/doi/10.1145/3721238.3730674)，会话：Beautiful Effects，公开索引匹配：0078
+- [Painting with 3D Gaussian Splat Brushes](https://dl.acm.org/doi/10.1145/3721238.3730724)，会话：Interactive Reality & Perception，公开索引匹配：0079
+- [What is HDR? Perceptual Impact of Luminance and Contrast in Immersive Displays](https://dl.acm.org/doi/10.1145/3721238.3730629)，会话：Interactive Reality & Perception，公开索引匹配：0080
+- [FaceExpressions-70k: A Dataset of Perceived Expression Differences](https://dl.acm.org/doi/10.1145/3721238.3730653)，会话：Interactive Reality & Perception，公开索引匹配：0081
+- [A Deep Learning-based Virtual Oculoplastic Surgery Simulator](https://dl.acm.org/doi/10.1145/3731426)，会话：Interactive Reality & Perception，公开索引匹配：0082
+- [Towards Understanding Depth Perception in Foveated Rendering](https://dl.acm.org/doi/10.1145/3721238.3730609)，会话：Interactive Reality & Perception，公开索引匹配：0083
+- [QUASAR: Quad-based Adaptive Streaming And Rendering](https://dl.acm.org/doi/10.1145/3731213)，会话：Interactive Reality & Perception，公开索引匹配：0084
+- [VR-Doh: Hands-on 3D Modeling in Virtual Reality](https://dl.acm.org/doi/10.1145/3731154)，会话：Interactive Reality & Perception，公开索引匹配：0085
+- [Shape Space Spectra](https://dl.acm.org/doi/10.1145/3731148)，会话：Shapes, Surfaces & Forms，公开索引匹配：0086
+- [Discrete Torsion of Connection Forms on Simplicial Meshes](https://dl.acm.org/doi/10.1145/3731197)，会话：Shapes, Surfaces & Forms，公开索引匹配：0087
+- [Designing 3D Anisotropic Frame Fields with Odeco Tensors](https://dl.acm.org/doi/10.1145/3731181)，会话：Shapes, Surfaces & Forms，公开索引匹配：0088
+- [Piecewise Ruled Approximation for Freeform Mesh Surfaces](https://dl.acm.org/doi/10.1145/3730866)，会话：Shapes, Surfaces & Forms，公开索引匹配：0089
+- [Meschers: Geometry Processing of Impossible Objects](https://dl.acm.org/doi/10.1145/3731422)，会话：Shapes, Surfaces & Forms，公开索引匹配：0090
+- [End-to-end Surface Optimization for Light Control](https://dl.acm.org/doi/10.1145/3732284)，会话：Shapes, Surfaces & Forms，公开索引匹配：0091
+- [Patch-Grid: An Efficient and Feature-Preserving Neural Implicit Surface Representation](https://dl.acm.org/doi/10.1145/3727142)，会话：Shapes, Surfaces & Forms，公开索引匹配：0092
+- [Fast Physics-Based Modeling of Knots and Ties using Templates](https://dl.acm.org/doi/10.1145/3721238.3730622)，会话：Tailor Made，公开索引匹配：0093
+- [Intersection-Free Garment Retargeting](https://dl.acm.org/doi/10.1145/3721238.3730590)，会话：Tailor Made，公开索引匹配：0094
+- [Rags2Riches: Computational Garment Reuse](https://dl.acm.org/doi/10.1145/3721238.3730703)，会话：Tailor Made，公开索引匹配：0095
+- [GarmentImage: Raster Encoding of Garment Sewing Patterns with Diverse Topologies](https://dl.acm.org/doi/10.1145/3721238.3730632)，会话：Tailor Made，公开索引匹配：0096
+- [Dress-1-to-3: Single Image to Simulation-Ready 3D Outfit with Diffusion Prior and Differentiable Physics](https://dl.acm.org/doi/10.1145/3731177)，会话：Tailor Made，公开索引匹配：0097
+- [Single View Garment Reconstruction Using Diffusion Mapping Via Pattern Coordinates](https://dl.acm.org/doi/10.1145/3721238.3730651)，会话：Tailor Made，公开索引匹配：0098
+- [On Planar Shape Interpolation With Logarithmic Metric Blending](https://dl.acm.org/doi/10.1145/3721238.3730697)，会话：Cages, Deformation, & Interpolation，公开索引匹配：0099
+- [Closed-form Generalized Winding Numbers of Rational Parametric Curves for Robust Containment Queries](https://dl.acm.org/doi/10.1145/3730886)，会话：Cages, Deformation, & Interpolation，公开索引匹配：0100
+- [Variational Green and Biharmonic Coordinates for 2D Polynomial Cages](https://dl.acm.org/doi/10.1145/3731421)，会话：Cages, Deformation, & Interpolation，公开索引匹配：0101
+- [Polynomial 2D Biharmonic Coordinates for High-order Cages](https://dl.acm.org/doi/10.1145/3730887)，会话：Cages, Deformation, & Interpolation，公开索引匹配：0102
+- [Flexible 3D Cage-based Deformation via Green Coordinates on Bézier Patches](https://dl.acm.org/doi/10.1145/3721238.3730630)，会话：Cages, Deformation, & Interpolation，公开索引匹配：待补齐
+- [CageNet: A Meta-Framework for Learning on Wild Meshes](https://dl.acm.org/doi/10.1145/3721238.3730654)，会话：Cages, Deformation, & Interpolation，公开索引匹配：0104
+- [RenderFormer: Transformer-based Neural Rendering of Triangle Meshes with Global Illumination](https://dl.acm.org/doi/10.1145/3721238.3730595)，会话：Illuminating Light，公开索引匹配：0105
+- [WishGI: Lightweight Static Global Illumination Baking via Spherical Harmonics Fitting](https://dl.acm.org/doi/10.1145/3730935)，会话：Illuminating Light，公开索引匹配：0106
+- [Dual-Band Feature Fusion for Neural Global Illumination with Multi-Frequency Reflections](https://dl.acm.org/doi/10.1145/3721238.3730733)，会话：Illuminating Light，公开索引匹配：0107
+- [Gaussian Compression for Precomputed Indirect Illumination](https://dl.acm.org/doi/10.1145/3721238.3730758)，会话：Illuminating Light，公开索引匹配：0108
+- [Segment-based Light Transport Simulation](https://dl.acm.org/doi/10.1145/3730847)，会话：Illuminating Light，公开索引匹配：0109
+- [Neural Importance Sampling of Many Lights](https://dl.acm.org/doi/10.1145/3721238.3730754)，会话：Illuminating Light，公开索引匹配：0110
+- [xADA: Controllable and Expressive Audio-Driven Animation](https://dl.acm.org/doi/10.1145/3721238.3730711)，会话：Motion From X，公开索引匹配：0111
+- [DuetGen: Music Driven Two-Person Dance Generation via Hierarchical Masked Modeling](https://dl.acm.org/doi/10.1145/3721238.3730741)，会话：Motion From X，公开索引匹配：0112
+- [ELGAR: Expressive Cello Performance Motion Generation for Audio Rendition](https://dl.acm.org/doi/10.1145/3721238.3730756)，会话：Motion From X，公开索引匹配：0113
+- [Motion-example-controlled Co-speech Gesture Generation Leveraging Large Language Models](https://dl.acm.org/doi/10.1145/3721238.3730611)，会话：Motion From X，公开索引匹配：0114
+- [Semantically Consistent Text-to-Motion with Unsupervised Styles](https://dl.acm.org/doi/10.1145/3721238.3730641)，会话：Motion From X，公开索引匹配：0115
+- [Sketch2Anim: Towards Transferring Sketch Storyboards into 3D Animation](https://dl.acm.org/doi/10.1145/3731167)，会话：Motion From X，公开索引匹配：0116
+- [CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation](https://dl.acm.org/doi/10.1145/3721238.3730755)，会话：Video Generation，公开索引匹配：0117
+- [MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation](https://dl.acm.org/doi/10.1145/3721238.3730604)，会话：Video Generation，公开索引匹配：0118
+- [Diffusion as Shader: 3D-aware Video Diffusion for Versatile Video Generation Control](https://dl.acm.org/doi/10.1145/3721238.3730607)，会话：Video Generation，公开索引匹配：0119
+- [Mobius: Text to Seamless Looping Video Generation via Latent Shift](https://dl.acm.org/doi/10.1145/3721238.3730744)，会话：Video Generation，公开索引匹配：0120
+- [LayerFlow: A Unified Model for Layer-aware Video Generation](https://dl.acm.org/doi/10.1145/3721238.3730662)，会话：Video Generation，公开索引匹配：0121
+- [Interspatial Attention for Efficient 4D Human Video Generation](https://dl.acm.org/doi/10.1145/3731165)，会话：Video Generation，公开索引匹配：0122
+- [Generative Video Matting](https://dl.acm.org/doi/10.1145/3721238.3730642)，会话：Video Generation，公开索引匹配：0123
+- [Image-space Adaptive Sampling for Fast Inverse Rendering](https://dl.acm.org/doi/10.1145/3721238.3730627)，会话：Differentiable & Inverse Rendering，公开索引匹配：0124
+- [James-Stein Gradient Combiner for Inverse Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3721238.3730714)，会话：Differentiable & Inverse Rendering，公开索引匹配：0125
+- [Unbiased Differential Visibility Using Fixed-Step Walk-on-Spherical-Caps And Closest Silhouettes](https://dl.acm.org/doi/10.1145/3731174)，会话：Differentiable & Inverse Rendering，公开索引匹配：0126
+- [Moment Bounds are Differentiable: Efficiently Approximating Measures in Inverse Rendering](https://dl.acm.org/doi/10.1145/3730899)，会话：Differentiable & Inverse Rendering，公开索引匹配：0127
+- [Quadric-Based Silhouette Sampling for Differentiable Rendering](https://dl.acm.org/doi/10.1145/3731146)，会话：Differentiable & Inverse Rendering，公开索引匹配：0128
+- [Differentiable Geometric Acoustic Path Tracing using Time-Resolved Path Replay Backpropagation](https://dl.acm.org/doi/10.1145/3730900)，会话：Differentiable & Inverse Rendering，公开索引匹配：0129
+- [Stable-Makeup: When Real-World Makeup Transfer Meets Diffusion Model](https://dl.acm.org/doi/10.1145/3721238.3730702)，会话：Do it With Style & Fashion，公开索引匹配：0130
+- [FashionComposer: Compositional Fashion Image Generation](https://dl.acm.org/doi/10.1145/3721238.3730663)，会话：Do it With Style & Fashion，公开索引匹配：0131
+- [ReStyle3D: Scene-Level Appearance Transfer with Semantic Correspondences](https://dl.acm.org/doi/10.1145/3721238.3730655)，会话：Do it With Style & Fashion，公开索引匹配：0132
+- [3D Stylization via Large Reconstruction Model](https://dl.acm.org/doi/10.1145/3721238.3730636)，会话：Do it With Style & Fashion，公开索引匹配：0133
+- [Style Customization of Text-to-Vector Generation with Image Diffusion Priors](https://dl.acm.org/doi/10.1145/3721238.3730707)，会话：Do it With Style & Fashion，公开索引匹配：0134
+- [Cobra: Efficient Line Art COlorization with BRoAder References](https://dl.acm.org/doi/10.1145/3721238.3730660)，会话：Do it With Style & Fashion，公开索引匹配：0135
+- [IMLS-Splatting: Efficient Mesh Reconstruction from Multi-view Images via Point Representation](https://dl.acm.org/doi/10.1145/3731210)，会话：Reconstruction & Neural Fields，公开索引匹配：0136
+- [Spline Deformation Field](https://dl.acm.org/doi/10.1145/3721238.3730676)，会话：Reconstruction & Neural Fields，公开索引匹配：0137
+- [Stochastic Preconditioning for Neural Field Optimization](https://dl.acm.org/doi/10.1145/3731161)，会话：Reconstruction & Neural Fields，公开索引匹配：0138
+- [Diffusing Winding Gradients (DWG): A Parallel and Scalable Method for 3D Reconstruction from Unoriented Point Clouds](https://dl.acm.org/doi/10.1145/3727873)，会话：Reconstruction & Neural Fields，公开索引匹配：0139
+- [Variational Surface Reconstruction Using Natural Neighbors](https://dl.acm.org/doi/10.1145/3731191)，会话：Reconstruction & Neural Fields，公开索引匹配：0140
+- [CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image](https://dl.acm.org/doi/10.1145/3730841)，会话：Reconstruction & Neural Fields，公开索引匹配：0141
+- [ANIME-Rod: Adjustable Nonlinear Isotropic Materials for Elastic Rods](https://dl.acm.org/doi/10.1145/3731208)，会话：Stable & Accurate Elasticity，公开索引匹配：0142
+- [Stable Cosserat Rods](https://dl.acm.org/doi/10.1145/3721238.3730618)，会话：Stable & Accurate Elasticity，公开索引匹配：0143
+- [Fast But Accurate: A Real-Time Hyperelastic Simulator with Robust Frictional Contact](https://dl.acm.org/doi/10.1145/3730834)，会话：Stable & Accurate Elasticity，公开索引匹配：0144
+- [Optimal r-Adaptive In-Timestep Remeshing for Elastodynamics](https://dl.acm.org/doi/10.1145/3731204)，会话：Stable & Accurate Elasticity，公开索引匹配：0145
+- [Variational Elastodynamic Simulation](https://dl.acm.org/doi/10.1145/3721238.3730726)，会话：Stable & Accurate Elasticity，公开索引匹配：0146
+- [Augmented Vertex Block Descent](https://dl.acm.org/doi/10.1145/3731195)，会话：Stable & Accurate Elasticity，公开索引匹配：0147
+- [CLR-Wire: Towards Continuous Latent Representations for 3D Curve Wireframe Generation](https://dl.acm.org/doi/10.1145/3721238.3730638)，会话：Diffusion & Generation，公开索引匹配：0148
+- [PDT: Point Distribution Transformation with Diffusion Models](https://dl.acm.org/doi/10.1145/3721238.3730717)，会话：Diffusion & Generation，公开索引匹配：0149
+- [RELATE3D: REfocusing Latent Adapter for Targeted local Enhancement and Editing in 3D Generation](https://dl.acm.org/doi/10.1145/3721238.3730648)，会话：Diffusion & Generation，公开索引匹配：0150
+- [Drag Your Gaussian: Effective Drag-Based Editing with Score Distillation for 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3721238.3730600)，会话：Diffusion & Generation，公开索引匹配：0151
+- [CMD: Controllable Multiview Diffusion for 3D Editing and Progressive Generation](https://dl.acm.org/doi/10.1145/3721238.3730722)，会话：Diffusion & Generation，公开索引匹配：0152
+- [SwiftSketch: A Diffusion Model for Image-to-Vector Sketch Generation](https://dl.acm.org/doi/10.1145/3721238.3730612)，会话：Diffusion & Generation，公开索引匹配：0153
+- [Fluid Simulation on Vortex Particle Flow Maps](https://dl.acm.org/doi/10.1145/3731198)，会话：Flow, Flow, Flow Your Boat，公开索引匹配：0154
+- [Clebsch Gauge Fluid on Particle Flow Maps](https://dl.acm.org/doi/10.1145/3731194)，会话：Flow, Flow, Flow Your Boat，公开索引匹配：0155
+- [Cirrus: Adaptive Hybrid Particle-Grid Flow Maps on GPU](https://dl.acm.org/doi/10.1145/3731190)，会话：Flow, Flow, Flow Your Boat，公开索引匹配：0156
+- [Leapfrog Flow Maps for Real-Time Fluid Simulation](https://dl.acm.org/doi/10.1145/3731180)，会话：Flow, Flow, Flow Your Boat，公开索引匹配：0157
+- [Fluid Simulation on Compressible Flow Maps](https://dl.acm.org/doi/10.1145/3731192)，会话：Flow, Flow, Flow Your Boat，公开索引匹配：0158
+- [EDGE: Epsilon-Difference Gradient Evolution for Buffer-Free Flow Maps](https://dl.acm.org/doi/10.1145/3731193)，会话：Flow, Flow, Flow Your Boat，公开索引匹配：0159
+- [Sobol' Sequences with Guaranteed-Quality 2D Projections](https://dl.acm.org/doi/10.1145/3730821)，会话：Monte-Carlo Rendering & Sampling，公开索引匹配：0160
+- [Correct your balance heuristic: Optimizing balance-style multiple importance sampling weights](https://dl.acm.org/doi/10.1145/3730819)，会话：Monte-Carlo Rendering & Sampling，公开索引匹配：0161
+- [Histogram Stratification for Spatio-Temporal Reservoir Sampling](https://dl.acm.org/doi/10.1145/3721238.3730723)，会话：Monte-Carlo Rendering & Sampling，公开索引匹配：0162
+- [Multiple Importance Reweighting for Path Guiding](https://dl.acm.org/doi/10.1145/3731144)，会话：Monte-Carlo Rendering & Sampling，公开索引匹配：0163
+- [Vector-Valued Monte Carlo Integration Using Ratio Control Variates](https://dl.acm.org/doi/10.1145/3731175)，会话：Monte-Carlo Rendering & Sampling，公开索引匹配：0164
+- [Practical Stylized Nonlinear Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3721238.3730686)，会话：Monte-Carlo Rendering & Sampling，公开索引匹配：0165
+- [Learning to Assemble with Alternative Plans](https://dl.acm.org/doi/10.1145/3730824)，会话：Robots in the World，公开索引匹配：0166
+- [AMOR: Adaptive Character Control through Multi-Objective Reinforcement Learning](https://dl.acm.org/doi/10.1145/3721238.3730656)，会话：Robots in the World，公开索引匹配：0167
+- [Designing Pin-pression Gripper and Learning its Dexterous Grasping with Online In-hand Adjustment](https://dl.acm.org/doi/10.1145/3730880)，会话：Robots in the World，公开索引匹配：0168
+- [CueTip: An Interactive and Explainable Physics-aware Pool Assistant](https://dl.acm.org/doi/10.1145/3721238.3730742)，会话：Robots in the World，公开索引匹配：0169
+- [Creating Fluid-Interactive Virtual Agents by an Efficient Simulator with Local-domain Control](https://dl.acm.org/doi/10.1145/3730848)，会话：Robots in the World，公开索引匹配：0170
+- [Aerial Path Online Planning for Urban Scene Updation](https://dl.acm.org/doi/10.1145/3721238.3730639)，会话：Robots in the World，公开索引匹配：0171
+- [Model See Model Do: Speech-Driven Facial Animation with Style Control](https://dl.acm.org/doi/10.1145/3721238.3730672)，会话：Avatars，公开索引匹配：0172
+- [Tiny is not small enough: High quality, low-resource facial animation models through hybrid knowledge distillation](https://dl.acm.org/doi/10.1145/3730929)，会话：Avatars，公开索引匹配：0173
+- [StreamME: Simplify 3D Gaussian Avatar within Live Stream](https://dl.acm.org/doi/10.1145/3721238.3730635)，会话：Avatars，公开索引匹配：0174
+- [ScaffoldAvatar: High-Fidelity Gaussian Avatars with Patch Expressions](https://dl.acm.org/doi/10.1145/3721238.3730729)，会话：Avatars，公开索引匹配：0175
+- [SqueezeMe: Mobile-Ready Distillation of Gaussian Full-Body Avatars](https://dl.acm.org/doi/10.1145/3721238.3730599)，会话：Avatars，公开索引匹配：0176
+- [Transforming Unstructured Hair Strands into Procedural Hair Grooms](https://dl.acm.org/doi/10.1145/3731168)，会话：Avatars，公开索引匹配：0177
+- [Be Decisive: Noise-Induced Layouts for Multi-Subject Generation](https://dl.acm.org/doi/10.1145/3721238.3730631)，会话：Deep Image Editing，公开索引匹配：0178
+- [Cora: Correspondence-aware image editing using few step diffusion](https://dl.acm.org/doi/10.1145/3721238.3730650)，会话：Deep Image Editing，公开索引匹配：0179
+- [IntrinsicEdit: Precise generative image manipulation in intrinsic space](https://dl.acm.org/doi/10.1145/3731173)，会话：Deep Image Editing，公开索引匹配：0180
+- [3D-Fixup: Advancing Photo Editing with 3D Priors](https://dl.acm.org/doi/10.1145/3721238.3730695)，会话：Deep Image Editing，公开索引匹配：0181
+- [MonetGPT: Solving Puzzles Enhances MLLMs’ Image Retouching Skills](https://dl.acm.org/doi/10.1145/3730926)，会话：Deep Image Editing，公开索引匹配：0182
+- [PartEdit: Fine-Grained Image Editing using Pre-Trained Diffusion Models](https://dl.acm.org/doi/10.1145/3721238.3730747)，会话：Deep Image Editing，公开索引匹配：0183
+- [Instance Segmentation of Scene Sketches Using Natural Image Priors](https://dl.acm.org/doi/10.1145/3721238.3730606)，会话：Deep Image Editing，公开索引匹配：0184
+- [Power-Linear Polar Directional Fields](https://dl.acm.org/doi/10.1145/3721238.3730591)，会话：Directions in Parameterization，公开索引匹配：0185
+- [NeurCross: A Neural Approach to Computing Cross Fields for Quad Mesh Generation](https://dl.acm.org/doi/10.1145/3731159)，会话：Directions in Parameterization，公开索引匹配：0186
+- [Field Smoothness-Controlled Partition for Quadrangulation](https://dl.acm.org/doi/10.1145/3730889)，会话：Directions in Parameterization，公开索引匹配：0187
+- [Feature-Aligned Parametrization in Penner Coordinates](https://dl.acm.org/doi/10.1145/3731216)，会话：Directions in Parameterization，公开索引匹配：0188
+- [Rectangular Surface Parameterization](https://dl.acm.org/doi/10.1145/3731176)，会话：Directions in Parameterization，公开索引匹配：0189
+- [Divide-and-Conquer Embedding](https://dl.acm.org/doi/10.1145/3721238.3730693)，会话：Directions in Parameterization，公开索引匹配：0190
+- [3DGS2: Near Second-order Converging 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3721238.3730687)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：0191
+- [FLoD: Integrating Flexible Level of Detail into 3D Gaussian Splatting for Customizable Rendering](https://dl.acm.org/doi/10.1145/3731430)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：0192
+- [Virtualized 3D Gaussians: Flexible Cluster-based Level-of-Detail System for Real-Time Rendering of Composed Scenes](https://dl.acm.org/doi/10.1145/3721238.3730602)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：0193
+- [Don’t Splat your Gaussians: Volumetric Ray-Traced Primitives for Modeling and Rendering Scattering and Emissive Media](https://dl.acm.org/doi/10.1145/3711853)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：待补齐
+- [When Gaussian Meets Surfel: Ultra-fast High-fidelity Radiance Field Rendering](https://dl.acm.org/doi/10.1145/3730925)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：0195
+- [Deformable Beta Splatting](https://dl.acm.org/doi/10.1145/3721238.3730716)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：0196
+- [Image-GS: Content-Adaptive Image Representation via 2D Gaussians](https://dl.acm.org/doi/10.1145/3721238.3730596)，会话：Splatting Bigger, Faster, and Adaptive，公开索引匹配：0197
+- [BrepDiff: Single-Stage B-rep Diffusion Model](https://dl.acm.org/doi/10.1145/3721238.3730698)，会话：CAD & B-Reps，公开索引匹配：0198
+- [Boolean Operation for CAD Models Using a Hybrid Representation](https://dl.acm.org/doi/10.1145/3730908)，会话：CAD & B-Reps，公开索引匹配：0199
+- [PS-CAD: Local Geometry Guidance via Prompting and Selection for CAD Reconstruction](https://dl.acm.org/doi/10.1145/3733595)，会话：CAD & B-Reps，公开索引匹配：0200
+- [Stitch-A-Shape: Bottom-up Learning for B-Rep Generation](https://dl.acm.org/doi/10.1145/3721238.3730661)，会话：CAD & B-Reps，公开索引匹配：0201
+- [DeFillet: Detection and Removal of Fillet Regions in Polygonal CAD Models](https://dl.acm.org/doi/10.1145/3731166)，会话：CAD & B-Reps，公开索引匹配：0202
+- [HoLa: B-Rep Generation using a Holistic Latent Representation](https://dl.acm.org/doi/10.1145/3730842)，会话：CAD & B-Reps，公开索引匹配：0203
+- [Physically Controllable Relighting of Photographs](https://dl.acm.org/doi/10.1145/3721238.3730666)，会话：Light & Relight，公开索引匹配：0204
+- [LightLab: Controlling Light Sources in Images with Diffusion Models](https://dl.acm.org/doi/10.1145/3721238.3730696)，会话：Light & Relight，公开索引匹配：0205
+- [Spatiotemporally Consistent Indoor Lighting Estimation with Diffusion Priors](https://dl.acm.org/doi/10.1145/3721238.3730749)，会话：Light & Relight，公开索引匹配：0206
+- [GSHeadRelight: Fast Relightability for 3D Gaussian Head Synthesis](https://dl.acm.org/doi/10.1145/3721238.3730614)，会话：Light & Relight，公开索引匹配：0207
+- [Practical Inverse Rendering of Textured and Translucent Appearance](https://dl.acm.org/doi/10.1145/3730855)，会话：Light & Relight，公开索引匹配：0208
+- [LayerPano3D: Layered 3D Panorama for Hyper-Immersive Scene Generation](https://dl.acm.org/doi/10.1145/3721238.3730643)，会话：Light & Relight，公开索引匹配：0209
+- [Linear-Time Transport with Rectified Flows](https://dl.acm.org/doi/10.1145/3731147)，会话：Numerics & Parallelization，公开索引匹配：0210
+- [Accelerated Gamut Discovery via Massive Parallelization](https://dl.acm.org/doi/10.1145/3721238.3730712)，会话：Numerics & Parallelization，公开索引匹配：0211
+- [Adaptive Algebraic Reuse of Reordering in Cholesky Factorizations with Dynamic Sparsity Patterns](https://dl.acm.org/doi/10.1145/3731179)，会话：Numerics & Parallelization，公开索引匹配：0212
+- [MiSo: A DSL for robust and efficient MINIMIZE and SOLVE problems](https://dl.acm.org/doi/10.1145/3731207)，会话：Numerics & Parallelization，公开索引匹配：待补齐
+- [MGPBD: A Multigrid Accelerated Global XPBD Solver](https://dl.acm.org/doi/10.1145/3721238.3730720)，会话：Numerics & Parallelization，公开索引匹配：0214
+- [RigAnything: Template-Free Autoregressive Rigging for Diverse 3D Assets](https://dl.acm.org/doi/10.1145/3731149)，会话：Rigging & Interaction，公开索引匹配：0215
+- [One Model to Rig Them All: Diverse Skeleton Rigging with UniRig](https://dl.acm.org/doi/10.1145/3730930)，会话：Rigging & Interaction，公开索引匹配：0216
+- [Anymate: A Dataset and Baselines for Learning 3D Object Rigging](https://dl.acm.org/doi/10.1145/3721238.3730743)，会话：Rigging & Interaction，公开索引匹配：0217
+- [Multi-Person Interaction Generation from Two-Person Motion Priors](https://dl.acm.org/doi/10.1145/3721238.3730688)，会话：Rigging & Interaction，公开索引匹配：0218
+- [Large-Scale Multi-Character Interaction Synthesis](https://dl.acm.org/doi/10.1145/3721238.3730750)，会话：Rigging & Interaction，公开索引匹配：0219
+- [SkillMimic-V2: Learning Robust and Generalizable Interaction Skills from Sparse and Noisy Demonstrations](https://dl.acm.org/doi/10.1145/3721238.3730640)，会话：Rigging & Interaction，公开索引匹配：0220
+- [Splat4D: Diffusion-Enhanced 4D Gaussian Splatting for Temporally and Spatially Consistent Content Creation](https://dl.acm.org/doi/10.1145/3721238.3730752)，会话：Gaussian Reconstruction，公开索引匹配：0221
+- [4D Gaussian Videos with Motion Layering](https://dl.acm.org/doi/10.1145/3731189)，会话：Gaussian Reconstruction，公开索引匹配：0222
+- [Photoreal Scene Reconstruction from an Egocentric Device](https://dl.acm.org/doi/10.1145/3721238.3730753)，会话：Gaussian Reconstruction，公开索引匹配：0223
+- [On-the-fly Reconstruction for Large-Scale Novel View Synthesis from Unposed Images](https://dl.acm.org/doi/10.1145/3730913)，会话：Gaussian Reconstruction，公开索引匹配：0224
+- [Monocular Online Reconstruction with Enhanced Detail Preservation](https://dl.acm.org/doi/10.1145/3721238.3730659)，会话：Gaussian Reconstruction，公开索引匹配：0225
+- [TransparentGS: Fast Inverse Rendering of Transparent Objects with Gaussians](https://dl.acm.org/doi/10.1145/3730892)，会话：Gaussian Reconstruction，公开索引匹配：0226
+- [pOps: Photo-Inspired Diffusion Operators](https://dl.acm.org/doi/10.1145/3721238.3730615)，会话：Image Representation, Editing, & Generation，公开索引匹配：0227
+- [Generating Past and Future in Digital Painting Processes](https://dl.acm.org/doi/10.1145/3731160)，会话：Image Representation, Editing, & Generation，公开索引匹配：0228
+- [Pocket Time-Lapse](https://dl.acm.org/doi/10.1145/3721238.3730594)，会话：Image Representation, Editing, & Generation，公开索引匹配：0229
+- [InstanceGen: Image Generation with Instance-level Instructions](https://dl.acm.org/doi/10.1145/3721238.3730613)，会话：Image Representation, Editing, & Generation，公开索引匹配：0230
+- [IP-Prompter: Training-Free Theme-Specific Image Generation via Dynamic Visual Prompting](https://dl.acm.org/doi/10.1145/3721238.3730670)，会话：Image Representation, Editing, & Generation，公开索引匹配：0231
+- [DreamMask: Boosting Open-vocabulary Panoptic Segmentation with Synthetic Data](https://dl.acm.org/doi/10.1145/3721238.3730684)，会话：Image Representation, Editing, & Generation，公开索引匹配：0232
+- [IP-Composer: Semantic Composition of Visual Concepts](https://dl.acm.org/doi/10.1145/3721238.3730624)，会话：Image Representation, Editing, & Generation，公开索引匹配：0233
+- [MIND: Microstructure INverse Design with Generative Hybrid Neural Representation](https://dl.acm.org/doi/10.1145/3721238.3730682)，会话：Microstructures & Materials，公开索引匹配：0234
+- [Neural Co-Optimization of Structural Topology, Manufacturable Layers, and Path Orientations for Fiber-Reinforced Composites](https://dl.acm.org/doi/10.1145/3730922)，会话：Microstructures & Materials，公开索引匹配：0235
+- [Data-Efficient Discovery of Hyperelastic TPMS Metamaterials with Extreme Energy Dissipation](https://dl.acm.org/doi/10.1145/3721238.3730759)，会话：Microstructures & Materials，公开索引匹配：0236
+- [Inverse Design of Discrete Interlocking Materials with Desired Mechanical Behavior](https://dl.acm.org/doi/10.1145/3721238.3730675)，会话：Microstructures & Materials，公开索引匹配：0237
+- [Asymptotic analysis and design of linear elastic shell lattice metamaterials](https://dl.acm.org/doi/10.1145/3730888)，会话：Microstructures & Materials，公开索引匹配：0238
+- [Computational Modeling of Gothic Microarchitecture](https://dl.acm.org/doi/10.1145/3721238.3730649)，会话：Microstructures & Materials，公开索引匹配：0239
+- [Color Matching and Biomimicry for Multi-material Dental 3D Printing](https://dl.acm.org/doi/10.1145/3721238.3730708)，会话：Microstructures & Materials，公开索引匹配：0240
+- [Policy-Space Diffusion for Physics-Based Character Animation](https://dl.acm.org/doi/10.1145/3732285)，会话：Physics-Based Human Characters，公开索引匹配：0241
+- [MAGNET: Muscle Activation Generation Networks for Diverse Human Movement](https://dl.acm.org/doi/10.1145/3721238.3730617)，会话：Physics-Based Human Characters，公开索引匹配：0242
+- [PARC: Physics-based Augmentation with Reinforcement Learning for Character Controllers](https://dl.acm.org/doi/10.1145/3721238.3730616)，会话：Physics-Based Human Characters，公开索引匹配：0243
+- [PhysicsFC: Learning User-Controlled Skills for a Physics-Based Football Player Controller](https://dl.acm.org/doi/10.1145/3731425)，会话：Physics-Based Human Characters，公开索引匹配：0244
+- [ViSA: Physics-based Virtual Stunt Actors for Ballistic Stunts](https://dl.acm.org/doi/10.1145/3731424)，会话：Physics-Based Human Characters，公开索引匹配：0245
+- [PLT: Part-Wise Latent Tokens as Adaptable Motion Priors for Physically Simulated Characters](https://dl.acm.org/doi/10.1145/3721238.3730637)，会话：Physics-Based Human Characters，公开索引匹配：0246
+- [Diffuse-CLoC: Guided Diffusion for Physics-based Character Look-ahead Control](https://dl.acm.org/doi/10.1145/3731206)，会话：Physics-Based Human Characters，公开索引匹配：0247
+- [MaterialPicker: Multi-Modal DiT-Based Material Generation](https://dl.acm.org/doi/10.1145/3731199)，会话：Beautiful Materials，公开索引匹配：0248
+- [MatCLIP: Light- and Shape-Insensitive Assignment of PBR Material Models](https://dl.acm.org/doi/10.1145/3721238.3730740)，会话：Beautiful Materials，公开索引匹配：0249
+- [Predicting Fabric Appearance Through Thread Scattering and Inversion](https://dl.acm.org/doi/10.1145/3731178)，会话：Beautiful Materials，公开索引匹配：0250
+- [Position-Normal Manifold for Efficient Glint Rendering on High-Resolution Normal Maps](https://dl.acm.org/doi/10.1145/3721238.3730633)，会话：Beautiful Materials，公开索引匹配：0251
+- [A Fluorescent Material Model for Non-Spectral Editing & Rendering](https://dl.acm.org/doi/10.1145/3721238.3730721)，会话：Beautiful Materials，公开索引匹配：0252
+- [A Fully-statistical Wave Scattering Model for Heterogeneous Surfaces](https://dl.acm.org/doi/10.1145/3730828)，会话：Beautiful Materials，公开索引匹配：0253
+- [A Fast Parallel Median Filtering Algorithm Using Hierarchical Tiling](https://dl.acm.org/doi/10.1145/3721238.3730709)，会话：Filtering Super-Res, & Visual Quality，公开索引匹配：0254
+- [Fast Isotropic Median Filtering](https://dl.acm.org/doi/10.1145/3721238.3730763)，会话：Filtering Super-Res, & Visual Quality，公开索引匹配：0255
+- [High-Fidelity Novel View Synthesis via Splatting-Guided Diffusion](https://dl.acm.org/doi/10.1145/3721238.3730669)，会话：Filtering Super-Res, & Visual Quality，公开索引匹配：0256
+- [Compensating Spatiotemporally Inconsistent Observations for Online Dynamic 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3721238.3730678)，会话：Filtering Super-Res, & Visual Quality，公开索引匹配：0257
+- [DAM-VSR: Disentanglement of Appearance and Motion for Video Super-Resolution](https://dl.acm.org/doi/10.1145/3721238.3730699)，会话：Filtering Super-Res, & Visual Quality，公开索引匹配：0258
+- [DC-VSR: Spatially and Temporally Consistent Video Super-Resolution with Video Diffusion Prior](https://dl.acm.org/doi/10.1145/3721238.3730719)，会话：Filtering Super-Res, & Visual Quality，公开索引匹配：0259
+- [Dynamic Mesh Processing on the GPU](https://dl.acm.org/doi/10.1145/3731162)，会话：Lightning Fast Geometry，公开索引匹配：0260
+- [Stochastic Barnes-Hut Approximation for Fast Summation on the GPU](https://dl.acm.org/doi/10.1145/3721238.3730725)，会话：Lightning Fast Geometry，公开索引匹配：0261
+- [Fast Determination and Computation of Self-intersections for NURBS Surfaces](https://dl.acm.org/doi/10.1145/3727620)，会话：Lightning Fast Geometry，公开索引匹配：0262
+- [Sphere Carving: Bounding Volumes for Signed Distance Fields](https://dl.acm.org/doi/10.1145/3730845)，会话：Lightning Fast Geometry，公开索引匹配：0263
+- [In Search of Empty Spheres: 3D Apollonius Diagrams on GPU](https://dl.acm.org/doi/10.1145/3730868)，会话：Lightning Fast Geometry，公开索引匹配：0264
+- [UltraMeshRenderer: Efficient Structure and Management of GPU Out-of-core Memory for Real-time Rendering of Gigantic 3D Meshes](https://dl.acm.org/doi/10.1145/3731186)，会话：Lightning Fast Geometry，公开索引匹配：0265
+- [GAIA: Generative Animatable Interactive Avatars with Expression-conditioned Gaussians](https://dl.acm.org/doi/10.1145/3721238.3730737)，会话：The Shape of You，公开索引匹配：0266
+- [TeGA: Texture Space Gaussian Avatars for High-Resolution Dynamic Head Modeling](https://dl.acm.org/doi/10.1145/3721238.3730710)，会话：The Shape of You，公开索引匹配：0267
+- [MyTimeMachine: Personalized Facial Age Transformation](https://dl.acm.org/doi/10.1145/3731172)，会话：The Shape of You，公开索引匹配：0268
+- [InstantRestore: Single-Step Personalized Face Restoration with Shared-Image Attention](https://dl.acm.org/doi/10.1145/3721238.3730628)，会话：The Shape of You，公开索引匹配：0269
+- [Relightable Full-Body Gaussian Codec Avatars](https://dl.acm.org/doi/10.1145/3721238.3730739)，会话：The Shape of You，公开索引匹配：0270
+- [EVA: Expressive Virtual Avatars from Multi-view Videos](https://dl.acm.org/doi/10.1145/3721238.3730677)，会话：The Shape of You，公开索引匹配：0271
+- [Elastic Locomotion with Mixed Second-order Differentiation](https://dl.acm.org/doi/10.1145/3721238.3730685)，会话：Loco/Motion Capture，公开索引匹配：0272
+- [Inverse Geometric Locomotion](https://dl.acm.org/doi/10.1145/3731187)，会话：Loco/Motion Capture，公开索引匹配：0273
+- [Improving Global Motion Estimation in Sparse IMU-based Motion Capture with Physics](https://dl.acm.org/doi/10.1145/3730822)，会话：Loco/Motion Capture，公开索引匹配：0274
+- [Encoded Marker Clusters for Auto-Labeling in Optical Motion Capture](https://dl.acm.org/doi/10.1145/3716847)，会话：Loco/Motion Capture，公开索引匹配：0275
+- [DAMO: A Deep Solver for Arbitrary Marker Configuration in Optical Motion Capture](https://dl.acm.org/doi/10.1145/3695865)，会话：Loco/Motion Capture，公开索引匹配：0276
+- [HumanRAM: Feed-forward Human Reconstruction and Animation Model using Transformers](https://dl.acm.org/doi/10.1145/3721238.3730605)，会话：Loco/Motion Capture，公开索引匹配：0277
+- [Instant Self-Intersection Repair for 3D Meshes](https://dl.acm.org/doi/10.1145/3731427)，会话：Meshes: Extract & Repair，公开索引匹配：0278
+- [Feature-Preserving Mesh Repair via Restricted Power Diagram](https://dl.acm.org/doi/10.1145/3721238.3730671)，会话：Meshes: Extract & Repair，公开索引匹配：0279
+- [Topological Offsets](https://dl.acm.org/doi/10.1145/3731157)，会话：Meshes: Extract & Repair，公开索引匹配：0280
+- [Single Edge Collapse Quad-Dominant Mesh Reduction](https://dl.acm.org/doi/10.1145/3731143)，会话：Meshes: Extract & Repair，公开索引匹配：0281
+- [TetWeave: Isosurface Extraction using On-The-Fly Delaunay Tetrahedral Grids for Gradient-Based Mesh Optimization](https://dl.acm.org/doi/10.1145/3730851)，会话：Meshes: Extract & Repair，公开索引匹配：0282
+- [HexHex: Highspeed Extraction of Hexahedral Meshes](https://dl.acm.org/doi/10.1145/3730940)，会话：Meshes: Extract & Repair，公开索引匹配：0283
+- [Unified Pressure, Surface Tension and Friction for SPH Fluids](https://dl.acm.org/doi/10.1145/3708034)，会话：Unconventional Fluids，公开索引匹配：0284
+- [A Hybrid Near-wall Model for Kinetic Simulation of Turbulent Boundary Layer Flows](https://dl.acm.org/doi/10.1145/3730829)，会话：Unconventional Fluids，公开索引匹配：0285
+- [Controllable Complex Freezing Dynamics Simulation on Thin Films](https://dl.acm.org/doi/10.1145/3731170)，会话：Unconventional Fluids，公开索引匹配：0286
+- [Digital Animation of Powder-Snow Avalanches](https://dl.acm.org/doi/10.1145/3730862)，会话：Unconventional Fluids，公开索引匹配：0287
+- [Arenite: A Physics-based Sandstone Simulator](https://dl.acm.org/doi/10.1145/3731201)，会话：Unconventional Fluids，公开索引匹配：0288
+- [CK-MPM: A Compact-Kernel Material Point Method](https://dl.acm.org/doi/10.1145/3731155)，会话：Unconventional Fluids，公开索引匹配：0289
+- [VideoAnydoor: High-fidelity Video Object Insertion with Precise Motion Control](https://dl.acm.org/doi/10.1145/3721238.3730647)，会话：Very Vivid Videos，公开索引匹配：0290
+- [Sketch3DVE: Sketch-based 3D-Aware Scene Video Editing](https://dl.acm.org/doi/10.1145/3721238.3730623)，会话：Very Vivid Videos，公开索引匹配：0291
+- [VideoPainter: Any-length Video Inpainting and Editing with Plug-and-Play Context Control](https://dl.acm.org/doi/10.1145/3721238.3730673)，会话：Very Vivid Videos，公开索引匹配：0292
+- [ColorSurge: Bringing Vibrancy and Efficiency to Automatic Video Colorization via Dual-Branch Fusion](https://dl.acm.org/doi/10.1145/3721238.3730736)，会话：Very Vivid Videos，公开索引匹配：0293
+- [Controllable Tracking-Based Video Frame Interpolation](https://dl.acm.org/doi/10.1145/3721238.3730598)，会话：Very Vivid Videos，公开索引匹配：0294
+- [Reenact Anything: Semantic Video Motion Transfer Using Motion-Textual Inversion](https://dl.acm.org/doi/10.1145/3721238.3730668)，会话：Very Vivid Videos，公开索引匹配：0295
+- [Stressful Tree Modeling: Breaking Branches with Strands](https://dl.acm.org/doi/10.1145/3721238.3730745)，会话：Geometry in Action，公开索引匹配：0296
+- [Hand-Shadow Poser](https://dl.acm.org/doi/10.1145/3730836)，会话：Geometry in Action，公开索引匹配：0297
+- [Curl Quantization for Automatic Placement of Knit Singularities](https://dl.acm.org/doi/10.1145/3721238.3730715)，会话：Geometry in Action，公开索引匹配：0298
+- [C-Tubes: Design and Optimization of Tubular Structures Composed of Developable Strips](https://dl.acm.org/doi/10.1145/3730933)，会话：Geometry in Action，公开索引匹配：0299
+- [DeepMill: Neural Accessibility Learning for Subtractive Manufacturing](https://dl.acm.org/doi/10.1145/3721238.3730657)，会话：Geometry in Action，公开索引匹配：0300
+- [DualMS: Implicit Dual-Channel Minimal Surface Optimization for Heat Exchanger Design](https://dl.acm.org/doi/10.1145/3721238.3730700)，会话：Geometry in Action，公开索引匹配：0301
+- [Towards Comprehensive Neural Materials: Dynamic Structure-Preserving Synthesis with Accurate Silhouette at Instant Inference Speed](https://dl.acm.org/doi/10.1145/3721238.3730626)，会话：Neural Materials & LOD，公开索引匹配：0302
+- [Generative Neural Materials](https://dl.acm.org/doi/10.1145/3721238.3730746)，会话：Neural Materials & LOD，公开索引匹配：0303
+- [Neural BRDF Importance Sampling by Reparameterization](https://dl.acm.org/doi/10.1145/3721238.3730679)，会话：Neural Materials & LOD，公开索引匹配：0304
+- [RNA: Relightable Neural Assets](https://dl.acm.org/doi/10.1145/3695866)，会话：Neural Materials & LOD，公开索引匹配：0305
+- [Generative detail enhancement for physically based materials](https://dl.acm.org/doi/10.1145/3721238.3730751)，会话：Neural Materials & LOD，公开索引匹配：0306
+- [Appearance-Preserving Scene Aggregation for Level-of-Detail Rendering](https://dl.acm.org/doi/10.1145/3708343)，会话：Neural Materials & LOD，公开索引匹配：0307
+- [Putting Rigid Bodies to Rest](https://dl.acm.org/doi/10.1145/3731203)，会话：Rigid Bodies & Contacts，公开索引匹配：0308
+- [A Versatile Quaternion-Based Constrained Rigid Body Dynamics](https://dl.acm.org/doi/10.1145/3730872)，会话：Rigid Bodies & Contacts，公开索引匹配：0309
+- [Painless Differentiable Rotation Dynamics](https://dl.acm.org/doi/10.1145/3730944)，会话：Rigid Bodies & Contacts，公开索引匹配：0310
+- [Geometric Contact Potential](https://dl.acm.org/doi/10.1145/3731142)，会话：Rigid Bodies & Contacts，公开索引匹配：0311
+- [C5D: Sequential Continuous Convex Collision Detection Using Cone Casting](https://dl.acm.org/doi/10.1145/3731151)，会话：Rigid Bodies & Contacts，公开索引匹配：0312
+- [Offset Geometric Contact](https://dl.acm.org/doi/10.1145/3731205)，会话：Rigid Bodies & Contacts，公开索引匹配：0313
+- [Elevating 3D Models: High-Quality Texture and Geometry Refinement from a Low-Quality Model](https://dl.acm.org/doi/10.1145/3721238.3730701)，会话：Textures, Tiles & Codes，公开索引匹配：0314
+- [Texture Size Reduction Through Symmetric Overlap and Texture Carving](https://dl.acm.org/doi/10.1145/3714408)，会话：Textures, Tiles & Codes，公开索引匹配：0315
+- [AlignTex: Pixel-Precise Texture Generation from Multi-view Artwork](https://dl.acm.org/doi/10.1145/3731158)，会话：Textures, Tiles & Codes，公开索引匹配：0316
+- [The Mokume Dataset and Inverse Modeling of Solid Wood Textures](https://dl.acm.org/doi/10.1145/3730874)，会话：Textures, Tiles & Codes，公开索引匹配：0317
+- [Escher Tile Deformation via Closed-Form Solution](https://dl.acm.org/doi/10.1145/3721238.3730681)，会话：Textures, Tiles & Codes，公开索引匹配：0318
+- [Claycode: Stylable and Deformable 2D Scannable Codes](https://dl.acm.org/doi/10.1145/3730853)，会话：Textures, Tiles & Codes，公开索引匹配：0319
+- [Synchronized tracing of primitive-based implicit volumes](https://dl.acm.org/doi/10.1145/3702227)，会话：More Than it Looks Like，公开索引匹配：0320
+- [PaRas: A Rasterizer for Large-Scale Parametric Surfaces](https://dl.acm.org/doi/10.1145/3721238.3730658)，会话：More Than it Looks Like，公开索引匹配：0321
+- [Appearance-aware Multi-view SVBRDF Reconstruction via Deep Reinforcement Learning](https://dl.acm.org/doi/10.1145/3721238.3730718)，会话：More Than it Looks Like，公开索引匹配：0322
+- [Uncertainty for SVBRDF Acquisition using Frequency Analysis](https://dl.acm.org/doi/10.1145/3721238.3730592)，会话：More Than it Looks Like，公开索引匹配：0323
+- [Streaming-Aware Neural Monte Carlo Rendering Framework with Unified Denoising-Compression and Client Collaboration](https://dl.acm.org/doi/10.1145/3730879)，会话：More Than it Looks Like，公开索引匹配：0324
+- [Feeling Blue or Seeing Red? Investigating the effect of light color, shadow and realism on the perception of emotion of real and virtual humans](https://dl.acm.org/doi/10.1145/3721238.3730728)，会话：More Than it Looks Like，公开索引匹配：0325
+- [PrimitiveAnything: Human-Crafted 3D Primitive Assembly Generation with Auto-Regressive transformer](https://dl.acm.org/doi/10.1145/3721238.3730732)，会话：Packing in Structure，公开索引匹配：0326
+- [Image-Space Collage and Packing with Differentiable Rendering](https://dl.acm.org/doi/10.1145/3721238.3730690)，会话：Packing in Structure，公开索引匹配：0327
+- [BuildingBlock: A Hybrid Approach for Structured Building Generation](https://dl.acm.org/doi/10.1145/3721238.3730705)，会话：Packing in Structure，公开索引匹配：0328
+- [StructRe: Rewriting for Structured Shape Modeling](https://dl.acm.org/doi/10.1145/3732934)，会话：Packing in Structure，公开索引匹配：0329
+- [Interactive Optimization of Scaffolded Procedural Patterns](https://dl.acm.org/doi/10.1145/3721238.3730667)，会话：Packing in Structure，公开索引匹配：0330
+
+### SIGGRAPH 2026
+
+来源：[https://jiongchen.github.io/siggraph-2026-technical-papers](https://jiongchen.github.io/siggraph-2026-technical-papers)
+
+
+### SIGGRAPH_Asia 2024
+
+来源：[https://jiongchen.github.io/siggraph-asia-2024-technical-papers](https://jiongchen.github.io/siggraph-asia-2024-technical-papers)
+
+- [Exact And Efficient Intersection Resolution For Mesh Arrangements](https://dl.acm.org/doi/10.1145/3687925)，会话：Geometry Processing Computing，公开索引匹配：0001
+- [Designing Triangle Meshes With Controlled Roughness](https://dl.acm.org/doi/10.1145/3687940)，会话：Geometry Processing Computing，公开索引匹配：0002
+- [Stripe Embedding: Efficient Maps With Exact Numeric Computation](https://dl.acm.org/doi/10.1145/3687915)，会话：Geometry Processing Computing，公开索引匹配：0003
+- [Bijective Volumetric Mapping Via Star Decomposition](https://dl.acm.org/doi/10.1145/3687950)，会话：Geometry Processing Computing，公开索引匹配：0004
+- [PCO: Precision-Controllable Offset Surfaces With Sharp Features](https://dl.acm.org/doi/10.1145/3687920)，会话：Geometry Processing Computing，公开索引匹配：0005
+- [A Progressive Embedding Approach To Bijective Tetrahedral Maps Driven By Cluster Mesh Topology](https://dl.acm.org/doi/10.1145/3687992)，会话：Geometry Processing Computing，公开索引匹配：0006
+- [InfNeRF: Towards Infinite Scale NeRF Rendering With O(Log N) Space Complexity](https://dl.acm.org/doi/10.1145/3680528.3687646)，会话：Going Big In Rendering，公开索引匹配：0007
+- [Taming 3DGS: High-Quality Radiance Fields With Limited Resources](https://dl.acm.org/doi/10.1145/3680528.3687694)，会话：Going Big In Rendering，公开索引匹配：0008
+- [Representing Long Volumetric Video With Temporal Gaussian Hierarchy](https://dl.acm.org/doi/10.1145/3687919)，会话：Going Big In Rendering，公开索引匹配：0009
+- [LetsGo: Large-Scale Garage Modeling And Rendering Via LiDAR-Assisted Gaussian Primitives](https://dl.acm.org/doi/10.1145/3687762)，会话：Going Big In Rendering，公开索引匹配：0010
+- [MVImgNet2.0: A Larger-Scale Dataset Of Multi-View Images](https://dl.acm.org/doi/10.1145/3687973)，会话：Going Big In Rendering，公开索引匹配：0011
+- [MoA: Mixture-Of-Attention For Subject-Context Disentanglement In Personalized Image Generation](https://dl.acm.org/doi/10.1145/3680528.3687662)，会话：Make It Yours - Customizing Image Generation，公开索引匹配：0012
+- [ReVersion: Diffusion-Based Relation Inversion From Images](https://dl.acm.org/doi/10.1145/3680528.3687658)，会话：Make It Yours - Customizing Image Generation，公开索引匹配：0013
+- [PALP: Prompt Aligned Personalization Of Text-To-Image Models](https://dl.acm.org/doi/10.1145/3680528.3687604)，会话：Make It Yours - Customizing Image Generation，公开索引匹配：0014
+- [Customizing Text-To-Image Models With A Single Image Pair](https://dl.acm.org/doi/10.1145/3680528.3687642)，会话：Make It Yours - Customizing Image Generation，公开索引匹配：0015
+- [Customizing Text-To-Image Diffusion With Object Viewpoint Control](https://dl.acm.org/doi/10.1145/3680528.3687564)，会话：Make It Yours - Customizing Image Generation，公开索引匹配：0016
+- [Identity-Preserving Face Swapping Via Dual Surrogate Generative Models](https://dl.acm.org/doi/10.1145/3676165)，会话：Make It Yours - Customizing Image Generation，公开索引匹配：0017
+- [HFH-Font: Few-Shot Chinese Font Synthesis With Higher Quality, Faster Speed, And Higher Resolution](https://dl.acm.org/doi/10.1145/3687994)，会话：Design It All: Font, Paint, And Colors，公开索引匹配：0018
+- [SD-𝜋XL: Generating Low-Resolution Quantized Imagery Via Score Distillation](https://dl.acm.org/doi/10.1145/3680528.3687570)，会话：Design It All: Font, Paint, And Colors，公开索引匹配：0019
+- [ProcessPainter: Learning To Draw From Sequence Data](https://dl.acm.org/doi/10.1145/3680528.3687596)，会话：Design It All: Font, Paint, And Colors，公开索引匹配：0020
+- [Inverse Painting: Reconstructing The Painting Process](https://dl.acm.org/doi/10.1145/3680528.3687574)，会话：Design It All: Font, Paint, And Colors，公开索引匹配：0021
+- [LVCD: Reference-Based Lineart Video Colorization With Diffusion Models](https://dl.acm.org/doi/10.1145/3687910)，会话：Design It All: Font, Paint, And Colors，公开索引匹配：0022
+- [Colorful Diffuse Intrinsic Image Decomposition In The Wild](https://dl.acm.org/doi/10.1145/3687984)，会话：Design It All: Font, Paint, And Colors，公开索引匹配：0023
+- [Differential Walk On Spheres](https://dl.acm.org/doi/10.1145/3687913)，会话：Modeling And PDEs，公开索引匹配：0024
+- [Projected Walk On Spheres: A Monte Carlo Closest Point Method For Surface PDEs](https://dl.acm.org/doi/10.1145/3680528.3687599)，会话：Modeling And PDEs，公开索引匹配：0025
+- [Solving Inverse PDE Problems Using Grid-Free Monte Carlo Estimators](https://dl.acm.org/doi/10.1145/3687990)，会话：Modeling And PDEs，公开索引匹配：0026
+- [DiffCSG: Differentiable CSG Via Rasterization](https://dl.acm.org/doi/10.1145/3680528.3687608)，会话：Modeling And PDEs，公开索引匹配：0027
+- [Text-Guided Controllable Mesh Refinement For Interactive 3D Modeling](https://dl.acm.org/doi/10.1145/3680528.3687630)，会话：Modeling And PDEs，公开索引匹配：0028
+- [IMESH: A DSL For Mesh Processing](https://dl.acm.org/doi/10.1145/3662181)，会话：Modeling And PDEs，公开索引匹配：0029
+- [DifFRelight: Diffusion-Based Facial Performance Relighting](https://dl.acm.org/doi/10.1145/3680528.3687644)，会话：Neural Relighting And Reflection，公开索引匹配：0030
+- [GS^3: Efficient Relighting With Triple Gaussian Splatting](https://dl.acm.org/doi/10.1145/3680528.3687576)，会话：Neural Relighting And Reflection，公开索引匹配：待补齐
+- [OLAT Gaussians For Generic Relightable Appearance Acquisition](https://dl.acm.org/doi/10.1145/3680528.3687671)，会话：Neural Relighting And Reflection，公开索引匹配：0032
+- [Reflection-Aware Neural Radiance Fields](https://dl.acm.org/doi/10.1145/3680528.3687560)，会话：Neural Relighting And Reflection，公开索引匹配：待补齐
+- [NeRF-Casting: Improved View-Dependent Appearance With Consistent Reflections](https://dl.acm.org/doi/10.1145/3680528.3687585)，会话：Neural Relighting And Reflection，公开索引匹配：0034
+- [Local Gaussian Density Mixtures For Unstructured Lumigraph Rendering](https://dl.acm.org/doi/10.1145/3680528.3687659)，会话：Neural Relighting And Reflection，公开索引匹配：0035
+- [COMFI: A Calibrated Observer Metameric Failure Index For Color Critical Tasks](https://dl.acm.org/doi/10.1145/3680528.3687701)，会话：Color And Display，公开索引匹配：0036
+- [Large Étendue 3D Holographic Display With Content-Adaptive Dynamic Fourier Modulation](https://dl.acm.org/doi/10.1145/3680528.3687600)，会话：Color And Display，公开索引匹配：0037
+- [ElaTCSF: A Temporal Contrast Sensitivity Function For Flicker Detection And Modeling Variable Refresh Rate Flicker](https://dl.acm.org/doi/10.1145/3680528.3687586)，会话：Color And Display，公开索引匹配：0038
+- [Perspective-Aligned AR Mirror With Under-Display Camera](https://dl.acm.org/doi/10.1145/3687995)，会话：Color And Display，公开索引匹配：0039
+- [AR-DAVID: Augmented Reality Display Artifact Video Dataset](https://dl.acm.org/doi/10.1145/3687969)，会话：Color And Display，公开索引匹配：0040
+- [V^3: Viewing Volumetric Videos On Mobiles Via Streamable 2D Dynamic Gaussians](https://dl.acm.org/doi/10.1145/3687935)，会话：Color And Display，公开索引匹配：待补齐
+- [Approximation By Meshes With Spherical Faces](https://dl.acm.org/doi/10.1145/3687942)，会话：Geometry And Fabrication，公开索引匹配：0042
+- [Computational Biomimetics Of Winged Seeds](https://dl.acm.org/doi/10.1145/3687899)，会话：Geometry And Fabrication，公开索引匹配：0043
+- [Optimized Shock-Protecting Microstructures](https://dl.acm.org/doi/10.1145/3687765)，会话：Geometry And Fabrication，公开索引匹配：0044
+- [All You Need Is Rotation: Construction Of Developable Strips](https://dl.acm.org/doi/10.1145/3687947)，会话：Geometry And Fabrication，公开索引匹配：0045
+- [Alignable Lamella Gridshells](https://dl.acm.org/doi/10.1145/3687898)，会话：Geometry And Fabrication，公开索引匹配：0046
+- [Layout-Aware Single-Image Document Flattening](https://dl.acm.org/doi/10.1145/3627818)，会话：Geometry And Fabrication，公开索引匹配：0047
+- [MARS: Multi-Sample Allocation Through Russian Roulette And Splitting](https://dl.acm.org/doi/10.1145/3680528.3687636)，会话：Path Guiding, Scattering，公开索引匹配：0048
+- [Volume Scattering Probability Guiding](https://dl.acm.org/doi/10.1145/3687982)，会话：Path Guiding, Scattering，公开索引匹配：0049
+- [Efficient Neural Path Guiding With 4D Modeling](https://dl.acm.org/doi/10.1145/3680528.3687687)，会话：Path Guiding, Scattering，公开索引匹配：0050
+- [NeuSmoke: Efficient Smoke Reconstruction And View Synthesis With Neural Transportation Fields](https://dl.acm.org/doi/10.1145/3680528.3687667)，会话：Path Guiding, Scattering，公开索引匹配：0051
+- [Dynamic Neural Radiosity With Multi-Grid Decomposition](https://dl.acm.org/doi/10.1145/3680528.3687685)，会话：Path Guiding, Scattering，公开索引匹配：0052
+- [Neural Global Illumination Via Superposed Deformable Feature Fields](https://dl.acm.org/doi/10.1145/3680528.3687680)，会话：Path Guiding, Scattering，公开索引匹配：0053
+- [Quark: Real-Time, High-Resolution, And General Neural View Synthesis](https://dl.acm.org/doi/10.1145/3687953)，会话：Look At It Differently: Novel View Synthesis，公开索引匹配：0054
+- [Pano2Room: Novel View Synthesis From A Single Indoor Panorama](https://dl.acm.org/doi/10.1145/3680528.3687616)，会话：Look At It Differently: Novel View Synthesis，公开索引匹配：0055
+- [Cafca: High-Quality Novel View Synthesis Of Expressive Faces From Casual Few-Shot Captures](https://dl.acm.org/doi/10.1145/3680528.3687580)，会话：Look At It Differently: Novel View Synthesis，公开索引匹配：0056
+- [Dynamic Gaussian Marbles For Novel View Synthesis Of Casual Monocular Videos](https://dl.acm.org/doi/10.1145/3680528.3687681)，会话：Look At It Differently: Novel View Synthesis，公开索引匹配：0057
+- [Neural Light Spheres For Implicit Image Stitching And View Synthesis](https://dl.acm.org/doi/10.1145/3680528.3687660)，会话：Look At It Differently: Novel View Synthesis，公开索引匹配：0058
+- [ReN Human: Learning Relightable Neural Implicit Surfaces For Animatable Human Rendering](https://dl.acm.org/doi/10.1145/3678002)，会话：Look At It Differently: Novel View Synthesis，公开索引匹配：0059
+- [Stochastic Normal Orientation For Point Clouds](https://dl.acm.org/doi/10.1145/3687944)，会话：Surface Reconstruction And Modeling，公开索引匹配：0060
+- [Fast And Globally Consistent Normal Orientation Based On The Winding Number Normal Consistency](https://dl.acm.org/doi/10.1145/3687895)，会话：Surface Reconstruction And Modeling，公开索引匹配：0061
+- [Surface Reconstruction Using Rotation Systems](https://dl.acm.org/doi/10.1145/3687956)，会话：Surface Reconstruction And Modeling，公开索引匹配：0062
+- [PVP-Recon: Progressive View Planning Via Warping Consistency For Sparse-View Surface Reconstruction](https://dl.acm.org/doi/10.1145/3687896)，会话：Surface Reconstruction And Modeling，公开索引匹配：0063
+- [3D Reconstruction With Fast Dipole Sums](https://dl.acm.org/doi/10.1145/3687914)，会话：Surface Reconstruction And Modeling，公开索引匹配：0064
+- [Architectural Co-LOD Generation](https://dl.acm.org/doi/10.1145/3687905)，会话：Surface Reconstruction And Modeling，公开索引匹配：0065
+- [LLM-Enhanced Scene Graph Learning For Household Rearrangement](https://dl.acm.org/doi/10.1145/3680528.3687607)，会话：Your Wish Is My Command: Generate, Edit, Rearrange，公开索引匹配：0066
+- [SGEdit: Bridging LLM With Text2Image Generative Model For Scene Graph-Based Image Editing](https://dl.acm.org/doi/10.1145/3687957)，会话：Your Wish Is My Command: Generate, Edit, Rearrange，公开索引匹配：0067
+- [CPoser: An Optimization-After-Parsing Approach For Text-To-Pose Generation Using Large Language Models.](https://dl.acm.org/doi/10.1145/3687932)，会话：Your Wish Is My Command: Generate, Edit, Rearrange，公开索引匹配：0068
+- [ParSEL: Parameterized Shape Editing With Language](https://dl.acm.org/doi/10.1145/3687922)，会话：Your Wish Is My Command: Generate, Edit, Rearrange，公开索引匹配：0069
+- [Autonomous Character-Scene Interaction Synthesis From Text Instruction](https://dl.acm.org/doi/10.1145/3680528.3687595)，会话：Your Wish Is My Command: Generate, Edit, Rearrange，公开索引匹配：0070
+- [Anim-Director: A Large Multimodal Model Powered Agent For Controllable Animation Video Generation](https://dl.acm.org/doi/10.1145/3680528.3687688)，会话：Your Wish Is My Command: Generate, Edit, Rearrange，公开索引匹配：0071
+- [FreeAvatar: Robust 3D Facial Animation Transfer By Learning An Expression Foundation Model](https://dl.acm.org/doi/10.1145/3680528.3687669)，会话：Animating Humans，公开索引匹配：0072
+- [High-Quality Animatable Eyelid Shapes From Lightweight Captures](https://dl.acm.org/doi/10.1145/3680528.3687583)，会话：Animating Humans，公开索引匹配：0073
+- [Geometry-Aware Retargeting For Two-Skinned Characters Interaction](https://dl.acm.org/doi/10.1145/3687962)，会话：Animating Humans，公开索引匹配：0074
+- [Near-Realtime Facial Animation By Deep 3D Simulation Super-Resolution](https://dl.acm.org/doi/10.1145/3670687)，会话：Animating Humans，公开索引匹配：0075
+- [MotionFix: Text-Driven 3D Human Motion Editing](https://dl.acm.org/doi/10.1145/3680528.3687559)，会话：Animating Humans，公开索引匹配：0076
+- [Refined Inverse Rigging: A Balanced Approach To High-Fidelity Blendshape Animation](https://dl.acm.org/doi/10.1145/3680528.3687670)，会话：Animating Humans，公开索引匹配：0077
+- [DiffUHaul: A Training-Free Method For Object Dragging In Images](https://dl.acm.org/doi/10.1145/3680528.3687590)，会话：It's All About Change: Image Editing，公开索引匹配：0078
+- [InstantDrag: Improving Interactivity In Drag-Based Image Editing](https://dl.acm.org/doi/10.1145/3680528.3687668)，会话：It's All About Change: Image Editing，公开索引匹配：0079
+- [Consolidating Attention Features For Multi-View Image Editing](https://dl.acm.org/doi/10.1145/3680528.3687611)，会话：It's All About Change: Image Editing，公开索引匹配：0080
+- [TurboEdit: Text-Based Image Editing Using Few-Step Diffusion Models](https://dl.acm.org/doi/10.1145/3680528.3687612)，会话：It's All About Change: Image Editing，公开索引匹配：0081
+- [Generative Portrait Shadow Removal](https://dl.acm.org/doi/10.1145/3687903)，会话：It's All About Change: Image Editing，公开索引匹配：0082
+- [Content-Aware Tile Generation Using Exterior Boundary Inpainting](https://dl.acm.org/doi/10.1145/3687981)，会话：It's All About Change: Image Editing，公开索引匹配：0083
+- [EVSplitting: An Efficient And Visually Consistent Splitting Algorithm For 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3680528.3687592)，会话：Splats And Blobs: Generate, Deform, Diffuse，公开索引匹配：0084
+- [3DGSR: Implicit Surface Reconstruction With 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3687952)，会话：Splats And Blobs: Generate, Deform, Diffuse，公开索引匹配：0085
+- [GaussianObject: High-Quality 3D Object Reconstruction From Four Views With Gaussian Splatting](https://dl.acm.org/doi/10.1145/3687759)，会话：Splats And Blobs: Generate, Deform, Diffuse，公开索引匹配：0086
+- [Real-Time Large-Scale Deformation Of Gaussian Splatting](https://dl.acm.org/doi/10.1145/3687756)，会话：Splats And Blobs: Generate, Deform, Diffuse，公开索引匹配：0087
+- [BlobGEN-3D: Compositional 3D-Consistent Freeview Image Generation With 3D Blobs](https://dl.acm.org/doi/10.1145/3680528.3687645)，会话：Splats And Blobs: Generate, Deform, Diffuse，公开索引匹配：0088
+- [L3DG: Latent 3D Gaussian Diffusion](https://dl.acm.org/doi/10.1145/3680528.3687699)，会话：Splats And Blobs: Generate, Deform, Diffuse，公开索引匹配：0089
+- [End-To-End Hybrid Refractive-Diffractive Lens Design With Differentiable Ray-Wave Model](https://dl.acm.org/doi/10.1145/3680528.3687640)，会话：Beyond RGB，公开索引匹配：0090
+- [Plug-And-Play Algorithms For Dynamic Non-Line-Of-Sight Imaging](https://dl.acm.org/doi/10.1145/3665139)，会话：Beyond RGB，公开索引匹配：0091
+- [Coherent Optical Modems For Full-Wavefield Lidar](https://dl.acm.org/doi/10.1145/3680528.3687663)，会话：Beyond RGB，公开索引匹配：0092
+- [Learned Multi-Aperture Color-Coded Optics For Snapshot Hyperspectral Imaging](https://dl.acm.org/doi/10.1145/3687976)，会话：Beyond RGB，公开索引匹配：0093
+- [Time-Gated Polarization For Active Non-Line-Of-Sight Imaging](https://dl.acm.org/doi/10.1145/3680528.3687575)，会话：Beyond RGB，公开索引匹配：0094
+- [Robot Motion Diffusion Model: Motion Generation For Robotic Characters](https://dl.acm.org/doi/10.1145/3680528.3687626)，会话：Domo Arigato, Mr. Roboto / Robots And Characters，公开索引匹配：0095
+- [PC-Planner: Physics-Constrained Self-Supervised Learning For Robust Neural Motion Planning With Shape-Aware Distance Function](https://dl.acm.org/doi/10.1145/3680528.3687651)，会话：Domo Arigato, Mr. Roboto / Robots And Characters，公开索引匹配：0096
+- [A Plentoptic 3D Vision System](https://dl.acm.org/doi/10.1145/3680528.3687665)，会话：Domo Arigato, Mr. Roboto / Robots And Characters，公开索引匹配：0097
+- [Actuators A La Mode: Modal Actuations For Soft Body Locomotion](https://dl.acm.org/doi/10.1145/3680528.3687638)，会话：Domo Arigato, Mr. Roboto / Robots And Characters，公开索引匹配：0098
+- [Decoupling Contact For Fine-Grained Motion Style Transfer](https://dl.acm.org/doi/10.1145/3680528.3687609)，会话：Domo Arigato, Mr. Roboto / Robots And Characters，公开索引匹配：0099
+- [MaskedMimic: Unified Physics-Based Character Control Through Masked Motion Inpainting](https://dl.acm.org/doi/10.1145/3687951)，会话：Domo Arigato, Mr. Roboto / Robots And Characters，公开索引匹配：0100
+- [GarVerseLOD: High-Fidelity 3D Garment Reconstruction From A Single In-The-Wild Image Using A Dataset With Levels Of Details](https://dl.acm.org/doi/10.1145/3687921)，会话：Threads Of Reality: Garments & Knitting，公开索引匹配：0101
+- [FabricDiffusion: High-Fidelity Texture Transfer For 3D Garments Generation From In-The-Wild Images](https://dl.acm.org/doi/10.1145/3680528.3687637)，会话：Threads Of Reality: Garments & Knitting，公开索引匹配：0102
+- [Chebyshev Parameterization For Woven Fabric Modeling](https://dl.acm.org/doi/10.1145/3687928)，会话：Threads Of Reality: Garments & Knitting，公开索引匹配：0103
+- [UFO Instruction Graphs Are Machine Knittable](https://dl.acm.org/doi/10.1145/3687948)，会话：Threads Of Reality: Garments & Knitting，公开索引匹配：0104
+- [Volumetric Homogenization For Knitwear Simulation](https://dl.acm.org/doi/10.1145/3687911)，会话：Threads Of Reality: Garments & Knitting，公开索引匹配：0105
+- [End-To-End Optimization Of Fluidic Lenses](https://dl.acm.org/doi/10.1145/3680528.3687584)，会话：Computational Design，公开索引匹配：0106
+- [Computational Design Of Dense Servers For Immersion Cooling](https://dl.acm.org/doi/10.1145/3687965)，会话：Computational Design，公开索引匹配：0107
+- [Tune-It: Optimizing Wire Reconfiguration For Sculpture Manufacturing](https://dl.acm.org/doi/10.1145/3680528.3687588)，会话：Computational Design，公开索引匹配：0108
+- [Motion-Driven Neural Optimizer For Prophylactic Braces Made By Distributed Microstructures](https://dl.acm.org/doi/10.1145/3680528.3687661)，会话：Computational Design，公开索引匹配：0109
+- [MpcMech: Multi-Point Conjugation Mechanisms](https://dl.acm.org/doi/10.1145/3687770)，会话：Computational Design，公开索引匹配：0110
+- [FragmentDiff: A Diffusion Model For Fractured Object Assembly](https://dl.acm.org/doi/10.1145/3680528.3687673)，会话：Computational Design，公开索引匹配：0111
+- [InstanceTex: Instance-Level Controllable Texture Synthesis For 3D Scenes Via Diffusion Priors](https://dl.acm.org/doi/10.1145/3680528.3687633)，会话：Text, Texturing, And Stylization，公开索引匹配：0112
+- [Text-Guided Texturing By Synchronized Multi-View Diffusion](https://dl.acm.org/doi/10.1145/3680528.3687621)，会话：Text, Texturing, And Stylization，公开索引匹配：0113
+- [StyleTex: Style Image-Guided Texture Generation For 3D Models](https://dl.acm.org/doi/10.1145/3687931)，会话：Text, Texturing, And Stylization，公开索引匹配：0114
+- [TEXGen: A Generative Diffusion Model For Mesh Textures](https://dl.acm.org/doi/10.1145/3687909)，会话：Text, Texturing, And Stylization，公开索引匹配：0115
+- [Compositional Neural Textures](https://dl.acm.org/doi/10.1145/3680528.3687561)，会话：Text, Texturing, And Stylization，公开索引匹配：0116
+- [Camera Settings As Tokens: Modeling Photography On Latent Diffusion Models](https://dl.acm.org/doi/10.1145/3680528.3687635)，会话：Text, Texturing, And Stylization，公开索引匹配：0117
+- [Tencers: Tension-Constrained Elastic Rods](https://dl.acm.org/doi/10.1145/3687967)，会话：To Bend Or Not To Bend?，公开索引匹配：0118
+- [Q3T Prisms: A Linear-Quadratic Solid Shell Element For Elastoplastic Surfaces](https://dl.acm.org/doi/10.1145/3680528.3687697)，会话：To Bend Or Not To Bend?，公开索引匹配：0119
+- [A Mesh-Based Simulation Framework Using Automatic Code Generation](https://dl.acm.org/doi/10.1145/3687986)，会话：To Bend Or Not To Bend?，公开索引匹配：0120
+- [Polar Interpolants For Thin-Shell Microstructure Homogenization](https://dl.acm.org/doi/10.1145/3680528.3687693)，会话：To Bend Or Not To Bend?，公开索引匹配：0121
+- [XPBI: Position-Based Dynamics With Smoothing Kernels Handles Continuum Inelasticity](https://dl.acm.org/doi/10.1145/3680528.3687577)，会话：To Bend Or Not To Bend?，公开索引匹配：0122
+- [Multi-Resolution Real-Time Deep Pose-Space Deformation](https://dl.acm.org/doi/10.1145/3687985)，会话：To Bend Or Not To Bend?，公开索引匹配：0123
+- [A Statistical Approach To Monte Carlo Denoising](https://dl.acm.org/doi/10.1145/3680528.3687591)，会话：(Don't) Make Some Noise: Denoising，公开索引匹配：0124
+- [Online Neural Denoising With Cross-Regression For Interactive Rendering](https://dl.acm.org/doi/10.1145/3687938)，会话：(Don't) Make Some Noise: Denoising，公开索引匹配：0125
+- [Filtering-Based Reconstruction For Gradient-Domain Rendering](https://dl.acm.org/doi/10.1145/3680528.3687568)，会话：(Don't) Make Some Noise: Denoising，公开索引匹配：0126
+- [Spatiotemporal Bilateral Gradient Filtering For Inverse Rendering](https://dl.acm.org/doi/10.1145/3680528.3687606)，会话：(Don't) Make Some Noise: Denoising，公开索引匹配：0127
+- [Neural Kernel Regression For Consistent Monte Carlo Denoising](https://dl.acm.org/doi/10.1145/3687949)，会话：(Don't) Make Some Noise: Denoising，公开索引匹配：0128
+- [Dynamic Skeletonization Via Variational Medial Axis Sampling](https://dl.acm.org/doi/10.1145/3680528.3687678)，会话：Deform Your Axis: Skeletons And Cages，公开索引匹配：0129
+- [Medial Skeletal Diagram: A Generalized Medial Axis Approach For 3D Shape Representation](https://dl.acm.org/doi/10.1145/3687964)，会话：Deform Your Axis: Skeletons And Cages，公开索引匹配：0130
+- [MATTopo: Topology-Preserving Medial Axis Transform With Restricted Power Diagram](https://dl.acm.org/doi/10.1145/3687763)，会话：Deform Your Axis: Skeletons And Cages，公开索引匹配：0131
+- [Deformation Recovery: Localized Learning For Detail-Preserving Deformations](https://dl.acm.org/doi/10.1145/3687968)，会话：Deform Your Axis: Skeletons And Cages，公开索引匹配：0132
+- [Polynomial Cauchy Coordinates For Curved Cages](https://dl.acm.org/doi/10.1145/3680528.3687654)，会话：Deform Your Axis: Skeletons And Cages，公开索引匹配：0133
+- [C^0 Generalized Coons Patches For High-Order Cage-Based Deformation](https://dl.acm.org/doi/10.1145/3687972)，会话：Deform Your Axis: Skeletons And Cages，公开索引匹配：0134
+- [A Time-Dependent Inclusion-Based Method For Continuous Collision Detection Between Parametric Surfaces](https://dl.acm.org/doi/10.1145/3687960)，会话：Keep In Touch / No Touching，公开索引匹配：0135
+- [A Cubic Barrier With Elasticity-Inclusive Dynamic Stiffness](https://dl.acm.org/doi/10.1145/3687908)，会话：Keep In Touch / No Touching，公开索引匹配：0136
+- [Barrier-Augmented Lagrangian For GPU-Based Elastodynamic Contact](https://dl.acm.org/doi/10.1145/3687988)，会话：Keep In Touch / No Touching，公开索引匹配：0137
+- [Efficient GPU Cloth Simulation With Non-Distance Barriers And Subspace Reuse](https://dl.acm.org/doi/10.1145/3687760)，会话：Keep In Touch / No Touching，公开索引匹配：0138
+- [GDist: Efficient Distance Computation Between 3D Meshes On GPU](https://dl.acm.org/doi/10.1145/3680528.3687619)，会话：Keep In Touch / No Touching，公开索引匹配：0139
+- [Trading Spaces: Adaptive Subspace Time Integration For Contacting Elastodynamics](https://dl.acm.org/doi/10.1145/3687946)，会话：Keep In Touch / No Touching，公开索引匹配：0140
+- [Inverse Rendering For Tomographic Volumetric Additive Manufacturing](https://dl.acm.org/doi/10.1145/3687924)，会话：3D Printing, Manufacturing，公开索引匹配：0141
+- [Learning Based Toolpath Planner On Diverse Graphs For 3D Printing](https://dl.acm.org/doi/10.1145/3687933)，会话：3D Printing, Manufacturing，公开索引匹配：0142
+- [Differentiable Modeling Of Material Spreading In Inkjet Printing For Appearance Prediction](https://dl.acm.org/doi/10.1145/3680528.3687598)，会话：3D Printing, Manufacturing，公开索引匹配：0143
+- [Computational Design Of A Kit Of Parts For Bending Active Structures](https://dl.acm.org/doi/10.1145/3687966)，会话：3D Printing, Manufacturing，公开索引匹配：0144
+- [A Flexible Mold For Facade Panel Fabrication](https://dl.acm.org/doi/10.1145/3687906)，会话：3D Printing, Manufacturing，公开索引匹配：0145
+- [Millimetric Human Surface Capture In Minutes](https://dl.acm.org/doi/10.1145/3680528.3687690)，会话：Capture Me If You Can，公开索引匹配：0146
+- [RoMo: A Robust Solver For Full-Body Unlabeled Optical Motion Capture](https://dl.acm.org/doi/10.1145/3680528.3687615)，会话：Capture Me If You Can，公开索引匹配：0147
+- [FürElise: Capturing And Physically Synthesizing Hand Motion Of Piano Performance](https://dl.acm.org/doi/10.1145/3680528.3687703)，会话：Capture Me If You Can，公开索引匹配：待补齐
+- [Look Ma, No Markers: Holistic Performance Capture Without The Hassle](https://dl.acm.org/doi/10.1145/3687772)，会话：Capture Me If You Can，公开索引匹配：0149
+- [EgoHDM: An Online Egocentric-Inertial Human Motion Capture, Localization, And Dense Mapping System](https://dl.acm.org/doi/10.1145/3687907)，会话：Capture Me If You Can，公开索引匹配：0150
+- [ELMO: Enhanced Real-Time LiDAR Motion Capture Through Upsampling](https://dl.acm.org/doi/10.1145/3687991)，会话：Capture Me If You Can，公开索引匹配：0151
+- [AdR-Gaussian: Accelerating Gaussian Splatting With Adaptive Radius](https://dl.acm.org/doi/10.1145/3680528.3687675)，会话：Going Fast: Accelerated Rendering，公开索引匹配：0152
+- [3D Gaussian Ray Tracing: Fast Tracing Of Particle Scenes](https://dl.acm.org/doi/10.1145/3687934)，会话：Going Fast: Accelerated Rendering，公开索引匹配：0153
+- [High-Throughput Batch Rendering For Embodied AI](https://dl.acm.org/doi/10.1145/3680528.3687629)，会话：Going Fast: Accelerated Rendering，公开索引匹配：0154
+- [Efficient Image-Space Shape Splatting For Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3687943)，会话：Going Fast: Accelerated Rendering，公开索引匹配：0155
+- [DirectL: Efficient Radiance Fields Rendering For 3D Light Field Displays](https://dl.acm.org/doi/10.1145/3687897)，会话：Going Fast: Accelerated Rendering，公开索引匹配：0156
+- [PDP: Physics-Based Character Animation Via Diffusion Policy](https://dl.acm.org/doi/10.1145/3680528.3687683)，会话：Characters And Crowds，公开索引匹配：0157
+- [Monkey See, Monkey Do: Harnessing Self-Attention In Motion Diffusion For Zero-Shot Motion Transfer](https://dl.acm.org/doi/10.1145/3680528.3687579)，会话：Characters And Crowds，公开索引匹配：0158
+- [CBIL: Collective Behavior Imitation Learning For Fish From Real Videos](https://dl.acm.org/doi/10.1145/3687904)，会话：Characters And Crowds，公开索引匹配：0159
+- [Resolving Collisions In Dense 3D Crowd Animations](https://dl.acm.org/doi/10.1145/3687266)，会话：Characters And Crowds，公开索引匹配：0160
+- [Body Gesture Generation For Multimodal Conversational Agents](https://dl.acm.org/doi/10.1145/3680528.3687648)，会话：Characters And Crowds，公开索引匹配：0161
+- [SpaceMesh: A Continuous Representation For Learning Manifold Surface Meshes](https://dl.acm.org/doi/10.1145/3680528.3687634)，会话：Neural Shapes，公开索引匹配：0162
+- [NASM: Neural Anisotropic Surface Meshing](https://dl.acm.org/doi/10.1145/3680528.3687700)，会话：Neural Shapes，公开索引匹配：0163
+- [Controllable Shape Modeling With Neural Generalized Cylinder](https://dl.acm.org/doi/10.1145/3680528.3687617)，会话：Neural Shapes，公开索引匹配：0164
+- [Direct Manipulation Of Procedural Implicit Surfaces](https://dl.acm.org/doi/10.1145/3687936)，会话：Neural Shapes，公开索引匹配：0165
+- [Neural Laplacian Operator For 3D Point Clouds](https://dl.acm.org/doi/10.1145/3687901)，会话：Neural Shapes，公开索引匹配：0166
+- [SRIF: Semantic Shape Registration Empowered By Diffusion-Based Image Morphing And Flow Estimation](https://dl.acm.org/doi/10.1145/3680528.3687567)，会话：Neural Shapes，公开索引匹配：0167
+- [Hierarchical Light Sampling With Accurate Spherical Gaussian Lighting](https://dl.acm.org/doi/10.1145/3680528.3687647)，会话：Sampling And Light Transport，公开索引匹配：0168
+- [BSDF Importance Sampling Using A Diffusion Model](https://dl.acm.org/doi/10.1145/3680528.3687684)，会话：Sampling And Light Transport，公开索引匹配：0169
+- [DARTS: Diffusion Approximated Residual Time Sampling For Time-Of-Flight Rendering In Homogeneous Scattering Media](https://dl.acm.org/doi/10.1145/3687930)，会话：Sampling And Light Transport，公开索引匹配：0170
+- [Neural Product Importance Sampling Via Warp Composition](https://dl.acm.org/doi/10.1145/3680528.3687566)，会话：Sampling And Light Transport，公开索引匹配：0171
+- [Manifold Sampling For Differentiable Uncertainty In Radiance Fields](https://dl.acm.org/doi/10.1145/3680528.3687655)，会话：Sampling And Light Transport，公开索引匹配：0172
+- [A Generalized Ray Formulation For Wave-Optical Light Transport](https://dl.acm.org/doi/10.1145/3687902)，会话：Sampling And Light Transport，公开索引匹配：0173
+- [Still-Moving: Customized Video Generation Without Customized Video Data](https://dl.acm.org/doi/10.1145/3687945)，会话：Diffusing Your Videos，公开索引匹配：0174
+- [Fashion-VDM: Video Diffusion Model For Virtual Try-On](https://dl.acm.org/doi/10.1145/3680528.3687623)，会话：Diffusing Your Videos，公开索引匹配：0175
+- [Lumiere: A Space-Time Diffusion Model For Video Generation](https://dl.acm.org/doi/10.1145/3680528.3687614)，会话：Diffusing Your Videos，公开索引匹配：0176
+- [I2VEdit: First-Frame-Guided Video Editing Via Image-To-Video Diffusion Models](https://dl.acm.org/doi/10.1145/3680528.3687656)，会话：Diffusing Your Videos，公开索引匹配：0177
+- [VidPanos: Generative Panoramic Videos From Casual Panning Videos](https://dl.acm.org/doi/10.1145/3680528.3687664)，会话：Diffusing Your Videos，公开索引匹配：0178
+- [TrailBlazer: Trajectory Control For Diffusion-Based Video Generation](https://dl.acm.org/doi/10.1145/3680528.3687652)，会话：Diffusing Your Videos，公开索引匹配：0179
+- [ToonCrafter: Generative Cartoon Interpolation](https://dl.acm.org/doi/10.1145/3687761)，会话：Fill The Gap: What Happened In-Between?，公开索引匹配：0180
+- [Skeleton-Driven Inbetweening Of Bitmap Character Drawings](https://dl.acm.org/doi/10.1145/3687955)，会话：Fill The Gap: What Happened In-Between?，公开索引匹配：0181
+- [SKEL-Betweener: A Neural Motion Rig For Interactive Motion Authoring](https://dl.acm.org/doi/10.1145/3687941)，会话：Fill The Gap: What Happened In-Between?，公开索引匹配：0182
+- [DrawingSpinUp: 3D Animation From Single Character Drawings](https://dl.acm.org/doi/10.1145/3680528.3687593)，会话：Fill The Gap: What Happened In-Between?，公开索引匹配：0183
+- [From Sim-To-Real: Toward General Event-Based Low-Light Frame Interpolation With Per-Scene Optimization](https://dl.acm.org/doi/10.1145/3680528.3687649)，会话：Fill The Gap: What Happened In-Between?，公开索引匹配：0184
+- [GFFE: G-Buffer Free Frame Extrapolation For Low-Latency Real-Time Rendering](https://dl.acm.org/doi/10.1145/3687923)，会话：Fill The Gap: What Happened In-Between?，公开索引匹配：0185
+- [GauWN: Gaussian-Smoothed Winding Number And Its Derivatives](https://dl.acm.org/doi/10.1145/3680528.3687569)，会话：Mesh Processing Unleashed，公开索引匹配：0186
+- [Hodge Decomposition Of Vector Fields In Cartesian Grids](https://dl.acm.org/doi/10.1145/3680528.3687602)，会话：Mesh Processing Unleashed，公开索引匹配：0187
+- [Robust Symmetry Detection Via Riemannian Langevin Dynamics](https://dl.acm.org/doi/10.1145/3680528.3687682)，会话：Mesh Processing Unleashed，公开索引匹配：0188
+- [Sharpening And Sparsifying With Surface Hessians](https://dl.acm.org/doi/10.1145/3680528.3687666)，会话：Mesh Processing Unleashed，公开索引匹配：0189
+- [Quad Mesh Mechanisms](https://dl.acm.org/doi/10.1145/3687939)，会话：Mesh Processing Unleashed，公开索引匹配：0190
+- [Portrait Video Editing Empowered By Multimodal Generative Priors](https://dl.acm.org/doi/10.1145/3680528.3687601)，会话：Diffuse And Conquer，公开索引匹配：0191
+- [HyperGAN-CLIP: A Unified Framework For Domain Adaptation, Image Synthesis And Manipulation](https://dl.acm.org/doi/10.1145/3680528.3687613)，会话：Diffuse And Conquer，公开索引匹配：0192
+- [StableNormal: Reducing Diffusion Variance For Stable And Sharp Normal](https://dl.acm.org/doi/10.1145/3687971)，会话：Diffuse And Conquer，公开索引匹配：0193
+- [StyleCrafter: Taming Stylized Video Diffusion With Reference-Augmented Adapter Learning](https://dl.acm.org/doi/10.1145/3687975)，会话：Diffuse And Conquer，公开索引匹配：0194
+- [Fast High-Resolution Image Synthesis With Latent Adversarial Diffusion Distillation](https://dl.acm.org/doi/10.1145/3680528.3687625)，会话：Diffuse And Conquer，公开索引匹配：0195
+- [MV2MV: Multi-View Image Translation Via View-Consistent Diffusion Models](https://dl.acm.org/doi/10.1145/3687977)，会话：Diffuse And Conquer，公开索引匹配：0196
+- [Frankenstein: Generating Semantic-Compositional 3D Scenes In One Tri-Plane](https://dl.acm.org/doi/10.1145/3680528.3687672)，会话：Generate It All: Scenes, Humans, LEGOs，公开索引匹配：0197
+- [DIScene: Object Decoupling And Interaction Modeling For Complex Scene Generation](https://dl.acm.org/doi/10.1145/3680528.3687589)，会话：Generate It All: Scenes, Humans, LEGOs，公开索引匹配：0198
+- [TriHuman: A Real-Time And Controllable Tri-Plane Representation For Detailed Human Geometry And Appearance Synthesis](https://dl.acm.org/doi/10.1145/3697140)，会话：Generate It All: Scenes, Humans, LEGOs，公开索引匹配：0199
+- [EgoAvatar: Egocentric View-Driven And Photorealistic Full-Body Avatars](https://dl.acm.org/doi/10.1145/3680528.3687631)，会话：Generate It All: Scenes, Humans, LEGOs，公开索引匹配：0200
+- [Learn To Create Simple LEGO Micro Buildings](https://dl.acm.org/doi/10.1145/3687755)，会话：Generate It All: Scenes, Humans, LEGOs，公开索引匹配：0201
+- [MagicClay: Sculpting Meshes With Generative Neural Fields](https://dl.acm.org/doi/10.1145/3680528.3687627)，会话：Generate It All: Scenes, Humans, LEGOs，公开索引匹配：0202
+- [VOODOO XP: Expressive One-Shot Head Reenactment For VR Telepresence](https://dl.acm.org/doi/10.1145/3687974)，会话：Talking Heads And Moving Faces，公开索引匹配：0203
+- [TextToon: Real-Time Text Toonify Head Avatar From Single Video](https://dl.acm.org/doi/10.1145/3680528.3687632)，会话：Talking Heads And Moving Faces，公开索引匹配：0204
+- [PersonaTalk: Bring Attention To Your Persona In Visual Dubbing](https://dl.acm.org/doi/10.1145/3680528.3687618)，会话：Talking Heads And Moving Faces，公开索引匹配：0205
+- [TALK-Act: Enhance Textural-Awareness For 2D Speaking Avatar Reenactment With Diffusion Model](https://dl.acm.org/doi/10.1145/3680528.3687571)，会话：Talking Heads And Moving Faces，公开索引匹配：0206
+- [Follow-Your-Emoji: Fine-Controllable And Expressive Freestyle Portrait Animation](https://dl.acm.org/doi/10.1145/3680528.3687587)，会话：Talking Heads And Moving Faces，公开索引匹配：0207
+- [Fabrig: A Cloth-Simulated Transferable 3D Face Parameterization](https://dl.acm.org/doi/10.1145/3680528.3687695)，会话：Talking Heads And Moving Faces，公开索引匹配：0208
+- [Curly-Cue: Geometric Methods For Highly Coiled Hair](https://dl.acm.org/doi/10.1145/3680528.3687641)，会话：Beauty Salon: Hair, Face, Lips, And Teeth，公开索引匹配：0209
+- [SPARK: Self-Supervised Personalized Real-Time Monocular Face Capture](https://dl.acm.org/doi/10.1145/3680528.3687704)，会话：Beauty Salon: Hair, Face, Lips, And Teeth，公开索引匹配：0210
+- [GroomCap: High-Fidelity Prior-Free Hair Capture](https://dl.acm.org/doi/10.1145/3687768)，会话：Beauty Salon: Hair, Face, Lips, And Teeth，公开索引匹配：0211
+- [Towards Unified 3D Hair Reconstruction From Single-View Portraits](https://dl.acm.org/doi/10.1145/3680528.3687597)，会话：Beauty Salon: Hair, Face, Lips, And Teeth，公开索引匹配：0212
+- [The Lips, The Teeth, The Tip Of The Tongue: LTT Tracking](https://dl.acm.org/doi/10.1145/3680528.3687691)，会话：Beauty Salon: Hair, Face, Lips, And Teeth，公开索引匹配：0213
+- [Hairmony: Fairness-Aware Hairstyle Classification](https://dl.acm.org/doi/10.1145/3680528.3687582)，会话：Beauty Salon: Hair, Face, Lips, And Teeth，公开索引匹配：0214
+- [Differentiating Variance For Variance-Aware Inverse Rendering](https://dl.acm.org/doi/10.1145/3680528.3687603)，会话：Differentiable Rendering，公开索引匹配：0215
+- [Differentiable Owen Scrambling](https://dl.acm.org/doi/10.1145/3687764)，会话：Differentiable Rendering，公开索引匹配：0216
+- [Neural Differential Appearance Equations](https://dl.acm.org/doi/10.1145/3687900)，会话：Differentiable Rendering，公开索引匹配：0217
+- [Differentiable Photon Mapping Using Generalized Path Gradients](https://dl.acm.org/doi/10.1145/3687958)，会话：Differentiable Rendering，公开索引匹配：0218
+- [Markov-Chain Monte Carlo Sampling Of Visibility Boundaries For Differentiable Rendering](https://dl.acm.org/doi/10.1145/3680528.3687622)，会话：Differentiable Rendering，公开索引匹配：0219
+- [A Simple Approach To Differentiable Rendering Of SDFs](https://dl.acm.org/doi/10.1145/3680528.3687573)，会话：Differentiable Rendering，公开索引匹配：0220
+- [MiNNIE: A Mixed Multigrid Method For Real-Time Simulation Of Nonlinear Near-Incompressible Elastics](https://dl.acm.org/doi/10.1145/3687758)，会话：Elastics / Solvers / Neural Physics，公开索引匹配：0221
+- [Analytic Rotation-Invariant Modelling Of Anisotropic Finite Elements](https://dl.acm.org/doi/10.1145/3666086)，会话：Elastics / Solvers / Neural Physics，公开索引匹配：0222
+- [Trust-Region Eigenvalue Filtering For Projected Newton](https://dl.acm.org/doi/10.1145/3680528.3687650)，会话：Elastics / Solvers / Neural Physics，公开索引匹配：0223
+- [Accelerate Neural Subspace-Based Reduced-Order Solver Of Deformable Simulation By Lipschitz Optimization](https://dl.acm.org/doi/10.1145/3687961)，会话：Elastics / Solvers / Neural Physics，公开索引匹配：0224
+- [Neural Implicit Reduced Fluid Simulation](https://dl.acm.org/doi/10.1145/3680528.3687628)，会话：Elastics / Solvers / Neural Physics，公开索引匹配：0225
+- [Neural Garment Dynamic Super-Resolution](https://dl.acm.org/doi/10.1145/3680528.3687610)，会话：Elastics / Solvers / Neural Physics，公开索引匹配：0226
+- [Particle Laden Fluid On Flow Maps](https://dl.acm.org/doi/10.1145/3687916)，会话：Fluid Simulation，公开索引匹配：0227
+- [Solid-Fluid Interaction On Particle Flow Maps](https://dl.acm.org/doi/10.1145/3687959)，会话：Fluid Simulation，公开索引匹配：0228
+- [An Eulerian Vortex Method On Flow Maps](https://dl.acm.org/doi/10.1145/3687996)，会话：Fluid Simulation，公开索引匹配：0229
+- [An Impulse Ghost Fluid Method For Simulating Two-Phase Flows](https://dl.acm.org/doi/10.1145/3687963)，会话：Fluid Simulation，公开索引匹配：0230
+- [A Unified MPM Framework Supporting Phase-Field Models And Elastic-Viscoplastic Phase Transition](https://dl.acm.org/doi/10.1145/3638047)，会话：Fluid Simulation，公开索引匹配：0231
+- [Fluid Implicit Particles On Coadjoint Orbits](https://dl.acm.org/doi/10.1145/3687970)，会话：Fluid Simulation，公开索引匹配：0232
+- [FaçAID: A Transformer Model For Neuro-Symbolic Facade Reconstruction](https://dl.acm.org/doi/10.1145/3680528.3687657)，会话：Modeling And Reconstruction，公开索引匹配：待补齐
+- [Large Scale Farm Scene Modeling From Remote Sensing Imagery](https://dl.acm.org/doi/10.1145/3687918)，会话：Modeling And Reconstruction，公开索引匹配：0234
+- [Reconstruct Translucent Thin Objects From Photos](https://dl.acm.org/doi/10.1145/3680528.3687572)，会话：Modeling And Reconstruction，公开索引匹配：待补齐
+- [DreamUDF: Generating Unsigned Distance Fields From A Single Image](https://dl.acm.org/doi/10.1145/3687769)，会话：Modeling And Reconstruction，公开索引匹配：0236
+- [Style-NeRF2NeRF: 3D Style Transfer From Style-Aligned Multi-View Images](https://dl.acm.org/doi/10.1145/3680528.3687643)，会话：Modeling And Reconstruction，公开索引匹配：0237
+- [NU-NeRF: Neural Reconstruction Of Nested Transparent Objects With Uncontrolled Capture Environment](https://dl.acm.org/doi/10.1145/3687757)，会话：Modeling And Reconstruction，公开索引匹配：0238
+- [Gaussian Surfel Splatting For Live Human Performance Capture](https://dl.acm.org/doi/10.1145/3687993)，会话：My Name Is Carl: Gaussian Humans，公开索引匹配：0239
+- [GaussianHeads: End-To-End Learning Of Drivable Gaussian Head Avatars From Coarse-To-Fine Representations](https://dl.acm.org/doi/10.1145/3687927)，会话：My Name Is Carl: Gaussian Humans，公开索引匹配：0240
+- [GGHead: Fast And Generalizable 3D Gaussian Heads](https://dl.acm.org/doi/10.1145/3680528.3687686)，会话：My Name Is Carl: Gaussian Humans，公开索引匹配：0241
+- [Robust Dual Gaussian Splatting For Immersive Human-Centric Volumetric Videos](https://dl.acm.org/doi/10.1145/3687926)，会话：My Name Is Carl: Gaussian Humans，公开索引匹配：0242
+- [NPGA: Neural Parametric Gaussian Avatars](https://dl.acm.org/doi/10.1145/3680528.3687689)，会话：My Name Is Carl: Gaussian Humans，公开索引匹配：0243
+- [URAvatar: Universal Relightable Gaussian Codec Avatars](https://dl.acm.org/doi/10.1145/3680528.3687653)，会话：My Name Is Carl: Gaussian Humans，公开索引匹配：0244
+- [Speed-Aware Audio-Driven Speech Animation Using Adaptive Windows](https://dl.acm.org/doi/10.1145/3691341)，会话：(Do) Make Some Noise，公开索引匹配：0245
+- [SIGGesture: Generalized Co-Speech Gesture Synthesis Via Semantic Injection With Large-Scale Pre-Training Diffusion Models](https://dl.acm.org/doi/10.1145/3680528.3687677)，会话：(Do) Make Some Noise，公开索引匹配：0246
+- [WaveBlender: Practical Sound-Source Animation In Blended Domains](https://dl.acm.org/doi/10.1145/3680528.3687696)，会话：(Do) Make Some Noise，公开索引匹配：0247
+- [Dance-To-Music Generation With Encoder-Based Textual Inversion](https://dl.acm.org/doi/10.1145/3680528.3687562)，会话：(Do) Make Some Noise，公开索引匹配：0248
+- [Sketching With Your Voice: "Non-Phonorealistic" Rendering Of Sounds Via Vocal Imitation](https://dl.acm.org/doi/10.1145/3680528.3687679)，会话：(Do) Make Some Noise，公开索引匹配：0249
+- [Correlation-Aware Encoder-Decoder With Adapters For SVBRDF Acquisition](https://dl.acm.org/doi/10.1145/3680528.3687594)，会话：Appearance Modeling，公开索引匹配：0250
+- [NFPLight: Deep SVBRDF Estimation Via The Combination Of Near And Far Field Point Lighting](https://dl.acm.org/doi/10.1145/3687978)，会话：Appearance Modeling，公开索引匹配：0251
+- [Polarimetric BSSRDF Acquisition Of Dynamic Faces](https://dl.acm.org/doi/10.1145/3687767)，会话：Appearance Modeling，公开索引匹配：0252
+- [ControlMat: A Controlled Generative Approach To Material Capture](https://dl.acm.org/doi/10.1145/3688830)，会话：Appearance Modeling，公开索引匹配：0253
+- [Appearance Modeling Of Iridescent Feathers With Diverse Nanostructures](https://dl.acm.org/doi/10.1145/3687983)，会话：Appearance Modeling，公开索引匹配：0254
+- [A Dynamic By-Example BTF Synthesis Scheme](https://dl.acm.org/doi/10.1145/3680528.3687578)，会话：Appearance Modeling，公开索引匹配：0255
+- [Occupancy-Based Dual Contouring](https://dl.acm.org/doi/10.1145/3680528.3687581)，会话：Points, Graphs, Surfaces, And Fields，公开索引匹配：0256
+- [Gaussian Opacity Fields: Efficient Adaptive Surface Reconstruction In Unbounded Scenes](https://dl.acm.org/doi/10.1145/3687937)，会话：Points, Graphs, Surfaces, And Fields，公开索引匹配：0257
+- [A Class Of New Tuned Primal Subdivision Schemes With High-Quality Limit Surface In Extraordinary Regions](https://dl.acm.org/doi/10.1145/3687987)，会话：Points, Graphs, Surfaces, And Fields，公开索引匹配：0258
+- [SING: Stability-Incorporated Neighborhood Graph](https://dl.acm.org/doi/10.1145/3680528.3687674)，会话：Points, Graphs, Surfaces, And Fields，公开索引匹配：0259
+- [Multi-Level Partition Of Unity On Differentiable Moving Particles](https://dl.acm.org/doi/10.1145/3687989)，会话：Points, Graphs, Surfaces, And Fields，公开索引匹配：0260
+- [Boosting 3D Object Generation Through PBR Materials](https://dl.acm.org/doi/10.1145/3680528.3687676)，会话：Enhancing, Saliency，公开索引匹配：0261
+- [FaceMap: Distortion-Driven Perceptual Facial Saliency Maps](https://dl.acm.org/doi/10.1145/3680528.3687639)，会话：Enhancing, Saliency，公开索引匹配：0262
+- [Enhancing The Aesthetics Of 3D Shapes Via Reference-Based Editing](https://dl.acm.org/doi/10.1145/3687954)，会话：Enhancing, Saliency，公开索引匹配：0263
+- [Controlled Spectral Uplifting For Indirect-Light-Metamerism](https://dl.acm.org/doi/10.1145/3680528.3687698)，会话：Enhancing, Saliency，公开索引匹配：0264
+- [Procedural Material Generation With Reinforcement Learning](https://dl.acm.org/doi/10.1145/3687979)，会话：Enhancing, Saliency，公开索引匹配：0265
+- [GPU Coroutines For Flexible Splitting And Scheduling Of Rendering Tasks](https://dl.acm.org/doi/10.1145/3687766)，会话：Enhancing, Saliency，公开索引匹配：0266
+- [360-Degree Human Video Generation With 4D Diffusion Transformer](https://dl.acm.org/doi/10.1145/3687980)，会话：Hand And Human，公开索引匹配：待补齐
+- [Synchronize Dual Hands For Physics-Based Dexterous Guitar Playing](https://dl.acm.org/doi/10.1145/3680528.3687692)，会话：Hand And Human，公开索引匹配：0268
+- [World-Grounded Human Motion Recovery Via Gravity-View Coordinates](https://dl.acm.org/doi/10.1145/3680528.3687565)，会话：Hand And Human，公开索引匹配：0269
+- [DiffH2O: Diffusion-Based Synthesis Of Hand-Object Interactions From Textual Descriptions](https://dl.acm.org/doi/10.1145/3680528.3687563)，会话：Hand And Human，公开索引匹配：0270
+- [PuzzleAvatar: Assembling 3D Avatars From Personal Albums](https://dl.acm.org/doi/10.1145/3687771)，会话：Hand And Human，公开索引匹配：0271
+- [Measuring Human Motion Under Clothing](https://dl.acm.org/doi/10.1145/3680528.3687702)，会话：Hand And Human，公开索引匹配：0272
+- [Evaluating Visual Perception Of Object Motion In Dynamic Environments](https://dl.acm.org/doi/10.1145/3687912)，会话：Interactive Methods And VR/AR，公开索引匹配：0273
+- [Casper DPM: Cascaded Perceptual Dynamic Projection Mapping Onto Hands](https://dl.acm.org/doi/10.1145/3680528.3687624)，会话：Interactive Methods And VR/AR，公开索引匹配：0274
+- [Identifying Behavioral Correlates To Visual Discomfort](https://dl.acm.org/doi/10.1145/3687929)，会话：Interactive Methods And VR/AR，公开索引匹配：0275
+- [ThermOuch: A Wearable Thermo-Haptic Device For Inducing Pain Sensation In Virtual Reality Through Thermal Grill Illusion](https://dl.acm.org/doi/10.1145/3680528.3687620)，会话：Interactive Methods And VR/AR，公开索引匹配：0276
+- [ISeg: Interactive 3D Segmentation Via Interactive Attention](https://dl.acm.org/doi/10.1145/3680528.3687605)，会话：Interactive Methods And VR/AR，公开索引匹配：0277
+
+### SIGGRAPH_Asia 2025
+
+来源：[https://jiongchen.github.io/siggraph-asia-2025-technical-papers](https://jiongchen.github.io/siggraph-asia-2025-technical-papers)
+
+- [RCTrans: Transparent Object Reconstruction in Natural Scene via Refractive Correspondence Estimation](https://dl.acm.org/doi/10.1145/3757377.3763859)，会话：3D Reconstruction & Intelligent Geometry，公开索引匹配：0001
+- [Topology-Aware Optimization of Gaussian Primitives for Human-Centric Volumetric Videos](https://dl.acm.org/doi/10.1145/3757377.3763975)，会话：3D Reconstruction & Intelligent Geometry，公开索引匹配：0002
+- [Surface-Aware Distilled 3D Semantic Features](https://dl.acm.org/doi/10.1145/3757377.3763974)，会话：3D Reconstruction & Intelligent Geometry，公开索引匹配：0003
+- [Lang3D-XL: Language Embedded 3D Gaussians for Large-scale Scenes](https://dl.acm.org/doi/10.1145/3757377.3763973)，会话：3D Reconstruction & Intelligent Geometry，公开索引匹配：0004
+- [PoissonNet: A Local-Global Approach for Learning on Surfaces](https://dl.acm.org/doi/10.1145/3763298)，会话：3D Reconstruction & Intelligent Geometry，公开索引匹配：0005
+- [PhysFiT: Physical-aware 3D Shape Understanding for Finishing Incomplete Assembly](https://dl.acm.org/doi/10.1145/3702226)，会话：3D Reconstruction & Intelligent Geometry，公开索引匹配：0006
+- [Navigating with Annealing Guidance Scale in Diffusion Space](https://dl.acm.org/doi/10.1145/3757377.3763830)，会话：Dynamic Generative Video: From Synthesis To Real-Time Editing，公开索引匹配：0007
+- [Input-Aware Sparse Attention for Real-Time Co-Speech Video Generation](https://dl.acm.org/doi/10.1145/3757377.3763831)，会话：Dynamic Generative Video: From Synthesis To Real-Time Editing，公开索引匹配：0008
+- [OmnimatteZero: Fast Training-free Omnimatte with Pre-trained Video Diffusion Models](https://dl.acm.org/doi/10.1145/3757377.3763917)，会话：Dynamic Generative Video: From Synthesis To Real-Time Editing，公开索引匹配：0009
+- [STGlight: Online Indoor Lighting Estimation via Spatio-Temporal Gaussian Fusion](https://dl.acm.org/doi/10.1145/3763350)，会话：Dynamic Generative Video: From Synthesis To Real-Time Editing，公开索引匹配：0010
+- [GenLit: Reformulating Single-Image Relighting as Video Generation](https://dl.acm.org/doi/10.1145/3757377.3763970)，会话：Dynamic Generative Video: From Synthesis To Real-Time Editing，公开索引匹配：0011
+- [DynVFX: Augmenting Real Videos with Dynamic Content](https://dl.acm.org/doi/10.1145/3757377.3764008)，会话：Dynamic Generative Video: From Synthesis To Real-Time Editing，公开索引匹配：0012
+- [Vertex Features for Neural Global Illumination](https://dl.acm.org/doi/10.1145/3757377.3763826)，会话：Global Illumination & Real-Time Rendering，公开索引匹配：0013
+- [NeLiF: Neural Lighting Function Generation for Real-Time Indoor Rendering](https://dl.acm.org/doi/10.1145/3757377.3763958)，会话：Global Illumination & Real-Time Rendering，公开索引匹配：0014
+- [ReSTIR PG: Path Guiding with Spatiotemporally Resampled Paths](https://dl.acm.org/doi/10.1145/3757377.3763813)，会话：Global Illumination & Real-Time Rendering，公开索引匹配：0015
+- [Sample Space Partitioning and Spatiotemporal Resampling for Specular Manifold Sampling](https://dl.acm.org/doi/10.1145/3757377.3763927)，会话：Global Illumination & Real-Time Rendering，公开索引匹配：0016
+- [GS-ROR2: Bidirectional-guided 3DGS and SDF for Reflective Object Relighting and Reconstruction](https://dl.acm.org/doi/10.1145/3759248)，会话：Global Illumination & Real-Time Rendering，公开索引匹配：0017
+- [Frame-Free Representation of Polarized Light for Resolving Stokes Vector Singularities](https://dl.acm.org/doi/10.1145/3763276)，会话：Global Illumination & Real-Time Rendering，公开索引匹配：0018
+- [Viscous Vortex Dynamics on Surfaces](https://dl.acm.org/doi/10.1145/3763320)，会话：High-Performance Simulation Algorithms，公开索引匹配：0019
+- [Fast Galerkin Multigrid Method for Unstructured Meshes](https://dl.acm.org/doi/10.1145/3763327)，会话：High-Performance Simulation Algorithms，公开索引匹配：0020
+- [A Stack-Free Parallel h-Adaptation Algorithm for Dynamically Balanced Trees on GPUs](https://dl.acm.org/doi/10.1145/3763349)，会话：High-Performance Simulation Algorithms，公开索引匹配：0021
+- [Implicit Position Based Fluids](https://dl.acm.org/doi/10.1145/3757377.3764005)，会话：High-Performance Simulation Algorithms，公开索引匹配：0022
+- [Reliable Iterative Dynamics: A Versatile Method for Fast and Robust Simulation](https://dl.acm.org/doi/10.1145/3734518)，会话：High-Performance Simulation Algorithms，公开索引匹配：0023
+- [Implicit Bonded Discrete Element Method with Manifold Optimization](https://dl.acm.org/doi/10.1145/3711852)，会话：High-Performance Simulation Algorithms，公开索引匹配：0024
+- [Shape-for-Motion: Precise and Consistent Video Editing With 3D Proxy](https://dl.acm.org/doi/10.1145/3757377.3763816)，会话：Camera Control And Directed Storytelling In Video Generation，公开索引匹配：0025
+- [Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval](https://dl.acm.org/doi/10.1145/3757377.3763833)，会话：Camera Control And Directed Storytelling In Video Generation，公开索引匹配：0026
+- [CamCloneMaster: Enabling Reference-based Camera Control for Video Generation](https://dl.acm.org/doi/10.1145/3757377.3763841)，会话：Camera Control And Directed Storytelling In Video Generation，公开索引匹配：0027
+- [Uni3C: Unifying Precisely 3D-Enhanced Camera and Human Motion Controls for Video Generation](https://dl.acm.org/doi/10.1145/3757377.3763842)，会话：Camera Control And Directed Storytelling In Video Generation，公开索引匹配：0028
+- [Cut2Next: Generating Next Shot via In-Context Tuning](https://dl.acm.org/doi/10.1145/3757377.3763896)，会话：Camera Control And Directed Storytelling In Video Generation，公开索引匹配：0029
+- [CamPVG: Camera-Controlled Panoramic Video Generation with Epipolar-Aware Diffusion](https://dl.acm.org/doi/10.1145/3757377.3763990)，会话：Camera Control And Directed Storytelling In Video Generation，公开索引匹配：0030
+- [Scattering-Aware Color Calibration for 3D Printers Using a Simple Calibration Target](https://dl.acm.org/doi/10.1145/3763293)，会话：Material & Texture Modeling，公开索引匹配：0031
+- [Example-Based Feature Painting on Textures](https://dl.acm.org/doi/10.1145/3763301)，会话：Material & Texture Modeling，公开索引匹配：0032
+- [DiffTex: Differentiable Texturing for Architectural Proxy Models](https://dl.acm.org/doi/10.1145/3763312)，会话：Material & Texture Modeling，公开索引匹配：0033
+- [Fine-Grained Spatially Varying Material Selection in Images](https://dl.acm.org/doi/10.1145/3763332)，会话：Material & Texture Modeling，公开索引匹配：0034
+- [S3 Imagery: Specular Shading from Scratch-Anisotropy](https://dl.acm.org/doi/10.1145/3757377.3763928)，会话：Material & Texture Modeling，公开索引匹配：0035
+- [SeqTex: Generate Mesh Textures in Video Sequence](https://dl.acm.org/doi/10.1145/3757377.3763863)，会话：Material & Texture Modeling，公开索引匹配：0036
+- [Simplifying Textured Triangle Meshes in the Wild](https://dl.acm.org/doi/10.1145/3763277)，会话：Mesh Processing，公开索引匹配：0037
+- [PartUV: Part-Based UV Unwrapping of 3D Meshes](https://dl.acm.org/doi/10.1145/3757377.3763843)，会话：Mesh Processing，公开索引匹配：0038
+- [Local Surface Parameterizations via Smoothed Geodesic Splines](https://dl.acm.org/doi/10.1145/3767323)，会话：Mesh Processing，公开索引匹配：0039
+- [Solid-Shell Labeling for Discrete Surfaces](https://dl.acm.org/doi/10.1145/3757377.3763847)，会话：Mesh Processing，公开索引匹配：0040
+- [RibbonSculpt: Voronoi Ball based 3D Sculpting from Sparse VR Ribbons](https://dl.acm.org/doi/10.1145/3757377.3763994)，会话：Mesh Processing，公开索引匹配：0041
+- [A fast, efficient, and robust feature protected denoising method](https://dl.acm.org/doi/10.1145/3765902)，会话：Mesh Processing，公开索引匹配：0042
+- [Precise Gradient Discontinuities in Neural Fields for Subspace Physics](https://dl.acm.org/doi/10.1145/3757377.3763810)，会话：Neural & Implicit Representations For Geometry And Physics，公开索引匹配：0043
+- [Variational Neural Surfacing of 3D Sketches](https://dl.acm.org/doi/10.1145/3757377.3763900)，会话：Neural & Implicit Representations For Geometry And Physics，公开索引匹配：0044
+- [NeuVAS: Neural Implicit Surfaces for Variational Shape Modeling](https://dl.acm.org/doi/10.1145/3763331)，会话：Neural & Implicit Representations For Geometry And Physics，公开索引匹配：0045
+- [Neural Kinematic Bases for Fluids](https://dl.acm.org/doi/10.1145/3757377.3763925)，会话：Neural & Implicit Representations For Geometry And Physics，公开索引匹配：0046
+- [Neural Octahedral Field: Octahedral Prior for Simultaneous Smoothing and Sharp Edge Regularization](https://dl.acm.org/doi/10.1145/3763362)，会话：Neural & Implicit Representations For Geometry And Physics，公开索引匹配：0047
+- [Practical Gaussian Process Implicit Surfaces with Sparse Convolutions](https://dl.acm.org/doi/10.1145/3763329)，会话：Neural & Implicit Representations For Geometry And Physics，公开索引匹配：0048
+- [Generative Head-Mounted Camera Captures for Photorealistic Avatars](https://dl.acm.org/doi/10.1145/3763300)，会话：Creating Digital Humans，公开索引匹配：0049
+- [InfiniHuman: Realistic 3D Human Creation with Precise Control](https://dl.acm.org/doi/10.1145/3757377.3763815)，会话：Creating Digital Humans，公开索引匹配：0050
+- [HRM^2Avatar: High-Fidelity Real-Time Mobile Avatars from Monocular Phone Scans](https://dl.acm.org/doi/10.1145/3757377.3763894)，会话：Creating Digital Humans，公开索引匹配：0051
+- [PriorAvatar: Efficient and Robust Avatar Creation from Monocular Video Using Learned Priors](https://dl.acm.org/doi/10.1145/3757377.3763978)，会话：Creating Digital Humans，公开索引匹配：0052
+- [Constructing Diffusion Avatar with Learnable Embeddings](https://dl.acm.org/doi/10.1145/3757377.3763953)，会话：Creating Digital Humans，公开索引匹配：0053
+- [HumanLift: Single-Image 3D Human Reconstruction with 3D-Aware Diffusion Priors and Facial Enhancement](https://dl.acm.org/doi/10.1145/3757377.3763839)，会话：Creating Digital Humans，公开索引匹配：0054
+- [A Highly-Efficient Hybrid Simulation System for Flight Controller Design and Evaluation of Unmanned Aerial Vehicles](https://dl.acm.org/doi/10.1145/3763283)，会话：Physically Based Simulation & Dynamic Environments，公开索引匹配：0055
+- [PhySIC: Physically Plausible 3D Human-Scene Interaction and Contact from a Single Image](https://dl.acm.org/doi/10.1145/3757377.3763862)，会话：Physically Based Simulation & Dynamic Environments，公开索引匹配：0056
+- [FreeMusco: Motion-Free Learning of Latent Control for Morphology-Adaptive Locomotion in Musculoskeletal Characters](https://dl.acm.org/doi/10.1145/3757377.3764002)，会话：Physically Based Simulation & Dynamic Environments，公开索引匹配：0057
+- [CFC: Simulating Character-Fluid Coupling using a Two-Level World Model](https://dl.acm.org/doi/10.1145/3763318)，会话：Physically Based Simulation & Dynamic Environments，公开索引匹配：0058
+- [Fast & Stable Control of Coupled Solid-Fluid Dynamic Systems](https://dl.acm.org/doi/10.1145/3757377.3763997)，会话：Physically Based Simulation & Dynamic Environments，公开索引匹配：0059
+- [Force-Dual Modes: Subspace Design from Stochastic Forces](https://dl.acm.org/doi/10.1145/3763310)，会话：Physically Based Simulation & Dynamic Environments，公开索引匹配：0060
+- [Waste-to-Value: Reutilized Material Maximization for Additive and Subtractive Hybrid Remanufacturing](https://dl.acm.org/doi/10.1145/3763313)，会话：Smart Process Planning For Manufacturing，公开索引匹配：0061
+- [Can Any Model Be Fabricated? Inverse Operation Based Planning for Hybrid Additive–Subtractive Manufacturing](https://dl.acm.org/doi/10.1145/3763355)，会话：Smart Process Planning For Manufacturing，公开索引匹配：待补齐
+- [Chapper: Carvable Hull-and-Pack for Subtractive Manufacturing](https://dl.acm.org/doi/10.1145/3763314)，会话：Smart Process Planning For Manufacturing，公开索引匹配：0063
+- [MiGumi: Making Tightly Coupled Integral Joints Millable](https://dl.acm.org/doi/10.1145/3763304)，会话：Smart Process Planning For Manufacturing，公开索引匹配：0064
+- [Curve-Based Slicer for Multi-Axis DLP 3D Printing](https://dl.acm.org/doi/10.1145/3763352)，会话：Smart Process Planning For Manufacturing，公开索引匹配：0065
+- [INF-3DP: Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing](https://dl.acm.org/doi/10.1145/3763354)，会话：Smart Process Planning For Manufacturing，公开索引匹配：0066
+- [NeuralPVS: Learned Estimation of Potentially Visible Sets](https://dl.acm.org/doi/10.1145/3757377.3763822)，会话：Visibility & Real-Time Rendering，公开索引匹配：0067
+- [Neural Visibility of Point Sets](https://dl.acm.org/doi/10.1145/3757377.3763869)，会话：Visibility & Real-Time Rendering，公开索引匹配：0068
+- [Potentially Visible Set Generation with the Disocclusion Buffer](https://dl.acm.org/doi/10.1145/3757377.3763981)，会话：Visibility & Real-Time Rendering，公开索引匹配：0069
+- [Lightweight, Edge-Aware, and Temporally Consistent Supersampling for Mobile Real-Time Rendering](https://dl.acm.org/doi/10.1145/3763348)，会话：Visibility & Real-Time Rendering，公开索引匹配：0071
+- [Consecutive Frame Extrapolation with Predictive Sparse Shading](https://dl.acm.org/doi/10.1145/3763363)，会话：Visibility & Real-Time Rendering，公开索引匹配：0072
+- [PatchEX: High-Quality Real-Time Temporal Supersampling through Patch-based Parallel Extrapolation](https://dl.acm.org/doi/10.1145/3759247)，会话：Visibility & Real-Time Rendering，公开索引匹配：0073
+- [Audio Driven Real-Time Facial Animation for Social Telepresence](https://dl.acm.org/doi/10.1145/3757377.3763854)，会话：Audio-Driven Facial And Portrait Animation，公开索引匹配：0074
+- [LSF-Animation: Label-Free Speech-Driven Facial Animation via Implicit Feature Representation](https://dl.acm.org/doi/10.1145/3757377.3763887)，会话：Audio-Driven Facial And Portrait Animation，公开索引匹配：0075
+- [High-Fidelity Dynamic Portrait Animation via Direct Preference Optimization and Temporal Motion Modulation](https://dl.acm.org/doi/10.1145/3757377.3763914)，会话：Audio-Driven Facial And Portrait Animation，公开索引匹配：0076
+- [Audio-Driven Universal Gaussian Head Avatars](https://dl.acm.org/doi/10.1145/3757377.3763939)，会话：Audio-Driven Facial And Portrait Animation，公开索引匹配：0077
+- [ARTalk: Speech-Driven 3D Head Animation via Autoregressive Model](https://dl.acm.org/doi/10.1145/3757377.3763955)，会话：Audio-Driven Facial And Portrait Animation，公开索引匹配：0078
+- [X-Actor: Emotional and Expressive Long-Range Portrait Acting from Audio](https://dl.acm.org/doi/10.1145/3757377.3763985)，会话：Audio-Driven Facial And Portrait Animation，公开索引匹配：0079
+- [LEGO-Maker: Autoregressive Image-Conditioned LEGO Model Creation](https://dl.acm.org/doi/10.1145/3763285)，会话：Computational Design & Fabricability，公开索引匹配：0080
+- [LegoACE: Autoregressive Construction Engine for Expressive LEGO Assemblies](https://dl.acm.org/doi/10.1145/3757377.3763881)，会话：Computational Design & Fabricability，公开索引匹配：0081
+- [Computational Design of Shape-Aware Sieves](https://dl.acm.org/doi/10.1145/3757377.3763875)，会话：Computational Design & Fabricability，公开索引匹配：0082
+- [Designing with Tension: Nearly-Developable Patch Layouts](https://dl.acm.org/doi/10.1145/3757377.3763941)，会话：Computational Design & Fabricability，公开索引匹配：0083
+- [Inverse Tiling of 2D Finite Domains](https://dl.acm.org/doi/10.1145/3757377.3763834)，会话：Computational Design & Fabricability，公开索引匹配：0084
+- [Fabricable Discretized Ruled Surfaces](https://dl.acm.org/doi/10.1145/3734519)，会话：Computational Design & Fabricability，公开索引匹配：0085
+- [CameraVDP: Perceptual Display Assessment with Uncertainty Estimation via Camera and Visual Difference Prediction](https://dl.acm.org/doi/10.1145/3757377.3763825)，会话：Computational Photography & Cameras，公开索引匹配：0086
+- [DiffCamera: Arbitrary Refocusing on Images](https://dl.acm.org/doi/10.1145/3757377.3763827)，会话：Computational Photography & Cameras，公开索引匹配：0087
+- [Learning to Refocus with Video Diffusion Models](https://dl.acm.org/doi/10.1145/3757377.3763873)，会话：Computational Photography & Cameras，公开索引匹配：0088
+- [Generating the Past, Present and Future from a Motion-Blurred Image](https://dl.acm.org/doi/10.1145/3763306)，会话：Computational Photography & Cameras，公开索引匹配：0089
+- [Automated Design of Compound Lenses with Discrete-Continuous Optimization](https://dl.acm.org/doi/10.1145/3757377.3763850)，会话：Computational Photography & Cameras，公开索引匹配：0090
+- [UltraZoom: Generating Gigapixel Images from Regular Photos](https://dl.acm.org/doi/10.1145/3757377.3763919)，会话：Computational Photography & Cameras，公开索引匹配：0091
+- [Nonlinear Noise2Noise for Efficient Monte Carlo Denoiser Training](https://dl.acm.org/doi/10.1145/3757377.3763931)，会话：Sampling, Reconstruction & Variance Reduction，公开索引匹配：0092
+- [Statistical Error Reduction for Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3757377.3763995)，会话：Sampling, Reconstruction & Variance Reduction，公开索引匹配：0093
+- [DSCombiner: Double Shrinkage for Combining Biased and Unbiased Monte Carlo Renderings](https://dl.acm.org/doi/10.1145/3763315)，会话：Sampling, Reconstruction & Variance Reduction，公开索引匹配：0094
+- [Jackknife Transmittance and MIS Weight Estimation](https://dl.acm.org/doi/10.1145/3763273)，会话：Sampling, Reconstruction & Variance Reduction，公开索引匹配：0095
+- [Imperfect Image-Space Control Variates for Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3763335)，会话：Sampling, Reconstruction & Variance Reduction，公开索引匹配：0096
+- [SZ Sequences: Binary-Constructed $(0, 2^q)$-Sequences](https://dl.acm.org/doi/10.1145/3763272)，会话：Sampling, Reconstruction & Variance Reduction，公开索引匹配：0097
+- [Automatic Sampling for Discontinuities in Differentiable Shaders](https://dl.acm.org/doi/10.1145/3763291)，会话：Differentiable Rendering & Applications，公开索引匹配：0098
+- [Many-Worlds Inverse Rendering](https://dl.acm.org/doi/10.1145/3767318)，会话：Differentiable Rendering & Applications，公开索引匹配：0099
+- [Differentiable Light Transport with Gaussian Surfels via Adapted Radiosity for Efficient Relighting and Geometry Reconstruction](https://dl.acm.org/doi/10.1145/3763305)，会话：Differentiable Rendering & Applications，公开索引匹配：0100
+- [Spectral Reconstruction with Uncertainty Quantification via Differentiable Rendering and Null-Space Sampling](https://dl.acm.org/doi/10.1145/3757377.3763918)，会话：Differentiable Rendering & Applications，公开索引匹配：0101
+- [Adaptive Neural Kernels for Gradient-domain Rendering](https://dl.acm.org/doi/10.1145/3757377.3763920)，会话：Differentiable Rendering & Applications，公开索引匹配：0102
+- [Generalized Unbiased Reconstruction for Gradient-Domain Rendering](https://dl.acm.org/doi/10.1145/3763297)，会话：Differentiable Rendering & Applications，公开索引匹配：0103
+- [ShapeGen: Towards High-Quality 3D Shape Synthesis](https://dl.acm.org/doi/10.1145/3757377.3763812)，会话：Generative 3D Shape Synthesis，公开索引匹配：0104
+- [Autoregressive Generation of Static and Growing Trees](https://dl.acm.org/doi/10.1145/3757377.3763818)，会话：Generative 3D Shape Synthesis，公开索引匹配：0105
+- [OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion](https://dl.acm.org/doi/10.1145/3757377.3763872)，会话：Generative 3D Shape Synthesis，公开索引匹配：0106
+- [ART-DECO: Arbitrary Text Guidance for 3D Detailizer Construction](https://dl.acm.org/doi/10.1145/3757377.3763877)，会话：Generative 3D Shape Synthesis，公开索引匹配：0107
+- [SPGen: Spherical Projection as Consistent and Flexible Representation for Single Image 3D Shape Generation](https://dl.acm.org/doi/10.1145/3757377.3763959)，会话：Generative 3D Shape Synthesis，公开索引匹配：0108
+- [DvD: Unleashing a Generative Paradigm for Document Dewarping via Coordinates-based Diffusion Model](https://dl.acm.org/doi/10.1145/3757377.3763913)，会话：Image Restoration, Editing & Enhancement，公开索引匹配：0109
+- [HRC-Net: Learning Visual Hypothesis, Representative, and Collaboration for Multi-Domain Image Inpainting](https://dl.acm.org/doi/10.1145/3763337)，会话：Image Restoration, Editing & Enhancement，公开索引匹配：0110
+- [Harnessing Diffusion-Yielded Score Priors for Image Restoration](https://dl.acm.org/doi/10.1145/3763346)，会话：Image Restoration, Editing & Enhancement，公开索引匹配：0111
+- [ELAD: Blind Face Restoration using Expectation-based Likelihood Approximation and Diffusion Prior](https://dl.acm.org/doi/10.1145/3757377.3763969)，会话：Image Restoration, Editing & Enhancement，公开索引匹配：0112
+- [Self-supervised Underwater Color Restoration via Wavelet-Diffusion Model with Filtered Multi-Scale Feature Distillation](https://dl.acm.org/doi/10.1145/3757377.3763999)，会话：Image Restoration, Editing & Enhancement，公开索引匹配：0113
+- [Self-supervised Texture Filtering](https://dl.acm.org/doi/10.1145/3744899)，会话：Image Restoration, Editing & Enhancement，公开索引匹配：0114
+- [Supra-threshold Contrast Perception in Augmented Reality](https://dl.acm.org/doi/10.1145/3757377.3763824)，会话：Perception And Performance In AR/VR Systems，公开索引匹配：0115
+- [Vertical Binocular Misalignment in AR Impairs Reading Performance](https://dl.acm.org/doi/10.1145/3757377.3764003)，会话：Perception And Performance In AR/VR Systems，公开索引匹配：0116
+- [Modeling and Exploiting the Time Course of Chromatic Adaptation for Display Power Optimizations in Virtual Reality](https://dl.acm.org/doi/10.1145/3763294)，会话：Perception And Performance In AR/VR Systems，公开索引匹配：0117
+- [Performance Analysis of Catch-Up Eye Movements in Visual Tracking](https://dl.acm.org/doi/10.1145/3757377.3763837)，会话：Perception And Performance In AR/VR Systems，公开索引匹配：0118
+- [Glare Pattern Depiction: High-Fidelity Physical Computation and Physiologically-Inspired Visual Response](https://dl.acm.org/doi/10.1145/3763356)，会话：Perception And Performance In AR/VR Systems，公开索引匹配：0119
+- [MILO: A Lightweight Perceptual Quality Metric for Image and Latent-Space Optimization](https://dl.acm.org/doi/10.1145/3763340)，会话：Perception And Performance In AR/VR Systems，公开索引匹配：0120
+- [EGG-Fusion: Efficient 3D Reconstruction with Geometry-aware Gaussian Surfel on the Fly](https://dl.acm.org/doi/10.1145/3757377.3763878)，会话：3D Reconstruction & Rendering，公开索引匹配：0121
+- [Inverse Radiative Transport for Infrared Scenes with Gaussian Primitives](https://dl.acm.org/doi/10.1145/3757377.3763938)，会话：3D Reconstruction & Rendering，公开索引匹配：0122
+- [Efficient Object Reconstruction with Differentiable Area Light Shading](https://dl.acm.org/doi/10.1145/3757377.3763865)，会话：3D Reconstruction & Rendering，公开索引匹配：0123
+- [WATER: Watertight Tessellation for Real-Time Pixel-Accurate Rendering of Large-Scale Surfaces](https://dl.acm.org/doi/10.1145/3763317)，会话：3D Reconstruction & Rendering，公开索引匹配：0124
+- [GigaSLAM: Large-Scale Monocular SLAM with Hierarchical Gaussian Splats](https://dl.acm.org/doi/10.1145/3757377.3763932)，会话：3D Reconstruction & Rendering，公开索引匹配：0125
+- [Artifact-Resilient Real-Time Holography](https://dl.acm.org/doi/10.1145/3763361)，会话：3D Reconstruction & Rendering，公开索引匹配：0126
+- [TrackerSplat: Exploiting Point Tracking for Fast and Robust Dynamic 3D Gaussians Reconstruction](https://dl.acm.org/doi/10.1145/3757377.3763829)，会话：4D Gaussian Splatting For Dynamic Scene Reconstruction，公开索引匹配：0127
+- [Clustered Error Correction with Grouped 4D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3757377.3763858)，会话：4D Gaussian Splatting For Dynamic Scene Reconstruction，公开索引匹配：0128
+- [Anchored 4D Gaussian Splatting for Dynamic Novel View Synthesis](https://dl.acm.org/doi/10.1145/3757377.3763898)，会话：4D Gaussian Splatting For Dynamic Scene Reconstruction，公开索引匹配：0129
+- [Prior-Enhanced Gaussian Splatting for Dynamic Scene Reconstruction from Casual Video](https://dl.acm.org/doi/10.1145/3757377.3763910)，会话：4D Gaussian Splatting For Dynamic Scene Reconstruction，公开索引匹配：0130
+- [4DSloMo: 4D Reconstruction for High Speed Scene with Asynchronous Capture](https://dl.acm.org/doi/10.1145/3757377.3763908)，会话：4D Gaussian Splatting For Dynamic Scene Reconstruction，公开索引匹配：0131
+- [Split4D: Decomposed 4D Scene Reconstruction Without Video Segmentation](https://dl.acm.org/doi/10.1145/3763343)，会话：4D Gaussian Splatting For Dynamic Scene Reconstruction，公开索引匹配：0132
+- [Numerical Homogenization of Sand from Grain-level Simulations](https://dl.acm.org/doi/10.1145/3763344)，会话：Animation, Simulation & Deformation，公开索引匹配：0133
+- [Improving Curl Noise](https://dl.acm.org/doi/10.1145/3757377.3763980)，会话：Animation, Simulation & Deformation，公开索引匹配：0134
+- [Gaussian See, Gaussian Do: Semantic 3D Motion Transfer from Multiview Video](https://dl.acm.org/doi/10.1145/3757377.3763992)，会话：Animation, Simulation & Deformation，公开索引匹配：0135
+- [QMF-Blend: Quantized Matrix Factorization for Efficient Blendshape Compression](https://dl.acm.org/doi/10.1145/3757377.3763961)，会话：Animation, Simulation & Deformation，公开索引匹配：0136
+- [AniMaker: Multi-Agent Animated Storytelling with MCTS-Driven Clip Generation](https://dl.acm.org/doi/10.1145/3757377.3764009)，会话：Animation, Simulation & Deformation，公开索引匹配：0137
+- [Shape-aware Inertial Poser: Motion Tracking for Humans with Diverse Shapes Using Sparse Inertial Sensors](https://dl.acm.org/doi/10.1145/3763311)，会话：Animation, Simulation & Deformation，公开索引匹配：0138
+- [GarmageNet: A Multimodal Generative Framework for Sewing Pattern Design and Generic Garment Modeling](https://dl.acm.org/doi/10.1145/3763271)，会话：Garment & Cloth Modeling, Simulation And Rendering，公开索引匹配：0139
+- [Realistic Cloth Rendering with a Ray-Wave Hybrid Shading Model](https://dl.acm.org/doi/10.1145/3763359)，会话：Garment & Cloth Modeling, Simulation And Rendering，公开索引匹配：0140
+- [Progressive Outfit Assembly and Instantaneous Pose Transfer](https://dl.acm.org/doi/10.1145/3757377.3763868)，会话：Garment & Cloth Modeling, Simulation And Rendering，公开索引匹配：0141
+- [Neighbor-Aware Data-Driven Relaxation of Stitch Mesh Models for Knits](https://dl.acm.org/doi/10.1145/3757377.3763890)，会话：Garment & Cloth Modeling, Simulation And Rendering，公开索引匹配：0142
+- [A Nonconforming Formulation of Cloth](https://dl.acm.org/doi/10.1145/3757377.3763989)，会话：Garment & Cloth Modeling, Simulation And Rendering，公开索引匹配：0143
+- [AutoBrep: Autoregressive B-Rep Generation with Unified Topology and Geometry](https://dl.acm.org/doi/10.1145/3757377.3763814)，会话：Intelligent CAD: B-Reps, NURBs & Splines，公开索引匹配：0144
+- [BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](https://dl.acm.org/doi/10.1145/3763323)，会话：Intelligent CAD: B-Reps, NURBs & Splines，公开索引匹配：0145
+- [NURBS-Based Grid Shell Form Finding on Domains with Topologically Arbitrary Boundaries](https://dl.acm.org/doi/10.1145/3763284)，会话：Intelligent CAD: B-Reps, NURBs & Splines，公开索引匹配：0146
+- [Overlap Region Extraction of Two NURBS Surfaces](https://dl.acm.org/doi/10.1145/3763308)，会话：Intelligent CAD: B-Reps, NURBs & Splines，公开索引匹配：0147
+- [$G^2$ Interpolating Spline with Local Maximum Curvature](https://dl.acm.org/doi/10.1145/3763316)，会话：Intelligent CAD: B-Reps, NURBs & Splines，公开索引匹配：0148
+- [Img2CAD: Reverse Engineering 3D CAD Models from Images through VLM-Assisted Conditional Factorization](https://dl.acm.org/doi/10.1145/3757377.3763891)，会话：Intelligent CAD: B-Reps, NURBs & Splines，公开索引匹配：0149
+- [Curvature Enthusiasm: Correspondence-Free Interpolation and Matching of Articulated 3D Shapes using Compressed Normal Cycles](https://dl.acm.org/doi/10.1145/3763366)，会话：It's All About The Motion，公开索引匹配：0150
+- [Motion In-Betweening for Densely Interacting Characters](https://dl.acm.org/doi/10.1145/3757377.3763950)，会话：It's All About The Motion，公开索引匹配：0151
+- [Control Operators for Interactive Character Animation](https://dl.acm.org/doi/10.1145/3763319)，会话：It's All About The Motion，公开索引匹配：0152
+- [Environment-aware Motion Matching](https://dl.acm.org/doi/10.1145/3763334)，会话：It's All About The Motion，公开索引匹配：0153
+- [StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data](https://dl.acm.org/doi/10.1145/3757377.3763817)，会话：It's All About The Motion，公开索引匹配：0154
+- [Learning to Ball: Composing Policies for Long-Horizon Basketball Moves](https://dl.acm.org/doi/10.1145/3763367)，会话：It's All About The Motion，公开索引匹配：0155
+- [Low-Rank Adaptation of Neural Fields](https://dl.acm.org/doi/10.1145/3757377.3763882)，会话：Neural Fields And Surface Reconstruction，公开索引匹配：0156
+- [Spectral Prefiltering of Neural Fields](https://dl.acm.org/doi/10.1145/3757377.3763901)，会话：Neural Fields And Surface Reconstruction，公开索引匹配：0157
+- [Marching Neurons: Accurate Surface Extraction for Neural Implicit Shapes](https://dl.acm.org/doi/10.1145/3763328)，会话：Neural Fields And Surface Reconstruction，公开索引匹配：0158
+- [SOF: Sorted Opacity Fields for Fast Unbounded Surface Reconstruction](https://dl.acm.org/doi/10.1145/3757377.3763933)，会话：Neural Fields And Surface Reconstruction，公开索引匹配：0159
+- [MILo: Mesh-In-the-Loop Gaussian Splatting for Detailed and Efficient Surface Reconstruction](https://dl.acm.org/doi/10.1145/3763339)，会话：Neural Fields And Surface Reconstruction，公开索引匹配：0160
+- [RaRa Clipper: A Clipper for Gaussian Splatting Based on Ray Tracer and Rasterizer](https://dl.acm.org/doi/10.1145/3757377.3763982)，会话：Neural Fields And Surface Reconstruction，公开索引匹配：0161
+- [Capturing Non-Linear Human Perspective in Line Drawings](https://dl.acm.org/doi/10.1145/3757377.3763902)，会话：Vector Graphics & Sketches，公开索引匹配：0162
+- [AutoSketch: VLM-assisted Style-Aware Vector Sketch Completion](https://dl.acm.org/doi/10.1145/3757377.3763828)，会话：Vector Graphics & Sketches，公开索引匹配：0163
+- [KISSColor: Kinetic and Intuitive Stroke Stretching for Vector Drawing Colorization](https://dl.acm.org/doi/10.1145/3763307)，会话：Vector Graphics & Sketches，公开索引匹配：0164
+- [LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization](https://dl.acm.org/doi/10.1145/3757377.3763964)，会话：Vector Graphics & Sketches，公开索引匹配：0165
+- [Neural Image abstraction using long smoothing B-splines](https://dl.acm.org/doi/10.1145/3763345)，会话：Vector Graphics & Sketches，公开索引匹配：0166
+- [UTDesign: A Unified Framework for Stylized Text Editing and Generation in Graphic Design Images](https://dl.acm.org/doi/10.1145/3757377.3763923)，会话：Vector Graphics & Sketches，公开索引匹配：0167
+- [Object-level Visual Prompts for Compositional Image Generation](https://dl.acm.org/doi/10.1145/3757377.3763867)，会话：Compositional And Layout-Guided Image Synthesis，公开索引匹配：0168
+- [ComposeMe: Attribute-Specific Image Prompts for Controllable Human Image Generation](https://dl.acm.org/doi/10.1145/3757377.3763984)，会话：Compositional And Layout-Guided Image Synthesis，公开索引匹配：0169
+- [PartComposer: Learning and Composing Part-Level Concepts from Single-Image Examples](https://dl.acm.org/doi/10.1145/3757377.3763947)，会话：Compositional And Layout-Guided Image Synthesis，公开索引匹配：0170
+- [AGSwap: Overcoming Category Boundaries in Object Fusion via Adaptive Group Swapping](https://dl.acm.org/doi/10.1145/3757377.3763944)，会话：Compositional And Layout-Guided Image Synthesis，公开索引匹配：0171
+- [MALeR: Improving Compositional Fidelity in Layout-Guided Generation](https://dl.acm.org/doi/10.1145/3763341)，会话：Compositional And Layout-Guided Image Synthesis，公开索引匹配：0172
+- [One String to Pull Them All: Fast Assembly of Curved Structures from Flat Auxetic Linkages](https://dl.acm.org/doi/10.1145/3763357)，会话：Computational Design & Geometry，公开索引匹配：0173
+- [Discovering Folding Lines for Surface Compression](https://dl.acm.org/doi/10.1145/3757377.3763983)，会话：Computational Design & Geometry，公开索引匹配：0174
+- [Reconfigurable Hinged Kirigami Tessellations](https://dl.acm.org/doi/10.1145/3757377.3763895)，会话：Computational Design & Geometry，公开索引匹配：0175
+- [Snapping Deployable Toroids for Modular Gridshells](https://dl.acm.org/doi/10.1145/3763808)，会话：Computational Design & Geometry，公开索引匹配：0176
+- [Closed-Form Construction of Voronoi Diagrams with Star-Shaped Metrics](https://dl.acm.org/doi/10.1145/3763296)，会话：Computational Design & Geometry，公开索引匹配：0177
+- [Star-Shaped Distance Voronoi Diagrams for 3D Metamaterial Design](https://dl.acm.org/doi/10.1145/3757377.3763996)，会话：Computational Design & Geometry，公开索引匹配：0178
+- [Auto Hair Card Extraction for Smooth Hair with Differentiable Rendering](https://dl.acm.org/doi/10.1145/3763295)，会话：Hair & Faces，公开索引匹配：0179
+- [Strands2Cards: Automatic Generation of Hair Cards from Strands](https://dl.acm.org/doi/10.1145/3757377.3763864)，会话：Hair & Faces，公开索引匹配：0180
+- [Shaping Strands with Neural Style Transfer](https://dl.acm.org/doi/10.1145/3763365)，会话：Hair & Faces，公开索引匹配：0181
+- [CHARM: Control-point-based 3D Anime Hairstyle Auto-Regressive Modeling](https://dl.acm.org/doi/10.1145/3757377.3763912)，会话：Hair & Faces，公开索引匹配：0182
+- [Single-Shot Facial Capture using Polarized RGB Sinusoidal Illumination](https://dl.acm.org/doi/10.1145/3757377.3763942)，会话：Hair & Faces，公开索引匹配：0183
+- [Single Image 3D Portrait Relighting with Generative Priors](https://dl.acm.org/doi/10.1145/3757377.3763962)，会话：Hair & Faces，公开索引匹配：待补齐
+- [Computational Modeling and Design of Capacitive Stretch Sensors](https://dl.acm.org/doi/10.1145/3763274)，会话：Differentiable Physics And Fabrication-Aware Optimization，公开索引匹配：0185
+- [Designing and Fabricating Color BRDFs with Differentiable Wave Optics](https://dl.acm.org/doi/10.1145/3763275)，会话：Differentiable Physics And Fabrication-Aware Optimization，公开索引匹配：0186
+- [Acoustic Reliefs](https://dl.acm.org/doi/10.1145/3763287)，会话：Differentiable Physics And Fabrication-Aware Optimization，公开索引匹配：0187
+- [PhysiOpt: Physics-Driven Shape Optimization for 3D Generative Models](https://dl.acm.org/doi/10.1145/3757377.3763884)，会话：Differentiable Physics And Fabrication-Aware Optimization，公开索引匹配：0188
+- [Large-Area Fabrication-aware Computational Diffractive Optics](https://dl.acm.org/doi/10.1145/3763358)，会话：Differentiable Physics And Fabrication-Aware Optimization，公开索引匹配：0189
+- [VideoFrom3D: 3D Scene Video Generation via Complementary Image and Video Diffusion Models](https://dl.acm.org/doi/10.1145/3757377.3763871)，会话：Generative Scenes & Panoramas，公开索引匹配：0190
+- [SS4D: Native 4D Generative Model via Structured Spacetime Latents](https://dl.acm.org/doi/10.1145/3763302)，会话：Generative Scenes & Panoramas，公开索引匹配：0191
+- [Generating 360° Video is What You Need For a 3D Scene](https://dl.acm.org/doi/10.1145/3757377.3763876)，会话：Generative Scenes & Panoramas，公开索引匹配：0192
+- [PanoDreamer: Optimization-Based Single Image to 360 3D Scene With Diffusion](https://dl.acm.org/doi/10.1145/3757377.3763883)，会话：Generative Scenes & Panoramas，公开索引匹配：0193
+- [WorldExplorer: Towards Generating Fully Navigable 3D Scenes](https://dl.acm.org/doi/10.1145/3757377.3763946)，会话：Generative Scenes & Panoramas，公开索引匹配：0194
+- [Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation](https://dl.acm.org/doi/10.1145/3763330)，会话：Generative Scenes & Panoramas，公开索引匹配：0195
+- [Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents](https://dl.acm.org/doi/10.1145/3757377.3763879)，会话：Human & Robot Animation & Behavior，公开索引匹配：0196
+- [How Does a Virtual Agent Decide Where to Look? Symbolic Cognitive Reasoning for Embodied Head Rotation](https://dl.acm.org/doi/10.1145/3757377.3763849)，会话：Human & Robot Animation & Behavior，公开索引匹配：0197
+- [Echo: Enhancing Conversational Behavior Generation via Hierarchical Semantic Comprehension with Large Language Models](https://dl.acm.org/doi/10.1145/3757377.3763998)，会话：Human & Robot Animation & Behavior，公开索引匹配：0198
+- [SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis](https://dl.acm.org/doi/10.1145/3757377.3763915)，会话：Human & Robot Animation & Behavior，公开索引匹配：0199
+- [Unifying Latent Action and Latent State Pre-training for Policy Learning from Videos](https://dl.acm.org/doi/10.1145/3757377.3763966)，会话：Human & Robot Animation & Behavior，公开索引匹配：0200
+- [JoruriPuppet: Learning Tempo-Changing Mechanisms Beyond the Beat for Music-to-Motion Generation with Expressive Metrics](https://dl.acm.org/doi/10.1145/3757377.3764006)，会话：Human & Robot Animation & Behavior，公开索引匹配：0201
+- [PAD3R: Pose-Aware Dynamic 3D Reconstruction from Casual Videos](https://dl.acm.org/doi/10.1145/3757377.3763836)，会话：4D & Dynamic Scene Generation And Reconstruction，公开索引匹配：0202
+- [Detail Enhanced Gaussian Splatting for Large-Scale Volumetric Capture](https://dl.acm.org/doi/10.1145/3763336)，会话：4D & Dynamic Scene Generation And Reconstruction，公开索引匹配：0203
+- [GS-RoadPatching: Inpainting Gaussians via 3D Searching and Placing for Driving Scenes](https://dl.acm.org/doi/10.1145/3757377.3763892)，会话：4D & Dynamic Scene Generation And Reconstruction，公开索引匹配：0204
+- [Neural Hamiltonian Deformation Fields for Dynamic Scene Rendering](https://dl.acm.org/doi/10.1145/3757377.3764000)，会话：4D & Dynamic Scene Generation And Reconstruction，公开索引匹配：0205
+- [MVP4D: Multi-View Portrait Video Diffusion for Animatable 4D Avatars](https://dl.acm.org/doi/10.1145/3757377.3763889)，会话：4D & Dynamic Scene Generation And Reconstruction，公开索引匹配：0206
+- [MV-Performer: Taming Video Diffusion Model for Faithful and Synchronized Multi-view Performer Synthesis](https://dl.acm.org/doi/10.1145/3757377.3763935)，会话：4D & Dynamic Scene Generation And Reconstruction，公开索引匹配：0207
+- [Jump Restore Light Transport](https://dl.acm.org/doi/10.1145/3763286)，会话：Advanced Light Transport & PDE Solvers，公开索引匹配：0208
+- [Gaussian Integral Linear Operators for Precomputed Graphics](https://dl.acm.org/doi/10.1145/3763321)，会话：Advanced Light Transport & PDE Solvers，公开索引匹配：0209
+- [Harmonic Caching for Walk on Spheres](https://dl.acm.org/doi/10.1145/3763322)，会话：Advanced Light Transport & PDE Solvers，公开索引匹配：0210
+- [Robust Derivative Estimation with Walk on Stars](https://dl.acm.org/doi/10.1145/3763333)，会话：Advanced Light Transport & PDE Solvers，公开索引匹配：0211
+- [Off-Centered WoS-Type Solvers with Statistical Weighting](https://dl.acm.org/doi/10.1145/3757377.3763852)，会话：Advanced Light Transport & PDE Solvers，公开索引匹配：0212
+- [An Adjoint Method for Differentiable Fluid Simulation on Flow Maps](https://dl.acm.org/doi/10.1145/3757377.3763903)，会话：Advanced Light Transport & PDE Solvers，公开索引匹配：0213
+- [BSP-OT: Sparse transport plans between discrete measures in loglinear time](https://dl.acm.org/doi/10.1145/3763281)，会话：Efficient And Robust Algorithms For Geometric Computing，公开索引匹配：0214
+- [Efficient and Scalable Spatial Regularization of Optimal Transport](https://dl.acm.org/doi/10.1145/3757377.3763976)，会话：Efficient And Robust Algorithms For Geometric Computing，公开索引匹配：0215
+- [Medial Sphere Preconditioning for Knot Untangling and Volume-Filling Curves](https://dl.acm.org/doi/10.1145/3757377.3763856)，会话：Efficient And Robust Algorithms For Geometric Computing，公开索引匹配：0216
+- [CrossGen: Learning and Generating Cross Fields for Quad Meshing](https://dl.acm.org/doi/10.1145/3763299)，会话：Efficient And Robust Algorithms For Geometric Computing，公开索引匹配：0217
+- [Sums of Wedges: Conforming Weighted Delaunay Triangulations are Polynomial in Fixed Dimension](https://dl.acm.org/doi/10.1145/3763368)，会话：Efficient And Robust Algorithms For Geometric Computing，公开索引匹配：0218
+- [Lifted Surfacing of Generalized Sweep Volumes](https://dl.acm.org/doi/10.1145/3763360)，会话：Efficient And Robust Algorithms For Geometric Computing，公开索引匹配：0219
+- [RemixFusion: Residual-based Mixed Representation for Large-scale Online RGB-D Reconstruction](https://dl.acm.org/doi/10.1145/3769007)，会话：3D Reconstruction & View Synthesis，公开索引匹配：0220
+- [Convection Augmented Gauss Reconstruction for Unoriented Point Clouds](https://dl.acm.org/doi/10.1145/3750723)，会话：3D Reconstruction & View Synthesis，公开索引匹配：0221
+- [AD-GS: Alternating Densification for Sparse-Input 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3757377.3763993)，会话：3D Reconstruction & View Synthesis，公开索引匹配：0222
+- [Training-Free Instance-Aware 3D Scene Reconstruction and Diffusion-Based View Synthesis from Sparse Images](https://dl.acm.org/doi/10.1145/3757377.3763977)，会话：3D Reconstruction & View Synthesis，公开索引匹配：0223
+- [MODepth: Benchmarking Mobile Multi-frame Monocular Depth Estimation with Optical Image Stabilization](https://dl.acm.org/doi/10.1145/3757377.3763991)，会话：3D Reconstruction & View Synthesis，公开索引匹配：0224
+- [From Rigging to Waving: 3D-Guided Diffusion for Natural Animation of Hand-Drawn Characters](https://dl.acm.org/doi/10.1145/3763280)，会话：Animating Images, Sketches And Text，公开索引匹配：0225
+- [Sketch2PoseNet: Efficient and Generalized Sketch to 3D Human Pose Prediction](https://dl.acm.org/doi/10.1145/3757377.3763855)，会话：Animating Images, Sketches And Text，公开索引匹配：0226
+- [AnimaX: Animating the Inanimate in 3D with Joint Video-Pose Diffusion Models](https://dl.acm.org/doi/10.1145/3757377.3763885)，会话：Animating Images, Sketches And Text，公开索引匹配：0227
+- [Animus3D: Text-driven 3D Animation via Motion Score Distillation](https://dl.acm.org/doi/10.1145/3757377.3763916)，会话：Animating Images, Sketches And Text，公开索引匹配：0228
+- [X-UniMotion: Animating Human Images with Expressive, Unified and Identity-Agnostic Motion Latents](https://dl.acm.org/doi/10.1145/3757377.3763952)，会话：Animating Images, Sketches And Text，公开索引匹配：0229
+- [FairyGen: Storied Cartoon Video from a Single Child-Drawn Character](https://dl.acm.org/doi/10.1145/3757377.3764007)，会话：Animating Images, Sketches And Text，公开索引匹配：0230
+- [Evaluating and Sampling Glinty NDFs in Constant Time](https://dl.acm.org/doi/10.1145/3763282)，会话：Real-Time Rendering & System Optimization，公开索引匹配：0231
+- [3D SMoE Splatting for Edge-aware Realtime Radiance Field Rendering](https://dl.acm.org/doi/10.1145/3757377.3763899)，会话：Real-Time Rendering & System Optimization，公开索引匹配：0232
+- [AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views](https://dl.acm.org/doi/10.1145/3763326)，会话：Real-Time Rendering & System Optimization，公开索引匹配：0233
+- [PowerGS: Display-Rendering Power Co-Optimization for Neural Rendering in Power-Constrained XR Systems](https://dl.acm.org/doi/10.1145/3757377.3763851)，会话：Real-Time Rendering & System Optimization，公开索引匹配：0234
+- [Sparse Cache Updates for Scalable Distributed Effect-Based Rendering](https://dl.acm.org/doi/10.1145/3757377.3763968)，会话：Real-Time Rendering & System Optimization，公开索引匹配：0235
+- [StereoFG: Generating Stereo Frames from Centered Feature Stream](https://dl.acm.org/doi/10.1145/3757377.3763965)，会话：Real-Time Rendering & System Optimization，公开索引匹配：0236
+- [Fovea Stacking: Imaging with Dynamic Localized Aberration Correction](https://dl.acm.org/doi/10.1145/3763278)，会话：Cameras, Sensors, And Acquisition，公开索引匹配：0237
+- [Underwater Optical Backscatter Communications using Acousto-Optic Beam Steering](https://dl.acm.org/doi/10.1145/3763289)，会话：Cameras, Sensors, And Acquisition，公开索引匹配：0238
+- [Shoot-Bounce-3D: Single-Shot Occlusion-Aware 3D from Lidar by Decomposing Two-Bounce Light](https://dl.acm.org/doi/10.1145/3757377.3763945)，会话：Cameras, Sensors, And Acquisition，公开索引匹配：0239
+- [Robust Single-shot Structured Light 3D Imaging via Neural Feature Decoding](https://dl.acm.org/doi/10.1145/3757377.3763924)，会话：Cameras, Sensors, And Acquisition，公开索引匹配：0240
+- [Transient LASSO: Transient Large-Scale Scene Reconstruction](https://dl.acm.org/doi/10.1145/3757377.3763911)，会话：Cameras, Sensors, And Acquisition，公开索引匹配：0241
+- [LookUp3D: Data-Driven 3D Scanning](https://dl.acm.org/doi/10.1145/3757377.3763986)，会话：Cameras, Sensors, And Acquisition，公开索引匹配：0242
+- [Imaginarium: Vision-guided High-Quality 3D Scene Layout Generation](https://dl.acm.org/doi/10.1145/3763353)，会话：Generative 3D Modeling，公开索引匹配：0243
+- [Procedural Scene Programs for Open-Universe Scene Generation: LLM-Free Error Correction via Program Search](https://dl.acm.org/doi/10.1145/3757377.3763930)，会话：Generative 3D Modeling，公开索引匹配：0244
+- [Hierarchical Neural Semantic Representation for 3D Semantic Correspondence](https://dl.acm.org/doi/10.1145/3757377.3763921)，会话：Generative 3D Modeling，公开索引匹配：0245
+- [StyleSculptor: Zero-Shot Style-Controllable 3D Asset Generation with Texture-Geometry Dual Guidance](https://dl.acm.org/doi/10.1145/3757377.3763929)，会话：Generative 3D Modeling，公开索引匹配：0246
+- [Fuse3D: Generating 3D Assets Controlled by Multi-Image Fusion](https://dl.acm.org/doi/10.1145/3757377.3763943)，会话：Generative 3D Modeling，公开索引匹配：0247
+- [In-2-4D: Inbetweening from Two Single-View Images to 4D Generation](https://dl.acm.org/doi/10.1145/3757377.3763904)，会话：Generative 3D Modeling，公开索引匹配：0248
+- [Motion2Motion: Cross-topology Motion Retargeting with Sparse Correspondence](https://dl.acm.org/doi/10.1145/3757377.3763811)，会话：Motion Transfer & Control，公开索引匹配：0249
+- [Ultrafast and Controllable Online Motion Retargeting for Game Scenarios](https://dl.acm.org/doi/10.1145/3763351)，会话：Motion Transfer & Control，公开索引匹配：0250
+- [SMF: Template-free and Rig-free Animation Transfer using Kinetic Codes](https://dl.acm.org/doi/10.1145/3763309)，会话：Motion Transfer & Control，公开索引匹配：0251
+- [PhysHMR: Learning Humanoid Control Policies from Vision for Physically Plausible Human Motion Reconstruction](https://dl.acm.org/doi/10.1145/3757377.3763951)，会话：Motion Transfer & Control，公开索引匹配：0252
+- [Generating Detailed Character Motion from Blocking Poses](https://dl.acm.org/doi/10.1145/3757377.3763874)，会话：Motion Transfer & Control，公开索引匹配：0253
+- [MaskedManipulator: Versatile Whole-Body Manipulation](https://dl.acm.org/doi/10.1145/3757377.3763934)，会话：Motion Transfer & Control，公开索引匹配：0254
+- [The Granule-In-Cell Method for Simulating Sand--Water Mixtures](https://dl.acm.org/doi/10.1145/3763279)，会话：Advanced Fluid And Multiphase Simulation，公开索引匹配：0255
+- [Kinetic Free-Surface Flows and Foams with Sharp Interfaces](https://dl.acm.org/doi/10.1145/3763288)，会话：Advanced Fluid And Multiphase Simulation，公开索引匹配：0256
+- [Implicit Incompressible Porous Flow using SPH](https://dl.acm.org/doi/10.1145/3763325)，会话：Advanced Fluid And Multiphase Simulation，公开索引匹配：0257
+- [Fire-X: Extinguishing Fire with Stoichiometric Heat Release](https://dl.acm.org/doi/10.1145/3763338)，会话：Advanced Fluid And Multiphase Simulation，公开索引匹配：0258
+- [Multiphase Particle-Based Simulation of Poro-Elasto-Capillary Effects](https://dl.acm.org/doi/10.1145/3757377.3763960)，会话：Advanced Fluid And Multiphase Simulation，公开索引匹配：0259
+- [Wavelet Fluids](https://dl.acm.org/doi/10.1145/3763364)，会话：Advanced Fluid And Multiphase Simulation，公开索引匹配：0260
+- [Diffusion-Guided Relighting for Single-Image SVBRDF Estimation](https://dl.acm.org/doi/10.1145/3757377.3763809)，会话：Material & Reflectance Modeling，公开索引匹配：0261
+- [EBREnv: SVBRDF Estimation in Uncontrolled Environment Lighting via Exemplar-Based Representation](https://dl.acm.org/doi/10.1145/3757377.3763905)，会话：Material & Reflectance Modeling，公开索引匹配：0262
+- [Sparse SVBRDF Acquisition via Importance-Aware Illumination Multiplexing](https://dl.acm.org/doi/10.1145/3763324)，会话：Material & Reflectance Modeling，公开索引匹配：0263
+- [Chord: Chain of Rendering Decomposition for PBR Material Estimation from Generated Texture Images](https://dl.acm.org/doi/10.1145/3757377.3763848)，会话：Material & Reflectance Modeling，公开索引匹配：0264
+- [AniTex: Light-Geometry Consistent PBR Material Generation for Animatable Objects](https://dl.acm.org/doi/10.1145/3757377.3763936)，会话：Material & Reflectance Modeling，公开索引匹配：0265
+- [Hyperspectral Polarimetric BRDFs of Real-world Materials](https://dl.acm.org/doi/10.1145/3757377.3763853)，会话：Material & Reflectance Modeling，公开索引匹配：0266
+- [FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusion](https://dl.acm.org/doi/10.1145/3757377.3763845)，会话：Objects In Parts & Articulation，公开索引匹配：0267
+- [Generating Objects with Part-Articulation from a Single Image](https://dl.acm.org/doi/10.1145/3757377.3763893)，会话：Objects In Parts & Articulation，公开索引匹配：0268
+- [LARM: A Large Articulated Object Reconstruction Model](https://dl.acm.org/doi/10.1145/3757377.3763844)，会话：Objects In Parts & Articulation，公开索引匹配：0269
+- [ArtiLatent: Realistic Articulated 3D Object Generation via Structured Latents](https://dl.acm.org/doi/10.1145/3757377.3763922)，会话：Objects In Parts & Articulation，公开索引匹配：0270
+- [Assembler: Scalable 3D Part Assembly via Anchor Point Diffusion](https://dl.acm.org/doi/10.1145/3757377.3763972)，会话：Objects In Parts & Articulation，公开索引匹配：0271
+- [LLM-Primitives: Large Language Model for 3D Reconstruction with Primitives](https://dl.acm.org/doi/10.1145/3757377.3763857)，会话：Objects In Parts & Articulation，公开索引匹配：0272
+- [ConsiStyle: Style Diversity in Training-Free Consistent T2I Generation](https://dl.acm.org/doi/10.1145/3763303)，会话：Text-To-Image & Customization，公开索引匹配：0273
+- [Bokeh Diffusion: Defocus Blur Control in Text-to-Image Diffusion Models](https://dl.acm.org/doi/10.1145/3757377.3763906)，会话：Text-To-Image & Customization，公开索引匹配：0274
+- [PractiLight: Practical Light Control Using Foundational Diffusion Models](https://dl.acm.org/doi/10.1145/3763342)，会话：Text-To-Image & Customization，公开索引匹配：0275
+- [Magic Fixup: Streamlining Photo Editing by Watching Dynamic Videos](https://dl.acm.org/doi/10.1145/3750722)，会话：Text-To-Image & Customization，公开索引匹配：0276
+- [Zero-Shot Dynamic Concept Personalization with Grid-Based LoRA](https://dl.acm.org/doi/10.1145/3757377.3763987)，会话：Text-To-Image & Customization，公开索引匹配：0277
+- [B4M: Breaking Low-Rank Adapter for Making Content-Style Customization](https://dl.acm.org/doi/10.1145/3728461)，会话：Text-To-Image & Customization，公开索引匹配：0278
+- [Gradient-Weighted Feature Back-Projection: A Fast Alternative to Feature Distillation in 3D Gaussian Splatting](https://dl.acm.org/doi/10.1145/3757377.3763926)，会话：Expressive And Structured Gaussian Representations，公开索引匹配：0279
+- [Rigidity-Aware 3D Gaussian Deformation from a Single Image](https://dl.acm.org/doi/10.1145/3757377.3763937)，会话：Expressive And Structured Gaussian Representations，公开索引匹配：0280
+- [Neural Texture Splatting: Expressive 3D Gaussian Splatting for View Synthesis, Geometry, and Dynamic Reconstruction](https://dl.acm.org/doi/10.1145/3757377.3763957)，会话：Expressive And Structured Gaussian Representations，公开索引匹配：0281
+- [JumpingGS: Level-jump 3D Gaussian Representation for Delicate Textures in Aerial Large-scale Scene Rendering](https://dl.acm.org/doi/10.1145/3763347)，会话：Expressive And Structured Gaussian Representations，公开索引匹配：0282
+- [TC-GS: A Faster Gaussian Splatting Module Utilizing Tensor Cores](https://dl.acm.org/doi/10.1145/3757377.3764001)，会话：Expressive And Structured Gaussian Representations，公开索引匹配：0283
+- [DeMapGS: Simultaneous Mesh Deformation and Surface Attribute Mapping via Gaussian Splatting](https://dl.acm.org/doi/10.1145/3757377.3763860)，会话：Expressive And Structured Gaussian Representations，公开索引匹配：0284
+- [One-shot Embroidery Customization via Contrastive LoRA Modulation](https://dl.acm.org/doi/10.1145/3763290)，会话：Generative Synthesis, Editing & Customization，公开索引匹配：0285
+- [Teamwork: Collaborative Diffusion with Low-rank Coordination and Adaptation](https://dl.acm.org/doi/10.1145/3757377.3763870)，会话：Generative Synthesis, Editing & Customization，公开索引匹配：0286
+- [Virtually Being: Customizing Camera-Controllable Video Diffusion Models with Volumetric Performance Captures](https://dl.acm.org/doi/10.1145/3757377.3763888)，会话：Generative Synthesis, Editing & Customization，公开索引匹配：0287
+- [Proteus-ID: ID-Consistent and Motion-Coherent Video Customization](https://dl.acm.org/doi/10.1145/3757377.3763949)，会话：Generative Synthesis, Editing & Customization，公开索引匹配：0288
+- [DreamID: High-Fidelity and Fast diffusion-based Face Swapping via Triplet ID Group Learning](https://dl.acm.org/doi/10.1145/3757377.3763963)，会话：Generative Synthesis, Editing & Customization，公开索引匹配：0289
+- [HiWave: Training-Free High-Resolution Image Generation via Wavelet-Based Diffusion Sampling](https://dl.acm.org/doi/10.1145/3757377.3763979)，会话：Generative Synthesis, Editing & Customization，公开索引匹配：0290
+- [Physics-Based Motion Imitation with Adversarial Differential Discriminators](https://dl.acm.org/doi/10.1145/3757377.3763819)，会话：Human Motion Synthesis & Interaction，公开索引匹配：0291
+- [Learning Human Motion with Temporally Conditional Mamba](https://dl.acm.org/doi/10.1145/3757377.3763948)，会话：Human Motion Synthesis & Interaction，公开索引匹配：0292
+- [SRBTrack: Terrain-Adaptive Tracking of a Single-Rigid-Body Character Using Momentum-Mapped Space-Time Optimization](https://dl.acm.org/doi/10.1145/3757377.3763823)，会话：Human Motion Synthesis & Interaction，公开索引匹配：0293
+- [Uni-Inter Unifying 3D Human Motion Synthesis Across Diverse Interaction Contexts](https://dl.acm.org/doi/10.1145/3757377.3763954)，会话：Human Motion Synthesis & Interaction，公开索引匹配：0294
+- [HOMA: Towards Generic Human-Object Interaction in Multimodal Driven Human Animation with Weak Conditions](https://dl.acm.org/doi/10.1145/3757377.3763861)，会话：Human Motion Synthesis & Interaction，公开索引匹配：0295
+- [CHOICE: Coordinated Human-Object Interaction in Cluttered Environments for Pick-and-Place Actions](https://dl.acm.org/doi/10.1145/3770746)，会话：Human Motion Synthesis & Interaction，公开索引匹配：0296
+- [RL-ACD: Reinforcement Learning-based Approximate Convex Decomposition](https://dl.acm.org/doi/10.1145/3763270)，会话：Shape Abstraction And Structural Analysis，公开索引匹配：0297
+- [ASIA: Adaptive 3D Segmentation using Few Image Annotations](https://dl.acm.org/doi/10.1145/3757377.3763821)，会话：Shape Abstraction And Structural Analysis，公开索引匹配：0298
+- [Light-SQ: Structure-aware Shape Abstraction with Superquadrics for Generated Meshes](https://dl.acm.org/doi/10.1145/3757377.3763835)，会话：Shape Abstraction And Structural Analysis，公开索引匹配：0299
+- [MATStruct: High-quality Medial Mesh Computation via Structure-aware Variational Optimization](https://dl.acm.org/doi/10.1145/3757377.3763840)，会话：Shape Abstraction And Structural Analysis，公开索引匹配：0300
+- [Temporally Smooth Mesh Extraction for Procedural Scenes with Long-Range Camera Trajectories using Spacetime Octrees](https://dl.acm.org/doi/10.1145/3757377.3763832)，会话：Shape Abstraction And Structural Analysis，公开索引匹配：0301
+- [Design for Descent: What Makes a Shape Grammar Easy to Optimize?](https://dl.acm.org/doi/10.1145/3757377.3764004)，会话：Shape Abstraction And Structural Analysis，公开索引匹配：0302
+- [LVT: Large-Scale Scene Reconstruction via Local View Transformers](https://dl.acm.org/doi/10.1145/3757377.3763838)，会话：Advanced Representations And Rendering For 3D Scenes，公开索引匹配：0303
+- [CityGo: Lightweight Urban Modeling and Rendering with Proxy Buildings and Residual Gaussians](https://dl.acm.org/doi/10.1145/3757377.3763866)，会话：Advanced Representations And Rendering For 3D Scenes，公开索引匹配：0304
+- [GSWT: Gaussian Splatting Wang Tiles](https://dl.acm.org/doi/10.1145/3757377.3763967)，会话：Advanced Representations And Rendering For 3D Scenes，公开索引匹配：0305
+- [Spectral-GS: Taming 3D Gaussian Splatting with Spectral Entropy](https://dl.acm.org/doi/10.1145/3757377.3763907)，会话：Advanced Representations And Rendering For 3D Scenes，公开索引匹配：0306
+- [A compact stochastic representation for Monte Carlo Path Traced images](https://dl.acm.org/doi/10.1145/3757377.3763846)，会话：Advanced Representations And Rendering For 3D Scenes，公开索引匹配：0307
+- [Editable Physically-based Reflections in Raytraced Gaussian Radiance Fields](https://dl.acm.org/doi/10.1145/3757377.3763971)，会话：Advanced Representations And Rendering For 3D Scenes，公开索引匹配：0308
+- [In-Context Brush: Zero-shot Customized Subject Insertion with Context-Aware Latent Space Manipulation](https://dl.acm.org/doi/10.1145/3757377.3763820)，会话：Diffusion-Based Image Editing & Manipulation，公开索引匹配：0309
+- [BlobCtrl: Taming Controllable Blob for Element-level Image Editing](https://dl.acm.org/doi/10.1145/3757377.3763897)，会话：Diffusion-Based Image Editing & Manipulation，公开索引匹配：0310
+- [ConsistEdit: Highly Consistent and Precise Training-free Visual Editing](https://dl.acm.org/doi/10.1145/3757377.3763909)，会话：Diffusion-Based Image Editing & Manipulation，公开索引匹配：0311
+- [Voost: A Unified and Scalable Diffusion Transformer for Bidirectional Virtual Try-On and Try-Off](https://dl.acm.org/doi/10.1145/3757377.3763940)，会话：Diffusion-Based Image Editing & Manipulation，公开索引匹配：0312
+- [DreamO: A Unified Framework for Image Customization](https://dl.acm.org/doi/10.1145/3757377.3763956)，会话：Diffusion-Based Image Editing & Manipulation，公开索引匹配：0313
+- [The Aging Multiverse: Generating Condition-Aware Facial Aging Tree via Training-Free Diffusion](https://dl.acm.org/doi/10.1145/3757377.3763988)，会话：Diffusion-Based Image Editing & Manipulation，公开索引匹配：0314
+- [Closed-form Cauchy Coordinates and Their Derivatives for 2D High-order Cages](https://dl.acm.org/doi/10.1145/3757377.3763886)，会话：Geometry Processing & Representations，公开索引匹配：0315
+- [Aerial Path Planning for Urban Geometry and Texture Co-Capture](https://dl.acm.org/doi/10.1145/3763292)，会话：Geometry Processing & Representations，公开索引匹配：0316
+- [Direct Rendering of Intrinsic Triangulations](https://dl.acm.org/doi/10.1145/3716314)，会话：Geometry Processing & Representations，公开索引匹配：0317
+- [Compact shape representation utilizing local surface similarities](https://dl.acm.org/doi/10.1145/3757377.3763880)，会话：Geometry Processing & Representations，公开索引匹配：0318
+- [NESI: Neural Explicit-Shape-Intersection-Based Geometry Representation](https://dl.acm.org/doi/10.1145/3742893)，会话：Geometry Processing & Representations，公开索引匹配：0319
+
+### SIGGRAPH_Asia 2026
+
+来源：[https://jiongchen.github.io/siggraph-asia-2026-technical-papers](https://jiongchen.github.io/siggraph-asia-2026-technical-papers)
+
+- [PART: Learning 3D Part Assembly and Retrieval with Transformers](https://dl.acm.org/doi/10.1145/3829340.3842152)，会话：3D Parts & Other Puzzles，公开索引匹配：待补齐
+- [OmniLatent: Unified Latent for 3D Part Modeling](https://dl.acm.org/doi/10.1145/3842538)，会话：3D Parts & Other Puzzles，公开索引匹配：待补齐
+- [PartLLM: A Unified Multimodal Foundation for 3D Part Segmentation](https://dl.acm.org/doi/10.1145/3842577)，会话：3D Parts & Other Puzzles，公开索引匹配：待补齐
+- [Generative Whimsy Jigsaws](https://dl.acm.org/doi/10.1145/3829340.3842213)，会话：3D Parts & Other Puzzles，公开索引匹配：待补齐
+- [Voronoi Scissors: Approximate Dissection of 2D Shapes with Continuous Optimization](https://dl.acm.org/doi/10.1145/3829340.3842173)，会话：3D Parts & Other Puzzles，公开索引匹配：待补齐
+- [Functionalization via Structure Completion and Motion Rectification](https://dl.acm.org/doi/10.1145/3829340.3842260)，会话：3D Parts & Other Puzzles，公开索引匹配：待补齐
+- [Procedural Neural Shading of Mesoscale Detail](https://dl.acm.org/doi/10.1145/3829340.3842341)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [Curvature-Aware Multi-Scale Gaussian Appearance Model for Fabric Flyaways](https://dl.acm.org/doi/10.1145/3829340.3842342)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [A Real-time, Multiscale and Procedural Feather Appearance Model](https://dl.acm.org/doi/10.1145/3811328)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation](https://dl.acm.org/doi/10.1145/3829340.3842181)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [MIKU: Material Invariance and Knowledge Unification for PBR Generation](https://dl.acm.org/doi/10.1145/3842521)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [Metalog Materials](https://dl.acm.org/doi/10.1145/3842563)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [Real-world Polarimetric Environment Map Dataset](https://dl.acm.org/doi/10.1145/3829340.3842262)，会话：Appearance Modeling and Rendering，公开索引匹配：待补齐
+- [Hamiltonian Two-Way Coupling of Nonlinear Waves and 3D Flows](https://dl.acm.org/doi/10.1145/3842540)，会话：Fluid & Multiphase Solvers，公开索引匹配：待补齐
+- [Machine Learning Operator Lexicon for Partial Differential Equation Solvers on Irregular and Sparse Domains](https://dl.acm.org/doi/10.1145/3829340.3842319)，会话：Fluid & Multiphase Solvers，公开索引匹配：待补齐
+- [An Extended Full GKS Formulation for High-Efficiency and Low-Memory Two-Phase Flow Simulation](https://dl.acm.org/doi/10.1145/3811290)，会话：Fluid & Multiphase Solvers，公开索引匹配：待补齐
+- [Kinetic Predicted-Moment Flux Reconstruction for High-Order High-Performance Fluid Simulation](https://dl.acm.org/doi/10.1145/3811292)，会话：Fluid & Multiphase Solvers，公开索引匹配：待补齐
+- [A practical partitioner for distributed simulations on sparse dynamic domains using optimal transport](https://dl.acm.org/doi/10.1145/3787521)，会话：Fluid & Multiphase Solvers，公开索引匹配：待补齐
+- [WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer](https://dl.acm.org/doi/10.1145/3829340.3842257)，会话：Fluid & Multiphase Solvers，公开索引匹配：待补齐
+- [Point Containment Queries on Trimmed Surfaces via Winding Numbers and Periodicity Lifting](https://dl.acm.org/doi/10.1145/3842519)，会话：Points and Surfaces，公开索引匹配：待补齐
+- [Robust Constrained Tetrahedralization with Steiner-point-free Boundaries](https://dl.acm.org/doi/10.1145/3829358)，会话：Points and Surfaces，公开索引匹配：待补齐
+- [Hypergraph Rotation Systems: A Unified Framework for Linked Knot Structures](https://dl.acm.org/doi/10.1145/3842537)，会话：Points and Surfaces，公开索引匹配：待补齐
+- [CSG Sweeps: Feature-aware sweep surfacing of deformable CSGs](https://dl.acm.org/doi/10.1145/3842580)，会话：Points and Surfaces，公开索引匹配：待补齐
+- [A Precision Controlled Surface-Surface Intersection Algorithm for NURBS](https://dl.acm.org/doi/10.1145/3806045)，会话：Points and Surfaces，公开索引匹配：待补齐
+- [CRAB: Cuboid-based Representation for As-built BIM from Point Clouds](https://dl.acm.org/doi/10.1145/3829340.3842245)，会话：Points and Surfaces，公开索引匹配：待补齐
+- [FaceRiff: Data-Efficient Unified Text-to-3D Face Asset Synthesis via Geometric Conditioning](https://dl.acm.org/doi/10.1145/3829340.3842358)，会话：Face, Head, Foot，公开索引匹配：待补齐
+- [MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models](https://dl.acm.org/doi/10.1145/3829340.3842189)，会话：Face, Head, Foot，公开索引匹配：待补齐
+- [Neural Face Manifolds: A Learned Space for Simulation-Ready Anatomical Face Models](https://dl.acm.org/doi/10.1145/3829340.3842339)，会话：Face, Head, Foot，公开索引匹配：待补齐
+- [STEER: Steerable Dyadic Head Avatars](https://dl.acm.org/doi/10.1145/3829340.3842271)，会话：Face, Head, Foot，公开索引匹配：待补齐
+- [PadFoot: Synthesizing Detailed Foot Motion from Body Motion Capture](https://dl.acm.org/doi/10.1145/3829340.3842178)，会话：Face, Head, Foot，公开索引匹配：待补齐
+- [Loopy: Seamless Video Loop Generation via Anchored Looping Shift of Positional Embedding](https://dl.acm.org/doi/10.1145/3842544)，会话：Generative Video and Editing，公开索引匹配：待补齐
+- [4DAnyone: Create Anyone in 4D from a Casual Monocular Video](https://dl.acm.org/doi/10.1145/3829340.3842274)，会话：Generative Video and Editing，公开索引匹配：待补齐
+- [EgoPlay: Event-Triggered Video Editing for Egocentric Streams](https://dl.acm.org/doi/10.1145/3829340.3842276)，会话：Generative Video and Editing，公开索引匹配：待补齐
+- [TokenDial: Continuous Attribute Control for Text-to-Video Generation in Visual Dial Space](https://dl.acm.org/doi/10.1145/3842548)，会话：Generative Video and Editing，公开索引匹配：待补齐
+- [Refocusing Any Video: Temporally Consistent Video Refocusing for Dynamic Focal Planes](https://dl.acm.org/doi/10.1145/3829340.3842326)，会话：Generative Video and Editing，公开索引匹配：待补齐
+- [VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning](https://dl.acm.org/doi/10.1145/3799902.3811208)，会话：Generative Video and Editing，公开索引匹配：待补齐
+- [EVA01: Unified Native 3D Understanding and Generation via Mixture-of-Transformers](https://dl.acm.org/doi/10.1145/3842532)，会话：Language Models and Video Generation，公开索引匹配：待补齐
+- [ABACUS: Adapting Unified Foundation Model for Count Image Understanding and Generation](https://dl.acm.org/doi/10.1145/3842572)，会话：Language Models and Video Generation，公开索引匹配：待补齐
+- [Long-Form Interleaved Visual Story Generation with Context-Curated Unified Models](https://dl.acm.org/doi/10.1145/3829340.3842345)，会话：Language Models and Video Generation，公开索引匹配：待补齐
+- [ShaderAgent: Self-Evolving Agentic Procedural Material Generation](https://dl.acm.org/doi/10.1145/3829340.3842164)，会话：Language Models and Video Generation，公开索引匹配：待补齐
+- [Many-Videos Browsing: Interactive Visualization of Generated Video Collections](https://dl.acm.org/doi/10.1145/3829340.3842229)，会话：Language Models and Video Generation，公开索引匹配：0001
+- [Automatic Sewing Pattern Layout by Graph-based Two-level Semantic Classification](https://dl.acm.org/doi/10.1145/3829340.3842171)，会话：Stitch in Time，公开索引匹配：待补齐
+- [GarmentHiFi: Hierarchically Modulated Diffusion for Fine-textured 3D Garment Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842237)，会话：Stitch in Time，公开索引匹配：待补齐
+- [HyperBones: Realtime Bone-driven Neural Garment Simulation with Hypernetwork Conditioning](https://dl.acm.org/doi/10.1145/3829340.3842321)，会话：Stitch in Time，公开索引匹配：待补齐
+- [Stitch Graphs for Interactive Modeling of Non-Local Knit Topologies](https://dl.acm.org/doi/10.1145/3842556)，会话：Stitch in Time，公开索引匹配：待补齐
+- [Learnable Persistent Wrinkle Formation in Cloth Simulation](https://dl.acm.org/doi/10.1145/3829340.3842308)，会话：Stitch in Time，公开索引匹配：待补齐
+- [graph2weave: Multi-Layer Weave as Deployable Architecture](https://dl.acm.org/doi/10.1145/3829340.3842226)，会话：Stitch in Time，公开索引匹配：待补齐
+- [InstructAV2AV: Instruction-Guided Audio-Video Joint Editing](https://dl.acm.org/doi/10.1145/3829340.3842153)，会话：Audio and Video，公开索引匹配：待补齐
+- [Encore: Infinite Audio-Video Generation with Adaptive Signal Routing](https://dl.acm.org/doi/10.1145/3829340.3842154)，会话：Audio and Video，公开索引匹配：待补齐
+- [Mutual Forcing: Dual-Mode Self-Evolution for Fast Autoregressive Audio-Video Character Generation](https://dl.acm.org/doi/10.1145/3829340.3842196)，会话：Audio and Video，公开索引匹配：待补齐
+- [StreamChar: Long-Horizon Streaming Character Audio-Video Generation with Decoupled Orchestration](https://dl.acm.org/doi/10.1145/3829340.3842221)，会话：Audio and Video，公开索引匹配：待补齐
+- [Uncertainty DMD: Restoring Diversity in Few-Step Autoregressive Video Distillation](https://dl.acm.org/doi/10.1145/3829340.3842228)，会话：Audio and Video，公开索引匹配：待补齐
+- [KeyTalking: Linguistic-Kinematic Keyframe Localization with Prior-Driven Parameter-Efficient Fine-Tuning and Hybrid Inference for Talking Head Generation](https://dl.acm.org/doi/10.1145/3829340.3842353)，会话：Audio and Video，公开索引匹配：待补齐
+- [UniffordInteractor: Reasoning the Unified Affordance for Human and Multi-Object Interaction](https://dl.acm.org/doi/10.1145/3842530)，会话：Human-object contacts，公开索引匹配：待补齐
+- [Surface Keypoint Representation for Multi-Object and Articulated Human-Object Interaction Generation](https://dl.acm.org/doi/10.1145/3829340.3842328)，会话：Human-object contacts，公开索引匹配：待补齐
+- [HarmoHOI: Harmonizing Appearance and 3D Motion for Multi-view Hand-Object Interaction Synthesis](https://dl.acm.org/doi/10.1145/3829340.3842156)，会话：Human-object contacts，公开索引匹配：待补齐
+- [CosmoH2G: A Hand-to-Gripper Transfer Dataset and Baseline Method for Object Manipulation with Complex Spatial Movements](https://dl.acm.org/doi/10.1145/3829340.3842182)，会话：Human-object contacts，公开索引匹配：待补齐
+- [InterMASH: A Unified Geometric Representation for Grasp Synthesis](https://dl.acm.org/doi/10.1145/3829340.3842336)，会话：Human-object contacts，公开索引匹配：待补齐
+- [DCGrasp: Distance-aware Controllable Grasp Generation](https://dl.acm.org/doi/10.1145/3829340.3842350)，会话：Human-object contacts，公开索引匹配：待补齐
+- [Image-Space Russian Roulette for Monte Carlo Rendering](https://dl.acm.org/doi/10.1145/3829340.3842204)，会话：Monte Carlo Rendering，公开索引匹配：待补齐
+- [Log-linear Kernel Cluster Distillation for Lightweight Neural Monte Carlo Denoising](https://dl.acm.org/doi/10.1145/3829340.3842233)，会话：Monte Carlo Rendering，公开索引匹配：待补齐
+- [Tabula Rasa: Monte Carlo estimation of unit-variance noise with controlled spatio-temporal correlation](https://dl.acm.org/doi/10.1145/3829340.3842317)，会话：Monte Carlo Rendering，公开索引匹配：待补齐
+- [Real-Time Neural Hair G-Buffer Anti-Aliasing](https://dl.acm.org/doi/10.1145/3829340.3842162)，会话：Monte Carlo Rendering，公开索引匹配：待补齐
+- [Regression multi-mipmaps for tessellation-free displacement ray tracing](https://dl.acm.org/doi/10.1145/3829340.3842351)，会话：Monte Carlo Rendering，公开索引匹配：待补齐
+- [Unified Gaussian Primitives for Scene Representation and Rendering](https://dl.acm.org/doi/10.1145/3829352)，会话：Monte Carlo Rendering，公开索引匹配：待补齐
+- [GestureFlow: Streaming Co-Speech Gesture Generation Model](https://dl.acm.org/doi/10.1145/3829340.3842355)，会话：Speech-Driven Animation，公开索引匹配：待补齐
+- [Personalizing Causal Audio-Driven Facial Motion via Dynamic Multi-modal Retrieval](https://dl.acm.org/doi/10.1145/3829340.3842356)，会话：Speech-Driven Animation，公开索引匹配：待补齐
+- [DynaConTalk: Wavelet-Constrained Diffusion for Long-Form and Controllable Holistic Co-Speech 3D Motion](https://dl.acm.org/doi/10.1145/3842553)，会话：Speech-Driven Animation，公开索引匹配：待补齐
+- [Generate Your Talking Avatar from Video Reference](https://dl.acm.org/doi/10.1145/3829340.3842286)，会话：Speech-Driven Animation，公开索引匹配：待补齐
+- [TalkFlow: Structured Latent Flow Matching for Speech Driven Holistic Motion Generation](https://dl.acm.org/doi/10.1145/3829340.3842366)，会话：Speech-Driven Animation，公开索引匹配：待补齐
+- [KM-Speaker: Keypoint-Based Style Control for High-Quality Speech-Driven 3D Facial Animation and Dialogue Localization](https://dl.acm.org/doi/10.1145/3829340.3842295)，会话：Speech-Driven Animation，公开索引匹配：待补齐
+- [Robust Deformation-based 3D Bijective Mapping through Differential Boundary Shape Matching](https://dl.acm.org/doi/10.1145/3842573)，会话：Caged Geometry and Deformations，公开索引匹配：待补齐
+- [Anisotropic Green Coordinates](https://dl.acm.org/doi/10.1145/3842502)，会话：Caged Geometry and Deformations，公开索引匹配：待补齐
+- [Domain-Varying 2D Green’s Functions for Cage-based Deformation](https://dl.acm.org/doi/10.1145/3829340.3842236)，会话：Caged Geometry and Deformations，公开索引匹配：待补齐
+- [Tight Quad-Dominant Tri-Quad Cage Construction for 3D Shapes](https://dl.acm.org/doi/10.1145/3842589)，会话：Caged Geometry and Deformations，公开索引匹配：待补齐
+- [Fast Cutting of Cage Based Deformation with Walk on Spheres](https://dl.acm.org/doi/10.1145/3799902.3811051)，会话：Caged Geometry and Deformations，公开索引匹配：待补齐
+- [Rotation-Equivariant Neural Jacobian Fields for Generalizable 3D Mesh Deformations](https://dl.acm.org/doi/10.1145/3829340.3842184)，会话：Caged Geometry and Deformations，公开索引匹配：待补齐
+- [PhysReflect: Geometry and Perception Guided Diffusion for Physically-Plausible Mirror Reflections](https://dl.acm.org/doi/10.1145/3829340.3842250)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Tele360: Real-Time Feed-forward Human Reconstruction from Sparse Unposed Cameras](https://dl.acm.org/doi/10.1145/3842578)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Capturing Rich Details of Human Eyes](https://dl.acm.org/doi/10.1145/3842575)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Artic-O: End-to-End Articulated Object Reconstruction via Latent Geometry Learning](https://dl.acm.org/doi/10.1145/3829340.3842320)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Asynchronous Multimodal View Synthesis with Probabilistic Temporal Encoding](https://dl.acm.org/doi/10.1145/3829340.3842258)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation](https://dl.acm.org/doi/10.1145/3842528)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Cascaded Non-Line-of-Sight Imaging](https://dl.acm.org/doi/10.1145/3842503)，会话：Computational Imaging & Capture，公开索引匹配：待补齐
+- [Energy-Controllable Time Integration for Elastodynamic Contact](https://dl.acm.org/doi/10.1145/3840297)，会话：Contact & Physical Interaction，公开索引匹配：待补齐
+- [Type-Free Global Intersection Analysis with Linear Displacement Fields](https://dl.acm.org/doi/10.1145/3842504)，会话：Contact & Physical Interaction，公开索引匹配：待补齐
+- [DiffPhD: A Unified Differentiable Solver for Projective Heterogeneous Materials in Elastodynamics with Contact-Rich GPU-Acceleration](https://dl.acm.org/doi/10.1145/3842497)，会话：Contact & Physical Interaction，公开索引匹配：待补齐
+- [MUSUBI: Musculoskeletal Control Using Torque-Space Exploration with Built-In Muscle Dynamics](https://dl.acm.org/doi/10.1145/3829340.3842169)，会话：Contact & Physical Interaction，公开索引匹配：待补齐
+- [S4R: Scaling for Rigid-Body Interpenetration Resolution](https://dl.acm.org/doi/10.1145/3842510)，会话：Contact & Physical Interaction，公开索引匹配：待补齐
+- [Plane-based Potential Contact Model for Robot Control on GPU](https://dl.acm.org/doi/10.1145/3829340.3842161)，会话：Contact & Physical Interaction，公开索引匹配：待补齐
+- [Differentiable Rendering for Specular Materials via Projected Specular Manifolds](https://dl.acm.org/doi/10.1145/3842514)，会话：Differentiable and Inverse Rendering，公开索引匹配：待补齐
+- [Video Numerical Continuation for Differentiable Inverse Rendering](https://dl.acm.org/doi/10.1145/3829340.3842219)，会话：Differentiable and Inverse Rendering，公开索引匹配：待补齐
+- [Inverse Rendering for Modeling with Line Primitives](https://dl.acm.org/doi/10.1145/3842527)，会话：Differentiable and Inverse Rendering，公开索引匹配：0004
+- [SwitchSplat: Learning Discrete Object States from Casually Captured Scenes](https://dl.acm.org/doi/10.1145/3829340.3842325)，会话：Differentiable and Inverse Rendering，公开索引匹配：待补齐
+- [Snapshot Polarimetric Display Inverse Rendering](https://dl.acm.org/doi/10.1145/3842531)，会话：Differentiable and Inverse Rendering，公开索引匹配：待补齐
+- [CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842283)，会话：3D Imaging and Reconstruction，公开索引匹配：待补齐
+- [RecGen3D: Reconstruction-Guided 3D Generation in a Shared Canonical Space](https://dl.acm.org/doi/10.1145/3829340.3842324)，会话：3D Imaging and Reconstruction，公开索引匹配：待补齐
+- [Modular Neural Image Signal Processing](https://dl.acm.org/doi/10.1145/3829340.3842331)，会话：3D Imaging and Reconstruction，公开索引匹配：待补齐
+- [RAWVAR: Visual Autoregressive Modeling for Color-Faithful Low-Light RAW Image Restoration](https://dl.acm.org/doi/10.1145/3842554)，会话：3D Imaging and Reconstruction，公开索引匹配：待补齐
+- [MVID: Feed-Forward Multi-View Intrinsic Image Decomposition](https://dl.acm.org/doi/10.1145/3829340.3842210)，会话：3D Imaging and Reconstruction，公开索引匹配：待补齐
+- [BridgeEdit: Scaling Bridge Models for Precise Image Editing](https://dl.acm.org/doi/10.1145/3829340.3842247)，会话：3D Imaging and Reconstruction，公开索引匹配：待补齐
+- [CADRec: Reconstructing a CAD Sequence Recursively with Localized Geometric Contexts](https://dl.acm.org/doi/10.1145/3842561)，会话：CAD and Generation，公开索引匹配：待补齐
+- [TempFit: Panoptic Symbol Spotting via Template Fitting](https://dl.acm.org/doi/10.1145/3842584)，会话：CAD and Generation，公开索引匹配：待补齐
+- [Multi-Agent CAD Code Generation](https://dl.acm.org/doi/10.1145/3799902.3811067)，会话：CAD and Generation，公开索引匹配：待补齐
+- [DecomVoxel: Harnessing 3D-Native Priors with Guided In-situ Denoising Optimization for Decompositional Scene Reconstruction](https://dl.acm.org/doi/10.1145/3842522)，会话：CAD and Generation，公开索引匹配：待补齐
+- [GALA: Geometry-Aware Language Model for Controllable Object Arrangement](https://dl.acm.org/doi/10.1145/3829340.3842289)，会话：CAD and Generation，公开索引匹配：待补齐
+- [CADKnitter: Compositional CAD Generation from Text and Geometry Guidance](https://dl.acm.org/doi/10.1145/3829340.3842261)，会话：CAD and Generation，公开索引匹配：待补齐
+- [RealSimLoop: Online Real-to-Sim Adaptation via Differentiable Reduced-Order Simulation with Vision Feedback](https://dl.acm.org/doi/10.1145/3829340.3842376)，会话：Elastic & Deformable Body Dynamics，公开索引匹配：待补齐
+- [Interactive Control of Large-Scale Ecosystem Simulation](https://dl.acm.org/doi/10.1145/3842499)，会话：Elastic & Deformable Body Dynamics，公开索引匹配：待补齐
+- [Semi-Implicit Pairwise Descent for Nonlocal Continuum Mechanics](https://dl.acm.org/doi/10.1145/3829340.3842222)，会话：Elastic & Deformable Body Dynamics，公开索引匹配：待补齐
+- [Beyond Kirchhoff–Love: A Volumetric Approach to Thin-Shell Mechanics](https://dl.acm.org/doi/10.1145/3842535)，会话：Elastic & Deformable Body Dynamics，公开索引匹配：待补齐
+- [Multi-level Quadrature for Projective Dynamics](https://dl.acm.org/doi/10.1145/3842501)，会话：Elastic & Deformable Body Dynamics，公开索引匹配：待补齐
+- [Vibrational Affine Body Dynamics](https://dl.acm.org/doi/10.1145/3842507)，会话：Elastic & Deformable Body Dynamics，公开索引匹配：待补齐
+- [DynOLAT: OLAT Video Prediction for Controllable Dynamic Full-Body Relighting](https://dl.acm.org/doi/10.1145/3842500)，会话：Sampling and Relighting，公开索引匹配：待补齐
+- [Z++: Temporal, Non-Uniform, and 3D Z Sampling](https://dl.acm.org/doi/10.1145/3842533)，会话：Sampling and Relighting，公开索引匹配：待补齐
+- [RelightFormer: Feed-forward Generative Transformer for Multiview Object Relighting](https://dl.acm.org/doi/10.1145/3829340.3842292)，会话：Sampling and Relighting，公开索引匹配：待补齐
+- [Geometric Antithetic Sampling for Rendering Spatiotemporally Modulated Light](https://dl.acm.org/doi/10.1145/3829340.3842310)，会话：Sampling and Relighting，公开索引匹配：待补齐
+- [JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling](https://dl.acm.org/doi/10.1145/3829340.3842252)，会话：Sampling and Relighting，公开索引匹配：待补齐
+- [LiveLight: Real-time Streaming Video Relighting with Interactive Control](https://dl.acm.org/doi/10.1145/3842529)，会话：Sampling and Relighting，公开索引匹配：待补齐
+- [Proximity3D: Shape from Capacitive Proximity on Sensing Manifold](https://dl.acm.org/doi/10.1145/3829340.3842340)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [Grasp in Gaussians: Fast Monocular Reconstruction of Dynamic Hand–Object Interactions](https://dl.acm.org/doi/10.1145/3829340.3842273)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [Event-Based Shape and Reflectance Acquisition Using the Refresh Line of a Single Off-the-Shelf Display](https://dl.acm.org/doi/10.1145/3842542)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [PIE-PS: Photometric Stereo from Physical Irradiance Event Streams](https://dl.acm.org/doi/10.1145/3829340.3842249)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [WildFab: Multi-Axis 3D Printing from Models in the Wild](https://dl.acm.org/doi/10.1145/3842574)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [Fabricating 3D Shapes by Shrinking-Thread Embroidery](https://dl.acm.org/doi/10.1145/3829340.3842253)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [Open-CHOIR: Open-World Contact-Aware 4D Hand–Object Interaction Reconstruction](https://dl.acm.org/doi/10.1145/3842509)，会话：Acquisition and Fabrication，公开索引匹配：待补齐
+- [ShotVerse: Advancing Cinematic Camera Control for Text-Driven Multi-Shot Video Creation](https://dl.acm.org/doi/10.1145/3829340.3842163)，会话：Directing the Video，公开索引匹配：待补齐
+- [Act2Cut: Continuous Multi-Shot Video Narrative Match on Action-Cut](https://dl.acm.org/doi/10.1145/3829340.3842179)，会话：Directing the Video，公开索引匹配：待补齐
+- [Mise-en-Video: Fine-Grained 3D Control for Multi-Shot Video Generation](https://dl.acm.org/doi/10.1145/3829340.3842208)，会话：Directing the Video，公开索引匹配：待补齐
+- [Smart-Insertion-V: Photorealistic Video Insertion via a Closed-Loop Feedback Dual-Stream Framework](https://dl.acm.org/doi/10.1145/3829340.3842168)，会话：Directing the Video，公开索引匹配：待补齐
+- [PhotoMaster: Learning Holistic Capture-Time Decisions for Guided Photography Reshooting](https://dl.acm.org/doi/10.1145/3842543)，会话：Directing the Video，公开索引匹配：待补齐
+- [An Eternal Irradiance Camera](https://dl.acm.org/doi/10.1145/3829340.3842234)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [Gint: A Device-Side Bytecode Interpreter for Portable GPU Kernel Programming](https://dl.acm.org/doi/10.1145/3829340.3842218)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [Instant Random Phase Holography with Parallax and Defocus Cues](https://dl.acm.org/doi/10.1145/3829340.3842293)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [HoOPOE: A Holography-Optimized Perceptual ObjectivE function](https://dl.acm.org/doi/10.1145/3829340.3842313)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio](https://dl.acm.org/doi/10.1145/3842565)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [ProXeek: Seeking and Leveraging Real-World Objects and Environments as Haptic Proxies for Virtual Reality through Multimodal Reasoning](https://dl.acm.org/doi/10.1145/3811349)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [Wave Casting for Hybrid-Scene Interactive Holography](https://dl.acm.org/doi/10.1145/3829340.3842287)，会话：Interaction, Holograms and Hardware，公开索引匹配：待补齐
+- [The Hyper-Observer: A Framework for Color Observer Classification](https://dl.acm.org/doi/10.1145/3829340.3842374)，会话：Textures, Reconstruction and Characters，公开索引匹配：待补齐
+- [Relightable Gaussian Splatting for Virtual Production Using Image-Based Illumination](https://dl.acm.org/doi/10.1145/3829340.3842200)，会话：Textures, Reconstruction and Characters，公开索引匹配：待补齐
+- [OceanXL: Large-scale Underwater 3D Gaussian Splatting via Block Partitioning and Adaptive Pruning](https://dl.acm.org/doi/10.1145/3829340.3842316)，会话：Textures, Reconstruction and Characters，公开索引匹配：待补齐
+- [Keyframe-Centric State-Space Modeling for Burst Image Super-Resolution](https://dl.acm.org/doi/10.1145/3829340.3842160)，会话：Textures, Reconstruction and Characters，公开索引匹配：待补齐
+- [X-CAMReg: Cross-Pose Camera-Group Registration for Multi-Pose Object Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842371)，会话：Textures, Reconstruction and Characters，公开索引匹配：待补齐
+- [Synthesizing Reactive Character Behaviors for Continuous Games via Programmatic Policy Search](https://dl.acm.org/doi/10.1145/3829340.3842379)，会话：Textures, Reconstruction and Characters，公开索引匹配：待补齐
+- [Structure–Color Disentangled Anime Hair Synthesis via Flow Line](https://dl.acm.org/doi/10.1145/3829340.3842227)，会话：Color & Diffusion Techniques，公开索引匹配：待补齐
+- [OmniRecolor: Compositional Multimodal Image Recoloring via Diffusion Flow Composition](https://dl.acm.org/doi/10.1145/3829340.3842291)，会话：Color & Diffusion Techniques，公开索引匹配：待补齐
+- [DiffusionOPD: A Unified Perspective of On-Policy Distillation in Diffusion Models](https://dl.acm.org/doi/10.1145/3829340.3842368)，会话：Color & Diffusion Techniques，公开索引匹配：待补齐
+- [CRAFT: Constrained Reward via Attention Fine-Tuning for Subject Personalization without Composed Targets](https://dl.acm.org/doi/10.1145/3829340.3842238)，会话：Color & Diffusion Techniques，公开索引匹配：待补齐
+- [Steering Diffusion Models via Color-Activating Noise Patches for Controllable Image Synthesis](https://dl.acm.org/doi/10.1145/3842498)，会话：Color & Diffusion Techniques，公开索引匹配：待补齐
+- [Shedding Light: A Benchmark for Evaluating Lighting Understanding in Generative Image Models](https://dl.acm.org/doi/10.1145/3842579)，会话：Color & Diffusion Techniques，公开索引匹配：待补齐
+- [A Purely Algebraic Solver for Locally Stiff Linear Systems](https://dl.acm.org/doi/10.1145/3829340.3842242)，会话：Efficient Data Structures and Algorithms，公开索引匹配：待补齐
+- [Discovering High Level Patterns from Simulation Traces](https://dl.acm.org/doi/10.1145/3829340.3842269)，会话：Efficient Data Structures and Algorithms，公开索引匹配：待补齐
+- [Assembly-aware Tiling for Standing Polyominoes](https://dl.acm.org/doi/10.1145/3829340.3842268)，会话：Efficient Data Structures and Algorithms，公开索引匹配：待补齐
+- [Providing Rapid Design Feedback for 3D Obstacle Course Games Using Constrained Solvability Queries](https://dl.acm.org/doi/10.1145/3829340.3842354)，会话：Efficient Data Structures and Algorithms，公开索引匹配：待补齐
+- [GLOSS: Geometric Local Self-Similarity Learning for Faithful Reference-Guided Texture Fill](https://dl.acm.org/doi/10.1145/3829340.3842197)，会话：Efficient Data Structures and Algorithms，公开索引匹配：待补齐
+- [Validity-Assured Regeneration of Parametric Solid Modeling](https://dl.acm.org/doi/10.1145/3829340.3842251)，会话：Efficient Data Structures and Algorithms，公开索引匹配：待补齐
+- [Compact Split-Lohmann Lens via Dual-domain Phase Optimization](https://dl.acm.org/doi/10.1145/3829340.3842337)，会话：Gaze, Lenses, and XR，公开索引匹配：待补齐
+- [IntentGaze: Task-Aligned Gaze Correction for Stable and Responsive Gaze Interaction in XR](https://dl.acm.org/doi/10.1145/3842586)，会话：Gaze, Lenses, and XR，公开索引匹配：待补齐
+- [Low Latency Gaze Tracking via Latent Optical Sensing](https://dl.acm.org/doi/10.1145/3829340.3842266)，会话：Gaze, Lenses, and XR，公开索引匹配：待补齐
+- [Efficient Nano-Optical Eye Tracking for Smart Glasses](https://dl.acm.org/doi/10.1145/3829340.3842311)，会话：Gaze, Lenses, and XR，公开索引匹配：待补齐
+- [Learned pi metalens for wide-field-of-view near-infrared imaging](https://dl.acm.org/doi/10.1145/3842569)，会话：Gaze, Lenses, and XR，公开索引匹配：待补齐
+- [LieOptics: A Ray-Free Framework for Optical Modeling and Analysis](https://dl.acm.org/doi/10.1145/3829340.3842359)，会话：Gaze, Lenses, and XR，公开索引匹配：待补齐
+- [CuACD: A Fully GPU-Resident Approximate Convex Decomposition](https://dl.acm.org/doi/10.1145/3829340.3842217)，会话：Geometry and Topology，公开索引匹配：待补齐
+- [OmniFaceRig: Fully Automatic Inner-Mouth-Aware Face Rigging Across Diverse 3D Character Topologies](https://dl.acm.org/doi/10.1145/3842582)，会话：Geometry and Topology，公开索引匹配：待补齐
+- [GPU-Accelerated Reissner--Mindlin Homogenization for Shellular Unit Cells from Implicit Geometry](https://dl.acm.org/doi/10.1145/3842517)，会话：Geometry and Topology，公开索引匹配：待补齐
+- [UVFaceFusion: Fast Multi-view Topologically Consistent Face Reconstruction in the Wild via UV-space Neural Fusion](https://dl.acm.org/doi/10.1145/3842523)，会话：Geometry and Topology，公开索引匹配：待补齐
+- [TrajVG: 3D Trajectory-Coupled Visual Geometry Learning](https://dl.acm.org/doi/10.1145/3799902.3811184)，会话：Geometry and Topology，公开索引匹配：待补齐
+- [3D Teeth Shape Reconstruction from a Single Face Image](https://dl.acm.org/doi/10.1145/3829340.3842334)，会话：Geometry and Topology，公开索引匹配：待补齐
+- [ControlGS: Conditioning Neural Gaussians for Downstream-Processing–Aware XR Rendering](https://dl.acm.org/doi/10.1145/3829340.3842281)，会话：Applications of Gaussian Splatting，公开索引匹配：待补齐
+- [Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis](https://dl.acm.org/doi/10.1145/3799902.3811132)，会话：Applications of Gaussian Splatting，公开索引匹配：待补齐
+- [Structure-Aware Gaussian Representation for Interactive Fluid Rendering](https://dl.acm.org/doi/10.1145/3829340.3842255)，会话：Applications of Gaussian Splatting，公开索引匹配：待补齐
+- [Path-Traced Inverse Rendering with Global Illumination in 3D Gaussian Fields](https://dl.acm.org/doi/10.1145/3842545)，会话：Applications of Gaussian Splatting，公开索引匹配：待补齐
+- [GS-PI: An Optimization-Decoupled Appearance Decomposition Approach for Generating PBR Gaussian Assets](https://dl.acm.org/doi/10.1145/3829340.3842264)，会话：Applications of Gaussian Splatting，公开索引匹配：待补齐
+- [X-Splat: Unified Gaussian Splatting for Joint RGB and X-ray 3D Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842177)，会话：Applications of Gaussian Splatting，公开索引匹配：0002
+- [TiCHPolyU: Polygonal Urban Reconstruction via Tight Convex Hull](https://dl.acm.org/doi/10.1145/3842555)，会话：Mesh Reconstruction and Deformation，公开索引匹配：待补齐
+- [Quad-mesh based isogonal nets and computational design](https://dl.acm.org/doi/10.1145/3842568)，会话：Mesh Reconstruction and Deformation，公开索引匹配：待补齐
+- [TopoSurfel: Closing the Loop between Gaussian Surfels and Meshes for Surface Reconstruction](https://dl.acm.org/doi/10.1145/3842512)，会话：Mesh Reconstruction and Deformation，公开索引匹配：待补齐
+- [ADELE - Adaptive Delaunay Grids for High-Fidelity Mesh-Native Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842214)，会话：Mesh Reconstruction and Deformation，公开索引匹配：待补齐
+- [Efficient Offset Mesh Generation with Preserved Features and Boundaries](https://dl.acm.org/doi/10.1145/3832781)，会话：Mesh Reconstruction and Deformation，公开索引匹配：待补齐
+- [MeRM: Large Mesh Reconstruction Model via Neural Geometry Tokens](https://dl.acm.org/doi/10.1145/3842581)，会话：Mesh Reconstruction and Deformation，公开索引匹配：待补齐
+- [Length-varying Neural Motion Stitching via Cluster Transition Graph](https://dl.acm.org/doi/10.1145/3842516)，会话：Motion Synthesis & Style，公开索引匹配：待补齐
+- [ProAct: Harnessing Streaming Motion Generation and Agentic Reasoning for Realtime Embodied Social Interaction](https://dl.acm.org/doi/10.1145/3842576)，会话：Motion Synthesis & Style，公开索引匹配：待补齐
+- [Cartoon Motion Model](https://dl.acm.org/doi/10.1145/3829340.3842315)，会话：Motion Synthesis & Style，公开索引匹配：待补齐
+- [CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control](https://dl.acm.org/doi/10.1145/3829340.3842188)，会话：Motion Synthesis & Style，公开索引匹配：待补齐
+- [LatentDance: Towards Realistic and Dynamic Character Animation via Identity-Aware Motion Representation](https://dl.acm.org/doi/10.1145/3829340.3842191)，会话：Motion Synthesis & Style，公开索引匹配：待补齐
+- [Learning Kinematic Frequency-Aware Disentanglement for Motion Style Transfer and Editing](https://dl.acm.org/doi/10.1145/3829340.3842231)，会话：Motion Synthesis & Style，公开索引匹配：待补齐
+- [SIA: Selective Image Analogy](https://dl.acm.org/doi/10.1145/3829340.3842205)，会话：Precise Image & Video Editing，公开索引匹配：待补齐
+- [RigIt: Precise Interactive Articulation of Objects in Images](https://dl.acm.org/doi/10.1145/3829340.3842367)，会话：Precise Image & Video Editing，公开索引匹配：待补齐
+- [HarmonyText: Harmonious Scene Text Editing via Reverse-to-Refined Pair Synthesis and Region-Decoupled Frequency Learning](https://dl.acm.org/doi/10.1145/3829340.3842375)，会话：Precise Image & Video Editing，公开索引匹配：待补齐
+- [Geometry-Instructed Video Editing](https://dl.acm.org/doi/10.1145/3829340.3842304)，会话：Precise Image & Video Editing，公开索引匹配：待补齐
+- [VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching](https://dl.acm.org/doi/10.1145/3799902.3811065)，会话：Precise Image & Video Editing，公开索引匹配：待补齐
+- [ImageUnwrap: Single-View Dense UV Parameterization for Controllable Material Editing](https://dl.acm.org/doi/10.1145/3829340.3842254)，会话：Precise Image & Video Editing，公开索引匹配：待补齐
+- [Gauge-Equivariant Attention for Rotation-Stable 360° Scene Understanding](https://dl.acm.org/doi/10.1145/3842525)，会话：4D and World Models，公开索引匹配：待补齐
+- [Interactive Panoramic World Exploration via Camera Control](https://dl.acm.org/doi/10.1145/3829340.3842301)，会话：4D and World Models，公开索引匹配：待补齐
+- [SpatialCrafter: Single-Image World Modeling with Generative 3D Proxies](https://dl.acm.org/doi/10.1145/3829340.3842158)，会话：4D and World Models，公开索引匹配：待补齐
+- [Geometry-Aware Implicit Memory for Video World Models](https://dl.acm.org/doi/10.1145/3829340.3842346)，会话：4D and World Models，公开索引匹配：待补齐
+- [RealMe: Immersive Volumetric Video from Minimal Captures](https://dl.acm.org/doi/10.1145/3829340.3842349)，会话：4D and World Models，公开索引匹配：待补齐
+- [SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking](https://dl.acm.org/doi/10.1145/3799902.3811183)，会话：4D and World Models，公开索引匹配：待补齐
+- [AnimalLift: Reconstructing Animatable 3D Animals from a Single Image by Learning Canonical Shape, Texture, and Fur Maps](https://dl.acm.org/doi/10.1145/3829340.3842155)，会话：From a Single Image to 3D and 4D Worlds，公开索引匹配：待补齐
+- [PAct: Part-Decomposed Single-View Articulated Object Generation](https://dl.acm.org/doi/10.1145/3829340.3842230)，会话：From a Single Image to 3D and 4D Worlds，公开索引匹配：待补齐
+- [REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image](https://dl.acm.org/doi/10.1145/3829340.3842240)，会话：From a Single Image to 3D and 4D Worlds，公开索引匹配：待补齐
+- [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://dl.acm.org/doi/10.1145/3829340.3842290)，会话：From a Single Image to 3D and 4D Worlds，公开索引匹配：待补齐
+- [SNAP: 3D Portrait Pose Recommendation via Parametric Flow Matching](https://dl.acm.org/doi/10.1145/3829340.3842294)，会话：From a Single Image to 3D and 4D Worlds，公开索引匹配：待补齐
+- [Lift4D: Harmonizing Single-View 3D Estimation for 4D Reconstruction In-the-Wild](https://dl.acm.org/doi/10.1145/3829340.3842278)，会话：From a Single Image to 3D and 4D Worlds，公开索引匹配：待补齐
+- [PureLight: Learning Complex Luminaires with Light Tracing](https://dl.acm.org/doi/10.1145/3829340.3842314)，会话：Real-Time Rendering，公开索引匹配：待补齐
+- [OctaOctree Neural Radiosity for Real-time Glossy Material Rendering in Static Scenes](https://dl.acm.org/doi/10.1145/3829340.3842363)，会话：Real-Time Rendering，公开索引匹配：待补齐
+- [Real-Time Light-Field Path Tracing for 3D Displays via Sparse Spatial-Angular-Temporal Reconstruction](https://dl.acm.org/doi/10.1145/3799902.3811158)，会话：Real-Time Rendering，公开索引匹配：待补齐
+- [SCom DAG: compact representation of spatial data for real-time rendering](https://dl.acm.org/doi/10.1145/3811365)，会话：Real-Time Rendering，公开索引匹配：待补齐
+- [Diffusion Restore: Real-Time Markov Chain Monte Carlo Light Transport](https://dl.acm.org/doi/10.1145/3829340.3842151)，会话：Real-Time Rendering，公开索引匹配：待补齐
+- [FreeME: Target-Buffer-Free Mobile Extrapolation for Rendered Frames](https://dl.acm.org/doi/10.1145/3829340.3842195)，会话：Real-Time Rendering，公开索引匹配：待补齐
+- [GreenScapes: Optimized Vegetation Configurations in Cities](https://dl.acm.org/doi/10.1145/3829340.3842288)，会话：Whole Worlds，公开索引匹配：0005
+- [ArtiAtlas: A Holistic Ecosystem for Diverse 3D Articulation Modeling](https://dl.acm.org/doi/10.1145/3829340.3842377)，会话：Whole Worlds，公开索引匹配：待补齐
+- [SiZeUp: Fast 3D Proxy from Aerial Images via Depth Ordinal Loss](https://dl.acm.org/doi/10.1145/3829340.3842244)，会话：Whole Worlds，公开索引匹配：待补齐
+- [PanoWorld: A Generative Spatial World Model for Consistent Whole-House Panorama Synthesis](https://dl.acm.org/doi/10.1145/3829340.3842364)，会话：Whole Worlds，公开索引匹配：待补齐
+- [VDAWorld: World Modelling via VLM-Directed Abstraction and Simulation](https://dl.acm.org/doi/10.1145/3829340.3842272)，会话：Whole Worlds，公开索引匹配：待补齐
+- [AnyRecon: Arbitrary-View 3D Reconstruction with Video Diffusion Model](https://dl.acm.org/doi/10.1145/3829340.3842327)，会话：Whole Worlds，公开索引匹配：待补齐
+- [EditViaComp: Pair-Free 3D Editing via Masked Latent Completion](https://dl.acm.org/doi/10.1145/3829340.3842225)，会话：3D Editing，公开索引匹配：待补齐
+- [Feedforward 3D Editing Learns from Semantic-Part Transformation](https://dl.acm.org/doi/10.1145/3829340.3842270)，会话：3D Editing，公开索引匹配：待补齐
+- [Learning 3D Editing without Paired Supervision via Generative Prior Distillation](https://dl.acm.org/doi/10.1145/3829340.3842352)，会话：3D Editing，公开索引匹配：待补齐
+- [Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain](https://dl.acm.org/doi/10.1145/3842524)，会话：3D Editing，公开索引匹配：待补齐
+- [Make-It-Poseable: Feed-forward Latent Posing Model for 3D Characters](https://dl.acm.org/doi/10.1145/3829340.3842211)，会话：3D Editing，公开索引匹配：待补齐
+- [TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion](https://dl.acm.org/doi/10.1145/3829340.3842183)，会话：3D Editing，公开索引匹配：待补齐
+- [GeoWeave: Learning Reliable Cross-View Dependencies for Feed-Forward 3D Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842209)，会话：3D Editing，公开索引匹配：待补齐
+- [Lanczos Advection: Near-Orthogonal Semi-Lagrangian Reconstruction for Fluid Simulation](https://dl.acm.org/doi/10.1145/3842541)，会话：Fluid Phenomena & Simulation，公开索引匹配：待补齐
+- [Flamescapes: Simulating the Wildlandfire Urban Interface](https://dl.acm.org/doi/10.1145/3842518)，会话：Fluid Phenomena & Simulation，公开索引匹配：待补齐
+- [Implicit velocity projection method for incompressible SPH fluids](https://dl.acm.org/doi/10.1145/3829340.3842220)，会话：Fluid Phenomena & Simulation，公开索引匹配：待补齐
+- [Divisor Dynamics for Surface Fluid Simulation](https://dl.acm.org/doi/10.1145/3829340.3842224)，会话：Fluid Phenomena & Simulation，公开索引匹配：待补齐
+- [Neural Codec for Skeletal Animation Compression](https://dl.acm.org/doi/10.1145/3829340.3842192)，会话：Fluid Phenomena & Simulation，公开索引匹配：待补齐
+- [BubbleGym: A Practical Shape-to-Frequency Model for Acoustic Bubbles](https://dl.acm.org/doi/10.1145/3829340.3842193)，会话：Fluid Phenomena & Simulation，公开索引匹配：待补齐
+- [Recurrent Dynamic Range Extension](https://dl.acm.org/doi/10.1145/3829340.3842175)，会话：High Dynamic Range and Video，公开索引匹配：待补齐
+- [Generating HDR Video from SDR Video](https://dl.acm.org/doi/10.1145/3829340.3842206)，会话：High Dynamic Range and Video，公开索引匹配：待补齐
+- [AROMA : Augmented Reality Optimized Tone Mapping](https://dl.acm.org/doi/10.1145/3842539)，会话：High Dynamic Range and Video，公开索引匹配：待补齐
+- [SwiftFusion: Towards Motion-Robust and Efficient 4K HDR Fusion](https://dl.acm.org/doi/10.1145/3842557)，会话：High Dynamic Range and Video，公开索引匹配：待补齐
+- [LUMEN: Geometry-Guided Diffusion Model for Spatially-Varying HDR Illumination Estimation](https://dl.acm.org/doi/10.1145/3829340.3842306)，会话：High Dynamic Range and Video，公开索引匹配：待补齐
+- [Perceptual Color Experience on Conventional and AR Displays across Color Gamut and Ambient Luminance](https://dl.acm.org/doi/10.1145/3829340.3842215)，会话：High Dynamic Range and Video，公开索引匹配：待补齐
+- [SkyAnchor: Updating Metric-Scale Aerial 3D Gaussian Scenes from Unposed Ground-View Sequences](https://dl.acm.org/doi/10.1145/3829340.3842199)，会话：View Synthesis with Gaussian Splatting，公开索引匹配：待补齐
+- [PN-GS: Taming Wide-Parallax Gaussian Splatting via Bi-Level Pose-Gaussian Nested Optimization](https://dl.acm.org/doi/10.1145/3829340.3842297)，会话：View Synthesis with Gaussian Splatting，公开索引匹配：待补齐
+- [OMEGA-Avatar: One-shot Modeling of 360° Gaussian Avatars](https://dl.acm.org/doi/10.1145/3829340.3842298)，会话：View Synthesis with Gaussian Splatting，公开索引匹配：待补齐
+- [WildAnySplat: Feed-Forward 3D Gaussian Splatting in the Wild](https://dl.acm.org/doi/10.1145/3829340.3842323)，会话：View Synthesis with Gaussian Splatting，公开索引匹配：待补齐
+- [InfiniSplat: Implicit Gaussian Decoding for Large-Baseline Monocular View Synthesis](https://dl.acm.org/doi/10.1145/3842585)，会话：View Synthesis with Gaussian Splatting，公开索引匹配：待补齐
+- [Metric-Aware 3DGS Pruning via Differentiable Parameter Editing](https://dl.acm.org/doi/10.1145/3829340.3842263)，会话：View Synthesis with Gaussian Splatting，公开索引匹配：待补齐
+- [Joint Orientation and Weight Optimization for Robust Watertight Reconstruction from Unoriented Points](https://dl.acm.org/doi/10.1145/3842515)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [Efficient and Robust Seamless Parametrization](https://dl.acm.org/doi/10.1145/3842536)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [Nonlinear Multigrid for Injective Embedding](https://dl.acm.org/doi/10.1145/3799902.3811111)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing](https://dl.acm.org/doi/10.1145/3842560)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [Neural Field Processing on Surfaces](https://dl.acm.org/doi/10.1145/3829340.3842300)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [Neural Centroidal Voronoi Tessellations](https://dl.acm.org/doi/10.1145/3842505)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [SCOPE: Scale-Consistent One-Pass Estimation of 3D Geometry](https://dl.acm.org/doi/10.1145/3799902.3811149)，会话：Embeddings, Tessellations, and Fields，公开索引匹配：待补齐
+- [Spectral Rendering Without a Spectral Renderer: Learned Spectral Codes for RGB Pipelines](https://dl.acm.org/doi/10.1145/3842506)，会话：Light Transport，公开索引匹配：待补齐
+- [Stealthy Blue Noise](https://dl.acm.org/doi/10.1145/3842562)，会话：Light Transport，公开索引匹配：待补齐
+- [Spectral Theory of Light Transport Operators](https://dl.acm.org/doi/10.1145/3774756)，会话：Light Transport，公开索引匹配：待补齐
+- [Gaussian Light Transport](https://dl.acm.org/doi/10.1145/3829340.3842373)，会话：Light Transport，公开索引匹配：待补齐
+- [Macrofacet Theory for Gaussian Process Statistical Surfaces](https://dl.acm.org/doi/10.1145/3842571)，会话：Light Transport，公开索引匹配：待补齐
+- [Pixel-Light Attention for Neural Many-Light Importance Sampling](https://dl.acm.org/doi/10.1145/3842511)，会话：Light Transport，公开索引匹配：待补齐
+- [FocalGS: Adaptive Focal 3D Gaussian Splatting for Continuous Zoom Rendering](https://dl.acm.org/doi/10.1145/3829340.3842186)，会话：More Splats, Bigger Views，公开索引匹配：待补齐
+- [VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting](https://dl.acm.org/doi/10.1145/3829340.3842198)，会话：More Splats, Bigger Views，公开索引匹配：待补齐
+- [Track4D-Calib: Track-Driven Geometric Closure for 4D Camera-Array Calibration](https://dl.acm.org/doi/10.1145/3829340.3842348)，会话：More Splats, Bigger Views，公开索引匹配：待补齐
+- [Gameleon: Gaussianizing Point Clouds for On-Demand 4D Performance](https://dl.acm.org/doi/10.1145/3829340.3842343)，会话：More Splats, Bigger Views，公开索引匹配：待补齐
+- [DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation](https://dl.acm.org/doi/10.1145/3811390)，会话：More Splats, Bigger Views，公开索引匹配：待补齐
+- [Designing Animatable Stylized Characters with Multi-Layer 3D Gaussians](https://dl.acm.org/doi/10.1145/3829340.3842267)，会话：More Splats, Bigger Views，公开索引匹配：待补齐
+- [AnyAct: Towards Human Reenactment of Character Motion From Video](https://dl.acm.org/doi/10.1145/3829340.3842180)，会话：Motion Capture，公开索引匹配：待补齐
+- [DirtyMoCap: Robust Motion Capture from Unconstrained Markers](https://dl.acm.org/doi/10.1145/3829340.3842330)，会话：Motion Capture，公开索引匹配：待补齐
+- [End-to-End Motion Capture for Arbitrary Skeletons](https://dl.acm.org/doi/10.1145/3842550)，会话：Motion Capture，公开索引匹配：待补齐
+- [Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video](https://dl.acm.org/doi/10.1145/3829340.3842338)，会话：Motion Capture，公开索引匹配：待补齐
+- [DanceHMR: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos](https://dl.acm.org/doi/10.1145/3829340.3842190)，会话：Motion Capture，公开索引匹配：待补齐
+- [ViPS: Video-informed Pose Spaces for Auto-Rigged Meshes](https://dl.acm.org/doi/10.1145/3842549)，会话：Motion Capture，公开索引匹配：待补齐
+- [CLOTHO: Canonicalizing IMUs from Loose Inertial Garments for Accurate Human Motion Tracking](https://dl.acm.org/doi/10.1145/3842534)，会话：Motion Capture，公开索引匹配：待补齐
+- [Unified Long-Short Flow Maps for Fast Generation](https://dl.acm.org/doi/10.1145/3829340.3842248)，会话：Creative Synthesis，公开索引匹配：待补齐
+- [AuraLuxMuse: Adaptive Fusion Modeling for Aesthetic Stage Lighting Design with Music and Expert Guidance](https://dl.acm.org/doi/10.1145/3829340.3842259)，会话：Creative Synthesis，公开索引匹配：待补齐
+- [SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space](https://dl.acm.org/doi/10.1145/3829340.3842307)，会话：Creative Synthesis，公开索引匹配：待补齐
+- [FlowAR-BRep: Interleaved Autoregression and Flow Matching for Single-Stage B-Rep Generation](https://dl.acm.org/doi/10.1145/3829340.3842332)，会话：Creative Synthesis，公开索引匹配：待补齐
+- [IndusFuse: Contour-Guided Creative Synthesis for Industrial Design](https://dl.acm.org/doi/10.1145/3829340.3842335)，会话：Creative Synthesis，公开索引匹配：待补齐
+- [CuCaT: Cut-Structured Camera Trajectory Generation for Dance Music Videos](https://dl.acm.org/doi/10.1145/3829340.3842347)，会话：Creative Synthesis，公开索引匹配：待补齐
+- [PolyFlow: Continuous Topology Embedding Flow Matching for Artist-style Mesh Generation](https://dl.acm.org/doi/10.1145/3829340.3842265)，会话：Meshes, Flows, Splats, and Materials，公开索引匹配：待补齐
+- [SeamFlow: Structure-Aware Flow Matching on Edge Probabilities for Artist-Like UV Unwrapping](https://dl.acm.org/doi/10.1145/3829340.3842329)，会话：Meshes, Flows, Splats, and Materials，公开索引匹配：待补齐
+- [Grounding Gaussian Splatting Geometry with Stochastic Solids](https://dl.acm.org/doi/10.1145/3829340.3842166)，会话：Meshes, Flows, Splats, and Materials，公开索引匹配：待补齐
+- [PEAR: Pixel-aligned Expressive humAn mesh Recovery](https://dl.acm.org/doi/10.1145/3799902.3811096)，会话：Meshes, Flows, Splats, and Materials，公开索引匹配：待补齐
+- [M$^3$: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM](https://dl.acm.org/doi/10.1145/3829340.3842372)，会话：Meshes, Flows, Splats, and Materials，公开索引匹配：待补齐
+- [Neural Surrogate-Driven Inverse Design of Nonlinear Heterogeneous Metamaterials](https://dl.acm.org/doi/10.1145/3829340.3842361)，会话：Meshes, Flows, Splats, and Materials，公开索引匹配：待补齐
+- [ReCHOIR: Contact-guided Human Object Interaction Retargeting to Diverse Characters](https://dl.acm.org/doi/10.1145/3842567)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [DMP: Directable Motion Retargeting through Motion Paraphrasing](https://dl.acm.org/doi/10.1145/3829359)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [UniMate: One Unified Model to Animate Diverse Skeletons](https://dl.acm.org/doi/10.1145/3829340.3842216)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [Skinned Motion Retargeting via Artifact-driven Kinematic Prior Refinement](https://dl.acm.org/doi/10.1145/3842552)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [A Unified Conditional Flow for Motion Generation, Editing, and Intra-Structural Retargeting](https://dl.acm.org/doi/10.1145/3842508)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [TailorRig: Controllable and Structured Auxiliary Skeleton Generation for Garment-Aware Rigging](https://dl.acm.org/doi/10.1145/3829340.3842223)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [GaussiAnimate: Rig Animatable Categories with Level of Dynamics](https://dl.acm.org/doi/10.1145/3829340.3842296)，会话：Retargeting & Rigging，公开索引匹配：待补齐
+- [Dual-Camera Multi-Reference Smartphone Super-Resolution](https://dl.acm.org/doi/10.1145/3829340.3842303)，会话：Scaling Up Resolution，公开索引匹配：待补齐
+- [HiTexBank: High-Resolution Texturing with Sparse 3D Spatial Banks](https://dl.acm.org/doi/10.1145/3829340.3842369)，会话：Scaling Up Resolution，公开索引匹配：待补齐
+- [AnyStitch: Generative Large Parallax Image Stitching](https://dl.acm.org/doi/10.1145/3842587)，会话：Scaling Up Resolution，公开索引匹配：待补齐
+- [UltraTex: Unleashing 2K Multi-View Diffusion for 3D Texturing](https://dl.acm.org/doi/10.1145/3829340.3842299)，会话：Scaling Up Resolution，公开索引匹配：待补齐
+- [UMA: Ultra-detailed Human Avatars via Multi-level Surface Alignment](https://dl.acm.org/doi/10.1145/3829365)，会话：Scaling Up Resolution，公开索引匹配：待补齐
+- [Controllable Virtual Try-On via Video Generative Models](https://dl.acm.org/doi/10.1145/3829340.3842370)，会话：Scaling Up Resolution，公开索引匹配：待补齐
+- [TORO Curves: G^2 Interpolating Curve with Maximum Curvature Control](https://dl.acm.org/doi/10.1145/3842551)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [FlowLoops: Robustly Extracting Descriptive Curve Networks from Standard Triangle Meshes](https://dl.acm.org/doi/10.1145/3829340.3842235)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [RBF Your SDF: Radial Basis Function Interpolation of Signed Distance Fields with Implied Tangent Points](https://dl.acm.org/doi/10.1145/3829340.3842207)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [OffsetAxis: UDF Mesh Reconstruction via Offset-Volume Medial Axis Extraction](https://dl.acm.org/doi/10.1145/3829340.3842256)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [Extremum Sum Proximity Potential](https://dl.acm.org/doi/10.1145/3829340.3842312)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [Ortho-arc Curves: Generative Design of Developable Bands and Polygonal Tubes](https://dl.acm.org/doi/10.1145/3842570)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [CGGT: Curve-Grounded Geometry Transformer for 3D Parametric Curve Reconstruction](https://dl.acm.org/doi/10.1145/3829340.3842167)，会话：Curves and Surfaces，公开索引匹配：待补齐
+- [Beyond Pixels: Visual Metaphor Transfer via Schema-Driven Agentic Reasoning](https://dl.acm.org/doi/10.1145/3829340.3842174)，会话：Image Generation，公开索引匹配：待补齐
+- [SciForma: Structure-Faithful Generation of Scientific Diagrams](https://dl.acm.org/doi/10.1145/3829340.3842172)，会话：Image Generation，公开索引匹配：待补齐
+- [Mind-Brush: Integrating Agentic Cognitive Search and Reasoning into Image Generation](https://dl.acm.org/doi/10.1145/3829340.3842241)，会话：Image Generation，公开索引匹配：待补齐
+- [StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation](https://dl.acm.org/doi/10.1145/3829340.3842365)，会话：Image Generation，公开索引匹配：待补齐
+- [CanvasComposer: Personalized Group Photo Generation via a Multi-Reference Canvas](https://dl.acm.org/doi/10.1145/3829340.3842194)，会话：Image Generation，公开索引匹配：待补齐
+- [Evaluation-Verification Reward for Consistent Multi-Reference Image Editing](https://dl.acm.org/doi/10.1145/3829340.3842333)，会话：Image Generation，公开索引匹配：待补齐
+- [Tile-based Frame Extrapolation](https://dl.acm.org/doi/10.1145/3829340.3842212)，会话：Neural Texturing and Extrapolation，公开索引匹配：待补齐
+- [Texture++: Elevating 3D Asset Texture Resolution with a Region-Aware Diffusion Model](https://dl.acm.org/doi/10.1145/3829340.3842285)，会话：Neural Texturing and Extrapolation，公开索引匹配：待补齐
+- [A Neural Frame Streaming Framework with a Simultaneous Prior for End-cloud Collaborative Rendering](https://dl.acm.org/doi/10.1145/3832308)，会话：Neural Texturing and Extrapolation，公开索引匹配：待补齐
+- [Generative Texture Filtering](https://dl.acm.org/doi/10.1145/3799902.3811147)，会话：Neural Texturing and Extrapolation，公开索引匹配：待补齐
+- [UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation](https://dl.acm.org/doi/10.1145/3842583)，会话：Neural Texturing and Extrapolation，公开索引匹配：待补齐
+- [Efficient physically-based retexturing in image-space](https://dl.acm.org/doi/10.1145/3829340.3842305)，会话：Neural Texturing and Extrapolation，公开索引匹配：待补齐
+- [PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos](https://dl.acm.org/doi/10.1145/3829340.3842279)，会话：Physics-Based Character Control，公开索引匹配：待补齐
+- [Learning Realistic Athletic Sprinting Without Demonstrations](https://dl.acm.org/doi/10.1145/3829340.3842159)，会话：Physics-Based Character Control，公开索引匹配：待补齐
+- [InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds](https://dl.acm.org/doi/10.1145/3829340.3842170)，会话：Physics-Based Character Control，公开索引匹配：待补齐
+- [SCRIPT: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control](https://dl.acm.org/doi/10.1145/3829340.3842344)，会话：Physics-Based Character Control，公开索引匹配：待补齐
+- [Real-Time Physics-Based IK for Motion Retargeting with Prop Interactions](https://dl.acm.org/doi/10.1145/3829340.3842201)，会话：Physics-Based Character Control，公开索引匹配：待补齐
+- [Unifying Physics-Based Humanoid Interaction with Context-conditioned Interaction Prior](https://dl.acm.org/doi/10.1145/3829340.3842357)，会话：Physics-Based Character Control，公开索引匹配：待补齐
+- [SARAH: Spatially Aware Real-time Agentic Humans](https://dl.acm.org/doi/10.1145/3829340.3842165)，会话：New Worlds, New Parts，公开索引匹配：待补齐
+- [Spatial-Temporal State Propagation Autoregressive Model for 4D Object Generation](https://dl.acm.org/doi/10.1145/3829340.3842185)，会话：New Worlds, New Parts，公开索引匹配：待补齐
+- [Lyra 2.0: Explorable Generative 3D Worlds](https://dl.acm.org/doi/10.1145/3829340.3842309)，会话：New Worlds, New Parts，公开索引匹配：待补齐
+- [MegaParts: Scaling Part-Aware 3D Object Generation to 300 Parts via Token-Efficient Autoregressive Modeling](https://dl.acm.org/doi/10.1145/3829340.3842378)，会话：New Worlds, New Parts，公开索引匹配：待补齐
+- [SAM3D-Part: Interactive Part Selection and Generation from 3D Objects](https://dl.acm.org/doi/10.1145/3829340.3842187)，会话：New Worlds, New Parts，公开索引匹配：待补齐
+- [Learning to Generate Text-guided 3D Canine-Object Interactions via Video Diffusion Priors](https://dl.acm.org/doi/10.1145/3829340.3842360)，会话：New Worlds, New Parts，公开索引匹配：待补齐
+- [Architectural Textured Proxy Generation](https://dl.acm.org/doi/10.1145/3829340.3842246)，会话：Shapes Gone Generative，公开索引匹配：待补齐
+- [Grow3D: Hierarchical Next-Scale Octree Prediction for Fast and High-Fidelity 3D Shape Generation](https://dl.acm.org/doi/10.1145/3820379)，会话：Shapes Gone Generative，公开索引匹配：待补齐
+- [SymTRELLIS: Symmetry-Enforced Voxel Latents for 3D Generation](https://dl.acm.org/doi/10.1145/3829340.3842157)，会话：Shapes Gone Generative，公开索引匹配：待补齐
+- [SDF-Avatar: Animating Generative SDF Grids for One-Shot Avatar](https://dl.acm.org/doi/10.1145/3829340.3842243)，会话：Shapes Gone Generative，公开索引匹配：待补齐
+- [Loops2Roofs: Diffusion-based 3D Roof Generation using a Loop Representation](https://dl.acm.org/doi/10.1145/3807955)，会话：Shapes Gone Generative，公开索引匹配：待补齐
+- [Hierarchical Structured Latents for Efficient 3D Generation](https://dl.acm.org/doi/10.1145/3842496)，会话：Shapes Gone Generative，公开索引匹配：待补齐
+- [PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control](https://dl.acm.org/doi/10.1145/3829340.3842176)，会话：Video Generation，公开索引匹配：待补齐
+- [Memory-Guided B-Roll Generation from User Video Collections](https://dl.acm.org/doi/10.1145/3829340.3842282)，会话：Video Generation，公开索引匹配：待补齐
+- [Streaming Video Generation with Streaming Force Control](https://dl.acm.org/doi/10.1145/3829340.3842318)，会话：Video Generation，公开索引匹配：待补齐
+- [Test-Time Scaling for Video Diffusion Models via Diagnosis-Guided Candidate Recycling](https://dl.acm.org/doi/10.1145/3842526)，会话：Video Generation，公开索引匹配：待补齐
+- [The World is Your Canvas: Painting Promptable Events with Reference Images, Trajectories, and Text](https://dl.acm.org/doi/10.1145/3829340.3842302)，会话：Video Generation，公开索引匹配：待补齐
+- [Star4D: Real-Time Interactive 4D Scene Generation via Spatiotemporal Autoregressive Modeling](https://dl.acm.org/doi/10.1145/3829340.3842232)，会话：Video Generation，公开索引匹配：待补齐

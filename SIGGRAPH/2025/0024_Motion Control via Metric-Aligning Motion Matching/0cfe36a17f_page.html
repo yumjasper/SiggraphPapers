@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Metric-Aligning Motion Matching (MAMM): A unified framework for motion control (alignment) by any temporal sequences">
+  <meta name="keywords" content="MAMM, Motion Matching, Gromov-Wasserstein, Character Animation, Motion Synthesis">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metric-Aligning Motion Matching (MAMM)</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">  
+  
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script defer src="./static/js/index.js"></script>  
+  <meta name="google-site-verification" content="ZRSuCRs6CG2oWQPljc5DWhoGdpOBegHDo08obMLSRh8" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9E4ZHBQ9B1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  
+    gtag('config', 'G-9E4ZHBQ9B1');
+  </script>
+
+  <style>
+    #animated-text-container {
+      display: inline-block;
+      position: relative;
+      height: 1.25em; 
+      overflow: hidden;
+      vertical-align: text-bottom;
+      min-width: 120px; /* 例: 180px に変更。必要に応じて調整してください。 */
+      text-align: left;
+    }
+
+    .animated-text-item {
+      display: block;
+      position: absolute;
+      width: 100%;
+      left: 0;
+      top: 0;
+      transition: transform 0.5s ease-in-out;
+      color: inherit; /* Inherit color from parent h2 */
+      font-weight: inherit; /* Inherit font-weight from parent h2 */
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">MAMM: Motion Control via Metric-Aligning Motion Matching</h1>
+          <h2 class="subtitle is-4 publication-authors" style="margin-top: 0.5rem;">
+            Control motion by <i><span id="animated-text-container"></span></i><br>without training, annotations or large datasets
+          </h2>
+          <h2 class="subtitle is-5 publication-authors">Naoki Agata<sup>1</sup>, Takeo Igarashi<sup>1</sup></h2>
+          <h2 class="subtitle is-5 publication-authors">The University of Tokyo<sup>1</sup></h2>
+          <h2 class="subtitle is-5 publication-authors">SIGGRAPH 2025</h2>
+          
+          <div class="column has-text-centered">
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <span class="link-block">
+                  <a href="./static/MAMM_Preprint.pdf" id="paper-link" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://www.youtube.com/embed/qHXlP_yUw1A" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-youtube"></i></span>
+                    <span>Video</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://github.com/ataga101/any-to-motion-mamm" id="code-link" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>Code</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2505.19976" id="arxiv-link" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-file-alt"></i></span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="overview" class="section is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Video</h2>
+      <div class="video-container" style="text-align:center;">
+        <iframe src="https://www.youtube.com/embed/qHXlP_yUw1A?si=n185QWe3E53GuBVr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="algorithm" class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths has-text-centered">
+        <h2 class="title is-3">Algorithm Overview</h2>
+        <div class="content has-text-justified">
+          <p>Our method optimizes a fused semi-unbalanced Gromov-Wasserstein objective to align motion. It alternates between metric-alignment and patch blending to produce high-fidelity results.</p>
+        </div>
+      </div>
+    </div>
+    <div class="columns is-centered" style="margin-top: 1rem;text-align:center;">
+      <div class="column is-half has-text-centered">
+        <img src="./static/images/fig2.png" alt="Fig 2: Intuitive Concept" style="width: 80%; margin: auto;"/>
+        <p class="has-text-weight-light">Fig.2: Intuitive concept of MAMM</p>
+      </div>
+      <div class="column is-half has-text-centered">
+        <img src="./static/images/fig3.png" alt="Fig 3: FSUGW Optimization" style="width: 80%; margin: auto;" />
+        <p class="has-text-weight-light">Fig.3: FSUGW objective and alternating optimization</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="waveform" class="section is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Waveform-to-Motion</h2>
+    <div class="content has-text-centered">
+      <p>Control periodicity and style via 1D waveforms (sine, square, center-alternating) to generate diverse motion.</p>
+    </div>
+    <div class="video-container" style="margin-top: 1rem;text-align:center;">
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/UJzLKwvxRIU?si=CBYQfqDHWL-sULIm&autoplay=0&mute=1&loop=1&playlist=UJzLKwvxRIU&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="sketch" class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Sketch-to-Motion</h2>
+    <div class="content has-text-centered">
+     <p>Draw 2D curves to specify motion trajectories. Soft and hard keyframes allow fine-grained control.</p>
+    </div>
+    <div class="video-container" style="margin-top: 1rem;text-align:center;">
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/VX2vAd6I8IQ?si=oSSH2GaQmTdBjI3q&autoplay=0&mute=1&loop=1&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="bynumbers" class="section is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Motion-by-Numbers</h2>
+    <div class="content has-text-centered">
+      <p>Align motions using segmentation labels as one-hot vectors—no precomputed annotations required.</p>
+    </div>
+    <div class="video-container" style="margin-top: 1rem;text-align:center;">
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/pUAjo5pmwGg?si=XqP-DHlsHUdH9XhN&autoplay=0&mute=1&loop=1&playlist=pUAjo5pmwGg&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="motion2motion" class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Motion-to-Motion</h2>
+    <div class="content has-text-centered">
+      <p>Cross-skeletal alignment enables direct mapping between different motion styles and skeletons.</p>
+    </div>
+    <div class="video-container" style="margin-top: 1rem;text-align:center;">
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/T628_WdhM7g?si=zXpPHfcxtx14Inbl&autoplay=0&mute=1&loop=1&playlist=T628_WdhM7g&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="audio" class="section is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Audio-to-Motion</h2>
+    <div class="content has-text-centered">
+      <p>Use MFCC features from music and speech to drive dance and gesture synthesis without training.</p>
+    </div>
+    <div class="column has-text-centered">
+    <h3 class="subtitle">Music-driven Dance</h3>
+    <div class="video-container">
+        <iframe loading="lazy"  src="https://www.youtube.com/embed/S_50GgYYBgU?si=yXHlARza2Gq-HH9A&autoplay=0&mute=0&loop=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="column has-text-centered">
+      <h3 class="subtitle">Speech-driven Gestures</h3>
+      <div class="video-container">
+        <iframe loading="lazy"   src="https://www.youtube.com/embed/sIwUiX_u0TI?si=hP5mus7s5AAZC1fW&autoplay=0&mute=0&loop=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p class="has-text-centered">
+            © 2025 Naoki Agata & Takeo Igarashi. This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+          <p class="has-text-centered">
+            The structure and style of this website are inspired by the <a href="https://nerfies.github.io/">Nerfies</a> project website.
+          </p>
+          <p class="has-text-centered">
+            The videos contain materials from 
+            <a href="https://www.mixamo.com/#/">Mixamo</a>, 
+            <a href="https://truebones.gumroad.com/">Truebones</a>, 
+            <a href="https://aistdancedb.ongaaccel.jp/">AIST Dance Video Database</a>, 
+            and <a href="https://pantomatrix.github.io/BEAT-Dataset/">BEAT Dataset</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // Navbar burger toggle
+  const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+  if ($navbarBurgers.length > 0) {
+    $navbarBurgers.forEach(el => el.addEventListener('click', () => {
+      const target = el.dataset.target;
+      const $target = document.getElementById(target);
+      el.classList.toggle('is-active');
+      $target.classList.toggle('is-active');
+    }));
+  }
+
+  // Update these with your actual links
+  // document.getElementById('paper-link').href = "YOUR_ACTUAL_PAPER_LINK";
+  // document.getElementById('code-link').href = "YOUR_ACTUAL_CODE_LINK";
+
+  // YouTube IFrame Player API for scroll-triggered play/pause
+  var tag = document.createElement('script');
+  tag.src = "https://www.youtube.com/iframe_api";
+  var firstScriptTag = document.getElementsByTagName('script')[0];
+  firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+  var players = {}; // To store YT.Player objects
+
+  window.onYouTubeIframeAPIReady = function() {
+    var iframes = document.querySelectorAll('iframe[src*="youtube.com/embed"]');
+    iframes.forEach(function(iframe_el, index) {
+      if (!iframe_el.id) {
+        iframe_el.id = 'youtube-player-' + index;
+      }
+      
+      players[iframe_el.id] = new YT.Player(iframe_el.id, {
+        events: {
+          'onReady': function(event) {
+            event.target.mute();
+             if (iframe_el.closest('.teaser')) {
+             }
+          }
+        }
+      });
+    });
+
+    var videoObserver = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(function(entry) {
+        var player = players[entry.target.id];
+        if (player && typeof player.playVideo === 'function') {
+          if (entry.isIntersecting) {
+            player.playVideo();
+          } else {
+            player.pauseVideo();
+          }
+        }
+      });
+    }, { threshold: 0.5 }); 
+
+    for (var playerId in players) {
+        if (players.hasOwnProperty(playerId)) {
+            var iframeToObserve = document.getElementById(playerId);
+            if (iframeToObserve) {
+                  videoObserver.observe(iframeToObserve);
+            }
+        }
+    }
+  };
+
+  // --- Added for text animation ---
+  function startTextAnimation() {
+    const container = document.getElementById('animated-text-container');
+    if (!container) {
+      console.error('Animated text container not found!');
+      return;
+    }
+
+    const words = ['sketch', 'music', 'waveform', 'speech', 'labels', 'motion', '???'];
+    let currentWordIndex = 0;
+    const scrollInterval = 2000; // 3 seconds
+
+    function createSpan(text, initialY) {
+      const span = document.createElement('span');
+      span.textContent = `${text}`; // Format the text as e.g., ['sketch']
+      span.classList.add('animated-text-item');
+      span.style.transform = `translateY(${initialY}%)`;
+      return span;
+    }
+
+    // Initial setup
+    const initialSpan = createSpan(words[currentWordIndex], 0); // Start in view
+    container.appendChild(initialSpan);
+    currentWordIndex = (currentWordIndex + 1) % words.length;
+
+    setInterval(() => {
+      const oldSpan = container.querySelector('.animated-text-item:first-child');
+      const newSpan = createSpan(words[currentWordIndex], 100); // New span starts from bottom
+      container.appendChild(newSpan);
+
+      // Animate new span in (to translateY(0))
+      // Use requestAnimationFrame to ensure styles are applied before transition starts
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          newSpan.style.transform = 'translateY(0)';
+        });
+      });
+
+      // Animate old span out (to translateY(-100%))
+      if (oldSpan) {
+        oldSpan.style.transform = 'translateY(-100%)';
+        // Remove old span after transition completes
+        oldSpan.addEventListener('transitionend', () => {
+          if (oldSpan.parentElement === container) {
+            container.removeChild(oldSpan);
+          }
+        }, { once: true });
+      }
+
+      currentWordIndex = (currentWordIndex + 1) % words.length;
+    }, scrollInterval);
+  }
+
+  startTextAnimation(); // Initialize the text animation
+  // --- End of text animation script ---
+});
+</script>
+
+</body>
+</html>

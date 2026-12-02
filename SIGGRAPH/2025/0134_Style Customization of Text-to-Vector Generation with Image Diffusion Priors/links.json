@@ -1,0 +1,22 @@
+{
+  "id": "0134",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Style Customization of Text-to-Vector Generation with Image Diffusion Priors",
+  "authors": "Peiying Zhang \n( City University of Hong Kong ), Nanxuan Zhao ( Adobe Research ), Jing Liao ( City University of Hong Kong )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://customsvg.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://customsvg.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/intchous/custom-svg-style"
+    }
+  ]
+}

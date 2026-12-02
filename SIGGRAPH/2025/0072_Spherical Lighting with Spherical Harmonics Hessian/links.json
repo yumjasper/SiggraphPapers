@@ -1,0 +1,14 @@
+{
+  "id": "0072",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Spherical Lighting with Spherical Harmonics Hessian",
+  "authors": "Kei Iwasaki ( Saitama University and Prometech CG Research ), Yoshinori Dobashi ( Hokkaido University and Prometech CG Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730689"
+    }
+  ]
+}

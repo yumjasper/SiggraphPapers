@@ -1,0 +1,30 @@
+{
+  "id": "0009",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Lightning-fast Boundary Element Method",
+  "authors": "Jiong Chen ( Inria ), Florian Schafer ( Georgia Institute of Technology ), Mathieu Desbrun ( Inria ))",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731196"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://jiongchen.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://jiongchen.github.io/"
+    },
+    {
+      "kind": "Paper Presentation",
+      "url": "https://jiongchen.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://gitlab.inria.fr/geomerix/public/lubie"
+    }
+  ]
+}

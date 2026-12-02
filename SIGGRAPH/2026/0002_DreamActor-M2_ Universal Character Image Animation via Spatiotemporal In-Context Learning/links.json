@@ -1,0 +1,26 @@
+{
+  "id": "0002",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning",
+  "authors": "Mingshuang Luo \n( ByteDance and Institute of Computing Technology, Chinese Academy of Sciences ), \nShuang Liang, \nYuxuan Luo, \nZhengkun Rong, \nTianshu Hu \n( ByteDance ), \nRuibing Hou, \nHong Chang \n( Institute of Computing Technology, Chinese Academy of Sciences ), \nYong Li \n( School of Computer Science and Engineer, Southeast University ), \nYuan Zhang, \nMingyuan Gao \n( ByteDance )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811114"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://grisoon.github.io/DreamActor-M2/https://grisoon.github.io/DreamActor-M2/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://grisoon.github.io/DreamActor-M2/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://grisoon.github.io/DreamActor-M2/"
+    }
+  ]
+}

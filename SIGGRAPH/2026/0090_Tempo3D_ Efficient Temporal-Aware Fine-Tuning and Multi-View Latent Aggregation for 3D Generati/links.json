@@ -1,0 +1,14 @@
+{
+  "id": "0090",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Tempo3D: Efficient Temporal-Aware Fine-Tuning and Multi-View Latent Aggregation for 3D Generation",
+  "authors": "Huizhi Zhu, \nJiongming Qin \n( Wuhan University ), \nYusen Wang \n(DFRD, Dongfeng Motor Corporation Research & Development Institute), \nChunxia Xiao \n( Wuhan University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811362"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+   <head>
+       <title>Julie Digne's webpage</title>
+       <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+       <link rel="stylesheet" media="screen" type="text/css" title="Design" href="../layout.css" />
+</head>
+<body>
+<div id="corps_article">
+   <h1 class="h1article">Explicit Flows for Implicit Surfaces</h1>
+     <h2 class="h2article"><a href="../publications.html">Back</a></h2>
+     
+     <div class="authors"><pre>Camille Buonomo     Julie Digne     Raphaëlle Chaine</pre></div>
+     
+
+     
+<center>
+<div class="image">
+<img src="../images/explicit-flows-teaser_small.png" width="600">
+<div class="caption" margin-bottom="30px">Applications of our flow: shape deformation, with or without landmarks, seamless deformation composition and shape editing.</div>
+</div>
+     
+     
+<!--     <h3><a href="https://hal.science/hal-05113996v1/file/main.pdf">Paper</a> &emsp; <a href="https://hal.science/hal-05113996v1/file/supplementary.pdf">Supplementary</a> &emsp; <a href="https://github.com/camillebnm/neural_shape_morphing">Code (submitted to GRSI)</a></h3>     -->
+<h3><a href=https://hal.science/hal-05622054>Paper</a> &emsp; <a href="https://github.com/camillebnm/explicit_flows_for_implicit_surfaces">Code</a></h3>
+
+<!--<div>
+<a href="http://www.replicabilitystamp.org#https-github-com-camillebnm-neural-shape-morphing-2025-06-17t15-03-46-040z"><img src="https://www.replicabilitystamp.org/logo/Reproducibility-small.png" style="vertical-align: middle;"></a>
+    <span style="vertical-align: middle;">Our code received the replicability stamp (GRSI)</span>
+</div>-->
+
+</center>     
+     
+     <h3>Abstract</h3>
+    <p>
+Shape deformation for morphing or editing purposes is a central challenge in Computer Graphics. While numerous methods exist, few allow for the explicit evaluation of the deformation at arbitrary times and locations directly, without resorting to intricate advection or interpolation schemes. In this paper, we propose a method that provides an explicit expression of the deformation parameterized as a flow, for continuously deforming shapes defined implicitly. Implicit surfaces are indeed particularly well suited for deformation tasks, since they inherently account for both the surface and the enclosed volume. Our approach leverages invertible neural networks to ensure theoretically that the deformation is a valid flow, while also providing differential quantities useful for geometric regularization. We demonstrate applications of this flow to shape morphing with and without landmarks, shape editing, and pairwise-to-any morphing where we compute pairwise morphings to a canonical shape allowing to deduce transformations between any pair through flow composition.
+    </p>
+
+     <h3>Video</h3>
+
+<center>
+	<iframe width="675" height="380" src="https://www.youtube.com/embed/I1tN22cfa1c?si=sb97hLaYjbvy2YXX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	<!--	<iframe width="1350" height="759" src="https://www.youtube.com/embed/OLiqBCQdny4" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	<iframe width="675" height="380" src="https://www.youtube.com/embed/OLiqBCQdny4" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>-->
+</center>
+
+<h3>Bibtex</h3>
+<p>
+@article{Buonomo2026,<br/>
+author = {Buonomo, Camille and Digne, Julie and Chaine, Raphaëlle},<br/>
+title = {Explicit Flows for Implicit Surfaces},<br/>
+journal = {ACM Transactions on Graphics / Siggraph},<br/>
+vol = {45},<br/>
+issue = {4},<br/>
+month = {july},<br/>
+year = {2026},<br/>
+}<br/>
+</p>
+
+<h3>Acknowledgements</h3>
+<p>This work was partially funded by ANR-23-PEIA-0004 (<a href="https://pde-ai.math.cnrs.fr/">PDE-AI</a>). </p>
+
+<div class="clear"><h2 class="h2article"><a href="../publications.html">Back</a></h2></div>
+<br/>
+
+
+</div>
+</body>
+</html>

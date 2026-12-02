@@ -1,0 +1,26 @@
+{
+  "id": "0147",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Augmented Vertex Block Descent",
+  "authors": "Chris Giles ( Roblox ), Elie Diaz , Cem Yuksel ( University of Utah )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://graphics.cs.utah.edu/research/projects/avbd/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://graphics.cs.utah.edu/research/projects/avbd/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://graphics.cs.utah.edu/research/projects/avbd/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://graphics.cs.utah.edu/research/projects/avbd/"
+    }
+  ]
+}

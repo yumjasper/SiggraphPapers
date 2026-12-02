@@ -1,0 +1,22 @@
+{
+  "id": "0117",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Implicit Minimal Surfaces for Bijective Correspondences",
+  "authors": "Etienne Corman (Universite de Lorraine, CNRS, Inria, LORIA ), ( ), ( ), Yousuf Soliman ( Side Effects Software ), Robin Magnet ( Inria, Universite Paris Cite ), Mark Gillespie ( Inria and University of Utah )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811368"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.yousufsoliman.com/projects/implicit-minimal-surfaces.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.yousufsoliman.com/projects/implicit-minimal-surfaces.html"
+    }
+  ]
+}

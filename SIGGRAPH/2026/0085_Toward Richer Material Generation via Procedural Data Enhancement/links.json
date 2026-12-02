@@ -1,0 +1,26 @@
+{
+  "id": "0085",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Toward Richer Material Generation via Procedural Data Enhancement",
+  "authors": "Yunchen Yu ( Cornell University and NVIDIA ), Jacob Munkberg , Jon Hasselgren , Chris Cummings ( NVIDIA ), Steve Marschner ( Cornell University and NVIDIA ), Andrea Weidlich ( NVIDIA )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811210"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://blaire9989.github.io/assets/4_DataEnhance/project.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://blaire9989.github.io/assets/4_DataEnhance/project.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://blaire9989.github.io/assets/4_DataEnhance/project.html"
+    }
+  ]
+}

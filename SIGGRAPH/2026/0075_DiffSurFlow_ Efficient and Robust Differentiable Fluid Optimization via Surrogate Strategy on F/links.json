@@ -1,0 +1,26 @@
+{
+  "id": "0075",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "DiffSurFlow: Efficient and Robust Differentiable Fluid Optimization via Surrogate Strategy on Flow Map",
+  "authors": "Yuhao Quan *, Hui Wang *, \nWeile Lian, \nZhi Wang, Xubo Yang ( Shanghai Jiao Tong University ) \n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811337"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://illusionarydream.github.io/DiffSurFlowPage/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://illusionarydream.github.io/DiffSurFlowPage/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/illusionarydream/DiffSurFlow"
+    }
+  ]
+}

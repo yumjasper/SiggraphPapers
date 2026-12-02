@@ -1,0 +1,22 @@
+{
+  "id": "0145",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Optimal r-Adaptive In-Timestep Remeshing for Elastodynamics",
+  "authors": "Jiahao Wen , Jernej Barbic ( University of Southern California ), Danny M. Kaufman ( Adobe Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://dannykaufman.io/projects/O-R-ITR/O-R-ITR.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://dannykaufman.io/projects/O-R-ITR/O-R-ITR.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://dannykaufman.io/projects/O-R-ITR/O-R-ITR.html"
+    }
+  ]
+}

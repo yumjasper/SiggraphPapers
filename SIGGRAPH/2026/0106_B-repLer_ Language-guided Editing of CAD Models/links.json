@@ -1,0 +1,22 @@
+{
+  "id": "0106",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "B-repLer: Language-guided Editing of CAD Models",
+  "authors": "Yilin Liu , Niladri Shekhar Dutt ( University College London ), Changjian Li ( University of Edinburgh ), Niloy Mitra ( University College London and Adobe Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811166"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yilinliu77.github.io/brepler.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yilinliu77.github.io/brepler.github.io/"
+    }
+  ]
+}

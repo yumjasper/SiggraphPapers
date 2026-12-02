@@ -1,0 +1,26 @@
+{
+  "id": "0007",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Learning Laplacian Eigenspace with Mass-Aware Neural Operators on Point Clouds",
+  "authors": "Zherui Yang \n( University of Science and Technology of China ), Tao Du ( Tsinghua University and Shanghai Qi Zhi Institute ), Ligang Liu ( University of Science and Technology of China )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811185"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://adversarr.github.io/NEO/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/pdf/2605.24390"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Adversarr/NEO"
+    }
+  ]
+}

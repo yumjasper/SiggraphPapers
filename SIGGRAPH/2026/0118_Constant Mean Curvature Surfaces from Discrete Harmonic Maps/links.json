@@ -1,0 +1,22 @@
+{
+  "id": "0118",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Constant Mean Curvature Surfaces from Discrete Harmonic Maps",
+  "authors": "Yousuf Soliman ( Side Effects Software ), Peter Schroder ( University of Bonn and Caltech ), Ulrich Pinkall ( TU Berlin )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811370"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.yousufsoliman.com/projects/constant-mean-curvature-from-discrete-harmonic-maps.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.yousufsoliman.com/projects/constant-mean-curvature-from-discrete-harmonic-maps.html"
+    }
+  ]
+}

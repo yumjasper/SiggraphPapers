@@ -1,0 +1,26 @@
+{
+  "id": "0061",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "TwinPose: Person-Specific Subspaces for Multi-View 3D Pose Estimation",
+  "authors": "Wenwu Yang, \nTianyi He, \nJiwei Ding, \nXun Wang, \nRong Zhang \n( Zhejiang Gongshang University ), Kun Zhou ( Zhejiang University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811316"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://github.com/zgspose/TwinPose/tree/main"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://github.com/zgspose/TwinPose/tree/main"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/HYPER-THEORY/TwinPose"
+    }
+  ]
+}

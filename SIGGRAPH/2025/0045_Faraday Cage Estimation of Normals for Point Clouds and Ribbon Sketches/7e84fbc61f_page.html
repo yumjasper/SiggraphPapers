@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FaCE</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/css/style_proj.css" rel="stylesheet" type="text/css" media="all">
+        <link rel="icon" href="/graphics/favicon-16.png" sizes="16x16">
+        <link rel="icon" href="/graphics/favicon-32.png" sizes="32x32">
+        <link rel="icon" href="/graphics/favicon-128.png" sizes="128x128">
+        <link rel="icon" href="/graphics/favicon-180.png" sizes="180x180">
+        <link rel="icon" href="/graphics/favicon-192.png" sizes="192x192">
+    </head>
+    <body>
+
+    <!-- Page contents -->
+        <center>
+            <h1>Faraday Cage Estimation of Normals for Point Clouds and Ribbon Sketches</h1>
+        </center>
+        <div class="content">
+            
+            <p class="authors">
+            <a href="https://scrivener.studio">Daniel Scrivener</a><sup>1</sup>, 
+            <a href="https://www.linkedin.com/in/danielcui0426">Daniel Cui</a><sup>1</sup>, 
+            <a href="https://especiallyellis.com">Ellis Coldren</a><sup>1</sup>, 
+            <a href="https://people.csail.mit.edu/abulnaga/">S. Mazdak Abulnaga</a><sup>2</sup>, 
+            <a href="https://www-labs.iro.umontreal.ca/~bmpix/">Mikhail Bessmeltsev</a><sup>3</sup>, 
+            <a href="https://cs-people.bu.edu/edchien/">Edward Chien</a><sup>1</sup>
+            <br>
+            <small>
+            <sup>1</sup>Boston University,
+            <sup>2</sup>Massachusetts Institute of Technology / Harvard Medical School, 
+            <sup>3</sup>Université de Montréal
+            </small>
+            <br>
+            ACM Transactions on Graphics (SIGGRAPH 2025)
+            <br>
+            <span class=highlightpurple>Best Paper Award, Honorable Mention</span>
+            </p>
+        </div>
+
+        <div style="text-align:center;padding-bottom:0%;">
+            <img style="width:80%;" src="/graphics/faraday/teaser.png">
+        </div>
+
+        <div class="content" >
+            <p>
+                We propose a novel method (FaCE) for normal estimation of unoriented point clouds and 
+                VR ribbon sketches that leverages a modeling of the Faraday cage effect. <span class="highlightpurple">
+                    Our method is uniquely robust to the presence of interior structures and artifacts</span>, 
+                    producing superior surfacing output when combined with Poisson Surface Reconstruction.
+                <i>
+                    Left: A VR ribbon sketch [Rosales et al. 2021, 2019] is sparsified to mimic a simpler, plausible user input, 
+                    and points are evenly sampled from the ribbons. Middle: Points form a Faraday cage around the interior. 
+                    Electric potentials under various linear external fields, and the maximum electric field strength over these scenarios are shown.
+                    Right: Gradient information from maximum field strength is used to estimate normals and filter interior parts of ribbons. 
+                    Poisson Surface Reconstruction [Kazhdan and Hoppe 2013] is used to generate the surface free of interior structures and concavities at intersecting points.
+                </i>
+            </p>
+            <table>
+                <tr>
+                    <td style="width:60%;vertical-align:top">
+                        <h2 style="text-align:center;">Abstract</h2>
+                        <p class="abstract">
+                            We propose a novel method (FaCE) for normal estimation of unoriented point clouds and VR ribbon sketches that leverages a modeling of the Faraday cage effect. Input points, or a sampling of the ribbons, form a conductive cage and shield the interior from external fields. The gradient of the maximum field strength over external field scenarios is used to estimate a normal at each input point or ribbon. The electrostatic effect is modeled with a simple Poisson system, accommodating intuitive user-driven sculpting via the specification of point charges and Faraday cage points. On inputs sampled from clean, watertight meshes, our method achieves comparable normal quality to existing methods tailored for this scenario. On inputs containing interior structures and artifacts, our method produces superior surfacing output when combined with Poisson Surface Reconstruction. In the case of ribbon sketches, our method accommodates sparser ribbon input while maintaining an accurate geometry, allowing for greater flexibility in the artistic process. We demonstrate superior performance to an existing approach for surfacing ribbon sketches in this sparse setting.
+                        </p>
+                    </td>
+                    <td style="width:50%;vertical-align:top">
+                        <h2 style="text-align:center;">Links</h2>
+                        <div class="links">
+                            <ul>
+                                <li>
+                                    Paper (Oct. 2026 revision)  <a href="https://scrivener.studio/files/faraday_small_2026.pdf">(12.6 MB compressed)</a>, <a href="https://scrivener.studio/files/faraday_2026.pdf">(144.8 MB full)</a> 
+                                </li>
+                                <li>
+                                    <a href="https://github.com/biurci-scrivener/FaCE">Code</a>
+                                </li>
+                                <li>
+                                    <a href="https://scrivener.studio/files/faraday_errata_2026.pdf">Errata (Oct. 2026 revision, 0.6 MB)</a>
+                                </li>
+                                <li>
+                                    <a href="https://scrivener.studio/files/faraday_supplementary.pdf">Supplementary (0.49 MB)</a>
+                                </li>
+                                <li>
+                                    <a href="https://scrivener.studio/files/faraday_inputs.zip">Inputs (107.4 MB)</a>
+                                </li>
+                                <li>
+                                    <a href="https://scrivener.studio/files/faraday_data.zip">All Data & Results (981.6 MB)</a>
+                                </li>
+                                <li>
+                                    <a href="https://scrivener.studio/files/faradayref.bib">BibTeX</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </td>
+                </tr>
+                    <!-- <td>
+                        <h2 style="text-align:center;">BibTeX</h2>
+<div class="citation">@article{scrivener2025faraday,
+    author = {Scrivener, Daniel and Cui, Daniel and Coldren, Ellis and Abulnaga, S. Mazdak and Bessmeltsev, Mikhail and Chien, Edward},
+    title = {Faraday Cage Estimation of Normals for Point Clouds and Ribbon Sketches},
+    year = {2025},
+    issue_date = {August 2025},
+    publisher = {Association for Computing Machinery},
+    volume = {44},
+    number = {4},
+    issn = {0730-0301},
+    doi = {10.1145/3731212},
+    journal = {ACM Trans. Graph.},
+    articleno = {49},
+    numpages = {13},
+}
+</div> -->
+            </table>
+            
+            <h2 style="text-align:center;">Note on Related Work</h2>
+            <p class="abstract">
+                In October 2026, we discovered <a href="https://link.springer.com/article/10.1007/s11390-010-9345-x">a related article by Shen et al. [2010]</a> 
+                that leverages the same physical analogy of a Faraday cage to determine a notion of interiority for imperfect boundaries. 
+                We have corrected our work to include a reference and discussion of their approach. 
+                It is particularly encouraging to us that others have independently recognized the utility of the 
+                Faraday cage model for spatial partitioning and associated tasks. We hope that both their work and 
+                our own will spur further investigation into the theoretical properties and practical benefits of 
+                the Faraday cage perspective in a wide variety of modeling contexts.
+                <br><br>
+                Shen et al. [2010] are among the first to employ the Faraday cage model in computer graphics, using electric field strength as a measure of shielding to generate cleaned volumetric representations of triangle soups. Their setup models the equipotential constraint by constraining the domain boundary and input geometry to fixed function values. In contrast, our work leverages this same information for a different application: orientation and surfacing of point clouds. In addition to the field strength itself, our method uses the spatial variation of this electric field strength, and shows that it reliably offers orientation information even in concave (Figs. 3, 14) and interior (S4.1) regions when field strength is relatively uniform. Other contributions of our work include extensive validation across multiple categories of input, Dirichlet “sculpting” of the electromagnetic field (S3.6), and the formulation of the equipotential constraint (from Chapman et al. [2015]) which allows the cage value to float according to the exterior boundary conditions.
+            </p>
+        
+        </div>
+            
+        
+        
+    </body>
+</html>

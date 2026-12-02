@@ -1,0 +1,215 @@
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<script type="text/javascript" src="/scripts/lib.js"></script>
+<script type="text/javascript" src="/scripts/popup.js"></script>
+<script type="text/javascript" >
+// redefining default features
+var _POPUP_FEATURES = 'width=500,height=300,resizable=1,scrollbars=1,titlebar=1,status=1';
+</script>
+
+<link rel="StyleSheet" href="/glab.css" type="text/css" media="all" />
+<style type="text/css" media="all">
+body {
+  background-color: white;
+  color: black;
+}
+
+img {
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  padding-right: 0;
+  float: right;
+}
+
+#primarycontent {
+  max-width: 800px;
+  width: expression(document.body.clientWidth > 800? "800px": "auto" );
+  text-align: left;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body {
+  text-align:center;
+  font-family:Georgia;
+}
+</style>
+
+<title>
+ANIME-Rod: Adjustable Nonlinear Isotropic Materials for Elastic Rods
+</title>
+
+</head>
+
+<body>
+
+<div id="primarycontent">
+
+<h1>
+
+<img src="usc-logo-2013-smm.png" alt="USC Logo" width="178" height="60" border=0 align="right">
+
+ANIME-Rod: Adjustable Nonlinear Isotropic Materials for Elastic Rods<br>
+<font size=-1>ACM SIGGRAPH 2025</font>
+</h1>
+
+<img border=0 src="representativeImage.jpg" alt="Simulated thin-shells" width="400" align="right">
+
+<h2>People</h2>
+<ul id="people">
+
+<li><a href="https://sites.google.com/usc.edu/huanyu-chen">Huanyu Chen</a><br>
+<i>University of Southern California</i></li>
+
+<li><a href="https://jhwen.fun">Jiahao Wen</a><br>
+<i>University of Southern California</i></li>
+
+<li><a href="http://www.jernejbarbic.com">Jernej Barbi&#269;</a><br>
+<i>University of Southern California</i></li>
+
+</ul>
+
+<h2>Project material</h2>
+<p>
+
+<ul>
+<li><a href="ChenWenBarbic-SIGGRAPH2025.pdf"><font size=+2>Paper</font></a> (PDF, 20 MB)</li>
+<li><a href="ChenWenBarbic-SIGGRAPH2025-main-video.mp4"><font size=+2>Video</font></a> (Quicktime MP4, 185 MB)</li>
+<li><a href="ChenWenBarbic-SIGGRAPH2025-supplementary.pdf"><font size=+1>Supplementary PDF (discretization)</font></a> (PDF, 1 MB)</li>
+<li><a href="ChenWenBarbic-SIGGRAPH2025-supplementary-high-resolution-plectoneme.mp4"><font size=+1>Additional video (high-resolution plectoneme)</font></a> (Quicktime MP4, 9 MB)</li>
+<!--
+<li><a href="ChenWenBarbic-SIGGRAPH2025.pptx"><font size=+1>Presentation</font></a> (PPTX, 59 MB)</li>
+-->
+</ul>
+</ul>
+
+<h2>Citation</h2>
+<p> 
+<ul>
+<li>
+Huanyu Chen, Jiahao Wen, Jernej Barbi&#269;:<br> 
+ANIME-Rod: Adjustable Nonlinear Isotropic Materials for Elastic Rods
+<i>ACM Transactions on Graphics 44(4) (SIGGRAPH 2025),</i>
+Aug 2025. <a href="bibtex.txt">BIBTEX</a>
+</li>
+</ul>
+</p>
+
+<h2>Abstract</h2>
+
+<p>
+We give a method to simulate large deformations of 3D elastic rods under arbitrary nonlinear isotropic 3D solid materials.
+Rod elastic energies in existing graphics literature are derived from volumetric models under the
+small-strain linearization assumptions. While the resulting equations
+can and are commonly applied to large deformations, the material modeling has been limited to a single material, namely
+linear Hooke law. Starting from any 3D solid nonlinear isotropic elastic energy density function psi,
+we derive our rod elastic energy by subjecting the 3D solid volumetric material
+to the limit process whereby rod thickness is decreased to zero.
+This enables us to explain rod stretching, bending and twisting in a unified model.
+Care must be taken to adequately model cross-sectional in-plane and out-of-plane deformations.
+Our key insight is to compute the three cross-sectional deformation modes
+corresponding to bending (in the two directions) and twisting, using linear
+theory. Then, given any psi we use these modes to derive an analytical formula
+for a 5D "macroscopic" large-deformation rod elastic energy function of
+the local longitudinal stretch, radial scaling, the two bending curvatures and torsion.
+Our model matches linear theory for small deformations, including cross-sectional shrinkage due to Poisson's effect,
+and produces correct bending and torsional constants.
+Our experiments demonstrate that our energy closely matches volumetric FEM even under large stretches and curvatures,
+whereas commonly used methods in graphics deviate from it. We also compare to closely related work from mechanics
+literature; we give an explicit expansion of all energy terms
+in terms of the rod cross-section diameter, allowing independent adjustment of stretching, bending
+and twisting. Finally, we observe an inherent limitation in the
+ability of rod models to control nonlinear bendability and twistability.
+We propose to "relax" rod physics to
+more easily control nonlinear bending
+and twisting in computer graphics applications.
+</p>
+
+<p>
+Comments, questions to <a href="http://www.jernejbarbic.com">Jernej Barbi&#269;</a>. 
+</p>
+
+<h2>Related projects</h2>
+
+<ul>
+  <li><a href="http://www.jernejbarbic.com/fshells">Kirchhoff-Love Shells with Arbitrary Hyperelastic Materials</a></li>
+</ul>
+
+<h2>Acknowledgments</h2>
+
+<p>
+<ul>
+  <li>NSF (IIS-1911224)</li>
+  <li>USC Annerberg Graduate Fellowship to Huanyu Chen and Jiahao Wen</li>
+  <li>Bosch Research</li>
+  <li>Adobe Research</li>
+</ul>
+</p>
+
+<h3>Disclaimer</h3>
+
+<p style="font-size: x-small;">
+Any opinions, findings, and conclusions or recommendations expressed
+in this material are those of the authors and do not necessarily
+reflect the views of the National Science Foundation.</p>
+
+<h3>Copyright notice</h3>
+
+<p style="font-size: x-small;">
+The documents contained in these directories are included by the
+contributing authors as a means to ensure timely dissemination of
+scholarly and technical work on a non-commercial basis. Copyright and all
+rights therein are maintained by the authors or by other copyright
+holders, notwithstanding that they have offered their works here
+electronically. It is understood that all persons copying this information
+will adhere to the terms and constraints invoked by each author's
+copyright. These works may not be reposted without the explicit permission
+of the copyright holder.</p>
+
+<!--
+<div id="footer">
+-->
+
+<p style="clear: both; margin: 0;" align="right">
+Unique accesses:
+
+<!-- Default Statcounter code for fcurves
+http://www.jernejbarbic.com/fcurves -->
+<script type="text/javascript">
+var sc_project=13134309; 
+var sc_invisible=0; 
+var sc_security="275da45b"; 
+var scJsHost = "https://";
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="Web Analytics
+Made Easy - Statcounter" href="https://statcounter.com/"
+target="_blank"><img class="statcounter"
+src="https://c.statcounter.com/13134309/0/275da45b/0/"
+alt="Web Analytics Made Easy - Statcounter"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+
+<p align="left">
+<table>
+<tr>
+<td>
+<!--
+<img src="logo_white_black.jpg" alt="USC Logo" width="160" height="180" align="left">
+<img src="logo_usc.jpg" alt="USC Logo" width="100" height="120" align="left">
+-->
+</td>
+</tr>
+</table>
+</p>
+
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,22 @@
+{
+  "id": "0083",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation Modeling",
+  "authors": "Yingrui Wu \n(MAIS, Institute of Automation, Chinese Academy of Sciences and School of Artificial Intelligence, University of Chinese Academy of Sciences ), Youkang Kong ( Tsinghua University ), Mingyang Zhao (SKLMS, Academy of Mathematics and Systems Science, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Weize Quan , Dong-Ming Yan (MAIS, Institute of Automation, Chinese Academy of Sciences and School of Artificial Intelligence, University of Chinese Academy of Sciences ), Yang Liu ( Microsoft Research Asia )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811347"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2604.27361"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2604.27361"
+    }
+  ]
+}

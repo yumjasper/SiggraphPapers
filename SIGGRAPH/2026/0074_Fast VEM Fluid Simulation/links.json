@@ -1,0 +1,22 @@
+{
+  "id": "0074",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Fast VEM Fluid Simulation",
+  "authors": "Runze Zhang, Bo Ren ( Nankai University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811315"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "http://ren-bo.net/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "http://ren-bo.net/"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0045",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Faraday Cage Estimation of Normals for Point Clouds and Ribbon Sketches",
+  "authors": "Daniel Scrivener , Daniel Cui , Ellis Coldren ( Boston University ), Mazdak Abulnaga ( Massachusetts Institute of Technology / Harvard Medical School ), Mikhail Bessmeltsev ( Universite de Montreal ), Edward Chien ( Boston University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731212"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://scrivener.studio/faraday"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://scrivener.studio/faraday"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://scrivener.studio/faraday"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/biurci-scrivener/FaCE"
+    }
+  ]
+}

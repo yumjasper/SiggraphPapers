@@ -1,0 +1,26 @@
+{
+  "id": "0072",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "GauSmoke: Hybrid Physics-Optical Gaussian Splatting for Sparse Smoke Reconstruction",
+  "authors": "Wenran Zhang, \nYuxiang Cai \n( Nankai University ), Letian Huang , \nDongwei Ye, \nJie Guo \n( Nanjing University ), Bo Ren ( Nankai University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811148"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://letianhuang.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://letianhuang.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://letianhuang.github.io/"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0004",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Order Matters: Learning Element Ordering for Graphic Design Generation",
+  "authors": "Bo Yang , Ying Cao ( ShanghaiTech University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730858"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://borisyang326.github.io/ordermatters.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://borisyang326.github.io/ordermatters.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/BorisYang326/OrderGOL"
+    }
+  ]
+}

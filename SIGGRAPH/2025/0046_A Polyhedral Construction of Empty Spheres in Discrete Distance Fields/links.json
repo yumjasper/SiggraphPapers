@@ -1,0 +1,18 @@
+{
+  "id": "0046",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "A Polyhedral Construction of Empty Spheres in Discrete Distance Fields",
+  "authors": "Maximilian Kohlbrenner , Marc Alexa ( TU Berlin )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730748"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/maxkohlbrenner/maximal-empty-spheres"
+    }
+  ]
+}

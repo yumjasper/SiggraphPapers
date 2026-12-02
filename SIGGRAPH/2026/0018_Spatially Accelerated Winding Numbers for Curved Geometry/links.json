@@ -1,0 +1,22 @@
+{
+  "id": "0018",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Spatially Accelerated Winding Numbers for Curved Geometry",
+  "authors": "Jacob Spainhour, \nBrad Whitlock, Kenneth Weiss ( Lawrence Livermore National Laboratory )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811389"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2605.19200"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2605.19200"
+    }
+  ]
+}

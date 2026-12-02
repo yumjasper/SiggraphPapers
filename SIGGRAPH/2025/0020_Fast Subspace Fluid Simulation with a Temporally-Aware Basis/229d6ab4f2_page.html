@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8"/>
+	<title>Fast Subspace Fluid Simulation with a Temporally-Aware Basis</title>
+	<meta name="author" content="Siyuan Chen, Yixin Chen, Jonathan Panuelos, Otman Benchekroun, Yue Chang, Eitan Grinspun, Zhecheng Wang"/>
+<meta property="og:image" content="assets/preview.png" />
+<meta property="og:description" content="We present a novel reduced-order fluid simulation technique leveraging Dynamic Mode Decomposition (DMD) to achieve fast, memory-efficient, and user-controllable subspace simulation. We demonstrate that our approach combines the strengths of both spatial reduced order models (ROMs) as well as spectral decompositions. By optimizing for the operator that evolves a system state from one timestep to the next, rather than the system state itself, we gain both the compressive power of spatial ROMs as well as the intuitive physical dynamics of spectral methods. The latter property is of particular interest in graphics applications, where user control of fluid phenomena is of high demand. We demonstrate this in various applications including spatial and temporal modulation tools and fluid upscaling with added turbulence."/>
+<meta name="twitter:card" content="summary_large_image"></meta>
+<meta name="og:title" content="Fast Subspace Fluid Simulation with a Temporally-Aware Basis"></meta>
+	<link type="text/css" rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<h1 >Fast Subspace Fluid Simulation with a Temporally-Aware Basis <em>SIGGRAPH North America 2025</em></h1>
+<div class=authors>
+
+<p>Siyuan Chen<sup>1,2</sup>, Yixin Chen<sup>1</sup>, Jonathan Panuelos<sup>1</sup>, Otman Benchekroun<sup>1</sup>, Yue Chang<sup>1</sup>, Eitan Grinspun<sup>1</sup>, Zhecheng Wang<sup>1</sup></p>
+
+<p><sup>1</sup>University of Toronto, <sup>2</sup>Shanghai Jiao Tong University</p>
+</div>
+
+<figure>
+<img src="assets/teaser.png" alt="" />
+</figure>
+
+<h2 id="abstract">Abstract</h2>
+<div class="abstract-expandable">
+  <p>
+    We present a novel reduced-order fluid simulation technique leveraging Dynamic Mode Decomposition (DMD) to achieve fast, memory-efficient, and user-controllable subspace simulation.
+    We demonstrate that our approach combines the strengths of both spatial reduced order models (ROMs) as well as spectral decompositions.
+    <span class="abstract-extra-inline" style="display:none;">
+      By optimizing for the operator that <i>evolves</i> a system state from one timestep to the next, rather than the system state itself, we gain both the compressive power of spatial ROMs as well as the intuitive physical dynamics of spectral methods. The latter property is of particular interest in graphics applications, where user control of fluid phenomena is of high demand. We demonstrate this in various applications including spatial and temporal modulation tools and fluid upscaling with added turbulence.
+    </span>
+  </p>
+  <div class="abstract-extra">
+    <p>
+      We adapt DMD for graphics applications by reducing computational overhead, incorporating user-defined force inputs, and optimizing memory usage with randomized SVD. The integration of OptDMD and DMD with Control (DMDc) facilitates noise-robust reconstruction and real-time user interaction. We demonstrate the technique's robustness across diverse simulation scenarios, including artistic editing, time-reversal, and super-resolution.
+    </p>
+    <p>
+      Through experimental validation on challenging scenarios, such as colliding vortex rings and boundary-interacting plumes, our method also exhibits superior performance and fidelity with significantly fewer basis functions compared to existing spatial ROMs. Leveraging the inherent linearity of the DMD formulation, we demonstrate a range of diverse applications. This work establishes another avenue for developing real-time, high-quality fluid simulations, enriching the space of fluid simulation techniques in interactive graphics and animation.
+    </p>
+  </div>
+  <div class="abstract-toggle-wrapper">
+    <button class="abstract-toggle" onclick="toggleAbstract()" title="Expand/collapse abstract">
+      <img src="assets/chevron-down.svg" alt="expand/collapse" class="icon" style="width:1em;height:1em;vertical-align:middle;" />
+      <span class="toggle-text">Show more</span>
+    </button>
+  </div>
+</div>
+
+<script>
+function toggleAbstract() {
+  var extraInline = document.querySelector('.abstract-extra-inline');
+  var extra = document.querySelector('.abstract-extra');
+  var btn = document.querySelector('.abstract-toggle');
+  var text = btn.querySelector('.toggle-text');
+  var expanded = extraInline.style.display !== 'none' && extra.style.maxHeight !== '0px' && extra.style.maxHeight !== '';
+
+  if (!expanded) {
+    extraInline.style.display = 'inline';
+    extra.style.maxHeight = extra.scrollHeight + 'px';
+    text.textContent = 'Show less';
+    btn.classList.add('expanded');
+  } else {
+    extraInline.style.display = 'none';
+    extra.style.maxHeight = '0';
+    text.textContent = 'Show more';
+    btn.classList.remove('expanded');
+  }
+}
+</script>
+
+
+<section>
+  <h2 id="downloads">Downloads</h2>
+  <div class="downloads-wrapper"></div>
+  <ul>
+    <li><a href="assets/chen2025dmd.pdf">Paper (Author's Version)</a></li>
+    <li><a href="assets/chen2025dmd.mp4">Video</a></li>
+    <li><a href="assets/Fast Subspace Fluid Simulation with a Temporally-Aware Basis.pptx">Slides</a></li>
+  </ul>
+</section>
+
+
+<script>
+  function copyText() {
+    var text = document.getElementById("citation-content")
+    navigator.clipboard.writeText(text.innerText)
+  }
+</script>
+
+<section>
+  <h2>BibTeX</h2>
+  <div class="bibtex-wrapper">
+    <button class="copy" onclick="copyText()" title="Copy BibTeX">
+      <img src="assets/clipboard.svg" alt="Copy icon" class="icon" /> Copy BibTeX
+    </button>
+    <pre><code id="citation-content">@article{chen2025dmd,
+  title = {Fast Subspace Fluid Simulation with a Temporally-Aware Basis},
+  author = {Siyuan Chen and Yixin Chen and Jonathan Panuelos and Otman Benchekroun and Yue Chang and Eitan Grinspun and Zhecheng Wang},
+  year = {2025},
+  journal = {ACM Transactions on Graphics},
+}</code></pre>
+  </div>
+</section>
+
+<h2 id="acknowledgements">Acknowledgements</h2>
+
+<p>We are grateful to Jonathan Chalaturnyk for illuminating discussions that shaped the early stages of this research. We thank Xinwen Ding for helpful proofreading feedback. This research was made possible with the administrative support of our lab's system administrator, John Hancock, and financial officer, Xuan Dam. This research was supported by the Natural Sciences and Engineering Research Council of Canada (NSERC) through grant RGPIN-2021-03733, whose funding made this work possible. </p>
+
+</body>
+</html>

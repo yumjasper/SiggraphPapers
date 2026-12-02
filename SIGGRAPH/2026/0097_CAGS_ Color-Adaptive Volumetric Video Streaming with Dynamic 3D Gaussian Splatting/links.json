@@ -1,0 +1,26 @@
+{
+  "id": "0097",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "CAGS: Color-Adaptive Volumetric Video Streaming with Dynamic 3D Gaussian Splatting",
+  "authors": "Daheng Yin \n( Simon Fraser University ), \nYili Jin \n( McGill University and Simon Fraser University ), \nJianxin Shi \n( Nankai University and Simon Fraser University ), \nIsaac Ding, \nMiao Zhang \n( Simon Fraser University ), \nFangxin Wang \n( The Chinese University of Hong Kong ), \nZhaowu Huang \n( Fuzhou University and Southeast University ), \nCong Zhang, Jiangchuan Liu ( Simon Fraser University ), \nFang Dong \n( Southeast University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811058"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2605.09279"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2605.09279"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/yindaheng98/ColorAdaptiveGaussianSplatting"
+    }
+  ]
+}

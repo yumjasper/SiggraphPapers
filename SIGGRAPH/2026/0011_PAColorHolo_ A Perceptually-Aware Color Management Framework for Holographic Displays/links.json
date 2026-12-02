@@ -1,0 +1,22 @@
+{
+  "id": "0011",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "PAColorHolo: A Perceptually-Aware Color Management Framework for Holographic Displays",
+  "authors": "Chun Chen, \nMinseok Chae \n( Seoul National University ), \nSeung-Woo Nam \n( Stanford University ), \nMyeong-Ho Choi,\nMinseong Kim, \nEunbi Lee, \nYoonchan Jeong, \nJae-Hyeung Park \n( Seoul National University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3789511"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2601.14766"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2601.14766"
+    }
+  ]
+}

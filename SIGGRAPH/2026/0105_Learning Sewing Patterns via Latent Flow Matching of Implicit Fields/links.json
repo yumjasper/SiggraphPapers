@@ -1,0 +1,22 @@
+{
+  "id": "0105",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Learning Sewing Patterns via Latent Flow Matching of Implicit Fields",
+  "authors": "Cong Cao * \n( MBZUAI ), Ren Li * \n( MBZUAI and SUSTECH ), Corentin Dumery ( EPFL ), Hao Li ( Pinscreen and MBZUAI ) \n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811055"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2601.17740"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2601.17740"
+    }
+  ]
+}

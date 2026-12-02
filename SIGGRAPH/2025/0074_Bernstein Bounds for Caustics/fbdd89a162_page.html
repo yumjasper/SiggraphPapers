@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bernstein Bounds for Caustics</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .vert-offset-top-1 { margin-top: 1rem; }
+        .vert-offset-bottom-1 { margin-bottom: 1rem; }
+        .img-fluid { max-width: 100%; height: auto; }
+        .main-title {
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .author-info {
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+        .author-info a {
+            text-decoration: none;
+        }
+        .teaser-image {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        hr {
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        pre {
+            background-color: #f8f9fa;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        .key-figures img {
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-title">
+            Bernstein Bounds for Caustics
+        </div>
+
+        <div class="author-info">
+            <p>
+                <b>Zhimin Fan</b>, Chen Wang, Yiming Wang, Boxuan Li, Yuxuan Guo, 
+                <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a>, Yanwen Guo, Jie Guo<br>
+                <i>ACM Transactions on Graphics (Proceedings of SIGGRAPH 2025)</i><br>
+                <a href="paper/bound_caustics_preprint.pdf">[Paper]</a>
+                <a href="paper/bound_caustics_preprint_supp.pdf">[Supplementary]</a>
+                <a href="video/bound_caustics_compressed.mp4">[Video (Compressed)]</a>
+                <a href="https://github.com/mollnn/bound-caustics">[Code]</a>
+                <a href="paper/bound_caustics.pptx">[Slides]</a>
+                <a href="https://www.youtube.com/watch?v=3Yj_kk4J1XA">[Presentation]</a>
+                <a href="https://www.youtube.com/watch?v=FiLjYe26BeM">[Fast-Forward]</a>
+            </p>
+        </div>
+        <div class="teaser-image">
+            <img src="imgs/bound_caustics.jpg" alt="Bernstein Bounds for Caustics" class="img-fluid" width="720" height="480">
+        </div>
+
+        <hr>
+
+        <p>
+            Systematically simulating specular light transport requires an exhaustive search for primitive tuples containing admissible paths. Given the extreme inefficiency of enumerating all combinations, we propose to significantly reduce the search domain by sampling such tuples. The challenge is to design proper sampling probabilities that keep the noise level controllable. Our key insight is that by bounding the range of irradiance contributed by each primitive tuple at a given position, we can sample a subset of primitive tuples with potentially high contributions. Although low-contribution tuples are assigned a negligible probability, the overall variance remains low.
+        </p>
+        <p>
+            Therefore, we derive vertex position and irradiance bounds for each primitive tuple, introducing a bounding property of rational functions on the Bernstein basis. When formulating position and irradiance expressions into rational functions, we handle non-rational components through remainder variables to maintain validity. Finally, we carefully design the sampling probabilities by optimizing the upper bound of the variance, expressed only using the position and irradiance bound. The proposed primitive sampling is intrinsically unbiased. It can be seamlessly combined with various unbiased and biased root-finding techniques within a local primitive domain. Extensive evaluations show that our method enables fast and reliable rendering of complex caustic effects.
+        </p>
+
+        <h2>Citation</h2>
+        <pre>
+@article{10.1145/3731145,
+author = {Fan, Zhimin and Wang, Chen and Wang, Yiming and Li, Boxuan and Guo, Yuxuan and Yan, Ling-Qi and Guo, Yanwen and Guo, Jie},
+title = {Bernstein Bounds for Caustics},
+year = {2025},
+issue_date = {August 2025},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {44},
+number = {4},
+issn = {0730-0301},
+url = {https://doi.org/10.1145/3731145},
+doi = {10.1145/3731145},
+abstract = {Systematically simulating specular light transport requires an exhaustive search for triangle tuples containing admissible paths. Given the extreme inefficiency of enumerating all combinations, we significantly reduce the search domain by stochastically sampling such tuples. The challenge is to design proper sampling probabilities that keep the noise level controllable. Our key insight is that by bounding the irradiance contributed by each triangle tuple at a given position, we can sample a subset of triangle tuples with potentially high contributions. Although low-contribution tuples are assigned a negligible probability, the overall variance remains low.Therefore, we derive position and irradiance bounds for caustics casted by each triangle tuple, introducing a bounding property of rational functions on a Bernstein basis. When formulating position and irradiance expressions into rational functions, we handle non-rational parts through remainder variables to maintain bounding validity. Finally, we carefully design the sampling probabilities by optimizing the upper bound of the variance, expressed only using the position and irradiance bounds.The bound-driven sampling of triangle tuples is intrinsically unbiased even without defensive sampling. It can be combined with various unbiased and biased root-finding techniques within a local triangle domain. Extensive evaluations show that our method enables the fast and reliable rendering of complex caustics effects. Yet, our method is efficient for no more than two specular vertices, where complexity grows sublinearly to the number of triangles and linearly to that of emitters, and does not consider the Fresnel and visibility terms. We also rely on parameters to control subdivisions.},
+journal = {ACM Trans. Graph.},
+month = jul,
+articleno = {63},
+numpages = {15},
+keywords = {specular, caustics}
+}
+        </pre>
+    </div>
+</body>
+</html> 

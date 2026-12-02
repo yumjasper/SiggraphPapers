@@ -1,0 +1,26 @@
+{
+  "id": "0122",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance",
+  "authors": "Soojin Choi , Seokhyeon Hong , Chaelin Kim , Junghyun Nam , Junhyuk Jeon , Junyong Noh ( Visual Media Lab, KAIST )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811354"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://vml.kaist.ac.kr/assets/Contents/Publications/International/2026SoojinChoi_SIGGRAPH/2026SoojinChoi_SIGGRAPH.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://vml.kaist.ac.kr/assets/Contents/Publications/International/2026SoojinChoi_SIGGRAPH/2026SoojinChoi_SIGGRAPH.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://vml.kaist.ac.kr/assets/Contents/Publications/International/2026SoojinChoi_SIGGRAPH/2026SoojinChoi_SIGGRAPH.html"
+    }
+  ]
+}

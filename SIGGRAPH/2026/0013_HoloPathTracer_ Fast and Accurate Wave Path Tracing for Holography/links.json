@@ -1,0 +1,26 @@
+{
+  "id": "0013",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "HoloPathTracer: Fast and Accurate Wave Path Tracing for Holography",
+  "authors": "Wenbin Zhou *, Xiangyu Meng * \n( The University of Hong Kong ), Jiankai Xing ( The University of Hong Kong and Tsinghua University ), Xin Liu ( The University of Hong Kong ), Suyeon Choi ( Stanford University and Seoul National University ), Yifan Peng ( The University of Hong Kong ) \n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811351"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://zhou-wb.github.io/holopathtracer/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://zhou-wb.github.io/holopathtracer/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://zhou-wb.github.io/holopathtracer/"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0126",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Unbiased Differential Visibility Using Fixed-Step Walk-on-Spherical-Caps And Closest Silhouettes",
+  "authors": "Lifan Wu , \nNathan Morrical, Sai Praveen Bangaru , Rohan Sawhney , Shuang Zhao , Chris Wyman , Ravi Ramamoorthi , Aaron Lefohn ( NVIDIA )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731174"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://research.nvidia.com/labs/prl/publication/wu2025diffvisibility/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://research.nvidia.com/labs/prl/publication/wu2025diffvisibility/"
+    }
+  ]
+}

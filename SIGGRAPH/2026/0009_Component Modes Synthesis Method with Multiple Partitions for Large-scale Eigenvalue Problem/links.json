@@ -1,0 +1,18 @@
+{
+  "id": "0009",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Component Modes Synthesis Method with Multiple Partitions for Large-scale Eigenvalue Problem",
+  "authors": "Chongyao Zhao \n( State Key Lab of CAD and CG, Zhejiang University ), \nJunzhou Yin \n(Independent Researcher), Hujun Bao , Jin Huang ( State Key Lab of CAD and CG, Zhejiang University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811279"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "http://www.cad.zju.edu.cn/home/hj/index.xml"
+    }
+  ]
+}

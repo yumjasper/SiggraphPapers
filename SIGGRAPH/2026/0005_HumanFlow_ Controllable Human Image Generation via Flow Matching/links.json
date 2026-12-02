@@ -1,0 +1,18 @@
+{
+  "id": "0005",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "HumanFlow: Controllable Human Image Generation via Flow Matching",
+  "authors": "Wenzhuo Fan, \nHongsheng Zheng, \nJianchi Sun \n( Wuhan University ), \nFei Fang \n( Wuhan Textile University ), \nHong Ding \n( Guangxi University of Finance and Economic ), \nChunxia Xiao \n( Wuhan University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811361"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://huggingface.co/datasets/fwz0818/MiCoGen"
+    }
+  ]
+}

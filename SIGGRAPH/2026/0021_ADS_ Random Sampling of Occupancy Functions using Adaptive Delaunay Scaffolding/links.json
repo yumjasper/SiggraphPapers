@@ -1,0 +1,26 @@
+{
+  "id": "0021",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "ADS: Random Sampling of Occupancy Functions using Adaptive Delaunay Scaffolding",
+  "authors": "Suzuran Takikawa , Leo Foord-Kelcey , \nOliver Oxford \n( University of British Columbia ), Nicholas Vining ( NVIDIA and University of British Columbia ), Alla Sheffer ( University of British Columbia )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811146"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.cs.ubc.ca/labs/imager/tr/2026/ads/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.cs.ubc.ca/labs/imager/tr/2026/ads/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/stakikawa/ads"
+    }
+  ]
+}

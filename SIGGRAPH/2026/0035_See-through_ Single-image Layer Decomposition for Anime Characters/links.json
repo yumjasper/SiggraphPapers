@@ -1,0 +1,30 @@
+{
+  "id": "0035",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "See-through: Single-image Layer Decomposition for Anime Characters",
+  "authors": "Jian Lin , Chengze Li ( Saint Francis University ), Haoyun Qin ( University of Pennsylvania / Spellbrush / Shitagaki Lab), \nKwun Wang Chan \n( Saint Francis University ), Yanghua Jin ( Spellbrush ), Hanyuan Liu , \nStephen Chun Wang Choy, \nXueting Liu \n( Saint Francis University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811209"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2602.03749"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2602.03749"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://github.com/shitagaki-lab/see-through"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/shitagaki-lab/see-through"
+    }
+  ]
+}

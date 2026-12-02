@@ -1,0 +1,30 @@
+{
+  "id": "0051",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Dual Contouring of Signed Distance Data",
+  "authors": "Xiana Carrera , Ningna Wang ( Columbia University ), Christopher Batty ( University of Waterloo ), Oded Stein ( Technion and University of Southern California ), Silvia Sellan ( Columbia University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811116"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://gatc.cs.columbia.edu/projects/dual-contouring-of-signed-distance-data.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://gatc.cs.columbia.edu/projects/dual-contouring-of-signed-distance-data.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://gatc.cs.columbia.edu/projects/dual-contouring-of-signed-distance-data.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/xianacarrera/dual-contouring-of-signed-distance-data"
+    }
+  ]
+}

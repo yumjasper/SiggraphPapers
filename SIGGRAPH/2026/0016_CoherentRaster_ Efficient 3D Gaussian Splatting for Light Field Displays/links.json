@@ -1,0 +1,26 @@
+{
+  "id": "0016",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "CoherentRaster: Efficient 3D Gaussian Splatting for Light Field Displays",
+  "authors": "Gyujin Sim, Seungjoo Shin ( POSTECH ), \nHosung Jeon, \nGwangsoon Lee, \nHyon-Gon Choo \n( ETRI ), Sunghyun Cho ( POSTECH )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811217"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://sgj0402.github.io/coherent-raster-project-page/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://sgj0402.github.io/coherent-raster-project-page/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/sgj0402/coherent-raster"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0105",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "RenderFormer: Transformer-based Neural Rendering of Triangle Meshes with Global Illumination",
+  "authors": "Chong Zeng ( State Key Lab of CAD and CG, Zhejiang University and Microsoft Research Asia ), Yue Dong ( Microsoft Research Asia ), Pieter Peers ( College of William & Mary ), Hongzhi Wu ( State Key Lab of CAD and CG, Zhejiang University ), Xin Tong ( Microsoft Research Asia )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://microsoft.github.io/renderformer/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://microsoft.github.io/renderformer/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://microsoft.github.io/renderformer/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/microsoft/renderformer"
+    }
+  ]
+}

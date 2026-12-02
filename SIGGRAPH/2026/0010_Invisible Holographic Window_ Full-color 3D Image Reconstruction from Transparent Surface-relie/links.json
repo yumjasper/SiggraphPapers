@@ -1,0 +1,14 @@
+{
+  "id": "0010",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Invisible Holographic Window: Full-color 3D Image Reconstruction from Transparent Surface-relief Computer-generated Holograms",
+  "authors": "Ryo Higashida, \nMasato Miura, \nTeruyoshi Nobukawa,  \nYuta Yamaguchi, \nKen-ichi Aoshima, \nNobuhiko Funabashi \n( Japan Broadcasting Corporation (NHK) ), \nMasahiro Yamaguchi \n( Institute of Science Tokyo )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811381"
+    }
+  ]
+}

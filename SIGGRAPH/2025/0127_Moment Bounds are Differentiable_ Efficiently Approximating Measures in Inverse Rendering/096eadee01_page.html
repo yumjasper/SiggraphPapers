@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+  <meta charset="utf-8">
+  <link rel="shortcut icon" type="image/x-icon" href="https://www.cg.tu-berlin.de/assets/icon/favicon.ico">
+  <title>TU Berlin | CG | Markus Worchel</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://www.cg.tu-berlin.de/assets/css/style.css" rel="stylesheet">  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Marianne Maertens &amp; Guillermo Aguilar">
+  <script src="https://unpkg.com/tex-linebreak2@0.8/dist/lib.js"></script>
+</head>
+  <body>
+    <div class="container">
+      <aside id="left" style="display: flex;flex-direction: column;">
+  <div class="logos">
+    <a href="https://www.tu-berlin.de/">
+      <img src="https://www.cg.tu-berlin.de/media/site/72875f972d-1695223350/tu-logo.png" alt="TU Berlin Logo" title="TU Berlin Logo">
+    </a>
+    <a class="mobile" href="https://www.cg.tu-berlin.de/">
+      <img src="https://www.cg.tu-berlin.de/media/site/1c50497f54-1695223430/cg-logo.svg" alt="CG Logo" title="CG Logo">
+    </a>
+  </div>
+  <h1 style="margin-bottom: 0"><a href="https://www.cg.tu-berlin.de">Computer Graphics</a></h1>
+  <p class="subtitle">at TU Berlin</a></p>
+<style>
+.scrollbox {
+	background:
+		/* Shadow covers */
+		linear-gradient(white 30%, rgba(255,255,255,0)),
+		linear-gradient(rgba(255,255,255,0), white 70%) 0 100%,
+		
+		/* Shadows */
+		radial-gradient(50% 0, farthest-side, rgba(0,0,0,.2), rgba(0,0,0,0)),
+		radial-gradient(50% 100%,farthest-side, rgba(0,0,0,.2), rgba(0,0,0,0)) 0 100%;
+	background:
+		/* Shadow covers */
+		linear-gradient(white 30%, rgba(255,255,255,0)),
+		linear-gradient(rgba(255,255,255,0), white 70%) 0 100%,
+		
+		/* Shadows */
+		radial-gradient(farthest-side at 50% 0, rgba(0,0,0,.2), rgba(0,0,0,0)),
+		radial-gradient(farthest-side at 50% 100%, rgba(0,0,0,.2), rgba(0,0,0,0)) 0 100%;
+	background-repeat: no-repeat;
+	background-color: white;
+	background-size: 100% 40px, 100% 40px, 100% 14px, 100% 14px;
+	
+	/* Opera doesn't support this in the shorthand */
+	background-attachment: local, local, scroll, scroll;
+}
+.scrollbox::-webkit-scrollbar {
+  display: none;
+}
+</style>
+  <nav class="scrollbox" style="overflow-y: auto;flex-grow: 1;margin-bottom: 3em;">
+    <ul style="margin-top: 0; margin-bottom: 0">
+              <li class=" noanim">
+        <a href="https://www.cg.tu-berlin.de">News</a>
+              </li>
+              <li class="active noanim">
+        <a href="https://www.cg.tu-berlin.de/people">People</a>
+                  <ul>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/gaelle-fer-arslan">Gaëlle Fer-Arslan</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/stephanie-wang">Stephanie Wang</a>
+              </li>
+                          <li class="active"><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/dimitrios-bogiokas">Dimitrios Bogiokas</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/tobias-djuren">Tobias Djuren</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/gabriel-dogadov">Gabriel Dogadov</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/maximilian-kohlbrenner">Maximilian Kohlbrenner</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/hendrik-meyer">Hendrik Meyer</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/koray-akalin">Koray Akalin</a>
+              </li>
+                          <li class=""><a href="https://www.cg.tu-berlin.de/people/jonas-engler">Jonas Engler</a>
+              </li>
+                      </ul>
+              </li>
+              <li class=" noanim">
+        <a href="https://www.cg.tu-berlin.de/publications">Publications</a>
+              </li>
+              <li class=" noanim">
+        <a href="https://www.cg.tu-berlin.de/teaching">Teaching</a>
+              </li>
+              <li class=" noanim">
+        <a href="https://www.cg.tu-berlin.de/theses">Theses</a>
+              </li>
+          </ul>
+  </nav>
+  <div class="login">
+  <a href="/panel/login">Login</a>
+</div>
+</aside>
+      <hr class="right">
+      <aside id="right">
+        <div>
+              <img src="https://www.cg.tu-berlin.de/media/site/1c50497f54-1695223430/cg-logo.svg" class="logo">
+                   <h5>Computer Graphics</h5><h6>Prof. Dr. Marc Alexa</h6><p>Room: MAR 6.038<br><a href="mailto:sekr@cg.tu-berlin.de">sekr@cg.tu-berlin.de</a><br>Office hours: Fri 09:00-11:00<br>(prior registration necessary)</p>    </div>
+      <div>
+           <h5>Administration</h5><h6>Gaëlle Fer-Arslan</h6><p>Room: MAR 6.034<br>+49 (0)30/314 73100 <br><a href="mailto:gaelle.fer-arslan@tu-berlin.de">gaelle.fer-arslan@tu-berlin.de</a></p>    </div>
+      <div>
+           <h5>Address</h5><p>Technische Universität Berlin<br>Institute of Computer Engineering and Microelectronics<br>Dept. Computer Graphics<br>Sek. MAR 6-6<br>Marchstr. 23, 10587 Berlin<br>Germany</p>    </div>
+  
+</aside>      <main>
+        <header>
+          <h1>Dr. Markus Worchel</h1>
+                  </header>
+        <section class="layout">
+          <div class="column" style="--span:2">
+            <article class="person business-line">
+              <div class="occupation">Research Assistant</div>
+                              <div class="tel">+49 30 314 19002854</div>
+                                            <div class="office">MAR 6.039</div>
+                                            <div class="mail"><a href="mailto:m.worchel@tu-berlin.de">m.worchel@tu-berlin.de</a></div>
+                          </article>
+          </div>
+        </section>
+                  <section class="layout">
+                        <div class="column" style="--span:2">
+                                                                          <p>Links:<br><a href="https://mworchel.github.io/">Personal website</a></p>                          </div>
+                      </section>
+                                <section class="layout">
+          <div class="column" style="--span:2">
+            <h2>Publications</h2>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/differentiable-voxelization-of-surface-representations'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/differentiable-voxelization-of-surface-representations/497b4b53c4-1780060227/pub_sig2026.jpg">    <span class="title">Differentiable Voxelization of Surface Representations <span class="year">(2026)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/tobias-djuren">Tobias Djuren</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/hendrik-meyer">Hendrik Meyer</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">ACM SIGGRAPH 2026 Conference Proceedings</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://dl.acm.org/doi/pdf/10.1145/3799902.3811203">Paper</a>|<a target="_blank" href="https://github.com/mworchel/differentiable-voxelization">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@inproceedings{Djuren:2026:DVX,
+    author = {Djuren, Tobias and Finnendahl, Ugo and Worchel, Markus and Meyer, Hendrik and Alexa, Marc},
+    title = {Differentiable Voxelization of Surface Representations},
+    year = {2026},
+    isbn = {9798400725548},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3799902.3811203},
+    doi = {10.1145/3799902.3811203},
+    booktitle = {Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+    articleno = {22},
+    numpages = {12},
+    keywords = {differentiable voxelization, efficient voxelization, smoothed winding numbers, shape optimization},
+    location = {
+    },
+    series = {SIGGRAPH Conference Papers '26}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/as-rigid-as-possible-regularization-for-implicit-surfaces'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/as-rigid-as-possible-regularization-for-implicit-surfaces/e7e2d9c3f2-1783072425/preview.png">    <span class="title">As-Rigid-As-Possible Regularization for Implicit Surfaces <span class="year">(2026)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/tobias-djuren">Tobias Djuren</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">Computer Graphics Forum (Proceedings of SGP 2026)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://diglib.eg.org/bitstream/handle/10.1111/cgf70519/cgf70519.pdf">Paper</a>|<a target="_blank" href="https://gitlab.com/tobidju/arap-regularization-for-implicit-surfaces">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@article{10.1111:cgf.70519,
+  journal = {Computer Graphics Forum},
+  title = {{As-Rigid-As-Possible Regularization for Implicit Surfaces}},
+  author = {Djuren, Tobias and Worchel, Markus and Finnendahl, Ugo and Alexa, Marc},
+  year = {2026},
+  publisher = {The Eurographics Association and John Wiley & Sons Ltd.},
+  ISSN = {1467-8659},
+  DOI = {10.1111/cgf.70519}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/interpolating-splines-over-triangulated-surfaces-by-blending-vertex-centric-local-geometries'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/interpolating-splines-over-triangulated-surfaces-by-blending-vertex-centric-local-geometries/2c716bf2fb-1759748097/short-teaser.png">    <span class="title">Interpolating splines over triangulated surfaces by blending vertex-centric local geometries <span class="year">(2025)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/tobias-djuren">Tobias Djuren</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/maximilian-kohlbrenner">Maximilian Kohlbrenner</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">Computers & Graphics</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://www.sciencedirect.com/science/article/pii/S0097849325001578">Paper</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@article{DJUREN2025104316,
+title = {Interpolating splines over triangulated surfaces by blending vertex-centric local geometries},
+journal = {Computers & Graphics},
+volume = {131},
+pages = {104316},
+year = {2025},
+issn = {0097-8493},
+doi = {https://doi.org/10.1016/j.cag.2025.104316},
+url = {https://www.sciencedirect.com/science/article/pii/S0097849325001578},
+author = {Tobias Djuren and Ugo Finnendahl and Maximilian Kohlbrenner and Markus Worchel and Marc Alexa},
+keywords = {Rational interpolation, Splines, Local control},
+abstract = {We investigate the construction of visually smooth spline surfaces that interpolate the vertices of triangulations by blending local patches. Each triangle star carries a locally interpolating surface patch. The patches are only required to interpolate the vertex, whereas in previous methods the patches are often defined per edge, imposing multiple constraints on local approximations. We adopt simple rational blend functions for the triangular domains, that are constructed so that they retain the interpolation and tangent behavior on the patch boundaries. Decoupling local approximation from blending facilitates the exploration of visually pleasing constructions, while controlling the complexity.}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://cybertron.cg.tu-berlin.de/projects/diff-acoustic-pt'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/differentiable-geometric-acoustic-path-tracing-using-time-resolved-path-replay-backpropagation/43a091967f-1748260501/papers_887s3.jpg">    <span class="title">Differentiable Geometric Acoustic Path Tracing using Time-Resolved Path Replay Backpropagation <span class="year">(2025)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                    <li>Tobias Jüterbock</li>
+                    <li>Daniel Wujecki</li>
+                    <li>Fabian Brinkmann</li>
+                    <li>Stefan Weinzierl</li>
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">ACM Transactions on Graphics (Proc. of SIGGRAPH)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://cybertron.cg.tu-berlin.de/projects/diff-acoustic-pt">Project Page</a>|<a target="_blank" href="https://dl.acm.org/doi/pdf/10.1145/3730900">Paper</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@article{finnendahl:2025:diffacousticpt,
+author = {Finnendahl, Ugo and Worchel, Markus and J\"{u}terbock, Tobias and Wujecki, Daniel and Brinkmann, Fabian and Weinzierl, Stefan and Alexa, Marc},
+title = {Differentiable Geometric Acoustic Path Tracing using Time-Resolved Path Replay Backpropagation},
+year = {2025},
+issue_date = {August 2025},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {44},
+number = {4},
+issn = {0730-0301},
+url = {https://doi.org/10.1145/3730900},
+doi = {10.1145/3730900},
+journal = {ACM Trans. Graph.},
+month = jul,
+articleno = {82},
+numpages = {17},
+keywords = {differentiable rendering, geometrical acoustics, physically-based simulation, acoustic optimization}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/moment-bounds-are-differentiable-efficiently-approximating-measures-in-inverse-rendering'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/moment-bounds-are-differentiable-efficiently-approximating-measures-in-inverse-rendering/e64485f832-1748277497/papers_886s3.jpg">    <span class="title">Moment Bounds are Differentiable: Efficiently Approximating Measures in Inverse Rendering <span class="year">(2025)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">ACM Transactions on Graphics (Proc. of SIGGRAPH)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://dl.acm.org/doi/pdf/10.1145/3730899">Paper</a>|<a target="_blank" href="https://github.com/mworchel/differentiable-moment-bounds">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@article{worchel:2025:diffmoments,
+author = {Worchel, Markus and Alexa, Marc},
+title = {Moment Bounds are Differentiable: Efficiently Approximating Measures in Inverse Rendering},
+year = {2025},
+issue_date = {August 2025},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {44},
+number = {4},
+issn = {0730-0301},
+url = {https://doi.org/10.1145/3730899},
+doi = {10.1145/3730899},
+journal = {ACM Trans. Graph.},
+month = jul,
+articleno = {80},
+numpages = {21},
+keywords = {differentiable rendering, shadows}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/radiative-backpropagation-with-non-static-geometry'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/radiative-backpropagation-with-non-static-geometry/08ef37493a-1751452490/rb_teaser.png">    <span class="title">Radiative Backpropagation with Non-Static Geometry <span class="year">(2025)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">Eurographics Symposium on Rendering (EGSR)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://diglib.eg.org/handle/10.2312/sr20251198">Paper</a>|<a target="_blank" href="https://github.com/mworchel/mitsuba-missing-term">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@inproceedings{10.2312:sr.20251198,
+    booktitle = {Eurographics Symposium on Rendering},
+    editor = {Wang, Beibei and Wilkie, Alexander},
+    title = {{Radiative Backpropagation with Non-Static Geometry}},
+    author = {Worchel, Markus and Finnendahl, Ugo and Alexa, Marc},
+    year = {2025},
+    publisher = {The Eurographics Association},
+    ISSN = {1727-3463},
+    ISBN = {978-3-03868-292-9},
+    DOI = {10.2312/sr.20251198}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/misuka-an-open-source-differentiable-room-acoustic-renderer'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/misuka-an-open-source-differentiable-room-acoustic-renderer/aee3b32243-1780061133/misuka_logo.png">    <span class="title">misuka: An open-source differentiable room acoustic renderer <span class="year">(2025)</span></span>
+  
+  <span class="author"><ul>
+                <li>Tobias Jüterbock</li>
+                            <li><a href="https://www.cg.tu-berlin.de/people/ugo-finnendahl">Ugo Finnendahl</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                    <li>Daniel Wujecki</li>
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+                    <li>Stefan Weinzierl</li>
+      </ul>
+</span>
+  <span class="journal book">Proceedings of Meetings on Acoustics</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://pubs.aip.org/asa/poma/article/58/1/022004/3377329/misuka-An-open-source-differentiable-room-acoustic">Paper</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@article{10.1121/2.0002193,
+    author = {Jüterbock, Tobias and Finnendahl, Ugo and Worchel, Markus and Wujecki, Daniel and Alexa, Marc and Weinzierl, Stefan},
+    title = {misuka: An open-source differentiable room acoustic renderer},
+    journal = {Proceedings of Meetings on Acoustics},
+    volume = {58},
+    number = {1},
+    pages = {022004},
+    year = {2026},
+    month = {01},
+    abstract = {Geometric room acoustic simulations are widely used in architectural acoustics. While ray tracing and path tracing algorithms offer computationally efficient alternatives to wave-theoretic models, most existing acoustic implementations rely on CPU-based rendering, limiting their scalability. Furthermore, improvements to an acoustic scene are only possible through iterative simulations. In this paper, we present misuka, an open-source software for differentiable room acoustic rendering. Built as an extension to the differentiable light transport renderer Mitsuba 3, misuka enables efficient acoustic path tracing on both the CPU and GPU, while supporting automatic gradient tracking through Mitsuba 3’s interface and its underlying differentiable just-in-time compiler. With misuka, scene parameters such as material properties and geometry can be optimized based on target properties like spatial or temporal sound energy distributions. We validate misuka against an established simulation tool and demonstrate its applications in material and geometry optimization.},
+    issn = {1939-800X},
+    doi = {10.1121/2.0002193},
+    url = {https://doi.org/10.1121/2.0002193},
+    eprint = {https://pubs.aip.org/asa/poma/article-pdf/doi/10.1121/2.0002193/20870118/022004_1_2.0002193.pdf},
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/differentiable-rendering-of-parametric-geometry'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/differentiable-rendering-of-parametric-geometry/c2d3d73abb-1701783906/representative_image.jpg">    <span class="title">Differentiable Rendering of Parametric Geometry <span class="year">(2023)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">ACM Transactions on Graphics (Proc. of SIGGRAPH Asia)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://dl.acm.org/doi/pdf/10.1145/3618387">Paper</a>|<a target="_blank" href="https://github.com/mworchel/diff-rendering-parametric">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@article{Worchel:2023:DRPG,
+author = {Worchel, Markus and Alexa, Marc},
+title = {Differentiable Rendering of Parametric Geometry},
+year = {2023},
+issue_date = {December 2023},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {42},
+number = {6},
+issn = {0730-0301},
+url = {https://doi.org/10.1145/3618387},
+doi = {10.1145/3618387},
+abstract = {We propose an efficient method for differentiable rendering of parametric surfaces and curves, which enables their use in inverse graphics problems. Our central observation is that a representative triangle mesh can be extracted from a continuous parametric object in a differentiable and efficient way. We derive differentiable meshing operators for surfaces and curves that provide varying levels of approximation granularity. With triangle mesh approximations, we can readily leverage existing machinery for differentiable mesh rendering to handle parametric geometry. Naively combining differentiable tessellation with inverse graphics settings lacks robustness and is prone to reaching undesirable local minima. To this end, we draw a connection between our setting and the optimization of triangle meshes in inverse graphics and present a set of optimization techniques, including regularizations and coarse-to-fine schemes. We show the viability and efficiency of our method in a set of image-based computer-aided design applications.},
+journal = {ACM Trans. Graph.},
+month = {dec},
+articleno = {232},
+numpages = {18},
+keywords = {differentiable rendering, geometry reconstruction}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://mworchel.github.io/differentiable-shadow-mapping/'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/worchel-2023-diff-shadowdifferentiable-shadow-mapping-for-efficient-inverse-graphics/f8aa571311-1718092073/diffshadow_teaser.jpg">    <span class="title">Differentiable Shadow Mapping for Efficient Inverse Graphics <span class="year">(2023)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+      </ul>
+</span>
+  <span class="journal book">Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://openaccess.thecvf.com/content/CVPR2023/html/Worchel_Differentiable_Shadow_Mapping_for_Efficient_Inverse_Graphics_CVPR_2023_paper.html">CVF Open Access Version</a>|<a target="_blank" href="https://mworchel.github.io/differentiable-shadow-mapping/">Project Page</a>|<a target="_blank" href="https://github.com/mworchel/differentiable-shadow-mapping">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@inproceedings{worchel:2023:diff_shadow,
+	title = {Differentiable Shadow Mapping for Efficient Inverse Graphics},
+	author = {Markus Worchel and Marc Alexa},
+	url = {https://openaccess.thecvf.com/content/CVPR2023/html/Worchel_Differentiable_Shadow_Mapping_for_Efficient_Inverse_Graphics_CVPR_2023_paper.html, CVF Open Access Version
+https://mworchel.github.io/differentiable-shadow-mapping/, Project Page
+https://github.com/mworchel/differentiable-shadow-mapping, Code},
+	year = {2023},
+	date = {2023-06-01},
+	booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+	pages = {142-153},
+	abstract = {We show how shadows can be efficiently generated in differentiable rendering of triangle meshes. Our central observation is that pre-filtered shadow mapping, a technique for approximating shadows based on rendering from the perspective of a light, can be combined with existing differentiable rasterizers to yield differentiable visibility information. We demonstrate at several inverse graphics problems that differentiable shadow maps are orders of magnitude faster than differentiable light transport simulation with similar accuracy -- while differentiable rasterization without shadows often fails to converge. },
+	keywords = {computer graphics, differentiable rendering, machine learning, neural rendering},
+	pubstate = {published},
+	tppubtype = {inproceedings}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://fraunhoferhhi.github.io/neural-deferred-shading/'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/worchel-2022-ndsmulti-view-mesh-reconstruction-with-neural-deferred-shading/6be04aff41-1693402583/collection.jpg">    <span class="title">Multi-View Mesh Reconstruction With Neural Deferred Shading <span class="year">(2022)</span></span>
+  
+  <span class="author"><ul>
+                        <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                    <li>Rodrigo Diaz</li>
+                    <li>Weiwen Hu</li>
+                    <li>Oliver Schreer</li>
+                    <li>Ingo Feldmann</li>
+                    <li>Peter Eisert</li>
+      </ul>
+</span>
+  <span class="journal book">Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://openaccess.thecvf.com/content/CVPR2022/html/Worchel_Multi-View_Mesh_Reconstruction_With_Neural_Deferred_Shading_CVPR_2022_paper.html">CVF Open Access Version</a>|<a target="_blank" href="https://fraunhoferhhi.github.io/neural-deferred-shading/">Project Page</a>|<a target="_blank" href="https://github.com/fraunhoferhhi/neural-deferred-shading">Code</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@inproceedings{Worchel:2022:NDS,
+	title = {Multi-View Mesh Reconstruction With Neural Deferred Shading},
+	author = {Markus Worchel and Rodrigo Diaz and Weiwen Hu and Oliver Schreer and Ingo Feldmann and Peter Eisert},
+	url = {https://openaccess.thecvf.com/content/CVPR2022/html/Worchel_Multi-View_Mesh_Reconstruction_With_Neural_Deferred_Shading_CVPR_2022_paper.html, CVF Open Access Version
+https://fraunhoferhhi.github.io/neural-deferred-shading/, Project Page
+https://github.com/fraunhoferhhi/neural-deferred-shading, Code},
+	year = {2022},
+	date = {2022-06-01},
+	booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+	pages = {6187-6197},
+	abstract = {We propose an analysis-by-synthesis method for fast multi-view 3D reconstruction of opaque objects with arbitrary materials and illumination. State-of-the-art methods use both neural surface representations and neural rendering. While flexible, neural surface representations are a significant bottleneck in optimization runtime. Instead, we represent surfaces as triangle meshes and build a differentiable rendering pipeline around triangle rasterization and neural shading. The renderer is used in a gradient descent optimization where both a triangle mesh and a neural shader are jointly optimized to reproduce the multi-view images. We evaluate our method on a public 3D reconstruction dataset and show that it can match the reconstruction accuracy of traditional baselines and neural approaches while surpassing them in optimization runtime. Additionally, we investigate the shader and find that it learns an interpretable representation of appearance, enabling applications such as 3D material editing.},
+	keywords = {3D reconstruction, computer graphics, computer vision, differentiable rendering, machine learning, neural rendering},
+	pubstate = {published},
+	tppubtype = {inproceedings}
+}</pre>
+  </article>
+                          <script>
+function toggle(what){
+  let element = what.closest(".publication").querySelector(".bibtex");
+  element.classList.toggle("visible");
+  let pre = element;
+  if (element.classList.contains("visible")) {
+    let range = new Range();
+    range.setStart(pre, 0);
+    range.setEnd(pre, 1);
+    document.getSelection().removeAllRanges();
+    document.getSelection().addRange(range);
+  }
+}
+</script>
+<article class="publication clickable" onclick="javascript:if(!event.target.closest('a'))window.location='https://www.cg.tu-berlin.de/publications/koch-2021-hdahardware-design-and-accurate-simulation-of-structured-light-scanning-for-benchmarking-of-3d-reconstruction-algorithms'">
+      <img alt="" src="https://www.cg.tu-berlin.de/media/pages/publications/koch-2021-hdahardware-design-and-accurate-simulation-of-structured-light-scanning-for-benchmarking-of-3d-reconstruction-algorithms/6b5ae6579d-1693402470/light.png">    <span class="title">Hardware Design and Accurate Simulation of Structured-Light Scanning for Benchmarking of 3D Reconstruction Algorithms <span class="year">(2021)</span></span>
+  
+  <span class="author"><ul>
+                        <li>Sebastian Koch</li>
+      
+                    <li>Yurii Piadyk</li>
+                            <li><a href="https://www.cg.tu-berlin.de/people/markus-worchel">Markus Worchel</a></li>
+      
+                            <li><a href="https://www.cg.tu-berlin.de/people/marc-alexa">Marc Alexa</a></li>
+      
+                    <li>Claudio Silva</li>
+                    <li>Denis Zorin</li>
+                    <li>Daniele Panozzo</li>
+      </ul>
+</span>
+  <span class="journal book">Thirty-fifth Conference on Neural Information Processing Systems (NeurIPS 2021)</span>
+  <div class="links"><a onclick="toggle(this)" class="btn">Bibtex</a>|<a target="_blank" href="https://geometryprocessing.github.io/scanner-sim">Project Page</a></div>
+  <pre class="bibtex" onclick="this.select();" style="font-size:0.7rem; line-height:1.2em; white-space: pre-wrap;  word-wrap: break-word;">@incollection{Koch:2021:HDA,
+	title = {Hardware Design and Accurate Simulation of Structured-Light Scanning for Benchmarking of 3D Reconstruction Algorithms},
+	author = {Sebastian Koch and Yurii Piadyk and Markus Worchel and Marc Alexa and Claudio Silva and Denis Zorin and Daniele Panozzo},
+	url = {https://geometryprocessing.github.io/scanner-sim, Project Page},
+	year = {2021},
+	date = {2021-10-10},
+	booktitle = {Thirty-fifth Conference on Neural Information Processing Systems (NeurIPS 2021)},
+	issuetitle = {Datasets and Benchmarks Track},
+	abstract = {Images of a real scene taken with a camera commonly differ from synthetic images of a virtual replica of the same scene, despite advances in light transport simulation and calibration. By explicitly co-developing the Structured-Light Scanning (SLS) hardware and rendering pipeline we are able to achieve negligible per-pixel difference between the real image and the synthesized image on geometrically complex calibration objects with known material properties. This approach provides an ideal test-bed for developing and evaluating data-driven algorithms in the area of 3D reconstruction, as the synthetic data is indistinguishable from real data and can be generated at large scale by simulation. We propose three benchmark challenges using a combination of acquired and synthetic data generated with our system: (1) a denoising benchmark tailored to structured-light scanning, (2) a shape completion benchmark to fill in missing data, and (3) a benchmark for surface reconstruction from dense point clouds. Besides, we provide a large collection of high-resolution scans that allow to use our system and benchmarks without reproduction of the hardware setup on our website},
+	howpublished = {https://openreview.net/forum?id=bNL5VlTfe3p},
+	keywords = {computer graphics},
+	pubstate = {published},
+	tppubtype = {incollection}
+}</pre>
+  </article>
+                      </div>
+        </section>
+                                <section class="layout">
+          <div class="column" style="--span:2">
+            <h2>Supervised Theses</h2>
+            <div class="children thesis">
+                          <article class="thesis">
+  <div class="title">Mixed Path Parameterizations for Efficient Differentiable Rendering</div>
+  <div class="date">18.05.2027 (voraussichtlich)</div>
+  <div class="name">Koczorowski, Lukas</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Path Replay Backpropagation with A Recursive Form of Differential Transport</div>
+  <div class="date">12.04.2027 (voraussichtlich)</div>
+  <div class="name">Dietz, Konstantin</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Weakly Local Path Tracing for Geometric Acoustics</div>
+  <div class="date">28.12.2026 (voraussichtlich)</div>
+  <div class="name">Eyer, Leonard Kilian</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Variance Reduction for Acoustic Path Tracing</div>
+  <div class="date">28.07.2026</div>
+  <div class="name">Nikolas Wipper</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Gauss Stylization for Implicit Surfaces</div>
+  <div class="date">11.12.2025</div>
+  <div class="name">Loch, Tobias</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Representing Direction-Dependent Functions in NERFs over Triangulations on the Sphere</div>
+  <div class="date">22.10.2025</div>
+  <div class="name">Fleischer, Sandro</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Differentiable Reflection Models for Acoustic Path Tracing</div>
+  <div class="date">11.09.2025</div>
+  <div class="name">Schmidt, Thilo</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Improving The View Synthesis Quality of Partially Trained Radiance Fields Using Depth Image Based Rendering</div>
+  <div class="date">24.03.2025</div>
+  <div class="name">Waltermann, Patrick</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Representing Radiance Fields in Wavelet Bases</div>
+  <div class="date">06.12.2024</div>
+  <div class="name">Pomierski, Paweł</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Splatting Spatially Varying Gaussians</div>
+  <div class="date">03.12.2024</div>
+  <div class="name">Löhr, Simon</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Differentiable Ray Tracing of Bézier Surfaces</div>
+  <div class="date">21.10.2024</div>
+  <div class="name">Schmidt, Patrick</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Differentiable Indirect Illumination using Visibility-Aware Light Probes</div>
+  <div class="date">01.08.2024</div>
+  <div class="name">Bielig, Laura</div>
+  <div class="thesistype">Master  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Context-Aware Neural Subdivision</div>
+  <div class="date">09.04.2024</div>
+  <div class="name">Shvo, Ilay</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Reconstructing Curves Using The Difference of Max-Affine Functions</div>
+  <div class="date">03.07.2023</div>
+  <div class="name">Steffen, Alexander</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                          <article class="thesis">
+  <div class="title">Learning Control Points of Kappa Curves with Deep Neural Nets</div>
+  <div class="date">30.06.2023</div>
+  <div class="name">Algaç, Ufuk</div>
+  <div class="thesistype">Bachelor  
+      </div>
+</article>
+                        </div>
+          </div>
+        </section>
+              </main>
+<footer>
+  <p><small>
+      content licensed <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">cc-by-sa</a>
+      <span class="break">—</span> © 2019 - 2023 Marianne Maertens &amp; Guillermo Aguilar adopted by Ugo Finnendahl | <a href="https://www.cg.tu-berlin.de/impressum">Impressum & Datenschutz</a>
+    </small></p>
+</footer>
+<script>
+document.querySelectorAll('a').forEach((item, i) => {
+  item.addEventListener('click', evt => {
+    evt.stopPropagation()   
+  })
+});
+</script>
+</div>
+</body>
+</html>

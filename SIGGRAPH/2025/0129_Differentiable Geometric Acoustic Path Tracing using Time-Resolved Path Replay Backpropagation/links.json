@@ -1,0 +1,18 @@
+{
+  "id": "0129",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Differentiable Geometric Acoustic Path Tracing using Time-Resolved Path Replay Backpropagation",
+  "authors": "Ugo Finnendahl , Markus Worchel , \nTobias Juterbock, \nDaniel Wujecki, \nFabian Brinkmann, \nStefan Weinzierl, Marc Alexa ( TU Berlin )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cybertron.cg.tu-berlin.de/projects/diff-acoustic-pt/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cybertron.cg.tu-berlin.de/projects/diff-acoustic-pt/"
+    }
+  ]
+}

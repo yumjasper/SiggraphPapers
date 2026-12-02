@@ -1,0 +1,26 @@
+{
+  "id": "0020",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "The Antipodal Method: Fast, Accurate, and Robust 3D Generalized Winding Numbers",
+  "authors": "Cedric Martens * \n( Universite de Montreal ), Philip Trettner * \n( Shaped Code GmbH ), Mikhail Bessmeltsev ( Universite de Montreal )\n* Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811323"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cedricmartens.com/publications/antipodal_wn"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cedricmartens.com/publications/antipodal_wn"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/MartensCedric/antipodal"
+    }
+  ]
+}

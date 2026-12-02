@@ -1,0 +1,30 @@
+{
+  "id": "0012",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Guiding-Based Importance Sampling for Walk on Stars",
+  "authors": "Tianyu Huang , Jingwang Ling ( School of Software and BNRist , Tsinghua University ), Shuang Zhao ( University of California Irvine ), Feng Xu ( School of Software and BNRist , Tsinghua University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730593"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://illumiart.net/the-guiding-stars/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://illumiart.net/the-guiding-stars/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://illumiart.net/the-guiding-stars/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/tyanyuy3125/elaina"
+    }
+  ]
+}

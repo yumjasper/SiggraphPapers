@@ -1,0 +1,22 @@
+{
+  "id": "0116",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "PR-Cage: Progressive Feasibility Relaxation for Tight Bounding Cage Generation",
+  "authors": "Huibiao Wen ( Shandong University and University of Health and Rehabilitation Sciences ), Kaikai Qin ( Hangzhou Dianzi University ), \nXinxin Su \n(Shandong Huayun Technology Co., Ltd.), \nJingcheng Mei \n( HoteamSoft ), Shuangmin Chen ( Qingdao University of Science and Technology and Shandong Key Laboratory of Deep Sea Equipment Intelligent Networking), Chongyang Deng ( Hangzhou Dianzi University ), Changhe Tu , Shiqing Xin ( Shandong University ), Wenping Wang ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811300"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://huibiaowen.github.io/PR-Cage/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://huibiaowen.github.io/PR-Cage/"
+    }
+  ]
+}

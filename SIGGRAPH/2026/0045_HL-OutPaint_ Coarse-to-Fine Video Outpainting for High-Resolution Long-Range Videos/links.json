@@ -1,0 +1,26 @@
+{
+  "id": "0045",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "HL-OutPaint: Coarse-to-Fine Video Outpainting for High-Resolution Long-Range Videos",
+  "authors": "Jeongeun Park , Janghyeok Han , Geonung Kim ( POSTECH ), \nHyun-Seung Lee, \nKyuha Choi,\nYoungseok Han \n(Visual Display Business, Samsung Electronics), Sunghyun Cho ( POSTECH )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811098"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://koyy001.github.io/Publications/hl-outpaint"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://koyy001.github.io/Publications/hl-outpaint"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://koyy001.github.io/Publications/hl-outpaint"
+    }
+  ]
+}

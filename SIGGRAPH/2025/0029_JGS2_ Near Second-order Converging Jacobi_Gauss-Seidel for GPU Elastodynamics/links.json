@@ -1,0 +1,18 @@
+{
+  "id": "0029",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "JGS2: Near Second-order Converging Jacobi/Gauss-Seidel for GPU Elastodynamics",
+  "authors": "Lei Lan Zixuan Lu , \nChun Yuan \n( University of Utah ), Weiwei Xu ( State Key Lab of CAD and CG, Zhejiang University ), Hao Su ( University of California San Diego ), Huamin Wang ( Style3D Research ), Chenfanfu Jiang ( University of California, Los Angeles ), Yin Yang ( University of Utah )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2506.06494"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2506.06494"
+    }
+  ]
+}

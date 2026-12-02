@@ -1,0 +1,22 @@
+{
+  "id": "0041",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "NeST: Neural Stress Tensor Tomography by leveraging 3D Photoelasticity",
+  "authors": "Akshat Dave ( MIT Media Lab ), Tianyi Zhang * \n( Rice University ), Aaron Young *, Ramesh Raskar ( MIT Media Lab ), Wolfgang Heidrich ( KAUST ), Ashok Veeraraghavan ( Rice University ) \n* Indicates equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3723873"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://akshatdave.github.io/nest/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://akshatdave.github.io/nest/"
+    }
+  ]
+}

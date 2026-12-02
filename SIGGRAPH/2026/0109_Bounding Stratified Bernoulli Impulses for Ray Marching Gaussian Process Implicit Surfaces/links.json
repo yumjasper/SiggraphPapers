@@ -1,0 +1,18 @@
+{
+  "id": "0109",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Bounding Stratified Bernoulli Impulses for Ray Marching Gaussian Process Implicit Surfaces",
+  "authors": "Junjie Chen, Zhimin Fan ( Nanjing University ), Ling-Qi Yan ( Mohamed bin Zayed University of Artificial Intelligence ), Junqiu Zhu ( Shandong University ), \nYanwen Guo \n( Nanjing University ), Kun Zhou ( Zhejiang University ), Jie Guo ( Nanjing University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811311"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://zhiminfan.work/"
+    }
+  ]
+}

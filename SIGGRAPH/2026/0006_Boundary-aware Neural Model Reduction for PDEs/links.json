@@ -1,0 +1,26 @@
+{
+  "id": "0006",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Boundary-aware Neural Model Reduction for PDEs",
+  "authors": "Li Liao *, Pengfei Shen *, Yifan Peng ( The University of Hong Kong ) \n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811153"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://liliao20.github.io/projects/boundary-aware-neural-model-reduction/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://liliao20.github.io/projects/boundary-aware-neural-model-reduction/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://liliao20.github.io/projects/boundary-aware-neural-model-reduction/"
+    }
+  ]
+}

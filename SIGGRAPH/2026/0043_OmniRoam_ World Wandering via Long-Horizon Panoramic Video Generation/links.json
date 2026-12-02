@@ -1,0 +1,30 @@
+{
+  "id": "0043",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation",
+  "authors": "Yuheng Liu ( UC Irvine ), Xin Lin ( UC San Diego ), Xinke Li ( City University of Hong Kong ), \nBaihan Yang \n( UC San Diego ), Chen Wang ( University of Pennsylvania ), Kalyan Sunkavalli , Yannick Hold-Geoffroy , Hao Tan , Kai Zhang ( Adobe Research ), Xiaohui Xie ( UC Irvine ), Zifan Shi , Yiwei Hu ( Adobe Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811180"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yuheng.ink/project-page/omniroam/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yuheng.ink/project-page/omniroam/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://yuheng.ink/project-page/omniroam/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/yuhengliu02/OmniRoam"
+    }
+  ]
+}

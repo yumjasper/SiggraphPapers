@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KTP0F99KQP"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-KTP0F99KQP');
+    </script>
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                macros: {
+                    State: '{\\mathbf{s}}',
+                    Point: '{\\mathrm{\\mathbf{p}}}',
+                    lppn: '{\\text{LPPN}}'
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+    <meta charset="utf-8">
+    <meta name="description" content="Neural Cellular Automata: From Cells to Pixels">
+    <meta name="keywords" content="NCA, Neural Implicit Representation, NIR, Texture Synthesis, Neural Cellular Automata, Turing Patterns, Reaction Diffusion,
+          GrowingNCA, Morphogenesis, PBR Textures, Super Resolution, Compositional Patterns Producing Networks, CPPN, Neural Field">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neural Cellular Automata: From Cells to Pixels</title>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cells2pixels.github.io/">
+    <meta property="og:title" content="Neural Cellular Automata: From Cells to Pixels">
+    <meta property="og:description" content="Explore interactive demos of a self-organizing pattern formation model that combines Neural Cellular Automata with Neural Fields.">
+    <meta property="og:image" content="https://cells2pixels.github.io/data/images/growing/chameleon.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Chameleon grown by a neural cellular automata model">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Neural Cellular Automata: From Cells to Pixels">
+    <meta name="twitter:description" content="Explore interactive demos of a self-organizing pattern formation model that combines Neural Cellular Automata with Neural Fields.">
+    <meta name="twitter:image" content="https://cells2pixels.github.io/data/images/growing/chameleon.png">
+
+
+    <link rel="stylesheet" href="https://cdn.knightlab.com/libs/juxtapose/latest/css/juxtapose.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <script src="https://cdn.knightlab.com/libs/juxtapose/latest/js/juxtapose.min.js"></script>
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+    <link rel="stylesheet" href="./static/css/bulma.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <link rel="icon" href="./static/images/favicon.png">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="./static/js/fontawesome.all.min.js"></script>
+
+    <!--    <script src="./static/js/bulma-carousel.min.js"></script>-->
+    <!--    <script src="./static/js/bulma-slider.min.js"></script>-->
+    <script src="./static/js/index.js"></script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://distill.pub/template.v2.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="twgl.min.js"></script>
+    <script src="swissgl.js"></script>
+    <script src="dat.gui.min.js"></script>
+    <script src="CanvasRecorder.js"></script>
+    <script src="https://webgl2fundamentals.org/webgl/resources/m4.js"></script>
+
+
+</head>
+
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="playIcon" viewBox="0 0 24 24">
+        <path d="M8 5v14l11-7z"></path>
+        <path d="M0 0h24v24H0z" fill="none"></path>
+    </symbol>
+    <symbol id="pauseIcon" viewBox="0 0 24 24">
+        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"></path>
+        <path d="M0 0h24v24H0z" fill="none"></path>
+    </symbol>
+    <symbol id="resetIcon" viewBox="0 0 24 24">
+        <path d="M0 0h24v24H0z" fill="none"></path>
+        <path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z">
+        </path>
+    </symbol>
+    <symbol id="zoomInIcon" viewBox="0 0 24 24">
+        <path d="M0 0h24v24H0V0z" fill="none" />
+        <path
+            d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+        <path d="M12 10h-2v2H9v-2H7V9h2V7h1v2h2v1z" />
+    </symbol>
+    <symbol id="zoomOutIcon" viewBox="0 0 24 24">
+        <path d="M0 0h24v24H0V0z" fill="none" />
+        <path
+            d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM7 9h5v1H7z" />
+    </symbol>
+    <symbol id="mouse" viewBox="0 0 100 100">
+        <path
+            d="M32,41v18c0,9.9,8.1,18,18,18c9.9,0,18-8.1,18-18V41c0-9.9-8.1-18-18-18C40.1,23,32,31.1,32,41z M50,27c7.7,0,14,6.3,14,14  v18c0,7.7-6.3,14-14,14s-14-6.3-14-14V41C36,33.3,42.3,27,50,27z">
+        </path>
+        <path d="M50,44c1.1,0,2-0.9,2-2v-6c0-1.1-0.9-2-2-2s-2,0.9-2,2v6C48,43.1,48.9,44,50,44z"></path>
+        <path
+            d="M48.6,92.4C49,92.8,49.5,93,50,93s1-0.2,1.4-0.6l5-5c0.8-0.8,0.8-2,0-2.8s-2-0.8-2.8,0L50,88.2l-3.6-3.6  c-0.8-0.8-2-0.8-2.8,0c-0.8,0.8-0.8,2,0,2.8L48.6,92.4z">
+        </path>
+        <path
+            d="M48.6,7.6l-5,5c-0.8,0.8-0.8,2,0,2.8C44,15.8,44.5,16,45,16s1-0.2,1.4-0.6l3.6-3.6l3.6,3.6C54,15.8,54.5,16,55,16  s1-0.2,1.4-0.6c0.8-0.8,0.8-2,0-2.8l-5-5C50.6,6.8,49.4,6.8,48.6,7.6z">
+        </path>
+    </symbol>
+</svg>
+
+
+<body>
+
+
+    <section class="hero">
+        <div class="hero-body">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered">
+                    <div class="column has-text-centered">
+                        <h1 class="title is-2 publication-title">Neural Cellular Automata: From Cells to Pixels</h1>
+
+                        <div class="is-size-5 publication-authors">
+                            <span class="author-block">
+                                <a href="https://pajouheshgar.github.io">Ehsan
+                                    Pajouheshgar</a><sup><small>1</small></sup>,</span>
+                            <span class="author-block">
+                                <a href="https://xyt0098.github.io">Yitao Xu</a><sup><small>1</small></sup>,</span>
+                            <span class="author-block">
+                                <a href="https://scholar.google.com/citations?user=LLUPgQgAAAAJ&hl=en">Ali
+                                    Abbasi</a><sup><small>1*</small></sup>,</span>
+                            <br>
+                            <span class="author-block">
+                                <a href="https://znah.net">Alexander Mordvintsev</a><sup><small>2</small></sup>,</span>
+                            <span class="author-block">
+                                <a href="https://rgl.epfl.ch/people/wjakob">Wenzel
+                                    Jakob</a><sup><small>1</small></sup>,</span>
+                            <span class="author-block">
+                                <a href="https://people.epfl.ch/sabine.susstrunk?lang=en">Sabine
+                                    Süsstrunk</a><sup><small>1</small></sup></span>
+
+
+                        </div>
+
+                        <div class="is-size-6 publication-authors">
+                            <span class="author-block"><sup>1</sup>EPFL</span>
+                            &nbsp;&nbsp;&nbsp;
+                            <span class="author-block"><sup>2</sup>Google Research</span>
+                        </div>
+                        <div class="is-size-7 publication-authors">
+                            <span class="author-block"><sup>*</sup>Work done during internship at EPFL</span>
+                        </div>
+
+                        <div class="is-size-4 publication-authors">
+                            <span class="author-block">SIGGRAPH 2026</span>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+        </div>
+
+
+        <div class="columns is-centered has-text-centered publication-links">
+            <span class="link-block">
+                <a href="https://arxiv.org/abs/2506.22899v3" target="_blank"
+                    class="external-link button is-normal is-rounded">
+                    <span class="icon">
+                        <i class="ai ai-arxiv"></i>
+                    </span>
+                    <span>arXiv</span>
+                </a>
+            </span>
+
+            <span class="link-block">
+                    <!-- https://github.com/TheDevilWillBeBee/Cells2Pixels -->
+                    <a href="https://github.com/TheDevilWillBeBee/Cells2Pixels" target="_blank"
+                        class="external-link button is-normal is-rounded">
+                        <span class="icon">
+                            <i class="fab fa-github"></i>
+                        </span>
+                        <span>GitHub</span>
+                    </a>
+                </span>
+        </div>
+
+        <div class="columns is-centered has-text-centered">
+            <!-- <span class="link-block  highlight-wrap" style="--phase:-1.0s">
+                <a href="2d_pbr_demo/" class="external-link button is-normal is-rounded">
+                    <span class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </span>
+                    <span>Texture Demo</span>
+                </a>
+            </span> -->
+
+            <span id="pbr_texture_demo_button" class="link-block" style="--phase:-1.0s">
+                <a class="button is-normal is-rounded" id="call-pbr-texture-demo">
+                    <span class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </span>
+                    <span>PBR Texture</span>
+                </a>
+            </span>
+
+
+            <!-- <span class="link-block highlight-wrap">
+                <a href="2d_growing_demo/" class="external-link button is-normal is-rounded">
+                    <span class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </span>
+                    <span>Growing Demo</span>
+                </a>
+            </span> -->
+
+            <span id="growing_demo_button" class="link-block highlight-wrap">
+                <a class="button is-normal is-rounded" id="call-growing-demo">
+                    <span class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </span>
+                    <span>Growing</span>
+                </a>
+            </span>
+
+            <span id="3d_texture_demo_button" class="link-block" style="--phase:-1.0s">
+                <a class="button is-normal is-rounded" id="call-3d-texture-demo">
+                    <span class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </span>
+                    <span>3D Texture</span>
+                </a>
+            </span>
+
+            <span id="dynamic_texture_demo_button" class="link-block" style="--phase:-1.0s">
+                <a class="button is-normal is-rounded" id="call-dynamic-texture-demo">
+                    <span class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </span>
+                    <span>Dynamic Texture (Bonus)</span>
+                </a>
+            </span>
+            <!-- <span class="link-block">
+            <a href="./" target="_blank"
+               class="external-link button is-normal is-rounded">
+            <span class="icon">
+              <svg class="svg-inline--fa fa-github fa-w-16" aria-hidden="true" focusable="false" data-prefix="fab"
+                   data-icon="github" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"
+                   data-fa-i2svg=""><path fill="currentColor"
+                                          d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg>
+            </span>
+            <span>GitHub (Coming Soon)</span>
+          </a>
+      </span> -->
+
+            <!--        <span class="link-block">-->
+            <!--              <a href="https://colab.research.google.com/github/IVRL/NoiseNCA/blob/main/colab.ipynb"-->
+            <!--                 target="_blank" class="external-link button is-normal is-rounded">-->
+            <!--                <span class="icon">-->
+            <!--                    <svg class="svg-inline&#45;&#45;fa fa-infinity fa-w-20" aria-hidden="true" focusable="false"-->
+            <!--                         data-prefix="fas" data-icon="infinity" role="img" xmlns="http://www.w3.org/2000/svg"-->
+            <!--                         viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor"-->
+            <!--                                                                      d="M471.1 96C405 96 353.3 137.3 320 174.6 286.7 137.3 235 96 168.9 96 75.8 96 0 167.8 0 256s75.8 160 168.9 160c66.1 0 117.8-41.3 151.1-78.6 33.3 37.3 85 78.6 151.1 78.6 93.1 0 168.9-71.8 168.9-160S564.2 96 471.1 96zM168.9 320c-40.2 0-72.9-28.7-72.9-64s32.7-64 72.9-64c38.2 0 73.4 36.1 94 64-20.4 27.6-55.9 64-94 64zm302.2 0c-38.2 0-73.4-36.1-94-64 20.4-27.6 55.9-64 94-64 40.2 0 72.9 28.7 72.9 64s-32.7 64-72.9 64z"></path></svg>-->
+            <!--                    &lt;!&ndash; <i class="fas fa-infinity"></i> Font Awesome fontawesome.com &ndash;&gt;-->
+            <!--                </span>-->
+            <!--                <span>Colab</span>-->
+            <!--              </a>-->
+            <!--             </span>-->
+
+
+            <!--        <span class="link-block">-->
+            <!--                                <a href="supplementary/"-->
+            <!--                                   class="external-link button is-normal is-rounded">-->
+            <!--                                  <span class="icon">-->
+            <!--                                <i class="fas fa-folder"></i>-->
+            <!--                                  </span>-->
+            <!--                                  <span>Supplementary</span>-->
+            <!--                                </a>-->
+            <!--                            </span>-->
+
+
+        </div>
+
+    </section>
+
+    <section class="section">
+        <div class="container is-max-desktop">
+            <div class="l-body-outset grid" id="demo">
+                <div>
+                    <canvas id="demo-canvas"></canvas>
+
+                    <div class="demo-controls">
+                        <div class="tooltip">
+                            <span id="play-pause">
+
+                                <svg class="demo-icon" id="play" style="display: none;">
+                                    <use xlink:href="#playIcon"></use>
+                                </svg>
+                                <svg class="demo-icon" id="pause">
+                                    <use xlink:href="#pauseIcon"></use>
+                                </svg>
+                            </span>
+                            <svg class="demo-icon" id="reset">
+                                <use xlink:href="#resetIcon"></use>
+                            </svg>
+                            <svg class="demo-icon" id="zoomIn">
+                                <use xlink:href="#zoomInIcon"></use>
+                            </svg>
+                            <svg class="demo-icon" id="zoomOut">
+                                <use xlink:href="#zoomOutIcon"></use>
+                            </svg>
+
+
+                            <!--                        <label>-->
+                            <!--                            <img id="screenshot" src="images/screenshot.png" width="30px" height="30px"/>-->
+                            <!--                        </label>-->
+
+                            <!--                            <label><img id="benchmark"-->
+                            <!--                                        src="images/benchmark.png" width="50px" height="50px"/></label>-->
+
+                        </div>
+
+                        <div class="speed">
+                            <input type="range" id="speed" min="-3" max="3" step="1" value="-1"></br>Steps / Frame:
+                            <label id="speedLabel">1/2x</label>
+
+                        </div>
+
+                        <div style="text-align: center; background: #ffffff;">
+                            <label class="toggler-wrapper style-19">
+
+                                <input type="checkbox" id="reset_on_load" />
+                                <div class="toggler-slider">
+                                    <div class="toggler-knob"></div>
+                                </div>
+
+
+                            </label>
+
+                        </div>
+
+
+
+
+
+
+                        <div id='brush_size' class="button-group">
+                            <label>
+                                <input type="radio" name="brush"><img src="images/brush_S.png" width="38px"
+                                    height="38px" />
+                            </label>
+                            <label>
+                                <input type="radio" name="brush" checked="checked"><img src="images/brush_M.png"
+                                    width="38px" height="38px" />
+                            </label>
+                            <label>
+                                <input type="radio" name="brush"><img src="images/brush_L.png" width="38px"
+                                    height="38px" />
+                            </label>
+                            <br> Brush Size
+
+                        </div>
+
+                        <div>
+                            <input type="range" id="LPPN_scale" min="1" max="8" step="1" value="4"></br>
+                            LPPN Scale:
+                            <label id="LPPN_scaleLabel">x4</label>
+
+                        </div>
+
+
+                        <div id='brush_mode' class="button-group">
+                            <label>
+                                <input type="radio" name="align" checked="checked"><img src="images/brush.png"
+                                    width="38px" height="38px" />
+                            </label>
+                            <label>
+                                <input type="radio" name="align"><img src="images/seed.png" width="38px"
+                                    height="38px" />
+                            </label>
+                            <label>
+                                <input type="radio" name="align"><img src="images/drag.png" width="38px"
+                                    height="38px" />
+                            </label>
+
+                            <br>Brush Mode
+                        </div>
+
+
+                    </div>
+                    <br>
+                    <div id="demo-tip">
+
+                        <img id="pointer" src="images/pointer.svg">
+                        <div class="hint ">
+                            Click or tap the canvas to interact with the NCA!
+
+                        </div>
+
+
+                    </div>
+                    <!-- <div class="is-left has-text-left">
+                        <p style="font-size: 10pt">
+                            When changing $(\Delta x, \Delta y)$, we automatically adjust the value of $\Delta t$ to
+                            avoid
+                            the Euler integration from overshooting.
+                            <br>
+                            In the Isotropic mode, the scaling factors are forced to be equal $\Delta x = \Delta y$.
+
+                        </p>
+
+                        <br>
+                    </div> -->
+
+
+                </div>
+
+
+                <div id="pattern-controls">
+                    <div class="pattern-selector-title" id="pattern_selector_title">
+                        <h0>Target Image</h0>
+                        <div class="whitespace"></div>
+                    </div>
+                    <!--                    <div class="target-overlay overlaygrad">-->
+                    <!--                    </div>-->
+                    <!--                    <div class="target-overlay overlayicon">-->
+                    <!--                    </div>-->
+                    <div id="target-shelf" class="pattern-selector">
+                        <!-- a hacky way to add some padding, so the fadeout doesn't cover items in the scroll. -->
+                        <div class="whitespace"></div>
+
+                    </div>
+
+                    <div id="texhint">
+
+                        <div id="origtex">
+                        </div>
+                        <span id="texhinttext"></span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- <section class="section">
+        <div class="container is-max-desktop has-text-centered">
+            <img src="data/images/teaser.png" style="max-width:100%; height:auto;" alt="High-resolution result">
+        </div>
+    </section> -->
+    <section class="section hero is-light">
+        <div class="container is-max-desktop">
+            <!-- Abstract. -->
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Abstract</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                            Neural Cellular Automata (NCAs) are bio-inspired dynamical systems in which identical cells
+                            iteratively apply a learned local update rule to self-organize into complex patterns,
+                            exhibiting regeneration, robustness, and spontaneous dynamics. Despite their success in
+                            texture synthesis and morphogenesis, NCAs remain largely confined to low-resolution outputs.
+                            This limitation stems from (1) training time and memory requirements that grow quadratically
+                            with grid size, (2) the strictly local propagation of information that impedes long-range
+                            cell communication, and (3) the heavy compute demands of real-time inference at high
+                            resolution. In this work, we overcome this limitation by pairing an NCA that evolves on a
+                            coarse grid with a lightweight implicit decoder that maps cell states and local coordinates
+                            to appearance attributes, enabling the same model to render outputs at arbitrary resolution.
+                            Moreover, because both the decoder and NCA updates are local, inference remains highly
+                            parallelizable. To supervise high-resolution outputs efficiently, we introduce task-specific
+                            losses for morphogenesis (growth from a seed) and texture synthesis with minimal additional
+                            memory and computation overhead. Our experiments across 2D/3D grids and mesh domains
+                            demonstrate that our hybrid models produce high-resolution outputs in real-time, and
+                            preserve the characteristic self-organizing behavior of NCAs.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+            <!--/ Abstract. -->
+
+            <!-- Paper video. -->
+            <!--        <div class="columns is-centered has-text-centered">-->
+            <!--            <div class="column is-four-fifths">-->
+            <!--                <h2 class="title is-3">Video</h2>-->
+            <!--                <div class="publication-video">-->
+            <!--                    <iframe src="https://www.youtube.com/embed/MrKrnHhk8IA?rel=0&amp;showinfo=0"-->
+            <!--                            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>-->
+            <!--                </div>-->
+            <!--            </div>-->
+            <!--        </div>-->
+            <!--/ Paper video. -->
+        </div>
+    </section>
+
+
+    <section class="section is-light">
+        <div class="container is-max-desktop">
+            <!-- Abstract. -->
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">How it works?</h2>
+                    <div class="content has-text-justified">
+
+                        <img src="data/images/pipeline.png" height="100%">
+                        <br><br>
+                        <p>
+                            The NCA operates on a coarse lattice of cells (in this example vertices of a mesh).
+                            <strong>Center:</strong>
+                            A sampling point \(\Point\) (red dot) inside a triangle primitive, whose vertices correspond
+                            to
+                            NCA cells
+                            \(\State_i,\,\State_j,\,\State_k\).
+                            The <em>local coordinate</em> \(u(\Point)\) expresses the point’s position inside the
+                            primitive,
+                            while the
+                            <em>locally averaged cell state</em> \(\bar{\State}(\Point)\) is obtained by interpolating
+                            the
+                            surrounding
+                            cell states.
+                            <strong>Right:</strong>
+                            The Local Pattern Producing Network (<b>LPPN</b>), A shared lightweight MLP, receives
+                            \((\bar{\State}(\Point), u(\Point))\) as input
+                            and outputs
+                            the target properties, such as color and surface normal, at point \(\Point\).
+                            The NCA and the LPPN are trained jointly and end-to-end.
+
+                        </p>
+
+                        <p>
+                            Play with the interactive visualization below to see coarse NCA cell states and the output
+                            the
+                            LPPN generates.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab_container">
+                <!-- Close the image -->
+                <!-- <span onclick="this.parentElement.style.display='none'" class="closebtn">&times;</span> -->
+                <!--                <div id="juxtapose-embed-text"-->
+                <!--                     style="font-size: 1.3rem;font-family:'Lucida Calligraphy', Times, serif;text-align:center">-->
+                <!--                    <strong style="color:#bc0505" ;>NCA Cell State</strong> → <strong style="color:#21ad2a" ;>LPPN-->
+                <!--                    output</strong>-->
+                <!--                </div>-->
+
+
+                <!-- Two sliders in a row -->
+                <div id="juxtapose-row" class="columns is-multiline is-centered">
+                    <div class="column is-half" id="juxtapose-embed-1"></div>
+                    <!-- <div class="column is-half" id="juxtapose-embed-2"></div> -->
+                </div>
+
+
+                <div>
+                    <div id="juxtapose-hidden"></div>
+                </div>
+
+                <!-- Image text -->
+                <div id="imgtext"></div>
+            </div>
+
+            <!-- The grid: four columns -->
+            <div class="tab_row" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+                <!-- This thumb-img class needs to be defined. It's in index.css -->
+                <img class="thumb-img" src="data/images/lppn_nca/bubbly_0101_lppn.png"
+                    onclick="tab_gallery_click('bubbly_0101');">
+                <img class="thumb-img" src="data/images/lppn_nca/chatgpt_fire_lppn.png"
+                    onclick="tab_gallery_click('chatgpt_fire');">
+                <img class="thumb-img" src="data/images/lppn_nca/veined_0141_lppn.png"
+                    onclick="tab_gallery_click('veined_0141');">
+                <img class="thumb-img" src="data/images/lppn_nca/chatgpt_wood_lppn.png"
+                    onclick="tab_gallery_click('chatgpt_wood');">
+                <img class="thumb-img" src="data/images/lppn_nca/chatgpt_smoke_haze_lppn.png"
+                    onclick="tab_gallery_click('chatgpt_smoke_haze');">
+                <img class="thumb-img" src="data/images/lppn_nca/crowd_lppn.png" onclick="tab_gallery_click('crowd');">
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <!-- ================= GALLERY TWO ================= -->
+    <section class="section">
+        <div class="container has-text-centered video-gallery" id="gallery-two">
+            <h2 class="title is-4">Textures on Meshes (MeshNCA)</h2>
+            <div class="video-holder">
+                <video controls>
+                    <source src="data/videos/meshnca_pbr/Wood_Chiseled_001.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="thumb-row">
+                <img class="thumb-img" src="data/images/meshnca_pbr/Wood_Chiseled_001.png" alt="clip one"
+                    data-video="data/videos/meshnca_pbr/Wood_Chiseled_001.mp4">
+                <img class="thumb-img" src="data/images/meshnca_pbr/Coral_001.png" alt="clip one"
+                    data-video="data/videos/meshnca_pbr/Coral_001.mp4">
+                <img class="thumb-img" src="data/images/meshnca_pbr/Stylized_Wood_Tiles_001.png" alt="clip one"
+                    data-video="data/videos/meshnca_pbr/Stylized_Wood_Tiles_001.mp4">
+                <img class="thumb-img" src="data/images/meshnca_pbr/Lava_005.png" alt="clip one"
+                    data-video="data/videos/meshnca_pbr/Lava_005.mp4">
+                <img class="thumb-img" src="data/images/meshnca_pbr/Abstract_008.png" alt="clip one"
+                    data-video="data/videos/meshnca_pbr/Abstract_008.mp4">
+                <img class="thumb-img" src="data/images/meshnca_pbr/Stylized_Fur_001.png" alt="clip one"
+                    data-video="data/videos/meshnca_pbr/Stylized_Fur_001.mp4">
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="section">
+  <div class="container">
+    <h2 class="title is-4 has-text-centered">Meet the Team!</h2>
+    <div class="columns is-multiline is-centered">
+      <div class="column is-one-sixth" style="text-align: center;">
+        <video autoplay muted loop playsinline width="100%">
+          <source src="./data/videos/authors/ehsan.mp4" type="video/mp4">
+        </video>
+        <p class="is-size-6 mt-2">Ehsan</p>
+      </div>
+      <div class="column is-one-sixth" style="text-align: center;">
+        <video autoplay muted loop playsinline width="100%">
+          <source src="./data/videos/authors/yitao.mp4" type="video/mp4">
+        </video>
+        <p class="is-size-6 mt-2">Yitao</p>
+      </div>
+      <div class="column is-one-sixth" style="text-align: center;">
+        <video autoplay muted loop playsinline width="100%">
+          <source src="./data/videos/authors/ali.mp4" type="video/mp4">
+        </video>
+        <p class="is-size-6 mt-2">Ali</p>
+      </div>
+      <div class="column is-one-sixth" style="text-align: center;">
+        <video autoplay muted loop playsinline width="100%">
+          <source src="./data/videos/authors/alex.mp4" type="video/mp4">
+        </video>
+        <p class="is-size-6 mt-2">Alex</p>
+      </div>
+      <div class="column is-one-sixth" style="text-align: center;">
+        <video autoplay muted loop playsinline width="100%">
+          <source src="./data/videos/authors/wenzel.mp4" type="video/mp4">
+        </video>
+        <p class="is-size-6 mt-2">Wenzel</p>
+      </div>
+      <div class="column is-one-sixth" style="text-align: center;">
+        <video autoplay muted loop playsinline width="100%">
+          <source src="./data/videos/authors/sabine.mp4" type="video/mp4">
+        </video>
+        <p class="is-size-6 mt-2">Sabine</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="section" id="BibTeX">
+        <div class="container is-max-desktop content">
+            <h2 class="title">BibTeX</h2>
+            <pre><code>@inproceedings{10.1145/3799902.3811053,
+  author = {Pajouheshgar, Ehsan and Xu, Yitao and Abbasi, Ali and Mordvintsev, Alexander and Jakob, Wenzel and S{\"u}sstrunk, Sabine},
+  title = {Neural Cellular Automata: From Cells to Pixels},
+  year = {2026},
+  isbn = {9798400725548},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3799902.3811053},
+  doi = {10.1145/3799902.3811053},
+  booktitle = {Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+  articleno = {55},
+  numpages = {11},
+  keywords = {Neural Cellular Automata, Neural Fields, Textures, Morphogenesis},
+  location = {},
+  series = {SIGGRAPH Conference Papers '26}
+}</code></pre>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="columns is-centered">
+            <div class="column is-8">
+                <div class="content">
+                    <p>
+                        This website is licensed under a <a rel="license"
+                            href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+                            Commons Attribution-ShareAlike 4.0 International License</a>.
+                    </p>
+
+                    <p>
+                        Our demo is built upon the source code of<a href="https://distill.pub/selforg/2021/textures/">
+                            Self-Organizing Textures</a> paper on distill.
+                    </p>
+
+                    <p>
+                        Website source code is based on the <a href="https://nerfies.github.io/"> Nerfies</a> project
+                        page.
+                        If
+                        you want to reuse their <a href="https://github.com/nerfies/nerfies.github.io">source code</a>,
+                        please credit them appropriately.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+</body>
+
+</html>
+
+
+<script src="twgl.min.js"></script>
+
+<script src="dat.gui.min.js"></script>
+<script type="module">
+    import { createDemoGrowing } from './2d_growing_demo/create_demo.js';
+    import { createDemoPBR } from './2d_pbr_demo/create_demo.js';
+    import { createDemo3DTexture } from './3d_texture_demo/create_demo.js';
+    import { createDemoDynamicTexture } from './dynamic_texture_demo/create_demo.js';
+
+    // Snapshot the default selector markup (and the container's own inline
+    // style) so it can be restored before each demo switch. The dynamic-texture
+    // demo injects an extra (motion) shelf and overrides the container's
+    // grid-template-rows; restoring this baseline tears all of that down without
+    // needing a per-demo destructor.
+    const patternControlsBaseline = document.getElementById('pattern-controls').innerHTML;
+    const patternControlsBaselineStyle = document.getElementById('pattern-controls').getAttribute('style');
+
+    const canvas = document.getElementById('demo-canvas');
+    canvas.width = 1024;
+    canvas.height = 1024;
+    const glsl = SwissGL(canvas);
+    const canvasRecorder = new CanvasRecorder(canvas);
+    let isCanvasRecording = false;
+
+    function recordCanvasFrame() {
+        if (!isCanvasRecording) {
+            return;
+        }
+        glsl.gl.flush();
+        canvasRecorder.requestFrame();
+    }
+
+    document.addEventListener('keydown', (event) => {
+        if (event.repeat || event.key.toLowerCase() !== 'p') {
+            return;
+        }
+
+        return;
+
+        if (isCanvasRecording) {
+            isCanvasRecording = false;
+            canvasRecorder.stop(() => {
+                const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
+                canvasRecorder.save(`cells2pixels-${timestamp}.webm`);
+            });
+            console.log('Canvas recording stopped.');
+            return;
+        }
+
+        if (canvasRecorder.start()) {
+            isCanvasRecording = true;
+            console.log('Canvas recording started. Press p again to stop and download.');
+        }
+    });
+
+    function getInitialDemoFromHash() {
+        const h = (window.location.hash || '').replace('#', '').toLowerCase();
+        // alert(h);
+        if (h === 'pbr') return 'pbr';
+        if (h === '3d_texture') return '3d_texture';
+        if (h === 'dynamic_texture') return 'dynamic_texture';
+        if (h === 'growing') return 'growing';
+        return 'growing';
+    }
+
+    function setHighlight(demoName) {
+        document.getElementById('pbr_texture_demo_button').classList.remove("highlight-wrap");
+        document.getElementById('growing_demo_button').classList.remove("highlight-wrap");
+        document.getElementById('3d_texture_demo_button').classList.remove("highlight-wrap");
+        document.getElementById('dynamic_texture_demo_button').classList.remove("highlight-wrap");
+
+        if (demoName === "pbr") {
+            document.getElementById('pbr_texture_demo_button').classList.add("highlight-wrap");
+        } else if (demoName === "growing") {
+            document.getElementById('growing_demo_button').classList.add("highlight-wrap");
+        } else if (demoName === "3d_texture") {
+            document.getElementById('3d_texture_demo_button').classList.add("highlight-wrap");
+        } else if (demoName === "dynamic_texture") {
+            document.getElementById('dynamic_texture_demo_button').classList.add("highlight-wrap");
+        }
+    }
+
+
+    let demo_type = getInitialDemoFromHash();
+    function InitializeDemo(tp, first = false) {
+        if (!first && demo_type === tp) {
+            return;
+        }
+        glsl.reset();
+
+        // Restore the baseline selector markup (and container style) so any
+        // per-demo DOM/style injected by the previous demo (e.g. the
+        // dynamic-texture motion shelf and its grid-row override) is removed.
+        const pc = document.getElementById('pattern-controls');
+        pc.innerHTML = patternControlsBaseline;
+        if (patternControlsBaselineStyle === null) {
+            pc.removeAttribute('style');
+        } else {
+            pc.setAttribute('style', patternControlsBaselineStyle);
+        }
+
+        // Clear any leftover zoom-button disabled state; each demo re-establishes it.
+        document.getElementById('zoomIn').classList.remove('disabled');
+        document.getElementById('zoomOut').classList.remove('disabled');
+
+        if (tp === "growing") {
+            createDemoGrowing(glsl, "demo", recordCanvasFrame);
+        } else if (tp === "pbr") {
+            createDemoPBR(glsl, "demo", recordCanvasFrame);
+        } else if (tp === "3d_texture") {
+            createDemo3DTexture(glsl, "demo", recordCanvasFrame);
+        } else if (tp === "dynamic_texture") {
+            createDemoDynamicTexture(glsl, "demo", recordCanvasFrame);
+        }
+        setHighlight(tp);
+        demo_type = tp;
+        window.location.hash = tp;
+
+    }
+
+    InitializeDemo(demo_type, true);
+
+
+    document.getElementById('call-pbr-texture-demo').addEventListener('click', function () {
+        InitializeDemo("pbr");
+    });
+
+    document.getElementById('call-growing-demo').addEventListener('click', function () {
+        InitializeDemo("growing");
+    });
+
+    document.getElementById('call-3d-texture-demo').addEventListener('click', function () {
+        InitializeDemo("3d_texture");
+    });
+
+    document.getElementById('call-dynamic-texture-demo').addEventListener('click', function () {
+        InitializeDemo("dynamic_texture");
+    });
+</script>

@@ -1,0 +1,110 @@
+<head>
+<title>
+   Lifting Lines and Tone: Image-space Stylization in Path-space
+</title>
+</head>
+<body bgcolor="#000000">
+
+<!-- HEADER ---------------------------------------------------------------------------->
+<table align="center" border="0" cellpadding="2" cellspacing="1" width="800">
+  <tr>
+    <td align="right">
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="1" color="#ffffff">Updated: May 14,
+    2026 </font></td>
+  </tr>
+</table>
+<!-- HEADER ---------------------------------------------------------------------------->
+<table align="center" bgcolor="#ffffff" border="0" cellpadding="20" cellspacing="0" width="800">
+  <tr>
+    <td align="center" valign="top" width="800">
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="2"><br>
+    <br>
+    </font>
+    <font face="Tahoma, Verdana, Arial, Helvetica, sans-serif" size="4">
+<!-- TITLE ----------------------------------------------------------------------------->
+    Lifting Lines and Tone: Image-space Stylization in Path-space
+<!-- TITLE ----------------------------------------------------------------------------->
+    </font><font face="Tahoma, Verdana, Arial, Helvetica, sans-serif" size="2">&nbsp;<br>
+    <br>
+<!-- AUTHORS --------------------------------------------------------------------------->
+    <a href="http://cv.rexwe.st/">Rex West</a><sup>1</sup>,
+    <a href="https://sayan.mukherjee.moe/">Sayan Mukherjee</a><sup>2</sup>,
+    <a href="http://www.cg.it.aoyama.ac.jp/yonghao/">Yonghao Yue</a><sup>1</sup>
+<!-- AUTHORS --------------------------------------------------------------------------->
+    <br>
+<!-- AFFILIATION ----------------------------------------------------------------------->
+    <sup>1</sup>Aoyama Gakuin University (AGU)&nbsp;&nbsp;&nbsp;&nbsp;
+    <sup>2</sup>The University of Tokyo&nbsp;&nbsp;&nbsp;&nbsp;
+    <br>
+<!-- TEASER ----------------------------------------------------------------------->
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="2">
+    <br>
+    </font>
+    <span lang="en-us"><a href="teaser.jpg"><img border="0" src="teaser.jpg" width="760"></a>
+    </span>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" width="800">
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="2"><em>Abstract:</em>
+    <br>
+    </font>
+<!-- ABSTRACT -------------------------------------------------------------------------->
+    <font FACE="Verdana, Arial, Helvetica, sans-serif" SIZE="2">
+    <p>
+      Many non-photorealistic rendering (NPR) styles, such as feature lines and      hatching, are defined by image-space structure inherited from hand-drawn      media. While recent path-space formulations like the stylized rendering      equation (SRE) enable stylization to interact naturally with light transport,      they provide no mechanism for enforcing image-space consistency.
+    </p>
+    <p>      We present a conceptual framework for lifting image-space stylizations      into path-space in a principled, SRE-compatible manner. Our key observation      is that image-space consistency can be achieved by establishing      geometrically-driven mappings from image-space to path-space. We demonstrate      this through two complementary stylizations: feature lines and tone.    </p>
+    <p>      For feature line rendering, we introduce a conditional lifting based on      partial path-space variation, where a geometric path parametrization is      combined with parallel transport to preserve image-space structure under      distribution effects. This enables a curvature-aware, stochastic, geometrydriven      formulation of line detection that generalizes prior ray-based methods.    </p>
+    <p>      For tone-based styles, such as hatching and halftone, we propose a canonical      lifting anchored to a material-independent mapping, motivated by stationaryphase      arguments from wave optics. Its locally invertible approximation      enables evaluation of image-space tone fields at arbitrary path vertices while      preserving image-space structure under complex light transport.    </p>
+    <p>      Both methods are implemented as ordinary style functions under the SRE      and work with existing estimation and sampling strategies; demonstrating      how image-space structure can be preserved within path-space rendering,      enabling a broader class of expressive, physically-grounded NPR styles.
+    </p>
+    </font>
+
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="2"><em>Keywords:</em>
+    <br>
+    <p>
+      rendering, non-photorealistic rendering,      feature line, tone, image-space consistent, stylization, geometric lifting, conditional      specularity, parallel transport, canonical mapping, stationary-phase,      extremal gradient sampling, analytic continuation, Monte Carlo
+    </p>
+    </font>
+
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="2"><em>Acknowledgements:</em>
+    <br>
+    <p>
+      We express our gratitude to the reviewers and the following Sketch-      Fab and Blend Swap users: dark_igorek for the iron howl (truck)      in Fig. 1. Repka788rus for the robot rk11 in Fig. 1. komov for the      walking robot in Fig. 1. YadroGames for the house in Fig. 1. TuppsM      for the hover bike in Fig. 1. rodrigoscar for the sitting robot in Fig. 1.      dark_igorek for the kansai spirit (van) in Fig. 1. Aliaksandr.melas for      the badlands landscape in Fig. 1. kagamine.anjellalice99 for the five      robots in Figs. 1, 11 and 14. Stanford Computer Graphics Laboratory      for the Stanford bunny in Fig. 2. ruwo for the camboto in Figs. 2      and 12. wundersound for the battle sprinter in Figs. 7 and 13. Black      Snow for the Nissan Skyline GTR in Fig. 10.
+    </p>
+    <p>
+      This work has been partially funded by JST FOREST Program      (JPMJFR206R, Japan), the Center of Innovations for Sustainable      Quantum AI (JST Grant Number JPMJPF2221, Japan), and JSPS      KAKENHI Grant Number 24K22830 (Japan).
+    </p>
+    </font>
+<!-- ABSTRACT -------------------------------------------------------------------------->
+
+    <hr width="100%">
+    <p><font face="Verdana, Arial, Helvetica, sans-serif" size="2">
+      ACM Transactions on Graphics 45(4) (Proc. of SIGGRAPH 2026), 138:1--15 (July 2026). https://doi.org/10.1145/3811359
+    </font></p>
+    <font face="Verdana, Arial, Helvetica, sans-serif" size="2">
+    <em>Paper:</em> <a href="./lifting.pdf">PDF (38.4MB)</a> <br>
+    <em>Supplementary mateiral:</em> <a href="./lifting_supp.pdf">PDF (57.6MB)</a><br>
+    </font>
+
+<!-- BibTex -------------------------------------------------------------------------->
+    <hr width="100%">
+    <p><font face="Verdana, Arial, Helvetica, sans-serif" size="2">BibTex</font></p>
+    <pre>
+    @article{West:2026,
+        author = {West, Rex and Mukherjee, Sayan and Yue, Yonghao},
+        title = {Lifting Lines and Tone: Image-space Stylization in Path-space},
+        journal = {ACM Transactions on Graphics},
+        volume = {45},
+        number = {4 (Proc. of SIGGRAPH 2026)},
+        year = {2026},
+        articleno = {138},
+        numpages = {15},
+        doi = {10.1145/3811359}
+    }
+    </pre>
+
+  </tr>
+</table>
+</body>

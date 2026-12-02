@@ -1,0 +1,30 @@
+{
+  "id": "0063",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "SOAP: Style-Omniscient Animatable Portraits",
+  "authors": "Tingting Liao , Yujian Zheng ( MBZUAI ), \nYuliang Xiu \n( Westlake University ), \nAdilbek Karmanov \n( MBZUAI ), \nLiwen Hu \n( Pinscreen ), \nLeyang Jin\n( MBZUAI ), Hao Li ( MBZUAI and Pinscreen )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730691"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://tingtingliao.github.io/soap/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://tingtingliao.github.io/soap/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://tingtingliao.github.io/soap/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/TingtingLiao/soap"
+    }
+  ]
+}

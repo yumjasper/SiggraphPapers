@@ -1,0 +1,22 @@
+{
+  "id": "0053",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Lifting the Winding Number: Precise Discontinuities in Neural Fields for Physics Simulation",
+  "authors": "Yue Chang , \nMengfei Liu, \nZhecheng Wang  \n( University of Toronto ), Peter Yichen Chen ( MIT CSAIL ), Eitan Grinspun ( University of Toronto )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730597"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.dgp.toronto.edu/projects/windlifter/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.dgp.toronto.edu/projects/windlifter/"
+    }
+  ]
+}

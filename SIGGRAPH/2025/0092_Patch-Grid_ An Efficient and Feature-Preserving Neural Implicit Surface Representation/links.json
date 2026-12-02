@@ -1,0 +1,22 @@
+{
+  "id": "0092",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Patch-Grid: An Efficient and Feature-Preserving Neural Implicit Surface Representation",
+  "authors": "Guying Lin*, \nLei Yang*, \nCongyi Zhang \n( The University of Hong Kong ), Hao Pan ( Microsoft Reasearch Asia ), \nYuhan Ping, \nGuodong Wei, Taku Komura ( The University of Hong Kong ), John Keyser , Wenping Wang ( Texas A&M University ) \n* Both authors contributed equally to this research",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3727142"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2308.13934"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2308.13934"
+    }
+  ]
+}

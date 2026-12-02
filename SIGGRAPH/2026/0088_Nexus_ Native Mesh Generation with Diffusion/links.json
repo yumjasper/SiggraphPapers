@@ -1,0 +1,22 @@
+{
+  "id": "0088",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Nexus: Native Mesh Generation with Diffusion",
+  "authors": "Hanxiao Wang ( Institute of Automation, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), \nYing-Tian Liu, \nYuan-Chen Guo \n(VAST), \nQi-Yuan Feng\n( Tsinghua University ), \nZi-Xin Zou, \nDing Liang  \n(VAST), Biao Zhang ( Xiâ€™an Jiaotong University ), Yan-Pei Cao (VAST)",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811344"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2607.13563"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2607.13563"
+    }
+  ]
+}

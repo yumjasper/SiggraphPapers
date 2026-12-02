@@ -1,0 +1,18 @@
+{
+  "id": "0027",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "SHARP-GS: Scalable High-fidelity Accelerated Rendering Pipeline for Ultra-high Resolution 3D Gaussian Splatting",
+  "authors": "JunRan Ding, \nWeiHang Liu, YuKe Li Yizhou Wang, \nAntong Li, \nQihan Ding, Xin Lou , Jingyi Yu ( ShanghaiTech University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811090"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/dingjr7/SHARP-GS"
+    }
+  ]
+}

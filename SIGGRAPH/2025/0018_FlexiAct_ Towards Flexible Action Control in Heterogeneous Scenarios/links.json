@@ -1,0 +1,30 @@
+{
+  "id": "0018",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "FlexiAct: Towards Flexible Action Control in Heterogeneous Scenarios",
+  "authors": "Shiyi Zhang *, Junhao Zhuang * \n( Tsinghua University and ARC Lab, Tencent PCG ), Zhaoyang Zhang , \n( ), Ying Shan ( ARC Lab, Tencent PCG ), Yansong Tang ( Tsinghua University )\n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730683"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://shiyi-zh0408.github.io/projectpages/FlexiAct/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://shiyi-zh0408.github.io/projectpages/FlexiAct/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://shiyi-zh0408.github.io/projectpages/FlexiAct/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/shiyi-zh0408/FlexiAct"
+    }
+  ]
+}

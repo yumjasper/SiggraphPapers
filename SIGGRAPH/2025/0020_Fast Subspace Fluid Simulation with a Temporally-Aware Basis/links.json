@@ -1,0 +1,30 @@
+{
+  "id": "0020",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Fast Subspace Fluid Simulation with a Temporally-Aware Basis",
+  "authors": "Siyuan Chen \n( University of Toronto and Shanghai Jiao Tong University ), \nYixin Chen, Jonathan Panuelos , Otman Benchekroun , Yue Chang , Eitan Grinspun , Zhecheng Wang ( University of Toronto )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730826"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.dgp.toronto.edu/projects/dmd/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.dgp.toronto.edu/projects/dmd/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.dgp.toronto.edu/projects/dmd/"
+    },
+    {
+      "kind": "Paper Presentation",
+      "url": "https://www.dgp.toronto.edu/projects/dmd/"
+    }
+  ]
+}

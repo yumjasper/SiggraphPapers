@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="HoloPathTracer is a wave path tracing framework for fast and accurate computer-generated holography.">
+  <meta name="keywords" content="HoloPathTracer, holography, computer-generated holography, path tracing, wave optics">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HoloPathTracer: Fast and Accurate Wave Path Tracing for Holography</title>
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="stylesheet" href="./static/css/compare.css">
+  <link rel="icon" href="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/favicon.jpg">
+
+  <script>
+    window.HPT_ASSET_BASE = "https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static";
+  </script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script defer src="./static/js/index.js"></script>
+  <script defer src="./static/js/compare.js"></script>
+</head>
+<body>
+
+<section class="hero publication-header" id="top">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <p class="publication-venue">ACM SIGGRAPH 2026 (Trans. on Graphics-track)</p>
+          <h1 class="title is-1 publication-title"><strong>HoloPathTracer</strong>: Fast and Accurate Wave Path Tracing for Holography</h1>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><a href="https://zhou-wb.github.io/">Wenbin Zhou</a><sup>1,*</sup></span>
+            <span class="author-block"><a href="https://www.linkedin.com/in/xiangyu-meng-907836302/">Xiangyu Meng</a><sup>1,*</sup></span>
+            <span class="author-block"><a href="https://jkxing.github.io/academic/">Jiankai Xing</a><sup>1,2</sup></span>
+            <span class="author-block"><a href="https://liux2018.github.io/">Xin Liu</a><sup>1</sup></span>
+            <span class="author-block"><a href="https://choisuyeon.github.io/">Suyeon Choi</a><sup>3,4</sup></span>
+            <span class="author-block"><a href="https://www.eee.hku.hk/~evanpeng/">Yifan Peng</a><sup>1</sup></span>
+          </div>
+
+          <div class="is-size-6 publication-authors affiliation-block">
+            <span class="author-block"><sup>1</sup><img class="affiliation-logo hku-logo" src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/affiliations/hku.svg" alt="" aria-hidden="true">The University of Hong Kong</span>
+            <span class="author-block"><sup>2</sup><img class="affiliation-logo" src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/affiliations/tsinghua.svg" alt="" aria-hidden="true">Tsinghua University</span>
+            <span class="author-block"><sup>3</sup><img class="affiliation-logo" src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/affiliations/stanford.svg" alt="" aria-hidden="true">Stanford University</span>
+            <span class="author-block"><sup>4</sup><img class="affiliation-logo" src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/affiliations/snu.svg" alt="" aria-hidden="true">Seoul National University</span>
+          </div>
+          <p class="equal-note">* Equal contribution</p>
+
+          <div class="publication-links">
+            <span class="link-block">
+              <a href="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/zhou-wb.github.io/assets/pdf/zhou2026holopathtracer.pdf"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                <span>Paper</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/zhou-wb.github.io/assets/pdf/zhou2026holopathtracer_supplement.pdf"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-file-alt"></i></span>
+                <span>Supplement</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="https://arxiv.org/abs/2606.14173"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-file-alt"></i></span>
+                <span>arXiv</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="https://dl.acm.org/doi/10.1145/3811351"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-link"></i></span>
+                <span>ACM</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="https://github.com/zhou-wb/HoloPathTracer"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fab fa-github"></i></span>
+                <span>Code (Coming Soon)</span>
+              </a>
+            </span>
+          </div>
+
+          <div class="dynamic-result-viewer" data-dynamic-result-viewer data-dynamic-source="rendered" data-dynamic-default-scene="staircase_lens">
+            <div class="dynamic-result-grid">
+              <figure class="dynamic-result-panel">
+                <div class="dynamic-result-frame">
+                  <img data-dynamic-focus-image
+                       src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/reconstruction/full/staircase_lens/recon_amp_view_0_0_dist_0_tm_24.jpg"
+                       alt="HoloPathTracer-Full focal sweep reconstruction.">
+                </div>
+                <div class="dynamic-result-label-row">
+                  <figcaption class="dynamic-result-label">Natural Defocus</figcaption>
+                  <button class="dynamic-play-toggle is-active" data-dynamic-focus-play type="button" aria-label="Pause Natural Defocus" aria-pressed="true">
+                    <span class="dynamic-play-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </figure>
+              <figure class="dynamic-result-panel">
+                <div class="dynamic-result-frame">
+                  <img data-dynamic-view-image
+                       src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/reconstruction/full/staircase_lens/recon_amp_view_1_1_dist_2_tm_24.jpg"
+                       alt="HoloPathTracer-Full clockwise view-dependent reconstruction.">
+                </div>
+                <div class="dynamic-result-label-row">
+                  <figcaption class="dynamic-result-label">View-dependent</figcaption>
+                  <div class="dynamic-focus-control">
+                    <span>Near</span>
+                    <input data-dynamic-view-focus type="range" min="0" max="4" step="1" value="2" aria-label="View-dependent focus">
+                    <span>Far</span>
+                  </div>
+                </div>
+              </figure>
+            </div>
+            <p class="dynamic-result-caption">
+              <em>HoloPathTracer</em> creates holograms from <em>path tracing scenes</em> with <strong>physically accurate visual cues</strong> encoded, including <strong>(curved-surfaces) reflection and refraction</strong>, <strong>glossy materials</strong>, <strong>global illumination</strong>, <strong>natural defocus</strong>, and <strong>continuous view-dependent effects</strong>.
+            </p>
+            <div class="dynamic-scene-selector" role="group" aria-label="Dynamic result scene selection">
+              <button class="dynamic-scene-option is-active" type="button" data-dynamic-scene-option="staircase_lens">Crystal Ball&amp;Archway</button>
+              <button class="dynamic-scene-option" type="button" data-dynamic-scene-option="lego_mirror">Lego&amp;Mirror</button>
+              <button class="dynamic-scene-option" type="button" data-dynamic-scene-option="classroom_1000_1200">Classroom</button>
+              <button class="dynamic-scene-option" type="button" data-dynamic-scene-option="coffee_tea">Glass Teapot</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section is-light" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Holography offers unique advantages for delivering perceptual realism while preserving compact form factors in VR/AR.
+            Its perceptual quality, however, hinges on encoding rich wavefronts of photorealistic scenes into interference patterns
+            and then incoherently multiplexing the resulting wave fields for perception.
+          </p>
+          <p>
+            We present a physically accurate yet computationally efficient wave optics rendering framework leveraging path tracing
+            to encode full 3D visual cues into phase holograms. Our Monte Carlo method solves the rendering equation and the
+            Rayleigh-Sommerfeld integral simultaneously, generates multiple time-multiplexed random holograms with minimal
+            additional cost through path reuse, and accelerates convergence with an ambient radiance cache.
+          </p>
+          <p>
+            Extensive simulations and experimental validations on a spatial light modulator-based display prototype demonstrate
+            faithful holographic reconstructions of natural 3D cues and complex materials, including realistic defocus blur,
+            view-dependent effects, highlights, and reflections.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section is-light" id="method">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <div class="motivation-overview">
+          <h2 class="title is-3">Motivation &amp; Overview</h2>
+          <div class="overview-video" data-overview-video data-split-time="35">
+            <div class="overview-timeline" data-overview-timeline aria-label="Motivation and method overview progress">
+              <div class="overview-progress-rail">
+                <span class="overview-progress-fill" data-overview-progress-fill></span>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="0"
+                        data-overview-phase="motivation"
+                        aria-label="Jump to Existing methods"></button>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="4"
+                        data-overview-phase="motivation"
+                        aria-label="Jump to Separate rendering from wave propagation"></button>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="20"
+                        data-overview-phase="motivation"
+                        aria-label="Jump to Limits essential 3D cues"></button>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="35"
+                        data-overview-phase="method"
+                        aria-label="Jump to Rendering Eq. and RS-integral"></button>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="54"
+                        data-overview-phase="method"
+                        aria-label="Jump to 3D/Holo space transformation"></button>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="80"
+                        data-overview-phase="method"
+                        aria-label="Jump to Ray sampling and tracing"></button>
+                <button class="overview-progress-marker"
+                        type="button"
+                        data-overview-marker
+                        data-overview-jump="103"
+                        data-overview-phase="method"
+                        aria-label="Jump to BSDF evaluation and hologram accumulation"></button>
+              </div>
+              <div class="overview-timeline-content">
+                <div class="overview-timeline-section" data-overview-section="motivation">
+                  <h3 class="overview-timeline-heading">Motivation</h3>
+                  <div class="overview-chapter-list">
+                    <button class="overview-chapter is-active"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="0"
+                            data-overview-phase="motivation"
+                            aria-current="true">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">Existing methods</span>
+                    </button>
+                    <button class="overview-chapter"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="4"
+                            data-overview-phase="motivation"
+                            aria-current="false">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">Separate rendering from wave propagation</span>
+                    </button>
+                    <button class="overview-chapter"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="20"
+                            data-overview-phase="motivation"
+                            aria-current="false">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">Limits essential 3D cues</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="overview-timeline-section is-method" data-overview-section="method">
+                  <h3 class="overview-timeline-heading" data-overview-split-anchor>Method Overview</h3>
+                  <div class="overview-chapter-list">
+                    <button class="overview-chapter"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="35"
+                            data-overview-phase="method"
+                            aria-current="false">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">Rendering Eq. &amp; RS-integral</span>
+                    </button>
+                    <button class="overview-chapter"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="54"
+                            data-overview-phase="method"
+                            aria-current="false">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">3D/Holo space transformation</span>
+                    </button>
+                    <button class="overview-chapter"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="80"
+                            data-overview-phase="method"
+                            aria-current="false">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">Ray sampling and tracing</span>
+                    </button>
+                    <button class="overview-chapter"
+                            type="button"
+                            data-overview-chapter-button
+                            data-overview-jump="103"
+                            data-overview-phase="method"
+                            aria-current="false">
+                      <span class="overview-chapter-dot" aria-hidden="true"></span>
+                      <span class="overview-chapter-title">BSDF eval., hologram accumulation</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="overview-media">
+              <video class="overview-video-player"
+                     data-overview-video-player
+                     src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/videos/hpt/motivation-overview.mp4"
+                     preload="metadata"
+                     controls
+                     playsinline></video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pipeline">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Wave Path Tracing Pipeline</h2>
+        <div class="wave-step-ui" data-wave-steps>
+          <div class="wave-step-track-wrap" aria-label="Wave path tracing step selector">
+            <div class="wave-step-track" role="tablist" aria-label="Wave path tracing steps">
+              <button class="wave-step-button is-active"
+                      id="wave-step-tab-1"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="1"
+                      aria-selected="true"
+                      aria-controls="wave-step-panel-1">
+                <span class="wave-step-index">Step 1</span>
+                <span class="wave-step-short">Ray Sampling</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-2"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="2"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-2">
+                <span class="wave-step-index">Step 2</span>
+                <span class="wave-step-short">Holo→World Transform</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-3"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="3"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-3">
+                <span class="wave-step-index">Step 3</span>
+                <span class="wave-step-short">Ray tracing</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-4"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="4"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-4">
+                <span class="wave-step-index">Step 4</span>
+                <span class="wave-step-short">Evaluate BSDF</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-5"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="5"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-5">
+                <span class="wave-step-index">Step 5</span>
+                <span class="wave-step-short">Wave/Ray Seperation</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-6"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="6"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-6">
+                <span class="wave-step-index">Step 6</span>
+                <span class="wave-step-short">World→Holo Transform</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-7"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="7"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-7">
+                <span class="wave-step-index">Step 7</span>
+                <span class="wave-step-short">Calculate OPL</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-8"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="8"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-8">
+                <span class="wave-step-index">Step 8</span>
+                <span class="wave-step-short">Rand. Phase Sampling</span>
+              </button>
+              <button class="wave-step-button"
+                      id="wave-step-tab-9"
+                      type="button"
+                      role="tab"
+                      data-wave-step-button
+                      data-wave-step="9"
+                      aria-selected="false"
+                      aria-controls="wave-step-panel-9">
+                <span class="wave-step-index">Step 9</span>
+                <span class="wave-step-short">Hologram Accum.</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="wave-step-detail">
+            <article class="wave-step-panel is-active"
+                     id="wave-step-panel-1"
+                     role="tabpanel"
+                     data-wave-step-panel="1"
+                     aria-labelledby="wave-step-tab-1">
+              <h3>Step 1 &middot; Ray Sampling</h3>
+              <p>
+                <span class="math-symbol">Ray<sub>holo</sub></span> are sampled from each pixel on the SLM (recording
+                plane) in hologram space with a <b>random initial direction</b>.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-2"
+                     role="tabpanel"
+                     data-wave-step-panel="2"
+                     aria-labelledby="wave-step-tab-2"
+                     hidden>
+              <h3>Step 2 &middot; Hologram Space to World Space Transform</h3>
+              <p>
+                <span class="math-symbol">Ray<sub>holo</sub></span> is transformed into world space as
+                <span class="math-symbol">Ray<sub>world</sub></span>.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-3"
+                     role="tabpanel"
+                     data-wave-step-panel="3"
+                     aria-labelledby="wave-step-tab-3"
+                     hidden>
+              <h3>Step 3 &middot; Ray tracing</h3>
+              <p>
+                <span class="math-symbol">Ray<sub>world</sub></span> is traced through the scene in world space to
+                <b>calculate correct light transport</b>.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-4"
+                     role="tabpanel"
+                     data-wave-step-panel="4"
+                     aria-labelledby="wave-step-tab-4"
+                     hidden>
+              <h3>Step 4 &middot; Evaluate BSDF</h3>
+              <p>
+                Upon intersecting a facet, scattering is evaluated according to its BSDF, where different lobes are
+                sampled probabilistically.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-5"
+                     role="tabpanel"
+                     data-wave-step-panel="5"
+                     aria-labelledby="wave-step-tab-5"
+                     hidden>
+              <h3>Step 5 &middot; Wave/Ray Seperation</h3>
+              <p>
+                The first non-delta BSDF sample is defined as the real image point <span class="math-symbol">P</span>
+                in world space. Before reaching <span class="math-symbol">P</span>, the coherent plane-wave bundle is
+                traced with <span class="math-symbol">OPL<sub>world</sub></span> accumulated. After
+                <span class="math-symbol">P</span>, several incoherent radiance rays are traced to estimate the amplitude
+                of the incident plane-wave bundle.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-6"
+                     role="tabpanel"
+                     data-wave-step-panel="6"
+                     aria-labelledby="wave-step-tab-6"
+                     hidden>
+              <h3>Step 6 &middot; World Space to Hologram Space Transform</h3>
+              <p>
+                The virtual image point <span class="math-symbol">P'</span> is calculated and mapped back into hologram
+                space as <span class="math-symbol">Q</span> through a coordinate transformation.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-7"
+                     role="tabpanel"
+                     data-wave-step-panel="7"
+                     aria-labelledby="wave-step-tab-7"
+                     hidden>
+              <h3>Step 7 &middot; Calculate OPL</h3>
+              <p>
+                Based on the position of <span class="math-symbol">Q</span>,
+                <span class="math-symbol">OPL<sub>holo</sub></span> is determined.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-8"
+                     role="tabpanel"
+                     data-wave-step-panel="8"
+                     aria-labelledby="wave-step-tab-8"
+                     hidden>
+              <h3>Step 8 &middot; Random Phase Sampling</h3>
+              <p>
+                Several random phase samples are selected from the pre-computed Gaussian random fields to model the
+                incoherent scattering at <span class="math-symbol">P</span>.
+              </p>
+            </article>
+            <article class="wave-step-panel"
+                     id="wave-step-panel-9"
+                     role="tabpanel"
+                     data-wave-step-panel="9"
+                     aria-labelledby="wave-step-tab-9"
+                     hidden>
+              <h3>Step 9 &middot; Hologram Accumulation</h3>
+              <p>
+                The contribution of each plane-wave bundle is calculated by combining the amplitude from <b>Step 5</b> with the
+                phase from <b>Step 7</b> and <b>Step 8</b>, then coherently accumulated on the hologram recording plane.
+              </p>
+            </article>
+          </div>
+        </div>
+        <figure class="result-figure">
+          <img src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/hpt/pipeline.jpg"
+               alt="Nine-stage HoloPathTracer processing pipeline.">
+        </figure>
+
+        <div class="content has-text-justified">
+          <h3 class="title is-4">Interactions with different materials</h3>
+          <p>
+            Unlike image-based CGH methods, HoloPathTracer traces complete light transport paths from the SLM back to the
+            light source, jointly accounting for the rendering equation and the Rayleigh&ndash;Sommerfeld integral. We decompose
+            wave propagation using the angular spectrum method into coherent plane-wave bundles traveling in different
+            directions. Since each bundle has a finite divergence angle, it can be propagated through ray tracing.
+          </p>
+          <p>
+            When a plane-wave bundle encounters a delta scattering event, we continue tracing it along the outgoing direction
+            while accumulating the optical path length. For non-delta scattering, however, microscopic surface variations
+            introduce random optical path fluctuations, so the subsequent phase no longer needs to be tracked
+            deterministically. We instead sample a random phase to approximate the resulting incoherent superposition, which
+            is statistically equivalent to intensity addition in expectation.
+          </p>
+          <p>
+            Intuitively, smooth surfaces preserve imaging capability and thus require accurate tracking of subsequent scene
+            geometry. Rough surfaces largely destroy such imaging capability, so only the received intensity matters, which
+            can be estimated by ordinary radiometric ray tracing.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns is-centered method-grid">
+      <div class="column">
+        <h3 class="title is-4">Wave Facets</h3>
+        <p>
+          Wave facets encode view-dependent amplitudes from path tracing and phases from ray-traced OPL. 
+          With initial random phase sampling, variable-frame multiplexing progressively approximates the ground-truth angular amplitude determined by the material BSDF.
+        </p>
+        <img src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/hpt/angular.jpg"
+             alt="Angular amplitude on wave facets.">
+      </div>
+      <div class="column">
+        <h3 class="title is-4">Random Phase Sampling</h3>
+        <p>
+          Band-limited Gaussian random fields are precomputed on the hologram space.
+          This keeps sampling density and effective phase bandwidth tied to the SLM recording plane,
+          avoiding distortions caused by changes in facet normals or UV scaling.
+        </p>
+        <img src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/hpt/sampling.jpg"
+             alt="Gaussian random field sampling in UV and hologram spaces.">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="efficiency">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Efficiency</h2>
+        <div class="content has-text-justified">
+          <p>
+            We also propose a faster variant that combines ambient-light caching with a two-stage wave-recording-plane
+            propagation scheme. Since only the random phase changes across time-multiplexed frames, HoloPathTracer can reuse
+            the same ray paths, geometry, amplitudes, and OPL terms, making it well suited to emerging high-refresh-rate SLMs
+            for efficient time multiplexing and more natural defocus.
+          </p>
+        </div>
+        <div class="efficiency-grid">
+          <figure class="efficiency-item">
+            <h3 class="title is-4">Runtime Comparison</h3>
+            <img class="inline-result"
+                 src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/hpt/runtime.jpg"
+                 alt="Runtime ablation on CGH frameworks.">
+            <figcaption>
+              <strong>Runtime ablation on representative CGH frameworks.</strong> Colors indicate varying-frame-multiplexing: 1, 3, 8, 24 frames. 
+              The proposed methods generate multiple frames with only marginal computational overhead.
+            </figcaption>
+          </figure>
+          <figure class="efficiency-item">
+            <h3 class="title is-4">Convergence Speed</h3>
+            <img class="inline-result"
+                 src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/hpt/convergence.jpg"
+                 alt="Convergence behavior of wave field rendering schemes.">
+            <figcaption>
+              <strong>Convergence behavior of wave field rendering schemes.</strong> Convergence comparison between direct hologram-plane rendering (right), 
+              the proposed two-stage wave-recording-plane to SLM propagation (middle), and the texture-baked fast variant (left).
+              x-axis: samples per pixel (SPP); y-axis: number of time-multiplexed frames. Convergence rate is measured by the ratio of reconstruction PSNR against that of 10<sup>7</sup> spp. Note, white dashed lines indicate the 80% convergence.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section is-light" id="interactive-results">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column has-text-centered">
+        <h2 class="title is-3 interactive-section-title">Interactive Comparisons</h2>
+        <div class="comparison-viewer" data-comparison-viewer>
+          <div class="comparison-top-controls" aria-label="Comparison setup controls">
+            <div class="comparison-methods" aria-label="Comparison method selection">
+              <div class="comparison-select-field">
+                <label for="comparison-method-select">CGH method</label>
+                <select id="comparison-method-select" data-method-select="left">
+                  <option value="full" selected>HoloPathTracer-Full (Ours)</option>
+                  <option value="fast">HoloPathTracer-Fast (Ours)</option>
+                  <option value="focalstack">Image-based (Focalstack)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="comparison-scene-field">
+              <span class="comparison-field-label">Scene</span>
+              <div class="comparison-scene-selector" role="group" aria-label="Reconstruction scene selection">
+                <button class="comparison-chip is-active" type="button" data-scene-option="lego_mirror">Lego&amp;Mirror</button>
+                <button class="comparison-chip" type="button" data-scene-option="coffee_tea">Glass Teapot</button>
+                <button class="comparison-chip" type="button" data-scene-option="bathroom_1000_1200_f27">Bathroom</button>
+                <button class="comparison-chip" type="button" data-scene-option="staircase_lens">Crystal Ball&amp;Archway</button>
+                <button class="comparison-chip" type="button" data-scene-option="classroom_1000_1200">Classroom</button>
+              </div>
+            </div>
+
+            <button class="control-help" type="button" aria-label="Control instructions" aria-describedby="comparison-control-help">
+              <span>Instructions</span>
+              <span class="control-help-tooltip" id="comparison-control-help" role="tooltip">
+                <strong>Auto Play</strong>
+                <span><b>Default:</b> Change view and focus by default animation.</span>
+                <span><b>Views:</b> Change views only.</span>
+                <span><b>Focus:</b> Change focus only.</span>
+                <strong>Manual Control</strong>
+                <span><b>Views Control:</b> Drag the eyes in grid.</span>
+                <span><b>Focus Control:</b> Scroll on grid or Drag the focus dot.</span>
+              </span>
+            </button>
+          </div>
+
+          <figure class="comparison-result comparison-result-left">
+            <div class="comparison-frame">
+              <img data-comparison-image="left"
+                   src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/reconstruction/full/lego_mirror/recon_amp_view_4_4_dist_2_tm_24.jpg"
+                   alt="Left interactive holographic reconstruction.">
+            </div>
+            <figcaption class="comparison-result-label" data-comparison-label="left">HoloPathTracer-Full (Ours)</figcaption>
+          </figure>
+
+          <div class="comparison-controls" aria-label="Shared reconstruction controls">
+            <div class="playback-controls" aria-label="Autoplay controls">
+              <span class="playback-title">Auto Play</span>
+              <div class="auto-mode-selector" data-mode="default" role="tablist" aria-label="Auto Play mode">
+                <span class="auto-mode-thumb" aria-hidden="true"></span>
+                <button class="auto-mode-option is-active" data-auto-mode="default" type="button" role="tab" aria-selected="true">Default</button>
+                <button class="auto-mode-option" data-auto-mode="view" type="button" role="tab" aria-selected="false">Views</button>
+                <button class="auto-mode-option" data-auto-mode="focus" type="button" role="tab" aria-selected="false">Focus</button>
+              </div>
+              <button class="auto-toggle is-active" data-auto-play type="button" aria-pressed="true" aria-label="Pause Auto Play">
+                <span class="switch-indicator" aria-hidden="true">
+                  <span class="switch-thumb"></span>
+                </span>
+              </button>
+            </div>
+            <div class="viewer-control-row view-status" aria-live="polite">
+              <span class="control-label">Views</span>
+              <span class="view-values">
+                <span>X <strong data-view-x>0.00&deg;</strong></span>
+                <span>Y <strong data-view-y>0.00&deg;</strong></span>
+              </span>
+            </div>
+            <div class="view-pad" data-view-pad aria-label="Viewpoint XY control">
+              <div class="view-pad-grid" aria-hidden="true"></div>
+              <button class="view-eye" data-view-eye type="button" aria-label="Current viewpoint">
+                <svg class="focus-eye-icon" viewBox="0 0 112 56" aria-hidden="true">
+                  <path class="focus-eye-lens" data-focus-lens d="M56 7C108.8 13 108.8 43 56 49C3.2 43 3.2 13 56 7Z"></path>
+                  <circle class="focus-eye-pupil" cx="56" cy="28" r="12.6"></circle>
+                </svg>
+              </button>
+              <div class="axis-label axis-label-left">+0.5&deg;</div>
+              <div class="axis-label axis-label-right">-0.5&deg;</div>
+              <div class="axis-label axis-label-top">+0.5&deg;</div>
+              <div class="axis-label axis-label-bottom">-0.5&deg;</div>
+            </div>
+            <div class="viewer-control-row depth-control">
+              <div class="control-row-header">
+                <span class="control-label">Focus</span>
+                <span class="focus-diagram-labels" aria-hidden="true">
+                  <span>Near</span>
+                  <span>Far</span>
+                </span>
+              </div>
+              <div class="focus-diagram"
+                   aria-label="Eye focusing diagram">
+                <div class="focus-diagram-main">
+                  <svg class="focus-eye-static" viewBox="0 0 430 378.7717" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="comparisonFocusLensFill" x1="294.5" y1="196.21193" x2="338.5" y2="196.21193" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#d8f3ff"></stop>
+                        <stop offset="0.52" stop-color="#f4fbff"></stop>
+                        <stop offset="1" stop-color="#cdebf6"></stop>
+                      </linearGradient>
+                    </defs>
+                    <g class="focus-eye-frame" transform="matrix(-1,0,0,1,1069.5,-410.78807)">
+                      <path d="m 746,490 c 48,-60 116,-85 180,-69 86,21 138,99 127,216 -2,24 -9,42 -19,56 -6,11 3,19 30,27"></path>
+                      <path d="m 1046,741 c -14,-10 -22,-17 -31,-17 -57,65 -181,97 -271,-8 -46,-12 -78,-53 -78,-108 0,-57 31,-97 80,-118"></path>
+                    </g>
+                    <path class="focus-eye-ray" data-eye-ray-left-top d="M71.5 196.21193L294.5 147.21193"></path>
+                    <path class="focus-eye-ray" data-eye-ray-left-bottom d="M71.5 196.21193L294.5 246.21193"></path>
+                    <ellipse class="focus-diagram-lens"
+                             data-diagram-lens
+                             cx="316.5"
+                             cy="196.21193"
+                             rx="22"
+                             ry="92"
+                             fill="url(#comparisonFocusLensFill)"></ellipse>
+                    <circle class="focus-retina-point" cx="71.5" cy="196.21193" r="14"></circle>
+                  </svg>
+                  <div class="focus-line-control"
+                       data-depth-control
+                       role="slider"
+                       tabindex="0"
+                       aria-label="Eye focusing"
+                       aria-valuemin="-2"
+                       aria-valuemax="2"
+                       aria-valuenow="0"
+                       aria-valuetext="Middle focus">
+                    <span class="focus-track" aria-hidden="true"></span>
+                    <span class="focus-diagram-point" data-focus-point aria-hidden="true"></span>
+                  </div>
+                  <svg class="focus-assist-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                    <path data-focus-assist-top d="M34 38L72 50"></path>
+                    <path data-focus-assist-bottom d="M34 62L72 50"></path>
+                  </svg>
+                </div>
+                <input class="focus-depth-input" data-view-z-slider type="range" min="-2" max="2" step="1" value="0" tabindex="-1" aria-hidden="true">
+              </div>
+            </div>
+          </div>
+
+          <figure class="comparison-result comparison-result-right">
+            <div class="comparison-frame">
+              <img data-comparison-image="right"
+                   src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/reconstruction/mitsuba/lego_mirror/render_view_4_4_dist_2.jpg"
+                   alt="Right interactive holographic reconstruction.">
+            </div>
+            <figcaption class="comparison-result-label" data-comparison-label="right">Ground Truth (Mitsuba renderer)</figcaption>
+          </figure>
+        </div>
+
+        <div class="content has-text-justified comparison-analysis">
+          <h3 class="title is-4">Simulation Results</h3>
+          <p>
+            HoloPathTracer-Full most closely follows the Mitsuba reference across the tested scenes, preserving smooth
+            refocus transitions, view-dependent effects, and imagery formed by lenses and mirrors. The texture-baked fast
+            variant keeps the same depth and view cues with minor color or detail drift, trading a small visual loss for
+            substantially faster multi-frame hologram generation. 
+          </p>
+          <p>
+            Image-based methods (RGBD, Focalstack, Lightfield) overfit
+            the hologram to pre-defined depths/views/pupil sizes, resulting in significant downgrades in unsupervised conditions,
+            such as novel views, intermediate focal planes and different pupil sizes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section is-light" id="captured-results">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column has-text-centered">
+        <h2 class="title is-3 interactive-section-title">Experimentally Captured Focal Stacks and Multi Views</h2>
+        <div class="dynamic-result-viewer" data-dynamic-result-viewer data-dynamic-source="captured" data-dynamic-default-scene="lego_mirror">
+          <div class="dynamic-result-grid">
+            <figure class="dynamic-result-panel">
+              <div class="dynamic-result-frame">
+                <img data-dynamic-focus-image
+                     src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/captured/lego_mirror/capture0605_processed/captured_avg_tm24_dist80.0.jpg"
+                     alt="Experimentally captured HoloPathTracer focal stack of the Lego and Mirror scene.">
+              </div>
+              <div class="dynamic-result-label-row">
+                <figcaption class="dynamic-result-label">Natural Defocus</figcaption>
+                <div class="dynamic-focus-control">
+                  <span>Near</span>
+                  <input data-dynamic-focus-depth type="range" min="0" max="4" step="1" value="0" aria-label="Natural Defocus focus">
+                  <span>Far</span>
+                </div>
+                <button class="dynamic-play-toggle is-active" data-dynamic-focus-play type="button" aria-label="Pause Natural Defocus" aria-pressed="true">
+                  <span class="dynamic-play-icon" aria-hidden="true"></span>
+                </button>
+              </div>
+            </figure>
+            <figure class="dynamic-result-panel">
+              <div class="dynamic-result-frame">
+                <img data-dynamic-view-image
+                     src="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/holopathtracer/static/images/captured/lego_mirror/capture0605_A_processed/captured_avg_tm24_dist80.0.jpg"
+                     alt="Experimentally captured HoloPathTracer view-dependent reconstruction of the Lego and Mirror scene.">
+              </div>
+              <div class="dynamic-result-label-row">
+                <figcaption class="dynamic-result-label">View-dependent</figcaption>
+                <div class="dynamic-view-control" data-dynamic-view-orbit role="slider" tabindex="0" aria-label="View-dependent direction" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" aria-valuetext="Upper-left view">
+                  <span class="dynamic-view-track" aria-hidden="true"></span>
+                  <span class="dynamic-view-knob" data-dynamic-view-knob aria-hidden="true"></span>
+                </div>
+                <button class="dynamic-play-toggle is-active" data-dynamic-view-play type="button" aria-label="Pause View-dependent" aria-pressed="true">
+                  <span class="dynamic-play-icon" aria-hidden="true"></span>
+                </button>
+              </div>
+            </figure>
+          </div>
+          <p class="dynamic-result-caption">
+            Experimentally captured focal stacks and multi views of holograms from HoloPathTracer, 
+            Natural Defocus are captured through refocusing the camera on different depths, 
+            while View-dependent results are captured by shifting a filter on fourier plane to simulate the pupil movement. 
+          </p>
+          <div class="dynamic-scene-selector" role="group" aria-label="Captured result scene selection">
+            <button class="dynamic-scene-option is-active" type="button" data-dynamic-scene-option="lego_mirror">Lego&amp;Mirror</button>
+            <button class="dynamic-scene-option" type="button" data-dynamic-scene-option="staircase">Crystal Ball&amp;Archway</button>
+            <button class="dynamic-scene-option" type="button" data-dynamic-scene-option="classroom">Classroom</button>
+            <button class="dynamic-scene-option" type="button" data-dynamic-scene-option="coffee_tea">Glass Teapot</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="bibtex">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{zhou2026holopathtracer,
+  author  = {Zhou, Wenbin and Meng, Xiangyu and Xing, Jiankai and Liu, Xin and Choi, Suyeon and Peng, Yifan},
+  title   = {HoloPathTracer: Fast and Accurate Wave Path Tracing for Holography},
+  journal = {ACM Transactions on Graphics},
+  volume  = {45},
+  number  = {4},
+  article = {39},
+  year    = {2026},
+  eprint  = {2606.14173},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.GR},
+  doi     = {10.1145/3811351}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link" href="https://zhou-wb-assets-1312117421.cos.accelerate.myqcloud.com/zhou-wb.github.io/assets/pdf/zhou2026holopathtracer.pdf" aria-label="Paper PDF">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://arxiv.org/abs/2606.14173" aria-label="arXiv preprint">
+        <i class="fas fa-file-alt"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/zhou-wb/HoloPathTracer" aria-label="Code repository coming soon">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered">
+          <p>
+            Website adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies project page</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

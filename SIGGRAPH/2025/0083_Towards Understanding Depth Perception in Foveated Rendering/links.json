@@ -1,0 +1,14 @@
+{
+  "id": "0083",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Towards Understanding Depth Perception in Foveated Rendering",
+  "authors": "Sophie Kergassner , Taimoor Tariq , Piotr Didyk ( USI Lugano )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.pdf.inf.usi.ch/publications.html"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0021",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Gaussian Fluids: A Grid-Free Fluid Solver based on Gaussian Spatial Representation",
+  "authors": "Jingrui Xing ( Peking University ) Bin Wang (Independent Researcher), Mengyu Chu , Baoquan Chen ( Peking University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730620"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://xjr01.github.io/GaussianFluids/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://xjr01.github.io/GaussianFluids/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://xjr01.github.io/GaussianFluids/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/xjr01/Gaussian-Fluids-Code"
+    }
+  ]
+}

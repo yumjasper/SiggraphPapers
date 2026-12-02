@@ -1,0 +1,26 @@
+{
+  "id": "0094",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Intersection-Free Garment Retargeting",
+  "authors": "Zizhou Huang ( Roblox and New York University ), Chrystiano Araujo , \nAndrew Kunz \n( Roblox ), Denis Zorin , Daniele Panozzo ( New York University ), Victor Zordan ( Roblox )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://huangzizhou.github.io/research/cloth.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://huangzizhou.github.io/research/cloth.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://huangzizhou.github.io/research/cloth.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Huangzizhou/cloth-fit"
+    }
+  ]
+}

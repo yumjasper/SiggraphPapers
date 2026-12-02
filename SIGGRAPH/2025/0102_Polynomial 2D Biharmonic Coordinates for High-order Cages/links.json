@@ -1,0 +1,14 @@
+{
+  "id": "0102",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Polynomial 2D Biharmonic Coordinates for High-order Cages",
+  "authors": "Shibo Liu , \nTielin Dai, Ligang Liu , Xiao-Ming Fu ( University of Science and Technology of China )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Author Preprint",
+      "url": "https://liu43.github.io/"
+    }
+  ]
+}

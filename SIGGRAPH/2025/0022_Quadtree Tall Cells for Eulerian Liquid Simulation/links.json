@@ -1,0 +1,26 @@
+{
+  "id": "0022",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Quadtree Tall Cells for Eulerian Liquid Simulation",
+  "authors": "Fumiya Narita \n( The University of Tokyo and GAME FREAK Inc.), \nNimiko Ochiai \n(GAME FREAK Inc.), Takashi Kanai ( The University of Tokyo ), Ryoichi Ando (Independent Researcher)",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730652"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://graphics.c.u-tokyo.ac.jp/hp/en/archives/3252"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://graphics.c.u-tokyo.ac.jp/hp/en/archives/3252"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://graphics.c.u-tokyo.ac.jp/hp/en/archives/3252"
+    }
+  ]
+}

@@ -1,0 +1,5559 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Publications</title>
+  <meta name="description" content="I am a professor in the Computer Science department at Ecole Polytechnique in France. My research is primarily related to geometric (3D) shape analysis with emphasis on Deep Learning for non-rigid shape comparison and processing. In the past, I have worked on topics including shape classification and retrieval, non-rigid shape-matching, comparison, denoising and symmetry detection especially on 3D point cloud and triangle mesh data. I'm also very interested in image processing, Computer Graphics and Computer Vision in general.
+">
+
+  <link rel="stylesheet" href="./styles/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./styles/css/font-awesome.min.css">
+  <link rel="stylesheet" href="./styles/css/syntax.css">
+  <link rel="stylesheet" href="./styles/css/tranquil.css">
+
+  <link rel="canonical" href="http:/www.lix.polytechnique.fr/~maks./publications.html">
+  <link rel="alternate" type="application/rss+xml" title="Maks Ovsjanikov's website" href="http:/www.lix.polytechnique.fr/~maks./feed.xml">
+
+  <script src="./styles/js/jquery.min.js"></script>
+<script src="./styles/js/bootstrap.min.js"></script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7W9J3371G1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7W9J3371G1');
+</script>
+
+<script>
+$(document).ready(function() {
+
+    var docHeight = $(window).height();
+    var footerHeight = $('#footer').height();
+    var footerTop = $('#footer').position().top + footerHeight;
+
+    if (footerTop < docHeight) 
+      $('#footer').css('margin-top', 80+ (docHeight - footerTop) + 'px');
+});
+</script>
+  
+  
+</head>
+
+<script type="text/javascript">
+$(function() {
+function moveFloatMenu() {
+var name = "#sticky-sidebar";
+if(pageYOffset<80) {
+   document.getElementById("sticky-sidebar").classList.remove('sidebar-fixed');
+   document.getElementById("sticky-sidebar").classList.add('sidebar-top');
+} else {
+   document.getElementById("sticky-sidebar").classList.remove('sidebar-top');
+   document.getElementById("sticky-sidebar").classList.add('sidebar-fixed');
+}
+}
+$(window).scroll(moveFloatMenu);
+moveFloatMenu();
+<!-- function moveFloatMenu() { -->
+<!-- var menuOffset = menuYloc.top - Math.min(pageYOffset + 120, 200)  + $(this).scrollTop() + "px"; -->
+<!-- $(name).animate({top:menuOffset},{duration:100,queue:false}); -->
+<!--   } -->
+<!-- menuYloc = $(name).offset(); -->
+
+<!--   $(window).scroll(moveFloatMenu); -->
+
+<!--   moveFloatMenu(); -->
+});
+</script>
+
+
+  <body class="tranquil-body">
+    <header class="navbar navbar-default navbar-fixed-top" style="background-color:#fff;">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+      aria-expanded="false" aria-controls="navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      
+      <a class="visible-xs" href="./" ><div class="mynavbar-brand">Maks Ovsjanikov</div></a>
+      
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li><a href="./" class="inverse active">Home</a></li>
+        
+        
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+          <li><a href="./news.html" class="inverse">News</a></li>
+          
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+          <li><a href="./publications.html" class="inverse">Publications</a></li>
+          
+	  
+	
+          <li><a href="./lectures.html" class="inverse">Lectures</a></li>
+          
+	  
+	
+	  
+	
+	  
+	
+          <li><a href="./teaching.html" class="inverse">Teaching</a></li>
+          
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+          <li><a href="./group.html" class="inverse">Group</a></li>
+          
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+          <li><a href="./job_offers.html" class="inverse">Open Positions</a></li>
+          
+	  
+	
+	  
+	
+          <li><a href="./cv.html" class="inverse">CV</a></li>
+          
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+          <li><a href="./contact.html" class="inverse">Contact</a></li>
+          
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+	
+	  
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+          <li class="social-li">
+            
+          </li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- <div class="text-center"> -->
+<!--   <div class="container"> -->
+<!--     <h1 class="docs-title"><a class="docs-title-border noactive" href="./">Maks Ovsjanikov's website</a></h1> -->
+<!--   </div> -->
+<!-- </div> -->
+
+
+		
+
+    <div class="text-center">
+      <div class="container">
+	<h1 class="docs-title"><a class="docs-title-border noactive" href="./publications.html">Publications</a></h1>
+      </div>
+    </div>
+   
+    <div class="container bottom-space">
+      <div class="container bottom-space">
+  <p>
+You can also find most up-to-date entries for my latest publications on the <a href="http://scholar.google.com/citations?hl=en&user=0IsSPNEAAAAJ">Google Scholar</a>
+                        page.
+  </p>
+  			
+<div class="year-list">
+  Jump to year:
+  			    
+  			    
+			  	 
+			 
+			    <a href="#2026">2026</a>,
+			    
+			    <a href="#2025">2025</a>,
+			    
+			    <a href="#2024">2024</a>,
+			    
+			    <a href="#2023">2023</a>,
+			    
+			    <a href="#2022">2022</a>,
+			    
+			    <a href="#2021">2021</a>,
+			    
+			    <a href="#2020">2020</a>,
+			    
+			    <a href="#2019">2019</a>,
+			    
+			    <a href="#2018">2018</a>,
+			    
+			    <a href="#2017">2017</a>,
+			    
+			    <a href="#2016">2016</a>,
+			    
+			    <a href="#2015">2015</a>,
+			    
+			    <a href="#2014">2014</a>,
+			    
+			    <a href="#2013">2013</a>,
+			    
+			    <a href="#2012">2012</a>,
+			    
+			    <a href="#2011">2011</a>,
+			    
+			    <a href="#2010">2010</a>,
+			    
+			    <a href="#2009">2009</a>,
+			    
+			    <a href="#2008">2008</a>,
+			    
+			    <a href="#2007">2007</a>.
+			    
+			</div>
+			
+
+
+<div class="container bottom-space">
+<div class="row">
+
+
+
+
+				
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2026">2026</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2025">2025</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2024">2024</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2023">2023</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2022">2022</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2021">2021</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2020">2020</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2019">2019</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2018">2018</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2017">2017</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2016">2016</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2015">2015</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2014">2014</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2013">2013</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			    <li><a href="#2012">2012</a></li> -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     -->
+  <!-- 			     <li><a href="#2011">older</a></li> -->
+  <!-- 				</ul> -->
+  <!-- 			</div> -->
+   		
+<div class="col-xs-12 col-sm-11 col-md-11 col-lg-11">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h3 id="2026" class="pub-year">2026 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/GaussianWrapping_ECCV2026.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/GaussianWrapping_ECCV2026.pdf" class="paper-title">From Blobs to Spokes: High-Fidelity Surface Reconstruction via Oriented Gaussians</a><br>Diego Gomez, Antoine Guédon, Nissim Maruani, Bingchen Gong, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We derive a principled occupancy field for Gaussian Splatting and show how it can be used to extract highly accurate watertight meshes of complex scenes. Our key contribution is to introduce a learnable oriented normal at each Gaussian element and...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Computer Vision (ECCV), 2026</p><br>
+  
+    [<a href="papers/GaussianWrapping_ECCV2026.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://diego1401.github.io/BlobsToSpokesWebsite/index.html" class="paperlinkmore">project website</a>]
+    
+    [<a href="https://github.com/diego1401/GaussianWrapping" class="paperlinkmore">code</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=zOwNjSboTE8" class="paperlinkmore">video</a>]
+    
+    [<a href="https://drive.google.com/drive/folders/1Qc9qMzzPdXAUgggbSwVUMyXc_2A1DrYj?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto" class="paperlinkmore">meshes</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/Beyond_Prompts_ECCV2026.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/Beyond_Prompts_ECCV2026.pdf" class="paper-title">Beyond Prompts: Unconditional 3D Inversion for Out-of-Distribution Shapes</a><br>Victoria Yue Chen, Emery Pierson, Léopold Maillard, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We demonstrate that for state-of-the-art native text-to-3D generative models have a critical failure mode where generation trajectories are drawn into latent ``sink traps’’: regions where the model becomes insensitive to prompt modifications. We investigate this behavior by analyzing the sampling...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Computer Vision (ECCV), 2026</p><br>
+  
+    [<a href="papers/Beyond_Prompts_ECCV2026.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://daidedou.sorpi.fr/publication/beyondprompts" class="paperlinkmore">project website</a>]
+    
+    [<a href="papers/Beyond_Prompts_ECCV2026_cmp.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/VLM_Interrogation_ICML2026.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/VLM_Interrogation_ICML2026.pdf" class="paper-title">The Art of Interrogation: Consistency Amplifies Factuality in Spatial Reasoning</a><br>Théo Uscidda, Marta Tintore Gazulla, Maks Ovsjanikov, Federico Tombari, Leonidas Guibas<br>
+    <p class="paper-abstract">Current Large Reasoning Models (LRMs) exhibit remarkable general capabilities but significantly underperform in spatial reasoning tasks. Existing approaches treat this gap as a knowledge deficit, relying on supervised fine-tuning (SFT) to ingest labeled spatial data from external vision sources or...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Machine Learning (ICML), 2026</p><br>
+  
+    [<a href="papers/VLM_Interrogation_ICML2026.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ICML2026_beyondrelu.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2602.15634" class="paper-title">Beyond ReLU: Bifurcation, Oversmoothing, and Topological Priors</a><br>Erkan Turan, Gaspard Abel, Maysam Behmanesh, Emery Pierson, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We re-frame the problem of oversmoothing in Graph Neural Networks from a bifurcation theory perspective, characterizing it as convergence to a stable homogeneous fixed point. Our central contribution is the theoretical discovery that this undesired stability can be broken by...
+    
+    <i><b>Spotlight</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Machine Learning (ICML), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2602.15634" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/maysambehmanesh/relu-bifurcation" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/Koopman_ICML2026.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/Koopman_ICML2026.pdf" class="paper-title">Unfolding Generative Flows with Koopman Operators: Trajectory-Preserving Linearization</a><br>Erkan Turan, Ari Siozopoulos, Louis Martinez, Julien Gaubil, Emery Pierson, Maks Ovsjanikov<br>
+    <p class="paper-abstract">Continuous Normalizing Flows (CNFs) enable elegant generative modeling but remain bottlenecked by their iterative nature requiring costly sampling and lacking interpretability of the intermediate states. Recent approaches accelerate sampling by straightening trajectories or distilling endpoints, yet they treat the original...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Machine Learning (ICML), 2026</p><br>
+  
+    [<a href="papers/Koopman_ICML2026.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/limesqueezy/unfolding-flows" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/GraphAlign_ICML2026.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/GraphAlign_ICML2026.pdf" class="paper-title">Graph Alignment via Dual-Pass Spectral Encoding and Latent Space Communication</a><br>Maysam Behmanesh, Erkan Turan, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel graph alignment framework that simultaneously enhances node distinctiveness and enforces geometric consistency across latent spaces. Our approach introduces a dual-pass encoder that combines low-pass and high-pass spectral filters to generate embeddings that are both structure-aware and...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Machine Learning (ICML), 2026</p><br>
+  
+    [<a href="papers/GraphAlign_ICML2026.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/maysambehmanesh/GADL" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR2026_OmnivorousDINO.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2602.24181" class="paper-title">A Mixed Diet Makes DINO An Omnivorous Vision Encoder</a><br>Rishabh Kabra, Maks Ovsjanikov, Drew A. Hudson, Ye Xia, Skanda Koppula, Andre Araujo, Joao Carreira, Niloy J. Mitra<br>
+    <p class="paper-abstract">We propose the Omnivorous Vision Encoder, a novel framework that learns a modality-agnostic feature space. We train the encoder with a dual objective: first, to maximize the feature alignment between different modalities of the same scene; and second, a distillation...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/abs/2602.24181" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/google-deepmind/representations4d" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR2026_PatchAlign3D.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2601.02457" class="paper-title">PatchAlign3D: Local Feature Alignment for Dense 3D Shape Understanding</a><br>Souhail Hadgi, Bingchen Gong, Ramana Sundararaman, Emery Pierson, Lei Li, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introducе an encoder-only 3D model that produces language-aligned patch-level features directly from point clouds. Our pre-training approach builds on existing data engines that generate part-annotated 3D shapes by pairing multi-view SAM regions with VLM captioning. Using this data, we...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2601.02457" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://souhail-hadgi.github.io/patchalign3dsite/" class="paperlinkmore">project page</a>]
+    
+    [<a href="https://github.com/souhail-hadgi/PatchAlign3D" class="paperlinkmore">code and data</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR2026_FILTR.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2604.22334" class="paper-title">FILTR: Extracting Topological Features from Pretrained 3D Models</a><br>Louis Martinez, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce DONUT, a synthetic benchmark with controlled topological complexity, and propose FILTR (Filtration Transformer), a learnable framework to predict persistence diagrams directly from frozen encoders. FILTR adapts a transformer decoder to treat diagram generation as a set prediction task....
+    
+    <i><b>Oral</b> (one of 141 out of 16092 Submissions).</i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2604.22334" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://filtr-topology.github.io/" class="paperlinkmore">project website</a>]
+    
+    [<a href="https://github.com/lmartinez2001/filtr/" class="paperlinkmore">code</a>]
+    
+    [<a href="https://huggingface.co/datasets/LouisM2001/donut" class="paperlinkmore">dataset</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR2026_UniqueLives.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2512.04085" class="paper-title">Unique Lives, Shared World: Learning from Single-Life Videos</a><br>Tengda Han, Sayna Ebrahimi, Dilara Gokay, Li Yang Ku, Maks Ovsjanikov, Iva Babukova, Daniel Zoran, Viorica Pătrăucean, Joao Carreira, Andrew Zisserman, Dima Damen<br>
+    <p class="paper-abstract">We introduce the “single-life” learning paradigm, where we train a distinct vision model exclusively on egocentric videos captured by one individual. We leverage the multiple viewpoints naturally captured within a single life to learn a visual encoder in a self-supervised...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2512.04085" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://sites.google.com/corp/view/learn-from-single-life" class="paperlinkmore">project website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR2026_PANDAS.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2412.02306" class="paper-title">PaNDaS: Learnable Deformation Modeling with Localized Control</a><br>Thomas Besnier, Emery Pierson, Sylvain Arguillere, Maks Ovsjanikov, Mohamed Daoudi<br>
+    <p class="paper-abstract">Non-rigid shape deformations pose significant challenges, and most existing methods struggle to handle partial deformations effectively. We propose to learn deformations at the point level, which allows for localized control of 3D surface meshes, enabling Partial Non-rigid Deformations and interpolations...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2412.02306" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://daidedou.sorpi.fr/publication/pandas" class="paperlinkmore">project website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ICLR2026_DynRef.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2511.02767" class="paper-title">Dynamic Reflections: Probing Video Representations with Text Alignment</a><br>Tyler Zhu, Tengda Han, Leonidas Guibas, Viorica Pătrăucean, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we conduct the first comprehensive study of video-text representation alignment, probing the capabilities of modern video and language encoders. We demonstrate that cross-modal alignment highly depends on the richness of both visual (static images vs. multi-frame videos)...
+    
+    
+
+    </p>
+    <p style="display:inline">International Conference on Learning Representations (ICLR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2511.02767" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://video-prh.github.io/" class="paperlinkmore">project page</a>]
+    
+    [<a href="https://github.com/google-deepmind/platonic_rep_video" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ICLR2026_BrainMap.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2512.19928" class="paper-title">Unified Brain Surface and Volume Registration</a><br>S. Mazdak Abulnaga, Andrew Hoopes, Malte Hoffmann, Robin Magnet, Maks Ovsjanikov, Lilla Zollei, John Guttag, Bruce Fischl, Adrian V. Dalca<br>
+    <p class="paper-abstract">We propose a deep learning framework, NeurAlign, that registers 3D brain MRI images by jointly aligning both cortical and subcortical regions through a unified volume-and-surface-based representation. Our approach leverages an intermediate spherical coordinate space to bridge anatomical surface topology with...
+    
+    
+
+    </p>
+    <p style="display:inline">International Conference on Learning Representations (ICLR), 2026</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2512.19928" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/mabulnaga/neuralign" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2025" class="pub-year">2025 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/milo.jpg" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2506.24096" class="paper-title">MILo: Mesh-In-the-Loop Gaussian Splatting for Detailed and Efficient Surface Reconstruction</a><br>Antoine Gu&eacute;don, Diego Gomez, Nissim Maruani, Bingchen Gong, George Drettakis, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present MILo, a novel Gaussian Splatting framework that bridges the gap between volumetric and surface representations by differentiably extracting a mesh from the 3D Gaussians. Our approach can reconstruct complete scenes, including backgrounds, with state-of-the-art quality while requiring an...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia, journal track), 2025</p><br>
+  
+    [<a href="https://arxiv.org/abs/2506.24096" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=rOBs2yyYaJM" class="paperlinkmore">video</a>]
+    
+    [<a href="https://github.com/Anttwo/MILo" class="paperlinkmore">data and code</a>]
+    
+    [<a href="https://anttwo.github.io/milo/" class="paperlinkmore">website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/scivid.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2507.03578" class="paper-title">SciVid: Cross-Domain Evaluation of Video Models in Scientific Applications</a><br>Yana Hasson, Pauline Luc, Liliane Momeni, Maks Ovsjanikov, Guillaume Le Moing, Alina Kuznetsova, Ira Ktena, Jennifer J. Sun, Skanda Koppula, Dilara Gokay, Joseph Heyward, Etienne Pot, Andrew Zisserman<br>
+    <p class="paper-abstract">We introduce SciVid, a comprehensive benchmark comprising five Scientific Video tasks, across medical computer vision, animal behavior, and weather forecasting. We adapt six leading video foundation models (ViFMs) to SciVid using simple trainable readout modules, establishing strong baselines against domain-specific...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2025</p><br>
+  
+    [<a href="https://arxiv.org/abs/2507.03578" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/google-deepmind/scivid" class="paperlinkmore">data and code</a>]
+    
+    [<a href="https://colab.research.google.com/github/google-deepmind/scivid/blob/main/colabs/demo.ipynb" class="paperlinkmore">colab demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/LACONIC_ICCV2025.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2507.03257" class="paper-title">LACONIC: A 3D Layout Adapter for Controllable Image Creation</a><br>L&eacute;opold Maillard, Tom Durand, Adrien Ramanana Rahary, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we propose a novel conditioning approach, training method and adapter network that can be plugged into pretrained text-to-image diffusion models. Our approach provides a way to endow such models with 3D-awareness, while leveraging their rich prior knowledge....
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2025</p><br>
+  
+    [<a href="https://arxiv.org/abs/2507.03257" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ZeroKey_ICCV2025.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2412.06292" class="paper-title">ZeroKey: Point-Level Reasoning and Zero-Shot 3D Keypoint Detection from Large Language Models</a><br>Bingchen Gong, Diego Gomez, Abdullah Hamdi, Abdelrahman Eldesokey, Ahmed Abdelreheem, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel zero-shot approach for keypoint detection on 3D shapes. Traditional methods for 3D keypoint detection rely heavily on annotated 3D datasets and extensive supervised training, limiting their scalability and applicability to new categories or domains. In contrast,...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2025</p><br>
+  
+    [<a href="https://arxiv.org/abs/2412.06292" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://sites.google.com/corp/view/zerokey" class="paperlinkmore">project website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DiffuMatch_ICCV2025.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2507.23715" class="paper-title">DiffuMatch: Category-Agnostic Spectral Diffusion Priors for Robust Non-rigid Shape Matching</a><br>Emery Pierson, Lei Li, Angela Dai, Maks Ovsjanikov<br>
+    <p class="paper-abstract">Deep functional maps have recently emerged as a powerful tool for solving non-rigid shape correspondence tasks. In this work, we show, for the first time, that both in-network regularization and functional map training can be replaced with data-driven methods, by...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2025</p><br>
+  
+    [<a href="https://arxiv.org/abs/2507.23715" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/daidedou/diffumatch" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CrAI_Bioinformatics2025.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CrAI_Bioinformatics2025.pdf" class="paper-title">Finding antibodies in cryo-EM maps with CrAI</a><br>Vincent Mallet, Chiara Rapisarda, Herv&eacute; Minoux, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose the first fully automatic and efficient method dedicated to finding antibodies in cryo-EM maps: CrAI. This machine learning approach leverages the conserved structure of antibodies and a dedicated novel database that we built to solve this problem. Running...
+    
+    
+
+    </p>
+    <p style="display:inline">Bioinformatics Journal, 2025</p><br>
+  
+    [<a href="papers/CrAI_Bioinformatics2025.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CrAI_Bioinformatics2025_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/Sanofi-Public/crai" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/NAM_SIGGRAPH2025.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/NAM_SIGGRAPH2025.pdf" class="paper-title">NAM: Neural Adjoint Maps for refining shape correspondences</a><br>Giulio Vigan&ograve;, Maks Ovsjanikov, Simone Melzi<br>
+    <p class="paper-abstract">In this paper we introduce the concept of Neural Adjoint Maps, a novel neural representation that generalizes the traditional solution of functional maps for estimating correspondence between manifolds. Fostering our neural representation, we propose an iterative algorithm explicitly designed to...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH, journal track), 2025</p><br>
+  
+    [<a href="papers/NAM_SIGGRAPH2025.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href=" papers/NAM_SIGGRAPH2025_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/gviga/NAM-NeuralAdjointMaps" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR2025_3DPlatonic.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR2025_3DPlatonic.pdf" class="paper-title">Escaping Plato&rsquo;s Cave: Towards the Alignment of 3D and Text Latent Spaces</a><br>Souhail Hadgi, Luca Moschella, Andrea Santilli, Diego Gomez, Qixing Huang, Emanuele Rodol&agrave;, Simone Melzi, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we investigate the possibility of a posteriori alignment of representations obtained from uni-modal 3D encoders compared to text-based feature spaces. We show that naive post-training feature alignment of uni-modal text and 3D encoders results in limited performance....
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025</p><br>
+  
+    [<a href="papers/CVPR2025_3DPlatonic.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href=" papers/CVPR2025_3DPlatonic.pdf" class="paperlinkmore">supplementary</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ICLR2025_AtomSurf.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ICLR2025_AtomSurf.pdf" class="paper-title">AtomSurf: Surface Representation for Learning on Protein Structures</a><br>Vincent Mallet, Souhaib Attaiki, Yangyang Miao, Bruno Correia, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we first adapt a state-of-the-art surface encoder for protein learning tasks. We then perform a direct and fair comparison of the resulting method against alternative approaches within the Atom3D benchmark, highlighting the limitations of pure surface-based learning....
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Learning Representations (ICLR), 2025</p><br>
+  
+    [<a href="papers/ICLR2025_AtomSurf.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href=" papers/ICLR2025_AtomSurf_cmp.pdf" class="paperlinkmore">compressed [5MB]</a>]
+    
+    [<a href="https://github.com/Vincentx15/atomsurf" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/3DV2025_FourieRF.jpg" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/3DV2025_FourieRF.pdf" class="paper-title">FourieRF: Few-Shot NeRFs via Progressive Fourier Frequency Control</a><br>Diego Gomez, Bingchen Gong, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel approach for few-shot NeRF estimation, aimed at avoiding local artifacts and capable of efficiently reconstructing real scenes. In contrast to previous methods that rely on pre-trained modules or various data-driven priors that only work well in...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2025</p><br>
+  
+    [<a href="papers/3DV2025_FourieRF.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href=" papers/3DV2025_FourieRF_cmp.pdf" class="paperlinkmore">compressed [5MB]</a>]
+    
+    [<a href="https://github.com/diego1401/FourieRF" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://www.lix.polytechnique.fr/~gomez/FourieRF/index.html" class="paperlinkmore">project website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/WACV2025_GANFusion.jpg" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2412.16717" class="paper-title">GANFusion: Feed-Forward Text-to-3D with Diffusion in GAN Space</a><br>Souhaib Attaiki, Paul Guerrero, Duygu Ceylan, Niloy Mitra, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We train a feed-forward text-to-3D diffusion generator for human characters using only single-view 2D data for supervision. Existing 3D generative models cannot yet match the fidelity of image and/or video generative models. Stateof-the-art 3D generators are either trained with explicit...
+    
+    
+
+    </p>
+    <p style="display:inline">Winter Conference on Applications of Computer Vision (WACV), 2025</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2412.16717" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://ganfusion.github.io/" class="paperlinkmore">project website</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2024" class="pub-year">2024 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/LOG2024_SGC_learning.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/LOG2024_SGC_learning.pdf" class="paper-title">Smoothed Graph Contrastive Learning via Seamless Proximity Integration</a><br>Maysam Behmanesh, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we present Smoothed Graph Contrastive Learning (SGCL), which improves the standard graph contrastive learning by leveraging the geometric structure of augmented graphs. We show how to inject proximity information associated with positive/negative pairs in the contrastive loss,...
+    
+    
+
+    </p>
+    <p style="display:inline">Learning on Graphs (LOG), 2024</p><br>
+  
+    [<a href="papers/LOG2024_SGC_learning.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/maysambehmanesh/SGCL" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DeBaRA_NeurIPS2024.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2409.18336" class="paper-title">DeBaRA: Denoising-Based 3D Room Arrangement Generation</a><br>L&eacute;opold Maillard, Nicolas Sereyjol-Garros, Tom Durand, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce DeBaRA, a score-based model specifically tailored for precise, controllable and flexible arrangement generation in a bounded environment. We argue that the most critical component of a scene synthesis system is to accurately establish the size and position of...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2024</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2409.18336" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/SIGGAsia2024_LJN.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SIGGAsia2024_LJN.pdf" class="paper-title">Deformation Recovery: Localized Learning for Detail-Preserving Deformations</a><br> Ramana Sundararaman, Nicolas Donati, Simone Melzi, Etienne Corman, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce a novel data-driven approach aimed at designing high-quality shape deformations based on a coarse localized input signal. Unlike previous data-driven methods that require a global shape encoding, we show that detail-preserving deformations can be estimated reliably without any...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia, journal track), 2024</p><br>
+  
+    [<a href="papers/SIGGAsia2024_LJN.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/SIGGAsia2024_LJN_cmp.pdf" class="paperlinkmore">compressed [4MB]</a>]
+    
+    [<a href="https://github.com/sentient07/LJN" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ECCV2024_3D_Transfer_Learning.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ECCV2024_3D_Transfer_Learning.pdf" class="paper-title">To Supervise or Not to Supervise: Understanding and Addressing the Key Challenges of Point Cloud Transfer Learning</a><br>Souhail Hadgi, Lei Li, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We conduct the first in-depth quantitative and qualitative investigation of supervised and contrastive pre-training strategies and their utility in downstream 3D tasks. We demonstrate that layer-wise analysis of learned features provides significant insight into the downstream utility of trained networks....
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Computer Vision (ECCV), 2024</p><br>
+  
+    [<a href="papers/ECCV2024_3D_Transfer_Learning.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/ECCV2024_3D_Transfer_Learning_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/3DOR2024_3D_foundation_retrieval.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/3DOR2024_3D_foundation_retrieval.pdf" class="paper-title">Fine-tuning 3D foundation models for geometric object retrieval</a><br>Jarne Van den Herrewegen, Tom Tourwé, Maks Ovsjanikov, Francis wyffels<br>
+    <p class="paper-abstract">In this paper, we show, for the first time, how 3D foundation models can be leveraged for 3D-to-3D retrieval performance on seven different datasets. We evaluate both the pre-trained foundation models, as well as their fine-tuned versions using downstream data....
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Symposium on 3D Object Retrieval (3DOR), 2024</p><br>
+  
+    [<a href="papers/3DOR2024_3D_foundation_retrieval.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/3DOR2024_3D_foundation_retrieval_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/Anon3DOR/3DOR_Finetuning" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR24_SDC.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR24_SDC.pdf" class="paper-title">Self-Supervised Dual Contouring</a><br>Ramana Sundararaman, Roman Klokov, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a self-supervised training scheme to the Neural Dual Contouring meshing framework, which we denote Self-Supervised Dual Contouring (SDC). Instead of optimizing predicted mesh vertices with supervised training, we use two novel self-supervised loss functions that encourage the consistency...
+    
+    <i><b>Highlight</b> (2.8&#37; acceptance rate)</i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024</p><br>
+  
+    [<a href="papers/CVPR24_SDC.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR24_SDC_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/Sentient07/SDC" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR24_B2-3D.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR24_B2-3D.pdf" class="paper-title">Back to 3D: Few-Shot 3D Keypoint Detection with Back-Projected 2D Features</a><br>Thomas Wimmer, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we propose to explore foundation models for the task of keypoint detection on 3D shapes. To address this problem, we propose, first, to back-project features from large pre-trained 2D vision models onto 3D shapes and employ them...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024</p><br>
+  
+    [<a href="papers/CVPR24_B2-3D.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR24_B2-3D_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://wimmerth.github.io/back-to-3d.html" class="paperlinkmore">website</a>]
+    
+    [<a href="https://github.com/wimmerth/back-to-3d-few-shot-keypoints" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR24_DiffZO.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR24_DiffZO.pdf" class="paper-title">Memory-Scalable and Simplified Functional Map Learning</a><br>Robin Magnet, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce a novel memory-scalable and efficient functional map learning pipeline. By leveraging the specific structure of functional maps, we offer the possibility to achieve identical results without ever storing the pointwise map in memory. Furthermore, based on the same...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024</p><br>
+  
+    [<a href="papers/CVPR24_DiffZO.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR24_DiffZO_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/RobinMagnet/SimplifiedFmapsLearning" class="paperlinkmore">code (learning pipeline)</a>]
+    
+    [<a href="https://github.com/RobinMagnet/ScalableDenseMaps" class="paperlinkmore">code (differentiable ZoomOut)</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR24_PONQ.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR24_PONQ.pdf" class="paper-title">PoNQ: a Neural QEM-based Mesh Representation</a><br>Nissim Maruani, Maks Ovsjanikov Pierre Alliez and Mathieu Desbrun<br>
+    <p class="paper-abstract">In this work, we introduce a novel learnable mesh representation through a set of local 3D sample Points, Normals and Quadric error metrics (QEMs) w.r.t. the underlying shape, which we denote PoNQ. A global mesh is directly derived from PoNQ...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024</p><br>
+  
+    [<a href="papers/CVPR24_PONQ.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR24_PONQ_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://nissmar.github.io/projects/ponq/" class="paperlinkmore">website</a>]
+    
+    [<a href="https://github.com/nissmar/PoNQ" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/RIVQ-VAE_3DV2024.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/RIVQ-VAE_3DV2024.pdf" class="paper-title">RIVQ-VAE: Discrete Rotation-Invariant 3D Representation Learning</a><br>Mariem Mezghanni, Malika Boulkenafed, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we propose a novel generative model that improves the generation quality by compactly embedding local geometries in a rotation- and translation-invariant manner. This strategy allows our codebook of discrete codes to express a larger range of geometric...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2024</p><br>
+  
+    [<a href="papers/RIVQ-VAE_3DV2024.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/RIVQ-VAE_3DV2024_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DISCOAE_3DV2024.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/DISCOAE_3DV2024.pdf" class="paper-title">Unsupervised Representation Learning for Diverse Deformable Shape Collections</a><br>Sara Hahner*, Souhaib Attaiki*, Jochen Garcke, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce a novel learning-based method for encoding and manipulating 3D surface meshes. Our method is specifically designed to create an interpretable embedding space for deformable shape collections. Unlike previous 3D mesh autoencoders that require meshes to be in a...
+    
+    <i>*equal contribution</i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2024</p><br>
+  
+    [<a href="papers/DISCOAE_3DV2024.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/DISCOAE_3DV2024_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/Fraunhofer-SCAI/DISCO-AE/" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2023" class="pub-year">2023 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/snk_neurips2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/snk_neurips2023.pdf" class="paper-title">Shape Non-rigid Kinematics (SNK): A Zero-Shot Method for Non-Rigid Shape Matching via Unsupervised Functional Map Regularized Reconstruction</a><br>Souhaib Attaiki, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present Shape Non-rigid Kinematics (SNK), a novel zero-shot method for non-rigid shape matching. SNK operates on a single pair of shapes, and employs a reconstruction-based strategy using an encoder-decoder architecture, which deforms the source shape to closely match the...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2023</p><br>
+  
+    [<a href="papers/snk_neurips2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/pvnieo/SNK" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ZeroShotCorr_SIGGAsia2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ZeroShotCorr_SIGGAsia2023.pdf" class="paper-title">Zero-Shot 3D Shape Correspondence</a><br>Ahmed Abdelreheem, Abdelrahman Eldesokey, Maks Ovsjanikov, Peter Wonka<br>
+    <p class="paper-abstract">We propose a novel zero-shot approach to computing correspondences between 3D shapes. For this, we introduce a fully automatic method that exploits the exceptional reasoning capabilities of recent foundation models in language and vision (BLIP2, ChatGPT).
+
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. SIGGRAPH Asia Conference, 2023</p><br>
+  
+    [<a href="papers/ZeroShotCorr_SIGGAsia2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/ZeroShotCorr_SIGGAsia2023_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://samir55.github.io/3dshapematch/" class="paperlinkmore">project website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/VoroMesh_ICCV2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/VoroMesh_ICCV2023.pdf" class="paper-title">VoroMesh: Learning Watertight Surface Meshes with Voronoi Diagrams</a><br>Nissim Maruani, Roman Klokov, Maks Ovsjanikov, Pierre Alliez, Mathieu Desbrun<br>
+    <p class="paper-abstract">In this work, we present VoroMesh, a novel and differentiable Voronoi-based representation of watertight 3D shape surfaces. From a set of 3D points (called generators) and their associated occupancy, we define our boundary representation through the Voronoi diagram of the...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2023</p><br>
+  
+    [<a href="papers/VoroMesh_ICCV2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/VoroMesh_ICCV2023_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://nissmar.github.io/voromesh.github.io/" class="paperlinkmore">project website</a>]
+    
+    [<a href="https://github.com/nissmar/VoroMesh" class="paperlinkmore">code</a>]
+    
+    [<a href="https://drive.google.com/drive/folders/17YqwcL9euCZHmsaa81eXcGDc4oePvgSN" class="paperlinkmore">data</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/SATR_ICCV2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SATR_ICCV2023.pdf" class="paper-title">SATR: Zero-Shot Semantic Segmentation of 3D Shapes</a><br>Ahmed Abdelreheem, Ivan Skorokhodov, Maks Ovsjanikov, Peter Wonka<br>
+    <p class="paper-abstract">We explore the task of zero-shot semantic segmentation of 3D shapes by using large-scale off-the-shelf 2D image recognition models. Surprisingly, we find that modern zero-shot 2D object detectors are better suited for this task than contemporary text/image similarity predictors or...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2023</p><br>
+  
+    [<a href="papers/SATR_ICCV2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/SATR_ICCV2023_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://samir55.github.io/SATR/" class="paperlinkmore">project website</a>]
+    
+    [<a href="https://github.com/Samir55/SATR" class="paperlinkmore">code and data</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/Consistent_DFM.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/Consistent_DFM.pdf" class="paper-title">Spatially and Spectrally Consistent Deep Functional Maps</a><br>Mingze Sun, Shiwei Mao, Puhua Jiang, Maks Ovsjanikov, Ruqi Huang<br>
+    <p class="paper-abstract">In this paper, we investigate the utility of cycle consistency in Deep Functional Maps. We first justify that under certain conditions, the learned maps, when represented in the spectral domain, are already cycle consistent. Furthermore, we identify the discrepancy that...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2023</p><br>
+  
+    [<a href="papers/Consistent_DFM.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/Consistent_DFM_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/rqhuang88/Spatially-and-Spectrally-Consistent-Deep-Functional-Maps" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ICML2023_TIDE.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ICML2023_TIDE.pdf" class="paper-title">TIDE: Time Derivative Diffusion for Deep Learning on Graphs</a><br>Maysam Behmanesh, Maximilian Krahn, Maks Ovsjanikov <br>
+    <p class="paper-abstract">In this paper, we present a novel method based on time derivative graph diffusion (TIDE) to overcome the structural limitations of the message-passing framework in graph neural networks. Our approach allows for optimizing the spatial extent of diffusion across various...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Machine Learning (ICML), 2023</p><br>
+  
+    [<a href="papers/ICML2023_TIDE.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/maysambehmanesh/TIDE" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/REVISOR_JPRS2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://www.sciencedirect.com/science/article/pii/S0924271623001533?dgcid=coauthor" class="paper-title">ReVISOR: ResUNets with visibility and intensity for structured outlier removal</a><br>Maxime Kirgo, Guillaume Terrasse, Guillaume Thibault, Maks Ovsjanikov<br>
+    <p class="paper-abstract">Laser acquisition of large-scale point clouds is prone to several categories of measurement errors, which can lead, in particular, to the presence of undesirable outlier points. Existing outlier detection techniques are primarily based on analyzing local properties of point distributions...
+    
+    
+
+    </p>
+    <p style="display:inline">ISPRS Journal of Photogrammetry and Remote Sensing, 2023</p><br>
+  
+    [<a href="https://www.sciencedirect.com/science/article/pii/S0924271623001533?dgcid=coauthor" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/LIX-shape-analysis/ReVISOR" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/JMorpho2023_trigonocephaly.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/JMorpho2023_trigonocephaly.pdf" class="paper-title">Assessing craniofacial growth and form without landmarks: A new automatic approach based on spectral methods</a><br>Robin Magnet, Kevin Bloch, Maxime Taverne, Simone Melzi, Maya Geoffroy, Roman H. Khonsari, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel method for the morphometric analysis of series of 3D shapes, and demonstrate its relevance for the detection and quantification of two craniofacial anomalies: trigonocephaly and metopic ridges, using CT‐scans of young children. Our approach is fully...
+    
+    
+
+    </p>
+    <p style="display:inline">Journal of Morphology, 2023</p><br>
+  
+    [<a href="papers/JMorpho2023_trigonocephaly.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/RobinMagnet/Morpho_FMaps" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/Affection_CVPR2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/Affection_CVPR2023.pdf" class="paper-title">Affection: Learning Affective Explanations for Real-World Visual Data</a><br>Panos Achlioptas, Maks Ovsjanikov, Leonidas Guibas, Sergey Tulyakov<br>
+    <p class="paper-abstract">Real-world images often convey emotional intent, i.e., the photographer tries to capture and promote an emotionally interesting story. In this work, we explore the emotional reactions that real-world images tend to induce by using natural language as the medium to...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2023</p><br>
+  
+    [<a href="papers/Affection_CVPR2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/Affection_CVPR2023_supmat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://affective-explanations.org/" class="paperlinkmore">website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/VADER_CVPR2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/VADER_CVPR2023.pdf" class="paper-title">Generalizable Local Feature Pre-training for Deformable Shape Analysis</a><br>Souhaib Attaiki, Lei Li, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we analyze the link between feature locality and transferability in tasks involving deformable 3D objects, while also comparing different backbones and losses for local feature pre-training. We observe that with proper training, learned features can be useful...
+    
+    <i><b>Highlight</b> (2.5&#37; acceptance rate)</i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2023</p><br>
+  
+    [<a href="papers/VADER_CVPR2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/VADER_CVPR2023_cmp.pdf" class="paperlinkmore">compressed [3MB]</a>]
+    
+    [<a href="papers/VADER_CVPR2023_supmat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/pvnieo/vader" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DeepFmatFeat_CVPR2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/DeepFmatFeat_CVPR2023.pdf" class="paper-title">Understanding and Improving Features Learned in Deep Functional Maps</a><br>Souhaib Attaiki, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We show that under some mild conditions, the features learned within deep functional map approaches can be used as point-wise descriptors and thus are directly comparable across different shapes, even without the necessity of solving for a functional map at...
+    
+    <i><b>Highlight</b> (2.5&#37; acceptance rate)</i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2023</p><br>
+  
+    [<a href="papers/DeepFmatFeat_CVPR2023.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/DeepFmatFeat_CVPR2023_supmat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/pvnieo/clover" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ScalableFmaps_EG2023.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ScalableFmaps_EG2023.pdf" class="paper-title">Scalable and Efficient Functional Map Computations on Dense Meshes</a><br>Robin Magnet, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a new scalable version of the functional map pipeline that allows to efficiently compute correspondences between potentially very dense meshes. In particular, our method overcomes the computational burden of both computing the basis, as well the functional and...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Eurographics, 2023</p><br>
+  
+    [<a href="papers/ScalableFmaps_EG2023.pdf" class="paperlinkmore">paper [52MB]</a>]
+    
+    [<a href="papers/ScalableFmaps_EG2023_cmp.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="https://github.com/RobinMagnet/Scalable_FM" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2022" class="pub-year">2022 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/NeurIPS2022_SpectralAttention.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2210.06373.pdf" class="paper-title">Learning Multi-resolution Functional Maps with Spectral Attention for Robust Shape Matching</a><br>Lei Li, Nicolas Donati, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel non-rigid shape matching framework based on multi-resolution functional maps with spectral attention. Our framework is applicable in both supervised and unsupervised settings, and we show that it is possible to train the network so that it...
+    
+    <i><b>Spotlight presentation</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2022</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2210.06373.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/craigleili/AttentiveFMaps" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/NeurIPS2022_NCP.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/NCP_NeurIPS2022.pdf" class="paper-title">NCP: Neural Correspondence Prior for Effective Unsupervised Shape Matching</a><br>Souhaib Attaiki, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present Neural Correspondence Prior (NCP), a new paradigm for computing correspondences between 3D shapes. Our key observation is that given a noisy map as input, training a feature extraction network with the input map as supervision tends to remove...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2022</p><br>
+  
+    [<a href="papers/NCP_NeurIPS2022.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/NCP_NeurIPS2022_cmp.pdf" class="paperlinkmore">compressed [4MB]</a>]
+    
+    [<a href="https://github.com/pvnieo/NCP" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/NeurIPS2022_ReducedRepresentation.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/NeurIPS2022_ReducedRepresentation.pdf" class="paper-title">Reduced Representation of Deformation Fields for Effective Non-rigid Shape Matching</a><br>Ramana Sundararaman, Riccardo Marin, Emanuele Rodol&agrave;, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we present a novel approach for computing correspondences between non-rigid objects, by exploiting a reduced representation of deformation fields via an approximation based on mesh-free methods. By letting the network learn deformation parameters at a sparse set...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2022</p><br>
+  
+    [<a href="papers/NeurIPS2022_ReducedRepresentation.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/NeurIPS2022_ReducedRepresentation_SupMat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="papers/NeurIPS2022_ReducedRepresentation_poster.pdf" class="paperlinkmore">poster</a>]
+    
+    [<a href="https://github.com/sentient07/deformationbasis" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/SmoothCorres_3DV2022.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SmoothCorres_3DV2022.pdf" class="paper-title">Smooth Non-Rigid Shape Matching via Effective Dirichlet Energy Optimization</a><br>Robin Magnet, Jing Ren, Olga Sorkine-Hornung, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce pointwise map smoothness via the Dirichlet energy into the functional map pipeline, and propose an algorithm for optimizing it efficiently. Moreover, we demonstrate that several previously proposed methods for computing smooth maps can be reformulated as variants of...
+    
+    <i><b>oral presentation</b>, <a href="papers/SmoothCorres_3DV2022_award.jpg"><b>Best Paper Award</b></a></i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2022</p><br>
+  
+    [<a href="papers/SmoothCorres_3DV2022.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/SmoothCorres_3DV2022_cmp.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="papers/SmoothCorres_3DV2022_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="papers/SmoothCorres_3DV2022_poster.pdf" class="paperlinkmore">poster</a>]
+    
+    [<a href="https://youtu.be/y9xgn1IQPbs" class="paperlinkmore">video</a>]
+    
+    [<a href="https://github.com/RobinMagnet/smoothFM" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/SRFeat_3DV22.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SRFeat_3DV22.pdf" class="paper-title">SRFeat: Learning Locally Accurate and Globally Consistent Non-Rigid Shape Correspondence</a><br>Lei Li, Souhaib Attaiki, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this work, we present a novel learning-based framework that combines the local accuracy of contrastive learning with the global consistency of geometric approaches for robust non-rigid matching. We first observe that while contrastive learning can lead to powerful point-wise...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2022</p><br>
+  
+    [<a href="papers/SRFeat_3DV22.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/SRFeat_3DV22_cmp.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="papers/SRFeat_3DV22_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="papers/SRFeat_3DV22_poster_cmp.pdf" class="paperlinkmore">poster</a>]
+    
+    [<a href="https://youtu.be/jXfjWcVjCeY" class="paperlinkmore">video</a>]
+    
+    [<a href="https://github.com/craigleili/SRFeat" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ImplicitShapeCorr_ECCV2022.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ImplicitShapeCorr_ECCV2022.pdf" class="paper-title">Implicit Field Supervision for Robust Non-Rigid Shape Matching</a><br>Ramana Sundararaman, Gautam Pai, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we introduce an approach for non-rigid shape correspondence based on an auto-decoder framework. Our method learns a continuous volumetric shape-wise deformation field over a fixed template. By supervising the deformation field for points on-surface and regularizing for...
+    
+    <i><b>oral presentation</b> (2.7&#37; acceptance rate)</i><br>
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Computer Vision (ECCV), 2022</p><br>
+  
+    [<a href="papers/ImplicitShapeCorr_ECCV2022.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/ImplicitShapeCorr_ECCV2022_sup.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/Sentient07/IFMatch" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CGF2022_LandmarkFmaps.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CGF2022_LandmarkFmaps.pdf" class="paper-title">Non-Isometric Shape Matching via Functional Maps on Landmark-Adapted Bases</a><br>Mikhail Panine, Maxime Kirgo, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a principled approach for non-isometric landmark-preserving non-rigid shape matching. Our method is based on the functional maps framework, but focuses on near-conformal maps that preserve landmarks exactly. We achieve this, first, by introducing a novel landmark-adapted basis using...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum, 2022</p><br>
+  
+    [<a href="papers/CGF2022_LandmarkFmaps.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CGF2022_LandmarkFmaps_cmp.pdf" class="paperlinkmore">compressed [4MB]</a>]
+    
+    [<a href="https://github.com/mpanine/DirichletSteklovLandmarkMatching" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR22_OnlinePhysSim.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR22_OnlinePhysSim.pdf" class="paper-title">Physical Simulation Layer for Accurate 3D Modeling</a><br>Mariem Mezghanni, Th&eacute;o Bodrito, Malika Boulkenafed, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce a novel approach for generative 3D modeling that explicitly encourages the physical and thus functional consistency of the generated shapes. To this end, we advocate the use of online physical simulation as part of learning a generative model....
+    
+    <i><b>oral presentation</b> (&#126;4&#37; acceptance rate).</i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2022</p><br>
+  
+    [<a href="papers/CVPR22_OnlinePhysSim.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR22_OnlinePhysSim_sup_mat.pdf" class="paperlinkmore">supplementary materials</a>]
+    
+    [<a href="https://youtu.be/hZ4HVSuTlxU" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR22_DeepCompFmaps.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR22_DeepCompFmaps.pdf" class="paper-title">Deep Orientation-Aware Functional Maps: Tackling Symmetry Issues in Shape Matching</a><br>Nicolas Donati, Etienne Corman, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a new deep learning approach to learn orientation-aware features in a fully unsupervised setting. Our architecture is built on DiffusionNet, which makes our method robust to discretization changes, while adding a vector-field-based loss, which promotes orientation preservation without...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2022</p><br>
+  
+    [<a href="papers/CVPR22_DeepCompFmaps.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR22_DeepCompFmaps_cmp.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="https://youtu.be/FCk_hSAqPlY" class="paperlinkmore">video</a>]
+    
+    [<a href="https://github.com/nicolasdonati/DUO-FM" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/wsdesc_teaser.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/wsdesc_paper.pdf" class="paper-title">WSDesc: Weakly Supervised 3D Local Descriptor Learning for Point Cloud Registration</a><br>Lei Li, Hongbo Fu, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a method called WSDesc to learn 3D local descriptors in a weakly supervised manner for robust point cloud registration. Our work builds upon recent 3D CNN-based descriptor extractors, which leverage a voxel-based representation to parameterize the local geometry...
+    
+    
+
+    </p>
+    <p style="display:inline">IEEE Transactions on Visualization and Computer Graphics (TVCG), 2022</p><br>
+  
+    [<a href="papers/wsdesc_paper.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/wsdesc_paper_cmp.pdf" class="paperlinkmore">compressed [3MB]</a>]
+    
+    [<a href="https://github.com/craigleili/WSDesc" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/specunions.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/specunions_paper.pdf" class="paper-title">Learning Spectral Unions of Partial Deformable 3D Shapes</a><br>Luca Moschella, Simone Melzi, Luca Cosmo, Filippo Maggioli, Or Litany, Maks Ovsjanikov, Leonidas Guibas, Emanuele Rodol&agrave;<br>
+    <p class="paper-abstract">We introduce a learning-based method to estimate the Laplacian spectrum of the union of partial non-rigid 3D shapes, without actually computing the 3D geometry of the union or any correspondence between those partial shapes. We do so by operating purely...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Eurographics, 2022</p><br>
+  
+    [<a href="papers/specunions_paper.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/specunions_suppmat.pdf" class="paperlinkmore">supplementary materials</a>]
+    
+    [<a href="https://github.com/lucmos/spectral-unions" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/diffusionnet.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/DiffusionNet_final.pdf" class="paper-title">DiffusionNet: Discretization Agnostic Learning on Surfaces</a><br>Nicholas Sharp, Souhaib Attaiki, Keenan Crane, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce a new approach to deep learning on 3D surfaces, based on the insight that a simple diffusion layer is highly effective for spatial communication. The resulting networks automatically generalize across different samplings and resolutions of a surface—a basic...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics, 2022</p><br>
+  
+    [<a href="papers/DiffusionNet_final.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/DiffusionNet_final_cmp.pdf" class="paperlinkmore">compressed [3MB]</a>]
+    
+    [<a href="https://github.com/nmwsharp/diffusion-net" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/complex_fmaps.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ComplexFmaps.pdf" class="paper-title">Complex Functional Maps: a Conformal Link Between Tangent Bundles</a><br>Nicolas Donati, Etienne Corman, Simone Melzi, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we introduce complex functional maps, which extend the functional map framework to conformal maps between tangent vector fields on surfaces. A key property of these maps is their orientation awareness. More specifically, we demonstrate that unlike regular...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum, 2022</p><br>
+  
+    [<a href="papers/ComplexFmaps.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/ComplexFmaps_cmp.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="https://github.com/nicolasdonati/QMaps" class="paperlinkmore">code</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=4vGCs9dYFOI" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2021" class="pub-year">2021 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DPFM_3DV2021.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/DPFM_3DV2021.pdf" class="paper-title">DPFM: Deep Partial Functional Maps</a><br>Souhaib Attaiki, Gautam Pai, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we propose the first learning method aimed directly at partial non-rigid shape correspondence. Our approach uses the functional map framework, can be trained in a supervised or unsupervised manner, and learns descriptors directly from the data, thus...
+    
+    <i><b>oral presentation</b>. <a href="https://3dv2021.surrey.ac.uk/prizes/"><b>Best Paper Award</b></a></i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2021</p><br>
+  
+    [<a href="papers/DPFM_3DV2021.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/DPFM_3DV2021_sup.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/pvnieo/DPFM" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=rCsAMzu1LW4" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DiffTriangulation_SGA21.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2109.10695" class="paper-title">Differentiable Surface Triangulation</a><br>Marie-Julie Rakotosaona, Noam Aigerman, Niloy Mitra, Maks Ovsjanikov, Paul Guerrero<br>
+    <p class="paper-abstract">In this work, we present a differentiable surface triangulation that enables optimization for any per-vertex or per-face differentiable objective function over the space of underlying surface triangulations. Our method builds on the result that any 2D triangulation can be achieved...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2021</p><br>
+  
+    [<a href="https://arxiv.org/abs/2109.10695" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/mrakotosaon/diff-surface-triangulation" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/RoofModeling_SGA21.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/2109.07683" class="paper-title">Intuitive and Efficient Roof Modeling for Reconstruction and Synthesis</a><br>Jing Ren, Biao Zhang, Bojian Wu, Jianqiang Huang, Lubin Fan, Maks Ovsjanikov, Peter Wonka<br>
+    <p class="paper-abstract">We propose a novel and flexible roof modeling approach that can be used for constructing planar 3D polygon roof meshes. Our method uses a graph structure to encode roof topology and enforces the roof validity by optimizing a simple but...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2021</p><br>
+  
+    [<a href="https://arxiv.org/abs/2109.07683" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/llorz/SGA21_roofOptimization" class="paperlinkmore">code</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=MmyNTmV7lFM" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DWKS_ICCV21.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/DWKS_ICCV21.pdf" class="paper-title">DWKS : A Local Descriptor of Deformations Between Meshes and Point Clouds</a><br>Robin Magnet, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel pointwise descriptor, called DWKS, aimed at finding correspondences across two deformable shape collections. By leveraging the collection information our descriptor facilitates difficult non-rigid shape matching tasks, even in the presence of strong partiality and significant deformations....
+    
+    
+
+    </p>
+    <p style="display:inline">International Conference on Computer Vision (ICCV), 2021</p><br>
+  
+    [<a href="papers/DWKS_ICCV21.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/DWKS_ICCV21_sup.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/RobinMagnet/DWKS" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/spec_recovery_ijcv.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://link.springer.com/content/pdf/10.1007/s11263-021-01492-6.pdf" class="paper-title">Spectral Shape Recovery and Analysis Via Data-driven Connections</a><br>Riccardo Marin, Arianna Rampini, Umberto Castellani, Rodol&agrave;, Maks Ovsjanikov, Simone Melzi<br>
+    <p class="paper-abstract">We introduce a novel learning-based method to recover shapes from their Laplacian spectra, based on establishing and exploring connections in a learned latent space. These latent space connections enable novel applications for both analyzing and controlling the spectral properties of...
+    
+    
+
+    </p>
+    <p style="display:inline">International Journal of Computer Vision (IJCV), 2021</p><br>
+  
+    [<a href="https://link.springer.com/content/pdf/10.1007/s11263-021-01492-6.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/riccardomarin/InstantRecoveryFromSpectrum" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/SGP21_DiscMapOpt3.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SGP21_DiscMapOpt.pdf" class="paper-title">Discrete Optimization for Shape Matching</a><br>Jing Ren, Simone Melzi, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel discrete solver for optimizing functional map-based energies, including descriptor preservation, bijectivity and Laplacian commutativity among others. Our approach enforces the functional map to be associated with a pointwise correspondence as a hard constraint, while providing a...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Symposium on Geometry Processing, 2021</p><br>
+  
+    [<a href="papers/SGP21_DiscMapOpt.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/SGP21_DiscMapOpt_SupMat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/llorz/SGP21_discreteOptimization" class="paperlinkmore">code</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=YEjfnbhKaBI&list=PLUykN3u3Z3NX5sOIBQ-cRJPOqNmdTmCDp" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR21_Artemis.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR21_Artemis.pdf" class="paper-title">ArtEmis: Affective Language for Visual Art</a><br>Panos Achlioptas, Maks Ovsjanikov, Kilichbek Haydarov, Mohamed Elhoseiny, Leonidas Guibas<br>
+    <p class="paper-abstract">We present a novel large-scale dataset and accompanying machine learning models aimed at providing a detailed understanding of the interplay between visual content, its emotional effect, and explanations for the latter in language. In contrast to most existing annotation datasets...
+    
+    <i><b>oral presentation</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2021</p><br>
+  
+    [<a href="papers/CVPR21_Artemis.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR21_Artemis_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="http://artemisdataset.org" class="paperlinkmore">website</a>]
+    
+    [<a href="https://www.artemisdataset.org/#code" class="paperlinkmore">code</a>]
+    
+    [<a href="https://www.artemisdataset.org/#videos" class="paperlinkmore">videos</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR21_Learning_Delaunay.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR21_Learning_Delaunay.pdf" class="paper-title">Learning Delaunay Surface Elements for Mesh Reconstruction</a><br>Marie-Julie Rakotosaona, Paul Guerrero, Noam Aigerman, Niloy Mitra, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a learning-based method for reconstructing triangle meshes from point clouds. Our method first estimates local geodesic neighborhoods around each point. We then perform a 2D projection of these neighborhoods using a learned logarithmic map. A Delaunay triangulation in...
+    
+    <i><b>oral presentation</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2021</p><br>
+  
+    [<a href="papers/CVPR21_Learning_Delaunay.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR21_Learning_Delaunay_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="http://www.lix.polytechnique.fr/Labo/Marie-Julie.RAKOTOSAONA/dse_meshing.html" class="paperlinkmore">website</a>]
+    
+    [<a href="https://github.com/mrakotosaon/dse-meshing " class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR21_Phys_Gen_Networks.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR21_Phys_Gen_Networks.pdf" class="paper-title">Physically-aware Generative Network for 3D Shape Modeling</a><br>Mariem Mezghanni, Malika Boulkenafed, Andr&eacute; Lieutier, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel method aimed to endow deep generative models with physical reasoning. We introduce a loss and a learning framework that promote shape connectivity and physical stability. Our proposed physical losses are fully differentiable and we demonstrate their...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2021</p><br>
+  
+    [<a href="papers/CVPR21_Phys_Gen_Networks.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR21_Phys_Gen_Networks_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CVPR21_Fast_Sinkhorn_filters.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR21_Fast_Sinkhorn_filters.pdf" class="paper-title">Fast Sinkhorn Filters: Using Matrix Scaling for Non-Rigid Shape Correspondence with Functional Maps</a><br>Gautam Pai, Jing Ren, Simone Melzi, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We provide a theoretical foundation for pointwise map recovery from functional maps and its relation to correspondence methods based on spectral alignment. With this analysis, we develop a novel spectral registration technique: Fast Sinkhorn Filters, which allows for the recovery...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2021</p><br>
+  
+    [<a href="papers/CVPR21_Fast_Sinkhorn_filters.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/CVPR21_Fast_Sinkhorn_filters_sup_mat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="https://github.com/paigautam/CVPR21_FastSinkhornFilters" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/EG21_Fourier_polynomials.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/EG21_Fourier_polynomials.pdf" class="paper-title">Orthogonalized Fourier Polynomials for Signal Approximation and Transfer</a><br>Filippo Maggioli, Simone Melzi, Maks Ovsjanikov, Michael Bronstein, Emanuele Rodol&agrave;<br>
+    <p class="paper-abstract">We propose a novel approach for the approximation and transfer of signals across 3D shapes. The proposed solution is based on taking pointwise polynomials of the Fourier-like Laplacian eigenbasis. Key to our approach is the construction of a new orthonormal...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Eurographics, 2021</p><br>
+  
+    [<a href="papers/EG21_Fourier_polynomials.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/EG21_Fourier_polynomials_sup_mat.pdf" class="paperlinkmore">supplementary materials</a>]
+    
+    [<a href="https://github.com/filthynobleman/orthogonalized-fourier-polynomial" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2020" class="pub-year">2020 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/MapTree_SIGA20.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/MapTree_SIGA20.pdf" class="paper-title">MapTree: Recovering Multiple Solutions in the Space of Maps</a><br>Jing Ren, Simone Melzi, Maks Ovsjanikov, Peter Wonka <br>
+    <p class="paper-abstract">In this paper we propose an approach for computing multiple high-quality near-isometric dense correspondences between a pair of 3D shapes. Our method is fully automatic and does not rely on user-provided landmarks or descriptors. This allows us to analyze the...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2020</p><br>
+  
+    [<a href="papers/MapTree_SIGA20.pdf" class="paperlinkmore">paper [44MB]</a>]
+    
+    [<a href="papers/MapTree_SIGA20_reduced.pdf" class="paperlinkmore">compressed [4MB]</a>]
+    
+    [<a href="https://github.com/llorz/SGA20_mapExplor" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ECCV2020_IntInterp.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ECCV2020_IntInterp.pdf" class="paper-title">Intrinsic Point Cloud Interpolation via Dual Latent Space Navigation</a><br>Marie-Julie Rakotosaona, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a learning-based method for interpolating and manipulating 3D shapes represented as point clouds, that is explicitly designed to preserve intrinsic shape properties. Our approach is based on constructing a dual encoding space that enables shape synthesis and, at...
+    
+    <i><b>oral presentation</b> (2&#37; acceptance rate)</i><br>
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Computer Vision (ECCV), 2020</p><br>
+  
+    [<a href="papers/ECCV2020_IntInterp.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/ECCV2020_IntInterp_supplementary.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="papers/ECCV2020_IntInterp_compressed.pdf" class="paperlinkmore">compressed [2.5MB]</a>]
+    
+    [<a href="https://github.com/mrakotosaon/intrinsic_interpolations" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=ikFMrPpvP-U" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/NeurIPS2020_EmbAlignment.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/NeurIPS2020_EmbAlignment.pdf" class="paper-title">Correspondence Learning via Linearly-invariant Embedding</a><br>Riccardo Marin*, Marie-Julie Rakotosaona*, Simone Melzi, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a fully differentiable pipeline for estimating accurate dense correspondences between 3D point clouds. The proposed pipeline is an extension and a generalization of the functional maps framework. However, instead of using the Laplace-Beltrami eigenfunctions as done in previous...
+    
+    <i>*equal contribution</i><br>
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2020</p><br>
+  
+    [<a href="papers/NeurIPS2020_EmbAlignment.pdf" class="paperlinkmore">paper [11MB]</a>]
+    
+    [<a href="papers/NeurIPS2020_EmbAlignment_SUPMAT.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="papers/NeurIPS2020_EmbAlignment_compressed.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="https://github.com/riccardomarin/Diff-FMaps" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/NeurIPS2020_WeakAlign.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/NeurIPS2020_WeakAlign.pdf" class="paper-title">Weakly Supervised Deep Functional Map for Shape Matching</a><br>Abhishek Sharma, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper we investigate the deep functional map pipeline and show that using a low number of Laplacian eigen-basis, very weak supervision in the form of rigid alignment and enforcing basic structural properties of resulting functional map is sufficient...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Conference on Neural Information Processing Systems (NeurIPS), 2020</p><br>
+  
+    [<a href="papers/NeurIPS2020_WeakAlign.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/Not-IITian/Weakly-supervised-Functional-map" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/Anthropologie2020_GeomJaws.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://www.sciencedirect.com/science/article/pii/S0003552120301035" class="paper-title">Geometric analysis of shape variability of lower jaws of prehistoric humans</a><br>Jing Ren, Peter Wonka, Gowtham Harihara, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We describe a new method and the results obtained for comparing jaws of prehistoric humans. Our main goals are to establish a methodology for comparing the structure of 3D shapes of scans of jaws using geometric data analysis techniques, and...
+    
+    
+
+    </p>
+    <p style="display:inline">L&#39;Anthropologie, 2020</p><br>
+  
+    [<a href="https://www.sciencedirect.com/science/article/pii/S0003552120301035" class="paperlinkmore">paper (Official version)</a>]
+    
+    [<a href="papers/Anthropologie2020_GeomJaws.pdf" class="paperlinkmore">Unofficial preprint [26MB]</a>]
+    
+    [<a href="https://github.com/llorz/PROJ2020_jaws" class="paperlinkmore">code and data</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/aeisospec_3DV_2020.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/aeisospec_3DV_2020.pdf" class="paper-title">Instant recovery of shape from spectrum via latent space connections</a><br>Riccardo Marin, Arianna Rampini, Umberto Castellani, Rodol&agrave;, Maks Ovsjanikov, Simone Melzi<br>
+    <p class="paper-abstract">We introduce the first learning-based method for recovering shapes from Laplacian spectra. Our model consists of a cycle-consistent module that maps between learned latent vectors of an auto-encoder and sequences of eigenvalues. This module provides an efficient and effective linkage...
+    
+    <i><b>oral presentation</b>, <a href="papers/3DV2020BestStudentPaperAward.pdf"><b>Best Student Paper Award</b></a></i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2020</p><br>
+  
+    [<a href="papers/aeisospec_3DV_2020.pdf" class="paperlinkmore">paper [16MB]</a>]
+    
+    [<a href="papers/aeisospec_3DV_2020_supmat.pdf" class="paperlinkmore">supplementary</a>]
+    
+    [<a href="papers/aeisospec_3DV_2020_compressed.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=p_TX8a-7teo" class="paperlinkmore">short video</a>]
+    
+    [<a href="https://github.com/riccardomarin/InstantRecoveryFromSpectrum" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/pointtrinet.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2005.02138.pdf" class="paper-title">PointTriNet: Learned Triangulation of 3D Point Sets</a><br>Nick Sharp, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a differentiable and scalable approach enabling point set triangulation as a layer in 3D learning pipelines. Our method called PointTriNet iteratively applies two neural networks: a classification network predicts whether a candidate triangle should appear in the triangulation,...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Computer Vision (ECCV), 2020</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2005.02138.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/nmwsharp/learned-triangulation" class="paperlinkmore">code</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=PoNT0u_wz4Y" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/geomfmaps.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/2003.14286.pdf" class="paper-title">Deep Geometric Functional Maps: Robust Feature Learning for Shape Correspondence</a><br>Nicolas Donati, Abhishek Sharma, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel learning-based approach for computing correspondences between non-rigid 3D shapes that is both accurate and robust to changes in shape structure. Key to our method is a feature-extraction network that learns directly from raw shape geometry, combined...
+    
+    <i><b>oral presentation</b> (5&#37; acceptance rate) <a href="http://cvpr2020.thecvf.com/node/817"><b>Best Paper Nomination</b></a> (one of 26, out of 5865 submissions).</i><br>
+
+    </p>
+    <p style="display:inline">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2020</p><br>
+  
+    [<a href="https://arxiv.org/pdf/2003.14286.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/LIX-shape-analysis/GeomFmaps" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=_K15Gg7MNTY" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/CGF_wavelets.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CGF_wavelets.pdf" class="paper-title">Wavelet-based Heat Kernel Derivatives: Towards Informative Localized Shape Analysis</a><br>Maxime Kirgo, Simone Melzi, Giuseppe Patan&egrave;, Emanuele Rodol&agrave;, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we propose a new construction for the Mexican hat wavelets on shapes with applications to partial shape matching. Our approach takes its main inspiration from the well-established methodology of diffusion wavelets. This novel construction allows us to...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (CGF), 2020</p><br>
+  
+    [<a href="papers/CGF_wavelets.pdf" class="paperlinkmore">paper [14MB]</a>]
+    
+    [<a href="papers/CGF_wavelets_compressed.pdf" class="paperlinkmore">compressed [2MB]</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=xR_xZZhdv-c" class="paperlinkmore">video</a>]
+    
+    [<a href="https://github.com/MaximeKirgo/CGF20_waveletsOnShapes/" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ICML2020_graph_learn.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ICML2020_graph_learn.pdf" class="paper-title">Geometric Matrix Completion&#58; A Functional View</a><br>Abhishek Sharma, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a totally functional view of geometric matrix completion problem. Differently from existing work, we propose a novel regularization inspired from the functional map literature that is more interpretable and theoretically sound.
+
+    
+    
+
+    </p>
+    <p style="display:inline">ICML 2020 Workshop on Graph Representation Learning and Beyond (GRL+), 2020</p><br>
+  
+    [<a href="papers/ICML2020_graph_learn.pdf" class="paperlinkmore">workshop paper</a>]
+    
+    [<a href="https://slideslive.com/38931419/37-sess-1-geometric-matrix-completion-a-functional-view" class="paperlinkmore">poster video</a>]
+    
+    [<a href="https://github.com/Not-IITian/functional-matrix-completion" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ConsistentZoomOut_SGP2020.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ConsistentZoomOut_SGP2020.pdf" class="paper-title">Consistent ZoomOut: Efficient Spectral Map Synchronization</a><br>Ruqi Huang, Jing Ren, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a method for efficiently refining correspondences among deformable 3D shape collections, while promoting the resulting map consistency. Our formulation extends a recent unidirectional spectral refinement approach, but naturally integrates map consistency constraints into the refinement. Beyond that, we...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Symposium on Geometry Processing, 2020</p><br>
+  
+    [<a href="papers/ConsistentZoomOut_SGP2020.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/ConsistentZoomOut_SGP2020_compressed.pdf" class="paperlinkmore">compressed [3MB]</a>]
+    
+    [<a href="https://github.com/ruqihuang/SGP2020_ConsistentZoomOut" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=WhduuY9o8QQ&t=24s&ab_channel=RuqiHuang" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/spec_collapse.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/EG2020_SpecCollapse.pdf" class="paper-title">Spectral Mesh Simplification</a><br>Thibault Lescoat, Hsueh-Ti Derek Liu, Jean-Marc Thiery, Alec Jacobson, Tamy Boubekeur, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a spectrum-preserving mesh decimation scheme. Given an input mesh we compute a simplified triangle mesh such that its Laplacian is spectrally close to the one of the input. We illustrate the benefit of our approach for quickly approximating...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Eurographics, 2020</p><br>
+  
+    [<a href="papers/EG2020_SpecCollapse.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/EG2020_SpecCollapse_compressed.pdf" class="paperlinkmore">compressed [7MB]</a>]
+    
+    [<a href="https://gitlab.com/Synxis/spectral-mesh-simplification" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2019" class="pub-year">2019 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/zoomout.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SGA19_zoomOut.pdf" class="paper-title">ZoomOut: Spectral Upsampling for Efficient Shape Correspondence</a><br>Simone Melzi, Jing Ren, Emanuele Rodol&agrave;, Abhishek Sharma, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a simple and efficient method for refining maps or correspondences by iterative upsampling in the spectral domain that can be implemented in a few lines of code. Our main observation is that high quality maps can be obtained...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2019</p><br>
+  
+    [<a href="papers/SGA19_zoomOut.pdf" class="paperlinkmore">paper [50MB]</a>]
+    
+    [<a href="papers/SGA19_zoomOut_reduced.pdf" class="paperlinkmore">compressed [3MB]</a>]
+    
+    [<a href="papers/SGA19_zoomOut_supplementary_reduced.pdf" class="paperlinkmore">supplementary materials</a>]
+    
+    [<a href="https://github.com/llorz/SGA19_zoomOut" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/surfmnet.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/pdf/1812.03794.pdf" class="paper-title">Unsupervised Deep Learning for Structured Shape Matching</a><br>Jean-Michel Roufosse, Abhishek Sharma, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel method for computing correspondences across 3D shapes using unsupervised learning. Our method computes a non-linear transformation of given descriptor functions, while optimizing for global structural properties of the resulting maps, such as their bijectivity or approximate...
+    
+    <i><b>oral presentation</b>, (4.6&#37; acceptance rate) <a href="http://iccv2019.thecvf.com/program/main_conference"><b>Best Paper Nomination</b></a> (one of 7, out of 4303 submissions).</i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2019</p><br>
+  
+    [<a href="https://arxiv.org/pdf/1812.03794.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/LIX-shape-analysis/SURFMNet" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://youtu.be/my3jocjpD0U?t=4805" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/operatornet.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/1904.10754#" class="paper-title">OperatorNet: Recovering 3D Shapes From Difference Operators</a><br>Ruqi Huang, Marie-Julie Rakotosaona, Panos Achlioptas, Leonidas Guibas, Maks Ovsjanikov<br>
+    <p class="paper-abstract">This paper proposes a learning-based framework for reconstructing 3D shapes from functional operators, compactly encoded as small-sized matrices. To this end we introduce a novel neural architecture, called OperatorNet, which takes as input a set of linear operators representing a...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Conference on Computer Vision (ICCV), 2019</p><br>
+  
+    [<a href="https://arxiv.org/abs/1904.10754#" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/mrakotosaon/operatornet" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/sphnet.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="https://arxiv.org/abs/1906.11555" class="paper-title">Effective Rotation-invariant Point CNN with Spherical Harmonics Kernels</a><br>Adrien Poulenard, Marie-Julie Rakotosaona, Yann Ponty, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a novel rotation invariant architecture operating directly on point cloud data. We demonstrate how rotation invariance can be injected into a recently proposed point-based PCNN architecture, on all layers of the network. This leads to invariance to both...
+    
+    <i><b>oral presentation</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2019</p><br>
+  
+    [<a href="https://arxiv.org/abs/1906.11555" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/adrienPoulenard/SPHnet" class="paperlinkmore">code demo</a>]
+    
+    [<a href="https://github.com/nmwsharp/RNA-Surface-Segmentation-Dataset" class="paperlinkmore">RNA surface segmentation dataset</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/3dv19_localization.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/3dv19_localization.pdf" class="paper-title">Correspondence-Free Region Localization for Partial Shape Similarity via Hamiltonian Spectrum Alignment</a><br>Arianna Rampini, Irene Tallini, Maks Ovsjanikov, Alex M. Bronstein, Emanuele Rodol&agrave;<br>
+    <p class="paper-abstract">We consider the problem of localizing relevant subsets of non-rigid geometric shapes given only a partial 3D query as the input. Such problems arise in several challenging tasks in 3D vision and graphics, including partial shape similarity, retrieval, and non-rigid...
+    
+    <i><b>oral presentation</b>. <a href="http://3dv19.gel.ulaval.ca/"><b>Best Paper Award</b></a></i><br>
+
+    </p>
+    <p style="display:inline">Proc. International Conference on 3D Vision (3DV), 2019</p><br>
+  
+    [<a href="papers/3dv19_localization.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/AriannaRampini/HamiltonianSpectrumAlignment" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/pointcleannet_CGF19.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/pointcleannet_CGF19.pdf" class="paper-title">POINTCLEANNET: Learning to Denoise and Remove Outliers from Dense Point Clouds</a><br>Marie-Julie Rakotosaona, Vittorio La Barbera, Paul Guerrero, Niloy J. Mitra, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a simple data-driven method for removing outliers and reducing noise in unordered point clouds. We base our approach on a deep learning architecture adapted from PCPNet. In our extensive evaluation, both on synthetic and real data, we show...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum, 2019</p><br>
+  
+    [<a href="papers/pointcleannet_CGF19.pdf" class="paperlinkmore">paper [56MB]</a>]
+    
+    [<a href="papers/pointcleannet_CGF19_small.pdf" class="paperlinkmore">compressed [9MB]</a>]
+    
+    [<a href="https://github.com/mrakotosaon/pointcleannet" class="paperlinkmore">code demo</a>]
+    
+    [<a href="http://www.lix.polytechnique.fr/~mrakotos/pointcleannet.html " class="paperlinkmore">website with data and models</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/PG19_remeshing.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/PG19_remeshing.pdf" class="paper-title">Connectivity-preserving Smooth Surface Filling with Sharp Features</a><br>Thibault Lescoat, Pooran Memari, Jean-Marc Thiery, Maks Ovsjanikov, Tamy Boubekeur<br>
+    <p class="paper-abstract">We present a method for constructing a surface mesh filling gaps between the boundaries of multiple disconnected input components. Unlike previous works, our method pays special attention to preserving both the connectivity and large-scale geometric features of input parts, while...
+    
+    <i><b>short paper</b></i><br>
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. Pacific Graphics), 2019</p><br>
+  
+    [<a href="papers/PG19_remeshing.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/resolvent_SGP19.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/resolvent_SGP19.pdf" class="paper-title">Structured Regularization of Functional Map Computations</a><br>Jing Ren, Mikhail Panine, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We analyze a commonly used approach for regularizing functional maps, via commutativity with the Laplace-Beltrami operators and show that it has certain fundamental theoretical limitations. Instead we propose a novel, theoretically well-justified approach for regularizing functional maps, by using the...
+    
+    <i><a href="http://www.lix.polytechnique.fr/~maks/papers/SGP2019_best_paper_honorable_mention_1_scroll.pdf"><b>Best Paper Award honorable mention</b></a> (one of three)</i><br>
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. SGP), 2019</p><br>
+  
+    [<a href="papers/resolvent_SGP19.pdf" class="paperlinkmore">paper [23MB]</a>]
+    
+    [<a href="papers/resolvent_SGP19_small.pdf" class="paperlinkmore">compressed [3MB]</a>]
+    
+    [<a href="https://github.com/llorz/SGP19_complex_resolvent_laplacian" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/limit_shapes_SGP19.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/limit_shapes_SGP19.pdf" class="paper-title">Limit Shapes &ndash; A Tool for Understanding Shape Differences and Variability in 3D Model Collections</a><br>Ruqi Huang, Panos Achlioptas, Leonidas Guibas, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a method for extracting a central or limit shape in a collection, connected via a functional map network. Our approach is based on enriching the latent space induced by a functional map network with an additional natural metric...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. SGP), 2019</p><br>
+  
+    [<a href="papers/limit_shapes_SGP19.pdf" class="paperlinkmore">paper [29MB]</a>]
+    
+    [<a href="papers/limit_shapes_SGP19_small.pdf" class="paperlinkmore">compressed [4MB]</a>]
+    
+    [<a href="https://github.com/ruqihuang/LimitShape" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/OptPreserve_webTeaser.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/S19_OptPreserve_camera.pdf" class="paper-title">Spectral Coarsening of Geometric Operators</a><br>Hsueh-Ti Derek Liu, Alec Jacobson, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We show that it is possible to significantly reduce the sampling density of an operator derived from a 3D shape without affecting the low-frequency eigenvectors. For this, we first introduce a novel approach to measure the behavior of a geometric...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH), 2019</p><br>
+  
+    [<a href="papers/S19_OptPreserve_camera.pdf" class="paperlinkmore">paper [58MB]</a>]
+    
+    [<a href="papers/S19_OptPreserve_camera_small.pdf" class="paperlinkmore">compressed [6MB]</a>]
+    
+    [<a href="https://github.com/HTDerekLiu/SpecCoarsen_MATLAB" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/isospec_teaser.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR19_isospec.pdf" class="paper-title">Isospectralization, or how to hear shape, style, and correspondence</a><br>Luca Cosmo, Mikhail Panine, Arianna Rampini, Maks Ovsjanikov, Michael Bronstein, Emanuele Rodol&agrave;<br>
+    <p class="paper-abstract">The question whether one can recover the shape of a geometric object from its Laplacian spectrum (‘hear the shape of the drum’) is a classical problem in spectral geometry with a broad range of implications and applications. While theoretically the...
+    
+    
+
+    </p>
+    <p style="display:inline">IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2019</p><br>
+  
+    [<a href="papers/CVPR19_isospec.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/lcosmo/isospectralization" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/fundeform.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/fundeform_TOG18.pdf" class="paper-title">Functional Characterization of Deformation Fields</a><br>Etienne Corman, Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper we present a novel representation for deformation fields of 3D shapes, by considering the induced changes in the underlying metric. In particular, our approach allows to represent a deformation field in a coordinate-free way as a linear...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (to be presented at SIGGRAPH), 2019</p><br>
+  
+    [<a href="papers/fundeform_TOG18.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/fundeform_TOG18_supmat.pdf" class="paperlinkmore">supplementary material</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2018" class="pub-year">2018 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/MDGCNN_SIGAsia18.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/MDGCNN_SIGAsia18.pdf" class="paper-title">Multi-directional Geodesic Neural Networks via Equivariant Convolution</a><br>Adrien Poulenard, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose an approach for performing convolution of signals on curved surfaces and show its utility in a variety of geometric deep learning applications. Key to our construction is the notion of directional functions defined on the surface which can...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2018</p><br>
+  
+    [<a href="papers/MDGCNN_SIGAsia18.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/adrienPoulenard/MDGCNN" class="paperlinkmore">sample code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/BCICP_SIGAsia18.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/BCICP_SIGAsia18.pdf" class="paper-title">Continuous and Orientation-preserving Correspondences via Functional Maps</a><br>Jing Ren, Adrien Poulenard, Peter Wonka, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a method for efficiently computing orientation-preserving and approximately continuous correspondences between non-rigid shapes, using the functional maps framework. We first show how orientation preservation can be formulated directly in the functional (spectral) domain without using landmark or region...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2018</p><br>
+  
+    [<a href="papers/BCICP_SIGAsia18.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/llorz/SGA18_orientation_BCICP_code" class="paperlinkmore">sample code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/spectral_measures.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SpectralMeasures.pdf" class="paper-title">Spectral Measures of Distortion for Change Detection in Dynamic Graphs</a><br>Luca Castelli Aleardi, Semih Salihoglu, Gurprit Singh, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel framework for detecting, quantifying and visualizing changes between two snapshots of a dynamic network. We show how a theoretically-justified, inherently multi-scale notion of change, or distortion, can be defined and computed using spectral graph-theoretic tools. Our...
+    
+    
+
+    </p>
+    <p style="display:inline">Complex Networks, 2018</p><br>
+  
+    [<a href="papers/SpectralMeasures.pdf" class="paperlinkmore">preprint</a>]
+    
+    [<a href="papers/SpectralMeasures_extended.pdf" class="paperlinkmore">extended version</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/top_opt_SGP18.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/top_opt_SGP18.pdf" class="paper-title">Topological Function Optimization for Continuous Shape Matching</a><br>Adrien Poulenard, Primoz Skraba, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present an approach for optimizing real-valued functions based on a wide range of topological criteria. Our method is based on using persistence diagrams associated with real-valued functions, and on the analysis of the derivatives of these diagrams with respect...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. SGP), 2018</p><br>
+  
+    [<a href="papers/top_opt_SGP18.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/PairedPersistence_matlab.zip" class="paperlinkmore">sample code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/dictionary_survey.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/dictionary_survey.pdf" class="paper-title">A Survey on Data-driven Dictionary-based Methods for 3D Modeling</a><br>Thibault Lescoat, Maks Ovsjanikov, Pooran Memari, Jean-Marc Thiery, Tamy Boubekeur <br>
+    <p class="paper-abstract">In this survey, we provide an overview of data-driven dictionary-based methods in geometric modeling. We structure our discussion by application domain: surface reconstruction, compression, and synthesis. Contrary to previous surveys, we place special emphasis on dictionary-based methods suitable for 3D...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Eurographics State-of-the-Art Report), 2018</p><br>
+  
+    [<a href="papers/dictionary_survey.pdf" class="paperlinkmore">survey paper</a>]
+    
+    [<a href="https://perso.telecom-paristech.fr/boubek/papers/3DDictSTAR/" class="paperlinkmore">website</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/pcpnet.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/pcpnet_eg18.pdf" class="paper-title">PCPNET Learning Local Shape Properties from Raw Point Clouds</a><br>Paul Guerrero, Yanir Kleiman, Maks Ovsjanikov, Niloy J. Mitra<br>
+    <p class="paper-abstract">We propose a deep-learning based approach for estimating local 3D shape properties in point clouds. Our approach is especially well-adapted for estimating local shape properties such as normals (both unoriented and oriented) and curvature from raw point clouds in the...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. Eurographics), 2018</p><br>
+  
+    [<a href="papers/pcpnet_eg18.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="http://geometry.cs.ucl.ac.uk/projects/2018/pcpnet/" class="paperlinkmore">code and data</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/product_transfer.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/product_transfer.pdf" class="paper-title">Improved Functional Mappings via Product Preservation</a><br>Dorian Nogneng*, Simone Melzi*, Emanuele Rodol&agrave;, Umberto Castellani, Michael Bronstein and Maks Ovsjanikov<br>
+    <p class="paper-abstract">We consider the problem of information transfer across shapes and propose an extension to the functional map representation. Our main observation is that the functional algebra (i.e., the ability to take pointwise products of functions) can significantly extend the power...
+    
+    <i>*equal contribution</i><br>
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. Eurographics), 2018</p><br>
+  
+    [<a href="papers/product_transfer.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/product_transfer_supmat.pdf" class="paperlinkmore">supplementary material</a>]
+    
+    [<a href="https://drive.google.com/open?id=1QSHeZYJC58blbgV9mj0SSlZMDRiGIlKU" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/region_mapper_cgf18.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/region_mapper_cgf18.pdf" class="paper-title">Robust Structure-based Shape Correspondence</a><br>Yanir Kleiman and Maks Ovsjanikov<br>
+    <p class="paper-abstract">We present a robust method to find region-level correspondences between shapes, which are invariant to changes in geometry and applicable across multiple shape representations. We generate simplified shape graphs by jointly decomposing the shapes, and devise an adapted graph-matching technique,...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum, 2018</p><br>
+  
+    [<a href="papers/region_mapper_cgf18.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/hexygen/structure-aware-correspondence" class="paperlinkmore">sample code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/DEPfigure.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/dep-final.pdf" class="paper-title">Discrete Time Evolution Process Descriptor for Shape Analysis and Matching</a><br>Simone Melzi, Maks Ovsjanikov, Giorgio Roffo, Marco Cristani and Umberto Castellani<br>
+    <p class="paper-abstract">We propose a theoretically sound and efficient approach for the simulation of a discrete time evolution process that runs through all possible paths between pairs of points on a surface represented as a triangle mesh in the discrete setting. We...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (presented at SIGGRAPH), 2018</p><br>
+  
+    [<a href="papers/dep-final.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/DEPcode.zip" class="paperlinkmore">sample code</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2017" class="pub-year">2017 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/biclustering2.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/biclustering.pdf" class="paper-title">Region-based Correspondence Between 3D Shapes via Spatially Smooth Biclustering</a><br>Matteo Denitto, Simone Melzi, Manuele Bicego, Umberto Castellani, Alessandro Farinelli, M&aacute;rio A. T. Figueiredo, Yanir Kleiman, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We exploit the connection between biclustering and matching and use it to develop a new region-based correspondence algorithm, which: (i) casts the problem from a probabilistic low-rank matrix factorization perspective; (ii) uses a spike and slab prior to induce sparsity;...
+    
+    
+
+    </p>
+    <p style="display:inline">International Conference on Computer Vision (ICCV), 2017</p><br>
+  
+    [<a href="papers/biclustering.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/biclustering_poster.pdf" class="paperlinkmore">poster</a>]
+    
+    [<a href="http://profs.scienze.univr.it/~bicego/code/SpikeAndSlabBiclusterig.zip" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/jointmap.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/JointMap_final.pdf" class="paper-title">Joint Graph Layouts for Visualizing Collections of Segmented Meshes</a><br>Jing Ren, Jens Schneider, Maks Ovsjanikov and Peter Wonka<br>
+    <p class="paper-abstract">We present a novel approach for computing joint graph layouts and use it to visualize collections of segmented meshes. Our algorithm takes as input the set of graphs along with partial, possibly soft, correspondences between them and constructs a consistent...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Visualization and Computer Graphics (TVCG), 2017</p><br>
+  
+    [<a href="papers/JointMap_final.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=Z-mr97gtMcM" class="paperlinkmore">video</a>]
+    
+    [<a href="https://github.com/llorz/TVCG17_JointMap_code" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/adjoint_demo.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/adjoint_map_paper.pdf" class="paper-title">Adjoint Map Representation for Shape Analysis and Matching</a><br>Ruqi Huang and Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose to consider the adjoint operators of functional maps and demonstrate their utility in several tasks in geometry processing. Unlike a functional map, the adjoint operator reflects both the map and its distortion. We show that this property of...
+    
+    <i>Awarded the <a  href="http://www.replicabilitystamp.org/">Replicability Stamp</a></i><br>
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (proc. Symposium on Geometry Processing), 2017</p><br>
+  
+    [<a href="papers/adjoint_map_paper.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://github.com/ruqihuang/AdjointFmaps" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/fmap_stable.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/shapediff_stability_cgf.pdf" class="paper-title">On the Stability of Functional Maps and Shape Difference Operators</a><br>Ruqi Huang, Frederic Chazal and Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we provide stability guarantees for two frameworks that are based on the notion of functional maps - the shape difference operators and the techniques used to analyze and visualize the deformations between shapes. In theory, we formulate...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum, 2017</p><br>
+  
+    [<a href="papers/shapediff_stability_cgf.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/coqmesh.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/coqremesh_final.pdf" class="paper-title">Consistent Functional Cross Field Design for Mesh Quadrangulation</a><br>Omri Azencot, Etienne Corman, Mirela Ben-Chen and Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel technique for computing consistent cross fields on a pair of triangle meshes given an input correspondence, which we use as guiding fields for approximately consistent quadrangulations. Unlike the majority of existing methods our approach does not...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH), 2017</p><br>
+  
+    [<a href="papers/coqremesh_final.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/hdr_cover3.svg" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="HDR.pdf" class="paper-title">A Functional View of Geometry Processing (Operator-based Techniques for Shape Analysis)</a><br>Maks Ovsjanikov<br>
+    <p class="paper-abstract">This habilitation dissertation describes a set of approaches for analyzing and processing 3D shapes and their relations. The main unifying theme of this work is the observation that many concepts in geometric data analysis can be considered, both in theory...
+    
+    
+
+    </p>
+    <p style="display:inline">Habilitation &agrave; diriger des recherches (Universit&eacute; Paris-Sud), 2017</p><br>
+  
+    [<a href="HDR.pdf" class="paperlinkmore">Habilitation thesis</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/commdesc.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/fundescEG17.pdf" class="paper-title">Informative Descriptor Preservation via Commutativity for Shape Matching</a><br>Dorian Nogneng and Maks Ovsjanikov<br>
+    <p class="paper-abstract">We show that considering descriptors as linear operators acting on functions through multiplication, rather than as simple scalar-valued signals, allows to extract significantly more information from a given descriptor and ultimately results in a more accurate map estimation. Namely, we...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. Eurographics), 2017</p><br>
+  
+    [<a href="papers/fundescEG17.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/Commute_Fmap_basic_demo.zip" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/intdeform2.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/intdeform.pdf" class="paper-title">Functional Characterization of Intrinsic and Extrinsic Geometry</a><br>Etienne Corman*, Justin Solomon*, Mirela Ben-Chen, Leonidas Guibas, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel way to capture and characterize distortion between shapes, by first showing that the discrete metric can be recovered from the previously proposed shape difference operators, by solving two linear systems of equations. We then introduce an...
+    
+    <i>*equal contribution</i><br>
+
+    </p>
+    <p style="display:inline">ACM Transactions on Graphics (TOG), presented at SIGGRAPH, 2017</p><br>
+  
+    [<a href="papers/intdeform.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="fmaps_course/Images/CourseImage3.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="fmaps_SIG17_course/notes/siggraph17_course_notes.pdf" class="paper-title">Computing and Processing Correspondences with Functional Maps</a><br>Maks Ovsjanikov, Etienne Corman, Michael Bronstein, Emanuele Rodol&agrave;, Mirela Ben-Chen, Leonidas Guibas, Frederic Chazal, Alex Bronstein<br>
+    <p class="paper-abstract">These course notes introduce the audience to the techniques for computing and processing correspondences between geometric objects, such as 3D shapes, images or point clouds based on the functional map framework. We provide the mathematical background, computational methods and various...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. SIGGRAPH courses, 2017</p><br>
+  
+    [<a href="fmaps_SIG17_course/notes/siggraph17_course_notes.pdf" class="paperlinkmore">SIGGRAPH 2017 course notes</a>]
+    
+    [<a href="fmaps_SIG17_course/index.html" class="paperlinkmore">SIGGRAPH 2017 course website</a>]
+    
+    [<a href="fmaps_course/index.html" class="paperlinkmore">SIGGRAPH Asia 2016 course website</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2016" class="pub-year">2016 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/scenemap.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/scenemap_paper.pdf" class="paper-title">Scene Structure Inference through Scene Map Estimation</a><br>Moos Hueting, Viorica P&#259;tr&#259;ucean, Maks Ovsjanikov, Niloy Mitra<br>
+    <p class="paper-abstract">In this paper, we propose the concept of a scene map, a coarse scene representation, which describes the locations of the objects present in the scene from a top down view, as well as a pipeline to extract such a...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. VMV - Vision, Modeling and Visualization, 2016</p><br>
+  
+    [<a href="papers/scenemap_paper.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="http://geometry.cs.ucl.ac.uk/projects/2016/scenemap/" class="paperlinkmore">webpage</a>]
+    
+    [<a href="https://github.com/mxh/scenemap" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/stableregions.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/stable_regions.pdf" class="paper-title">Stable Region Correspondences Between Non-Isometric Shapes</a><br>Vignesh Ganapathi-Subramanian, Boris Thibert, Maks Ovsjanikov, Leonidas Guibas<br>
+    <p class="paper-abstract">We propose a method to build correspondences between regions or parts of 3D models that are related but not necessarily very similar. We first build an affinity matrix between points on the two shapes, based on feature rank similarity over...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (proc. Symposium on Geometry Processing), 2016</p><br>
+  
+    [<a href="papers/stable_regions.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/StableRegionDemo.zip" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/topopool2.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/booc-pbpsp-16.pdf" class="paper-title">Persistence-based Pooling for Shape Pose Recognition,</a><br>Thomas Bonis, Maks Ovsjanikov, Steve Oudot and Frederic Chazal<br>
+    <p class="paper-abstract">We propose a novel pooling approach for shape classification and recognition using the bag-of-words pipeline, based on topological persistence. Our technique extends standard max-pooling and provides significantly more informative and spatially sensitive characterizations of the feature functions.
+
+    
+    
+
+    </p>
+    <p style="display:inline">International Workshop on Computational Topology in Image Context, 2016</p><br>
+  
+    [<a href="papers/booc-pbpsp-16.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2015" class="pub-year">2015 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/crosslink.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/crosslink.pdf" class="paper-title">CROSSLINK: Joint Understanding of Image and 3D Model Collections through Shape and Camera Pose Variations</a><br>Moos Hueting, Maks Ovsjanikov, Niloy Mitra<br>
+    <p class="paper-abstract">We introduce a system for joint image-3D model processing that uses the complementary strengths of each data modality to facilitate analysis and exploration. We use it to improve the quality of text-based 3D model search, align the filtered 3D model...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (Proc. SIGGRAPH Asia), 2015</p><br>
+  
+    [<a href="papers/crosslink.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=m584yqGtlCE" class="paperlinkmore">video</a>]
+    
+    [<a href="http://geometry.cs.ucl.ac.uk/projects/2015/crosslink/" class="paperlinkmore">webpage</a>]
+    
+    [<a href="http://geometry.cs.ucl.ac.uk/projects/2015/crosslink/paper_docs/crosslink_code_1.0a.tar.gz" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/perslocsig.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/perslocsig.pdf" class="paper-title">Stable Topological Signatures for Points on 3D Shapes</a><br>Mathieu Carri&egrave;re, Steve Oudot and Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we propose the first point descriptor that captures the topological structure of a shape as "seen" from a single point, in a multiscale and provably stable way. We also demonstrate how a large class of topological signatures,...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. Symposium on Geometry Processing), 2015</p><br>
+  
+    [<a href="papers/perslocsig.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/continuousmaps.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/continuousmaps.pdf" class="paper-title">Continuous Matching via Vector Field Flow</a><br>Etienne Corman, Maks Ovsjanikov and Antonin Chambolle<br>
+    <p class="paper-abstract">We present a new method for non-rigid shape matching designed to enforce continuity of the resulting correspondence. In particular, starting from an arbitrary continuous map between two surfaces we find an optimal flow that makes the final correspondence operator as...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. Symposium on Geometry Processing), 2015</p><br>
+  
+    [<a href="papers/continuousmaps.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="http://www.lix.polytechnique.fr/Labo/Etienne.Corman/Code/continuousmaps.zip" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/SEA_2015_draft.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/SEA_2015_draft.pdf" class="paper-title">Efficient and practical tree preconditioning for solving Laplacian systems</a><br>Luca Castelli Aleardi, Alexandre Nolin and Maks Ovsjanikov<br>
+    <p class="paper-abstract">We consider the problem of designing efficient iterative methods for solving linear systems, associated with Laplacian matrices of undirected graphs. In particular, we study a class of preconditioners, known as tree preconditioners, introduced by Vaidya, and propose a very simple...
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. International Symposium on Experimental Algorithms (SEA), 2015</p><br>
+  
+    [<a href="papers/SEA_2015_draft.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.lix.polytechnique.fr/~amturing/Software/SEA2015/IterativeLinearSolver_SEA2015.html" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/cov_deriv.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/cov_deriv_op_TOG.pdf" class="paper-title">Discrete Derivatives of Vector Fields on Surfaces &mdash; An Operator Approach</a><br>Omri Azencot, Maks Ovsjanikov, Frederic Chazal and Mirela Ben-Chen<br>
+    <p class="paper-abstract">We consider the problem of computing the Levi-Civita covariant derivative on triangle meshes, and provide a simple, easy-to-implement discretization for which we demonstrate experimental convergence. We also formally show the imposibility of satisfying all of the properties of Levi-Civita connection...
+    
+    
+
+    </p>
+    <p style="display:inline">Transactions on Graphics (TOG), presented at SIGGRAPH, 2015</p><br>
+  
+    [<a href="papers/cov_deriv_op_TOG.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="papers/cov_deriv_op_sup_TOG.pdf" class="paperlinkmore">supplementary material</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/mva.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/MVA2015.pdf" class="paper-title">Affine-Invariant Visual Phrases for Object Instance Recognition</a><br>Viorica P&#259;tr&#259;ucean and Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this paper, we propose a simple and efficient scheme for object instance recognition that can cover a of full affine transformations. Remarkably, although 3 feature pairs are necessary to define a unique affine transformation, we show how a quadratic...
+    
+    
+
+    </p>
+    <p style="display:inline">IAPR International Conference on Machine Vision Applications (MVA), 2015</p><br>
+  
+    [<a href="papers/MVA2015.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2014" class="pub-year">2014 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/learning.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/learning.pdf" class="paper-title">Supervised Descriptor Learning for Non-Rigid Shape Matching</a><br>Etienne Corman, Maks Ovsjanikov, Antonin Chambolle<br>
+    <p class="paper-abstract">We present a novel method for computing correspondences between pairs of non-rigid shapes. Unlike the majority of existing techniques that assume a deformation model, we consider the problem of learning a correspondence model given a collection of reference pairs with...
+    
+    
+
+    </p>
+    <p style="display:inline">Workshop on Non-Rigid Shape Analysis and Deformable Image Alignment (NORDIA), Proc. ECCV, 2014</p><br>
+  
+    [<a href="papers/learning.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="http://www.lix.polytechnique.fr/Labo/Etienne.Corman/Code/learning.zip" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/ff-surf.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/ffsurf-SGP-14.pdf" class="paper-title">Functional Fluids on Surfaces</a><br>Omri Azencot, Steffen Wei&#223;mann, Maks Ovsjanikov, Max Wardetzky, Mirela Ben-Chen<br>
+    <p class="paper-abstract">We consider the problem of simulating the behavior of an incompressible fluid on a curved surface represented as an unstructured triangle mesh. We propose to model fluids using their vorticity, i.e., by a (time-varying) scalar function on the surface. The...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. SGP), 2014</p><br>
+  
+    [<a href="papers/ffsurf-SGP-14.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=pnpE_9M0AVs" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/apples.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/wang-CVPR-14.pdf" class="paper-title">Unsupervised Multi-Class Joint Image Segmentation</a><br>Fan Wang, Qixing Huang, Maks Ovsjanikov, Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper, we present a method to jointly segment a set of images containing objects from multiple classes. We first establish consistent functional maps across the input images, and introduce a formulation that explicitly models partial similarity across images...
+    
+    
+
+    </p>
+    <p style="display:inline">IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2014</p><br>
+  
+    [<a href="papers/wang-CVPR-14.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/pbor.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/li-CVPR-14.pdf" class="paper-title">Persistence-based Structural Recognition</a><br>Chunyuan Li, Maks Ovsjanikov and Frederic Chazal<br>
+    <p class="paper-abstract">We demonstrate that persistence diagrams built from functions defined on the objects can serve as compact and informative descriptors for images and shapes. Extensive experiments on 3D shape retrieval, hand gesture recognition and texture classification demonstrate that this approach can...
+    
+    
+
+    </p>
+    <p style="display:inline">IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2014</p><br>
+  
+    [<a href="papers/li-CVPR-14.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2013" class="pub-year">2013 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/image_symmetry.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/CVPR2013w.pdf" class="paper-title">Detection of Mirror-Symmetric Image Patches</a><br>Viorica P&#259;tr&#259;ucean, Rafael Grompone von Gioi, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We propose a novel approach for detecting partial reflectional symmetry in images. Our method uses a principled statistical procedure inspired from the a contrario theory to validate potential symmetries by minimizing the number of false positives.
+
+    
+    
+
+    </p>
+    <p style="display:inline">Workshop on Symmetry Detection from Real World Images, Proc. CVPR, 2013</p><br>
+  
+    [<a href="papers/CVPR2013w.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/fvf_thumb.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/fvf_final.pdf" class="paper-title">An Operator Approach to Tangent Vector Field Processing</a><br>Omri Azencot, Mirela Ben-Chen, Frederic Chazal, Maks Ovsjanikov<br>
+    <p class="paper-abstract">We introduce a novel coordinate-free method for manipulating and analyzing vector fields on discrete surfaces. Unlike the commonly used representations of a vector field as an assignment of vectors to the faces of the mesh, or as real values on...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. of SGP), 2013</p><br>
+  
+    [<a href="papers/fvf_final.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/fvf_code.zip" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/symmetry_matching.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/symmetry_matching.pdf" class="paper-title">Shape Matching via Quotient Spaces</a><br>Maks Ovsjanikov, Quentin M&#0233;rigot, Viorica P&#x103;tr&#x103;ucean, Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper, we consider the symmetric ambiguity problem present when matching shapes with intrinsic symmetries. Instead of sampling landmark correspondences, we address this problem directly by performing shape matching in an appropriate quotient space, where the symmetry has been...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. of SGP), 2013</p><br>
+  
+    [<a href="papers/symmetry_matching.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/map_exploration4.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/map_exploration.pdf" class="paper-title">Map-Based Exploration of Intrinsic Shape Differences and Variability</a><br>Raif Rustamov, Maks Ovsjanikov, Omri Azencot, Mirela Ben-Chen, Frederic Chazal, Leonidas Guibas<br>
+    <p class="paper-abstract">We develop a novel formulation for the notion of shape differences, aimed at providing detailed information about the location and nature of the differences or distortions between the two shapes being compared. Our difference operator, derived from a shape map....
+    
+    
+
+    </p>
+    <p style="display:inline">ACM Transactions on Graphics (Proc. SIGGRAPH), 2013</p><br>
+  
+    [<a href="papers/map_exploration.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/map_vis2.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/obcg_map_vis.pdf" class="paper-title">Analysis and Visualization of Maps Between Shapes</a><br>Maks Ovsjanikov, Mirela Ben-Chen, Frederic Chazal and Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper we propose a method for analysing and visualizing individual maps between shapes, or collections of such maps. Unlike the majority of prior work, which focuses on discovering maps in the context of shape matching, our main focus...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (CGF), 2013</p><br>
+  
+    [<a href="papers/obcg_map_vis.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2012" class="pub-year">2012 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/fmaps_segtrans.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/obsbg_fmaps.pdf" class="paper-title">Functional Maps: A Flexible Representation of Maps Between Shapes</a><br>Maks Ovsjanikov, Mirela Ben-Chen, Justin Solomon, Adrian Butscher and Leonidas Guibas<br>
+    <p class="paper-abstract">We present a novel representation of maps between pairs of shapes that allows for efficient inference and manipulation. Key to our approach is a generalization of the notion of map that puts in correspondence real-valued functions rather than points on...
+    
+    
+
+    </p>
+    <p style="display:inline">ACM Transactions on Graphics (Proc. SIGGRAPH), 2012</p><br>
+  
+    [<a href="papers/obsbg_fmaps.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="fmaps_SIG17_course/publications.html" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2011" class="pub-year">2011 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/condition2.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/condition.pdf" class="paper-title">Condition Number for Non-Rigid Shape Matching</a><br>Maks Ovsjanikov, Qi-xing Huang and Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper, we study the hardness of the problem of shape matching, and introduce the notion of the shape condition number, which captures the intuition that some shapes are inherently more difficult to match against than others, depending on...
+    
+    
+
+    </p>
+    <p style="display:inline">Comput. Graph. Forum (Proc. SGP), 2011</p><br>
+  
+    [<a href="papers/condition.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/explore.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/explore.pdf" class="paper-title">Exploration of Continuous Variability in Collections of 3D Shapes</a><br>Maks Ovsjanikov, Wilmot Li, Leonidas Guibas and Niloy Mitra<br>
+    <p class="paper-abstract">We present a method for discovering and exploring continuous variability in a collection of 3D shapes without correspondences. Our method is based on a novel navigation interface that allows users to explore a collection of related shapes by deforming a...
+    
+    
+
+    </p>
+    <p style="display:inline">ACM Transactions on Graphics (Proc. SIGGRAPH), 2011</p><br>
+  
+    [<a href="papers/explore.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=cmmCVrbgpnU" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/shapegoogle.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/shapegoogle.pdf" class="paper-title">Shape Google: Geometric words and expressions for invariant shape retrieval</a><br>Alexander Bronstein, Michael Bronstein, Leonidas Guibas and Maks Ovsjanikov<br>
+    <p class="paper-abstract">In this article, we bring the spirit of feature-based computer vision approaches to the problem of nonrigid shape search and retrieval. Using multiscale diffusion heat kernels as “geometric words,” we construct compact and informative shape descriptors.
+
+    
+    
+
+    </p>
+    <p style="display:inline">ACM Transactions on Graphics (presented at SIGGRAPH), 2011</p><br>
+  
+    [<a href="papers/shapegoogle.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/shapegoogle_code.zip" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2010" class="pub-year">2010 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/bimba.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/voronoi.pdf" class="paper-title">Voronoi-based Curvature and Feature Estimation from Point Clouds</a><br>Quentin M&#0233;rigot, Maks Ovsjanikov and Leonidas Guibas<br>
+    <p class="paper-abstract">We present an efficient and robust method for extracting curvature information, sharp features and normal directions of a piecewise smooth surface from its point cloud sampling in a unified framework.
+
+    
+    
+
+    </p>
+    <p style="display:inline">IEEE Transactions On Visualisation and Computer Graphics (TVCG), 2010</p><br>
+  
+    [<a href="papers/voronoi.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="http://doc.cgal.org/latest/Point_set_processing_3/" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/recommend.gif" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/recommend.pdf" class="paper-title">Topic Modeling for Personalized Recommendation of Volatile Items</a><br>Maks Ovsjanikov and Ye Chen<br>
+    <p class="paper-abstract">We propose an efficient topic modeling framework in the presence of volatile dyadic observations when direct topic modeling is infeasible. We show both theoretically and empirically that often-available unstructured and semantically-rich meta-data can serve as a…
+
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. European Conference on Machine Learning (ECML/PKDD), 2010</p><br>
+  
+    [<a href="papers/recommend.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/onepoint.gif" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/onepoint.pdf" class="paper-title">One Point Isometric Matching with the Heat Kernel</a><br>Maks Ovsjanikov, Quentin M&#0233;rigot, Facundo M&#0233;moli and Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper, we show that under mild genericity conditions, a single correspondence can be used to recover an isometry defined on entire shapes, and thus the space of all isometries can be parameterized by one correspondence between a pair...
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. SGP), 2010</p><br>
+  
+    [<a href="papers/onepoint.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/pers-seg.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/pers_seg.pdf" class="paper-title">Persistence-based Segmentation of Deformable Shapes</a><br>Primoz Skraba, Maks Ovsjanikov, Frederic Chazal and Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper, we combine two ideas: persistence-based clustering and the Heat Kernel Signature (HKS) function to obtain a multi-scale isometry invariant mesh segmentation algorithm. The key advantages of this approach is that it is tunable through a few intuitive...
+    
+    <i><b>Best Paper Award</b></i><br>
+
+    </p>
+    <p style="display:inline">NORDIA Workshop, Proc. CVPR, 2010</p><br>
+  
+    [<a href="papers/pers_seg.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/PBSegmentation_wextended_wgcuts.zip" class="paperlinkmore">code demo</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/feat_detect.gif" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/feat_detect.pdf" class="paper-title">SHREC 2010: robust feature detection and description benchmark</a><br>Alexander Bronstein, Michael Bronstein, Benjamin Bustos et al.<br>
+    <p class="paper-abstract">The benchmark tests the performance of shape feature detectors and descriptors under a wide variety of transformations.
+
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Eurographics 2010 Workshop on 3D Object Retrieval (3DOR), 2010</p><br>
+  
+    [<a href="papers/feat_detect.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/imagewebs2.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/imagewebs.pdf" class="paper-title">Image Webs: Computing and Exploiting Connectivity in Image Collections</a><br>Kyle Heath, Natasha Gelfand, Maks Ovsjanikov, Mridul Aanjaneya, Leonidas Guibas<br>
+    <p class="paper-abstract">The focus of this paper is to study the large-scale connectivity of image collections and the use of this connectivity in a variety of applications.
+
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Conference on Computer Vision and Pattern Recognition (CVPR), 2010</p><br>
+  
+    [<a href="papers/imagewebs.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/mmodel.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/mmotion.pdf" class="paper-title">Meshless Shape and Motion Design for Multiple Deformable Objects</a><br>Bart Adams, Martin Wicke, Maks Ovsjanikov, Michael Wand, Hans-Peter Seidel and Leonidas Guibas<br>
+    <p class="paper-abstract">We present physically based algorithms for interactive deformable shape and motion modeling. We coarsely sample the objects with simulation nodes, and apply a meshless finite element method to obtain realistic deformations.
+
+    
+    
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (CGF), 2010</p><br>
+  
+    [<a href="papers/mmotion.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/shapegoogle09.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/shapegoogle09.pdf" class="paper-title">ShapeGoogle: a computer vision approach for invariant shape retrieval</a><br>Maks Ovsjanikov, Alexander Bronstein, Michael Bronstein and Leonidas Guibas<br>
+    <p class="paper-abstract">Feature-based methods have recently gained popularity in computer vision and pattern recognition communities. In this paper, we explore analogous approaches in the 3D world applied to the problem of non-rigid shape search and retrieval in large databases.
+
+    
+    
+
+    </p>
+    <p style="display:inline">NORDIA Workshop, Proc. ICCV, 2010</p><br>
+  
+    [<a href="papers/shapegoogle09.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="code/shapegoogle_code.zip" class="paperlinkmore">related code</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2009" class="pub-year">2009 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/voronoi_feat.gif" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/voronoi_feat.pdf" class="paper-title">Robust Voronoi-based Curvature and Feature Estimation</a><br>Quentin M&#0233;rigot, Maks Ovsjanikov and Leonidas Guibas<br>
+    <p class="paper-abstract">We present an efficient and robust method for extracting principal curvatures, sharp features and normal directions of a piecewise smooth surface from its point cloud sampling, with theoretical guarantees.
+
+    
+    <i><b>Best Paper Award</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. SIAM/ACM, GD/SPM, 2009</p><br>
+  
+    [<a href="papers/voronoi_feat.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="http://doc.cgal.org/latest/Point_set_processing_3/" class="paperlinkmore">code</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/hks.gif" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/hks.pdf" class="paper-title">A Concise and Provably Informative Multi-scale Signature Based on Heat Diffusion</a><br>Jian Sun, Maks Ovsjanikov and Leonidas Guibas<br>
+    <p class="paper-abstract">We propose a novel point signature based on the properties of the heat diffusion process on a shape. Our signature, called the Heat Kernel Signature (or HKS), is obtained by restricting the well-known heat kernel to the temporal.
+
+    
+    <i><b>Best Paper Award</b></i><br>
+
+    </p>
+    <p style="display:inline">Proc. Symposium on Geometry Processing (SGP), 2009</p><br>
+  
+    [<a href="papers/hks.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/reconst.gif" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/reconst.pdf" class="paper-title">Efficient Reconstruction of Non-rigid Shape and Motion from Real-Time 3D Scanner Data</a><br>Michael Wand, Bart Adams, Maks Ovsjanikov, Alexander Berner, Martin Bokeloh, Philipp Jenke, Leonidas Guibas, Hans-Peter Seidel, Andreas Schilling<br>
+    <p class="paper-abstract">We present a new technique for reconstructing a single shape and its non-rigid motion from 3D scanning data. Our algorithm takes a set of time-varying sample points that show partial views of a deforming object.
+
+    
+    
+
+    </p>
+    <p style="display:inline">ACM Transactions on Graphics (TOG), 2009</p><br>
+  
+    [<a href="papers/reconst.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2008" class="pub-year">2008 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/int_sym.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/int_sym.pdf" class="paper-title">Global Intrinsic Symmetries of Shapes</a><br>Maks Ovsjanikov, Jian Sun and Leonidas Guibas<br>
+    <p class="paper-abstract">In this paper, we present a novel approach for efficiently computing symmetries of a shape which are invariant up to isometry preserving transformations. We show that the intrinsic symmetries are transformed into the Euclidean.
+
+    
+    <i><b>Best Student Paper Award</b></i><br>
+
+    </p>
+    <p style="display:inline">Computer Graphics Forum (Proc. SGP), 2008</p><br>
+  
+    [<a href="papers/int_sym.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/mmodel_sca.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/mmodel_sca.pdf" class="paper-title">Meshless Modeling of Deformable Shapes and their Motion</a><br>Bart Adams, Maks Ovsjanikov, Michael Wand, Hans-Peter Seidel and Leonidas J. Guibas<br>
+    <p class="paper-abstract">We present a new framework for interactive shape deformation modeling and key frame interpolation based on a meshless finite element formulation. We formulate rigidity and volume preservation constraints.
+
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. ACM SIGGRAPH/Eurographics Symposium on Computer Animation (SCA), 2008</p><br>
+  
+    [<a href="papers/mmodel_sca.pdf" class="paperlinkmore">paper</a>]
+    
+    [<a href="https://www.youtube.com/watch?v=--MdSg4Gwio" class="paperlinkmore">video</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+
+
+
+
+
+
+
+<h3 id="2007" class="pub-year">2007 </h3>
+  
+
+  <div class="row row-eq-height vertical-align">
+  <div class="hidden-xs col-sm-3 paper-image-div"><img src="papers/dyn_reg.png" class="paper-image"></div>
+  <div class="col-xs-11 col-sm-9 paper-description"><a href="papers/dyn_reg.pdf" class="paper-title">Dynamic Geometry Registration</a><br>Niloy J. Mitra, Simon Floery, Maks Ovsjanikov, Natasha Gelfand, Leonidas Guibas and Helmut Pottmann<br>
+    <p class="paper-abstract">We propose an algorithm that performs registration of large sets of unstructured point clouds of moving and deforming objects without computing correspondences. Given as input a set of frames with dense spatial.
+
+    
+    
+
+    </p>
+    <p style="display:inline">Proc. Eurographics Symposium on Geometry Processing (SGP), 2007</p><br>
+  
+    [<a href="papers/dyn_reg.pdf" class="paperlinkmore">paper</a>]
+    
+  </div>
+  </div>  
+  
+   </ul>
+   
+       <hr class="pubhr">
+
+
+
+ </div>
+ </div>
+ </div>
+ </div>
+    </div>
+    
+    <footer class="footer" id="footer">
+  <div class="container">
+    <!-- <p class="pull-left">subscribe <a class="noactive" href="">via RSS</a></p> -->
+    <p class="pull-right">© 2017-2023
+
+    <a href="./" class="noactive">Maks Ovsjanikov</a></p> </div> </footer> <a id="back_top"><i class="fa
+    fa-chevron-up" aria-hidden="true"></i></a>
+
+<script>
+window.onscroll = function() {
+    if(pageYOffset >= 200) {
+        document.getElementById('back_top').style.visibility="visible"
+    } else {
+        document.getElementById('back_top').style.visibility="hidden";
+    }
+    };
+
+document.getElementById('back_top').onclick = function() {
+    scrollTo(document.body, 0, 0);
+}
+</script>
+
+
+  </body>
+
+</html>

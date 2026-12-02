@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta content="initial-scale=1, shrink-to-fit=no, width=device-width" name="viewport">
+  <meta name="description" content="MoVer: Motion Verification for Motion Graphics Animations
+
+">
+  <meta name="author" content="Jiaju Ma">
+
+  <!-- For Facebook Sharing -->
+  <meta property="og:url" content="https://mover-dsl.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MoVer: Motion Verification for Motion Graphics Animations
+
+" />
+  
+  <meta property="og:description" content="MoVer: Motion Verification for Motion Graphics Animations
+
+" />
+  
+  <meta property="og:image" content="https://mover-dsl.github.io/assets/img/mover_sharing.png" />
+  <meta property="og:image:width" content="1080" />
+  <meta property="og:image:height" content="564" />
+
+  <link rel="canonical" href="https://mover-dsl.github.io/" />
+
+  <!-- fontawesome --><!-- Space Mono and Rubik Fonts -->
+  <script src="https://kit.fontawesome.com/2c5be901e2.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+
+  <!-- Customized CSS -->
+  <link href="/assets/css/fisherman-general.css" rel="stylesheet">
+  
+  <link href="/assets/css/LaTeXML.css" rel="stylesheet">
+  
+  <link href="/assets/css/ltx-article.css" rel="stylesheet">
+  
+
+  
+
+  <!-- Frontload JS -->
+  
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-122864673-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-122864673-1');
+  </script>
+
+  <title>MoVer: Motion Verification for Motion Graphics Animations
+
+</title>
+
+</head>
+
+<body>
+
+  <!-- landing -->
+
+<!--
+    Pass in:
+    - (col-width)
+    - title
+    - subtitle
+-->
+
+<div class="mt-5 mb-5">
+    <div class="row justify-content-center pt-5 pb-3">
+
+        <div class="col-10 col-lg-7 my-3 d-block">
+            <video id="mover-logo" class="mb-2" playsinline="" autoplay="" loop="" muted="" src="/assets/video/mover_main_sm.mp4">
+            </video>
+            
+            <h3 class="rubik">MoVer: Motion Verification for Motion Graphics Animations
+</h3>
+            
+            <h5 class="rubik-light">
+
+
+
+
+<a href="https://majiaju.io/" target="_blank"><u>Jiaju Ma</u></a><sup>1</sup> and <a href="https://graphics.stanford.edu/~maneesh/" target="_blank">Maneesh Agrawala</a><sup>1</sup>
+</h5>
+            
+            
+            <h5 class="rubik-light">
+
+<sup>1</sup>Stanford University
+
+</h5>
+            
+            
+            <br />
+            <a href="https://dl.acm.org/doi/10.1145/3731209" target="_blank">
+                <h5><i>ACM Transactions on Graphics (SIGGRAPH 2025)</i></h5>
+            </a>
+            
+            
+        </div>
+
+        <!-- cover image or vid-->
+        
+        <div class="w-100 d-none d-lg-block"></div>
+
+        <div class="col-10 col-lg-7 d-block
+        mt-0
+        mt-lg-0 text-center">
+
+            
+
+            <div class="embed-responsive
+                        
+                        embed-responsive-16by9
+                        " style="border: 0.5px solid #000;">
+                <iframe src="https://player.vimeo.com/video/1112825143?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen=""></iframe>
+            </div>
+
+            
+
+        </div>
+        
+
+        <!-- end of row   -->
+    </div>
+    <!-- end of div -->
+</div>
+
+<!-- icon banner -->
+<!-- link to full site and github -->
+<div id="full-site-github" class="py-3 banner-box">
+  <div class="row justify-content-center align-items-center py-5 rubik">
+
+    <div class="col-10 col-lg-7">
+      <div class="row">
+
+        
+        <!-- icon -->
+        <div class="col-12 col-lg-6 text-left py-3 py-lg-0">
+          <a class="mr-auto" href="https://arxiv.org/abs/2502.13372" target="_blank">
+              <h5 class="text-left"><i class="fas fa-newspaper"></i> Read the paper</h5>
+          </a>
+        </div>
+
+        
+        <!-- icon -->
+        <div class="col-12 col-lg-6 text-left py-3 py-lg-0">
+          <a class="mr-auto" href="https://github.com/jama1017/MoVer" target="_blank">
+              <h5 class="text-left"><i class="fab fa-github"></i> Code and dataset</h5>
+          </a>
+        </div>
+
+        
+
+      <!-- end of sub row -->
+      </div>
+    <!-- end of col-10 -->
+    </div>
+  <!-- end of row -->
+  </div>
+
+</div>
+
+<!-- overview -->
+<!--
+Pass in:
+    - (title-only)
+    - (top-margin)
+    - id
+    - color
+    - title
+    - text
+    - team
+    - role
+    - date
+-->
+
+<!-- title text -->
+<div id="overview" class="py-3 mt-5 ">
+
+    <!-- title -->
+    
+    <div class="row justify-content-center mt-4">
+        
+
+            
+            <div class="col-10 col-lg-7 rubik">
+                <div class="title-bar"></div>
+                <h4 class="text-left">Overview</h4>
+            </div>
+            
+        </div>
+
+        <!-- text -->
+        
+
+    </div>
+
+<!--
+    Pass in:
+    - top-margin
+    - width (image)
+    - (bg-color)
+    - title
+    - img
+    - shadow
+-->
+
+<!-- image is col 10 in mobile -->
+<div class="row justify-content-center mt-0">
+    <div class="col-10 col-lg-7">
+
+        <!-- title -->
+        
+
+        <p></p>
+
+        <!-- image or video -->
+        <div class="mt-0 mb-4">
+
+            
+            
+
+            
+                <img class="img-fluid 
+            " src="/assets/img/mover_teaser.png" alt="mover_teaser.png" />
+                
+
+            
+
+            
+
+            
+
+            
+
+        </div>
+
+        <p>While large vision-language models can generate motion graphics animations from text prompts, they regularly fail to include all spatio-temporal properties described in the prompt. We introduce MoVer, a motion verification DSL based on first-order logic that can check spatio-temporal properties of a motion graphics animation. We identify a general set of such properties that people commonly use to describe animations (e.g., the direction and timing of motions, the relative positioning of objects, etc.). We implement these properties as predicates in MoVer and provide an execution engine that can apply a MoVer program to any input SVG-based motion graphics animation. We then demonstrate how MoVer can be used in an LLM-based synthesis and verification pipeline for iteratively refining motion graphics animations. Given a text prompt, our pipeline synthesizes a motion graphics animation and a corresponding MoVer program. Executing the verification program on the animation yields a report of the predicates that failed and the report can be automatically fed back to LLM to iteratively correct the animation. To evaluate our pipeline, we build a synthetic dataset of 5600 text prompts paired with ground truth MoVer verification programs. We find that while our LLM-based pipeline is able to automatically generate a correct motion graphics animation for 58.8% of the test prompts without any iteration, this number raises to 93.6% with up to 50 correction iterations.
+</p>
+
+    </div>
+</div>
+
+<!-- text is col 9 in mobile-->
+
+<!--
+    Pass in:
+    - top-margin
+    - width (image)
+    - (bg-color)
+    - title
+    - img
+    - shadow
+-->
+
+<!-- image is col 10 in mobile -->
+<div class="row justify-content-center mt-0">
+    <div class="col-10 col-lg-5">
+
+        <!-- title -->
+        
+
+        <p></p>
+
+        <!-- image or video -->
+        <div class="mt-0 mb-5">
+
+            
+            
+
+            
+                <img class="img-fluid 
+            " src="/assets/img/mover_pipeline.png" alt="mover_pipeline.png" />
+                
+
+            
+
+            
+
+            
+
+            
+
+        </div>
+
+        <p></p>
+
+    </div>
+</div>
+
+<!-- text is col 9 in mobile-->
+
+<!-- main catalogue -->
+<!-- results -->
+<div id="mover-animations" class="py-3 mt-5">
+    <div class="row justify-content-center mt-0 pt-0">
+        <div class="col-10 col-lg-7 mt-0 pt-0 rubik">
+            <div class="title-bar"></div>
+            <h4 class="text-left mb-4">MoVer Animations</h4>
+            <p>Here we show animations created by our fully-automated LLM-based generation pipeline. Click on an animation below to see the prompt, the MoVer verification program, and the iterations. <br /><br />
+</p>
+
+            <h5 class="mt-3">Figures in paper</h5>
+            <div class="row justify-content-start no-gutters">
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./hi.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/hi.mp4" alt="SVG Image" poster="/assets/svg/hi.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>hi</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./yes.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/yes.mp4" alt="SVG Image" poster="/assets/svg/yes.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>yes</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./wowmom.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/wowmom.mp4" alt="SVG Image" poster="/assets/svg/wowmom.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>wowmom</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./haha.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/haha.mp4" alt="SVG Image" poster="/assets/svg/haha.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>haha</p>
+    </a>
+</div>
+
+</div>
+            <div class="mt-3"></div>
+            <h5 class="mt-3">More fully-automated examples</h5>
+            <div class="row justify-content-start no-gutters">
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./eye.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/eye.mp4" alt="SVG Image" poster="/assets/svg/eye.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>eye</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./deconstruct.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/deconstruct.mp4" alt="SVG Image" poster="/assets/svg/deconstruct.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>deconstruct</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./sneaker.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/sneaker.mp4" alt="SVG Image" poster="/assets/svg/sneaker.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>sneaker</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./discover.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/discover.mp4" alt="SVG Image" poster="/assets/svg/discover.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>discover</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./digits.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/digits.mp4" alt="SVG Image" poster="/assets/svg/digits.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>digits</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./target.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/target.mp4" alt="SVG Image" poster="/assets/svg/target.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>target</p>
+    </a>
+</div>
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./snake.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/snake.mp4" alt="SVG Image" poster="/assets/svg/snake.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>snake</p>
+    </a>
+</div>
+
+</div>
+            <div class="mt-3"></div>
+            <h5 class="mt-3">Human-in-the-loop example</h5>
+            <div class="row justify-content-start no-gutters">
+
+
+
+<div class="col-12 col-lg-3 m-0 text-center">
+    <a href="./two_objects.html">
+        
+        
+        <div class="embed-responsive embed-responsive-1by1">
+            <video class="img-fluid" src="/assets/video/two_objects.mp4" alt="SVG Image" poster="/assets/svg/two_objects.svg" autoplay="" loop="" muted="" playsinline=""></video>
+        </div>
+        <p>two_objects</p>
+    </a>
+</div>
+
+</div>
+        </div>
+    </div>
+</div>
+
+<!-- video -->
+<!-- stats -->
+<!--
+Pass in:
+    - (title-only)
+    - (top-margin)
+    - id
+    - color
+    - title
+    - text
+    - team
+    - role
+    - date
+-->
+
+<!-- title text -->
+<div id="mover-benchmark" class="py-3 mt-5 ">
+
+    <!-- title -->
+    
+        <div class="row justify-content-center mt-4 mb-4">
+            
+
+            
+            <div class="col-10 col-lg-7 rubik">
+                <div class="title-bar"></div>
+                <h4 class="text-left">MoVer Benchmark</h4>
+            </div>
+            
+        </div>
+
+        <!-- text -->
+        
+        <div class="row justify-content-center mb-3">
+            <div class="col-10 col-lg-7 rubik line-spacing">
+                <p>Here we show performances of our LLM-based synthesis and verification pipeline on our dataset with 5600 motion graphics prompts with different LLMs. We report the number that requires 0 correction iterations (pass@0), the number that requires 1 to 49 iterations (pass@1+), and the number that fails after 49 iterations. We report the average number of iterations and their min-max ranges for the pass@1+ prompts. We exclude failed prompts from these metrics. We sort the models below by the overall fail rate (lower is better). <i>We thank <a href="https://lukewys.github.io/" target="_blank"><b>Yusong Wu</b></a> for helping with running the experiments.</i>
+</p>
+
+                
+
+                <p>
+                    
+
+                    
+
+                    
+
+                    
+                </p>
+            </div>
+        </div>
+        
+
+    </div>
+
+<div class="row justify-content-center mt-0 pt-0">
+    <div class="col-10 col-lg-7 mt-0 pt-0 rubik" style="overflow-x: auto;">
+        <table class="ltx_tabular ltx_centering ltx_align_middle" style="font-size: 0.9em;">
+            <tbody class="ltx_tbody">
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left" colspan="4"><span class="ltx_text ltx_font_bold">o3-mini</span>
+                    </td>
+                    <td class="ltx_td"></td>
+                    <td class="ltx_td"></td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" rowspan="1"></td>
+                    <td class="ltx_td ltx_align_center ltx_border_tt" colspan="5">Prompt Type</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_right ltx_border_t"></td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Single</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">atomic</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatially</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Temporally</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatio-</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">temporally</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_center ltx_border_l ltx_border_t">Overall</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">pass@0</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1124 (93.7%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">712 (50.9%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1079 (89.9%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">783 (43.5%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">3698 (66.0%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">pass@1+</td>
+                    <td class="ltx_td ltx_align_right">76 (6.3%)</td>
+                    <td class="ltx_td ltx_align_right">668 (47.7%)</td>
+                    <td class="ltx_td ltx_align_right">118 (9.8%)</td>
+                    <td class="ltx_td ltx_align_right">960 (53.3%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">1822 (32.5%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">fail</td>
+                    <td class="ltx_td ltx_align_right">0 (0.0%)</td>
+                    <td class="ltx_td ltx_align_right">20 (1.4%)</td>
+                    <td class="ltx_td ltx_align_right">3 (0.3%)</td>
+                    <td class="ltx_td ltx_align_right">57 (3.2%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">80 (1.4%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">avg. iters.</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1.13 (1-2)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">6.1 (1-38)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">2.0 (1-32)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">7.9 (1-38)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">6.5 (1-38)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" colspan="4"><span class="ltx_text ltx_font_bold"><br /><br />GPT-4o</span></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" rowspan="1"></td>
+                    <td class="ltx_td ltx_align_center ltx_border_tt" colspan="5">Prompt Type</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_right ltx_border_t"></td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Single</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">atomic</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatially</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Temporally</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatio-</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">temporally</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_center ltx_border_l ltx_border_t">Overall</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">pass@0</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1060 (88.3%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">530 (37.9%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1062 (88.5%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">640 (35.6%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">3292 (58.8%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">pass@1+</td>
+                    <td class="ltx_td ltx_align_right">136 (11.3%)</td>
+                    <td class="ltx_td ltx_align_right">718 (51.3%)</td>
+                    <td class="ltx_td ltx_align_right">134 (11.2%)</td>
+                    <td class="ltx_td ltx_align_right">962 (53.4%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">1950 (34.8%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">fail</td>
+                    <td class="ltx_td ltx_align_right">4 (0.3%)</td>
+                    <td class="ltx_td ltx_align_right">152 (10.9%)</td>
+                    <td class="ltx_td ltx_align_right">4 (0.3%)</td>
+                    <td class="ltx_td ltx_align_right">198 (11.0%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">358 (6.4%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">avg. iters.</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1.1 (1-5)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">6.2 (1-34)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1.8 (1-12)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">6.7 (1-38)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">5.8 (1-38)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" colspan="4"><span class="ltx_text ltx_font_bold"><br /><br />Llama 3.3 70B</span></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" rowspan="1"></td>
+                    <td class="ltx_td ltx_align_center ltx_border_tt" colspan="5">Prompt Type</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_right ltx_border_t"></td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Single</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">atomic</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatially</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Temporally</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatio-</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">temporally</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_center ltx_border_l ltx_border_t">Overall</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">pass@0</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">946 (78.8%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">700 (50.0%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">933 (77.8%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">768 (42.7%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">3347 (59.8%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">pass@1+</td>
+                    <td class="ltx_td ltx_align_right">249 (20.8%)</td>
+                    <td class="ltx_td ltx_align_right">577 (41.2%)</td>
+                    <td class="ltx_td ltx_align_right">259 (21.6%)</td>
+                    <td class="ltx_td ltx_align_right">702 (39.0%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">1787 (32.0%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">fail</td>
+                    <td class="ltx_td ltx_align_right">5 (0.4%)</td>
+                    <td class="ltx_td ltx_align_right">123 (8.8%)</td>
+                    <td class="ltx_td ltx_align_right">8 (0.7%)</td>
+                    <td class="ltx_td ltx_align_right">330 (18.3%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">466 (8.3%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">avg. iters.</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">2.0 (1-12)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">3.6 (1-44)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">2.1 (1-21)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">4.0 (1-37)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">3.3 (1-37)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" colspan="4"><span class="ltx_text ltx_font_bold"><br /><br />Gemini 2.0 Flash</span></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" rowspan="1"></td>
+                    <td class="ltx_td ltx_align_center ltx_border_tt" colspan="5">Prompt Type</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_right ltx_border_t"></td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Single</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">atomic</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatially</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Temporally</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatio-</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">temporally</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_center ltx_border_l ltx_border_t">Overall</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">pass@0</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">1101 (91.8%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">660 (47.1%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">827 (68.9%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">772 (42.9%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">3360 (60.0%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">pass@1+</td>
+                    <td class="ltx_td ltx_align_right">56 (4.7%)</td>
+                    <td class="ltx_td ltx_align_right">586 (41.9%)</td>
+                    <td class="ltx_td ltx_align_right">335 (27.9%)</td>
+                    <td class="ltx_td ltx_align_right">698 (38.8%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">1675 (29.9%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">fail</td>
+                    <td class="ltx_td ltx_align_right">43 (3.6%)</td>
+                    <td class="ltx_td ltx_align_right">154 (11.0%)</td>
+                    <td class="ltx_td ltx_align_right">38 (3.2%)</td>
+                    <td class="ltx_td ltx_align_right">330 (18.3%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">565 (10.1%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">avg. iters.</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">3.5 (1-35)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">4.1 (1-46)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">2.4 (1-21)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">4.4 (1-48)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">3.9 (1-48)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" colspan="4"><span class="ltx_text ltx_font_bold"><br /><br />Llama 3.1 8B</span></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                    <td class="ltx_td ltx_border_tt"></td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_tt" rowspan="1"></td>
+                    <td class="ltx_td ltx_align_center ltx_border_tt" colspan="5">Prompt Type</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_right ltx_border_t"></td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Single</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">atomic</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatially</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Temporally</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">relative</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">
+                        <table class="ltx_tabular ltx_align_middle">
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">Spatio-</td>
+                            </tr>
+                            <tr class="ltx_tr">
+                                <td class="ltx_td ltx_nopad_r ltx_align_center">temporally</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td class="ltx_td ltx_align_center ltx_border_l ltx_border_t">Overall</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_t">pass@0</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">452 (37.7%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">366 (26.1%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">344 (28.7%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_t">218 (12.1%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l ltx_border_t">1380 (24.6%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">pass@1+</td>
+                    <td class="ltx_td ltx_align_right">235 (19.6%)</td>
+                    <td class="ltx_td ltx_align_right">333 (23.8%)</td>
+                    <td class="ltx_td ltx_align_right">204 (17.0%)</td>
+                    <td class="ltx_td ltx_align_right">129 (7.2%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">901 (16.1%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left">fail</td>
+                    <td class="ltx_td ltx_align_right">513 (42.8%)</td>
+                    <td class="ltx_td ltx_align_right">701 (50.1%)</td>
+                    <td class="ltx_td ltx_align_right">652 (54.3%)</td>
+                    <td class="ltx_td ltx_align_right">1453 (80.7%)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_l">3319 (59.3%)</td>
+                </tr>
+                <tr class="ltx_tr">
+                    <td class="ltx_td ltx_align_left ltx_border_bb ltx_border_t">avg. iters.</td>
+                    <td class="ltx_td ltx_align_right ltx_border_bb ltx_border_t">3.8 (1-44)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_bb ltx_border_t">4.7 (1-48)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_bb ltx_border_t">3.9 (1-20)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_bb ltx_border_t">5.6 (1-48)</td>
+                    <td class="ltx_td ltx_align_right ltx_border_bb ltx_border_l ltx_border_t">4.4 (1-48)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Bibtex -->
+<!--
+Pass in:
+    - (title-only)
+    - (top-margin)
+    - id
+    - color
+    - title
+    - text
+    - team
+    - role
+    - date
+-->
+
+<!-- title text -->
+<div id="bibtex" class="py-3 mt-0 ">
+
+    <!-- title -->
+    
+    <div class="row justify-content-center mt-4">
+        
+
+            
+            <div class="col-10 col-lg-7 rubik">
+                <div class="title-bar"></div>
+                <h4 class="text-left">Bibtex</h4>
+            </div>
+            
+        </div>
+
+        <!-- text -->
+        
+
+    </div>
+
+<div class="row justify-content-center mt-0">
+    <div class="col-10 col-lg-7">
+        <pre class="px-3 px-lg-5" style="background-color: rgb(225, 225, 225)"><br /><code>@article{Ma2025mover,
+    author = {Ma, Jiaju and Agrawala, Maneesh},
+    title = {MoVer: Motion Verification for Motion Graphics Animations},
+    year = {2025},
+    issue_date = {August 2025},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    volume = {44},
+    number = {4},
+    issn = {0730-0301},
+    url = {https://doi.org/10.1145/3731209},
+    doi = {10.1145/3731209},
+    journal = {ACM Trans. Graph.},
+    month = jul,
+    articleno = {33},
+    numpages = {17},
+    keywords = {verification, iterative refinement, large language models, motion graphics, visual programs, SVG}
+}
+</code><br /></pre>
+    </div>
+</div>
+
+<div class="mt-5" style="height:10px"></div>
+
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>    
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js" integrity="sha384-+YQ4JLhjyBLPDQt//I+STsc9iw4uQqACwlvpslubQzn4u2UU2UFM80nGisd026JF" crossorigin="anonymous"></script>
+
+  
+
+</body>
+</html>

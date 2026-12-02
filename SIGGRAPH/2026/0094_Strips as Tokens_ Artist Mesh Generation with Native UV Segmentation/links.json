@@ -1,0 +1,26 @@
+{
+  "id": "0094",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Strips as Tokens: Artist Mesh Generation with Native UV Segmentation",
+  "authors": "Rui Xu *, Dafei Qin * \n( The University of Hong Kong and Deemos Technology Co., Ltd., ), Kaichun Qiao ( ShanghaiTech University and Deemos Technology Co., Ltd., ), Qiujie Dong ( Shandong University ), Huaijin Pi ( The University of Hong Kong ), Qixuan Zhang Longwen Zhang ( ShanghaiTech University and Deemos Technology Co., Ltd., ), Lan Xu , Jingyi Yu ( ShanghaiTech University ), Wenping Wang ( Texas A&M University ), Taku Komura ( The University of Hong Kong )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811286"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://ruixu.me/html/SATO/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://ruixu.me/html/SATO/index.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.youtube.com/watch?v=Mc9skirm8cg&feature=youtu.be"
+    }
+  ]
+}

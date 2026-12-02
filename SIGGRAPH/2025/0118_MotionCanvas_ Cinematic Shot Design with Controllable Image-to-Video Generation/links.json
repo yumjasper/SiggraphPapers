@@ -1,0 +1,22 @@
+{
+  "id": "0118",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+  "authors": "Jinbo Xing ( The Chinese University of Hong Kong ), Long Mai , Cusuh Ham , Jiahui Huang , Aniruddha Mahapatra ( Adobe Research ), Chi-Wing Fu ( The Chinese University of Hong Kong ), Tien-Tsin Wong ( Monash University ), Feng Liu ( Adobe Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://motion-canvas25.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://motion-canvas25.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://motion-canvas25.github.io/"
+    }
+  ]
+}

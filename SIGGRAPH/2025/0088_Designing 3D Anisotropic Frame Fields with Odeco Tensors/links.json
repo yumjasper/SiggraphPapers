@@ -1,0 +1,22 @@
+{
+  "id": "0088",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Designing 3D Anisotropic Frame Fields with Odeco Tensors",
+  "authors": "Haikuan Zhu, \nHongbo Li \n( Wayne State University ), Hsueh-Ti Derek Liu ( Roblox and University of British Columbia ), Wenping Wang ( Texas A&M University ),  \nJing Hua, Zichun Zhong ( Wayne State University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731181"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2505.05639"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2505.05639"
+    }
+  ]
+}

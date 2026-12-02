@@ -1,0 +1,26 @@
+{
+  "id": "0004",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Composing People Together: Iterative Pose-Image Generation for Multi-Person Interaction Scenes",
+  "authors": "Wenxuan Peng , Bharath Hariharan , Hadar Averbuch-Elor ( Cornell University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811129"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cornell-vailab.github.io/PeopleComposer/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cornell-vailab.github.io/PeopleComposer/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Cornell-VAILab/PeopleComposer"
+    }
+  ]
+}

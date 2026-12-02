@@ -1,0 +1,30 @@
+{
+  "id": "0075",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Reservoir Splatting for Temporal Path Resampling and Motion Blur",
+  "authors": "Jeffrey Liu \n( University of California, San Diego ), \nDaqi Lin, \nMarkus Kettunen, Chris Wyman , \n( NVIDIA ), Ravi Ramamoorthi ( NVIDIA and University of California, San Diego )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730646"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://research.nvidia.com/labs/rtr/publication/liu2025splatting/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://research.nvidia.com/labs/rtr/publication/liu2025splatting/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://research.nvidia.com/labs/rtr/publication/liu2025splatting/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Jebbly/Reservoir-Splatting"
+    }
+  ]
+}

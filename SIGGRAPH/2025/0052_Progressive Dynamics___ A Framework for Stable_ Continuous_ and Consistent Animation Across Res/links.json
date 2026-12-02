@@ -1,0 +1,26 @@
+{
+  "id": "0052",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Progressive Dynamics++: A Framework for Stable, Continuous, and Consistent Animation Across Resolution and Time",
+  "authors": "Jiayi Eris Zhang , Doug L. James ( Stanford University ), Danny M. Kaufman ( Adobe Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731202"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://pcs-sim.github.io/pd++/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://pcs-sim.github.io/pd++/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://pcs-sim.github.io/pd++/"
+    }
+  ]
+}

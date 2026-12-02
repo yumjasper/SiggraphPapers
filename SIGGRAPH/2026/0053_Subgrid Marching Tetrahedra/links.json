@@ -1,0 +1,26 @@
+{
+  "id": "0053",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Subgrid Marching Tetrahedra",
+  "authors": "Hossein Baktash ( Carnegie Mellon University ), Mark Gillespie ( Inria and University of Utah ), Keenan Crane ( Carnegie Mellon University and Roblox )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811358"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://markjgillespie.com/Research/SubgridMarchingTets/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://markjgillespie.com/Research/SubgridMarchingTets/index.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://markjgillespie.com/Research/SubgridMarchingTets/index.html"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "0028",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "A LoD of Gaussians: Out-of-Core Training and Rendering for Seamless Ultra-Large Scene Reconstruction",
+  "authors": "Felix Windisch , \nThomas Kohler, Lukas Radl , Mattia D'Urso Michael Steiner ( Graz University of Technology ), Dieter Schmalstieg ( Graz University of Technology and University of Stuttgart ), Markus Steinberger ( Graz University of Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811076"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://felixwindisch.github.io/ALoDOfGaussians/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://felixwindisch.github.io/ALoDOfGaussians/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://felixwindisch.github.io/ALoDOfGaussians/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://huggingface.co/datasets/mattia-durso/Uni10K"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/FelixWindisch/LoDOfGaussians"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0044",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "A Divide-and-Conquer Approach for Global Orientation of Non-Watertight Scene-Level Point Clouds with 0-1 Integer Optimization",
+  "authors": "Zhuodong Li, \nFei Hou, Wencheng Wang ( Institute of Software, Chinese Academy of Sciences ), Xuquan Lu ( The University of Western Australia ), Ying He ( Nanyang Technological University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730923"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2505.23469"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2505.23469"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/zd-lee/DACPO"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>EdgeSampling</title>
+
+    <meta name="author" content="Mariia Soroka">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&display=swap" rel="stylesheet">
+    
+  </head>
+
+  <body>
+
+    <h2 style="text-align:center;padding-top:40px"> Quadric-Based Silhouette Sampling for Differentiable Rendering </h2>
+
+    <div style="width:75%;margin:auto;text-align:center;">
+        <p>
+            <a href="../index.html"><span class="name">Mariia Soroka</span>,<sup>1,2</sup></a>
+            <a href="https://momentsingraphics.de"><span class="name">Christoph Peters</span>,<sup>3,2</sup></a>
+            <a href="https://www.cs.cornell.edu/~srm/publications.html"><span class="name">Steve Marschner</span><sup>1</sup></a>
+            <br>
+            <sup>1</sup><span class="university-name">Cornell University,</span> <sup>2</sup><span class="university-name">Intel,</span> <sup>3</sup><span class="university-name">Delft University of Technology</span>
+        </p>
+    </div>
+
+    <div style="width:75%;margin:auto;text-align:center;">
+      <p>
+        <h1>ACM Transactions on Graphics (SIGGRAPH 2025)</h1>
+      </p>
+  </div>
+
+    <table style="table-layout:fixed;width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin:auto;" align="center">
+        <tbody>
+          <tr style="padding:0px">
+            <td align="center">
+              <img style="width:80%;max-width:80%;object-fit: cover; border-radius: 0%;" alt="teaser" src="Images/RepresentativeImageFinal.jpg" class="hoverZoomLink">
+            </td>
+          </tr>
+
+          
+      
+          <tr>
+            <td style="vertical-align:top;text-align:center;">
+              <div style="width:75%;margin:auto;text-align:justify;">
+                <p>
+                  We render the derivative w.r.t. horizontal translation of several objects observed through glossy reflections. In an equal-time comparison, we achieve much lower variance than prior work on edge sampling [Li et al. 2018]. Warped-area sampling [Bangaru et al. 2020] exhibits bias on reflections of branches and noise across object areas.
+                </p>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    <h1 style="text-align: center;"> Abstract </h1>
+
+    <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <tr>
+            <td style="vertical-align:top;text-align:center;">
+              <div style="width:75%;margin:auto;text-align:justify;">
+                <p>
+                    Physically based differentiable rendering has established itself as key to inverse rendering, in which scenes are recovered from images through gradient-based optimization. Taking the derivative of the rendering equation is made difficult by the presence of discontinuities in the integrand at object silhouettes. To obtain correct derivatives w.r.t. changing geometry, accounting e.g. for changing penumbras or silhouettes in glossy reflections, differentiable renderers must compute an integral over these silhouettes. Prior work proposed importance sampling of silhouette edges for a given shading point. The main challenge is to efficiently reject parts of the mesh without silhouettes during sampling, which has been done using top-down traversal of a tree. Inaccuracies of this existing rejection procedure result in many samples with zero contribution. Thus, variance remains high and subsequent work has focused on alternatives such as area sampling or path space differentiable rendering. We propose an improved rejection test. It reduces variance substantially, which makes edge sampling in a unidirectional path tracer competitive again. Our rejection test relies on two approximations to the triangle planes of a mesh patch: A bounding box in dual space and dual quadrics. Additionally, we improve the heuristics used for stochastic traversal of the tree. We evaluate our method in a unidirectional path tracer and achieve drastic improvements over the original edge sampling and outperform methods based on area sampling.</p>
+                </p>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+    </table>
+
+
+
+
+    <h1 style="text-align: center;"> Downloads and links </h1>
+
+    <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <tr>
+            <td style="vertical-align:top;text-align:center;">
+              <div style="width:75%;margin:auto;text-align:justify;">
+                <p>
+                    <a href="./Data/EdgeSamplingPaper/EdgeSampling1July2025.pdf"><em>Paper</em></a>
+                    <br>
+                    <a href="https://github.com/mariasoroka/QuadricBasedSilhouetteSampling"><em>Source Code</em></a>
+                    <br>
+                    <a href="./Data/EdgeSamplingSupplemental/results.html"> <em>Supplemental material (interactive viewer) </em></a> 
+                    <br>
+                </p>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <h1 style="text-align: center;"> Cite </h1>
+
+    <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <tr>
+            <td style="vertical-align:top;text-align:center;">
+              <div style="width:75%;margin:auto;text-align:justify;">
+                <p>
+                  @article{Soroka2025QuadricBasedSampling,
+                    <br>
+                    &emsp; title = {Quadric-Based Silhouette Sampling for Differentiable Rendering},
+                    <br>
+                    &emsp; author = {Soroka, Mariia and Peters, Christoph and Marschner, Steve},
+                    <br>
+                    &emsp; year = {2025},
+                    <br>
+                    &emsp; issue_date = {August 2025},
+                    <br>
+                    &emsp; publisher = {Association for Computing Machinery},
+                    <br>
+                    &emsp; volume = {44},
+                    <br>
+                    &emsp; number = {4},
+                    <br>
+                    &emsp; doi = {10.1145/3731146},
+                    <br>
+                    &emsp; journal = {ACM Trans. Graph.},
+                    <br>
+                    &emsp; month = jul
+                    <br>
+                    }
+                </p>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <!-- <h1 style="text-align: center;"> Results </h1>
+
+    <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <tr>
+            <td style="vertical-align:top;text-align:center;">
+              <div style="width:75%;margin:auto;text-align:justify;">
+                <p> 
+
+                </p>
+                <p>
+                  <img src="./Data/EdgeSamplingSupplemental/Images/RejectionPatternsGifs/patch_1_gif.gif" class="center" width="100%">
+                  <br>
+                  <img src="./Data/EdgeSamplingSupplemental/Images/RejectionPatternsGifs/patch_2_gif.gif" class="center" width="100%">
+                </p>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+    </table> -->
+
+
+    <h1 style="text-align: center;"> Acknowledgements </h1>
+
+    <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <tr>
+            <td style="vertical-align:top;text-align:center;">
+              <div style="width:75%;margin:auto;text-align:justify;">
+                <p>
+                    We would like to thank Peiyu Xu for providing the implementation of WAS (new), Nicolas Roussel for his help with the Mitsuba 3 codebase, and Anton Kaplanyan for his support of the project. The Hand (github.com/odedstein/meshes), Golden Star (skfb.ly/oU7Zq), Christmas ornaments (skfb.ly/oo7ro), and Nutcracker (skfb.ly/oAWCM) meshes are provided under the CC BY 4.0 license. This work was supported in part by the National Science Foundation under award #2212084.
+                </p>
+            </div>
+          </td>
+        </tr>
+        </tbody>
+    </table>
+
+
+
+
+  </body>
+</html>

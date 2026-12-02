@@ -1,0 +1,14 @@
+{
+  "id": "0005",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "DesignManager: An Agent-Powered Copilot for Designers to Integrate AI Design Tools into Creative Workflows",
+  "authors": "Weitao You, \nYinyu Lu, \nZirui Ma, \nNan Li, \nMingxu Zhou, \nXue Zhao, \nPei Chen, Lingyun Sun ( Zhejiang University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730919"
+    }
+  ]
+}

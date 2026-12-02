@@ -1,0 +1,18 @@
+{
+  "id": "0003",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "EditDuet: A Multi-Agent System for Video Non-Linear Editing",
+  "authors": "Marcelo Sandoval-Castaneda ( Toyota Technological Institute at Chicago ), Bryan Russell ( Adobe ), Josef Sivic ( Adobe and Czech Technical University ), Gregory Shakhnarovich ( Toyota Technological Institute at Chicago ), Fabian David Caba Heilbron ( Adobe )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730761"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://research.adobe.com/publication/editduet-a-multi-agent-system-for-video-non-linear-editing/"
+    }
+  ]
+}

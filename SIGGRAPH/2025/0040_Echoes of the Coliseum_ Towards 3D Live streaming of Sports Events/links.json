@@ -1,0 +1,18 @@
+{
+  "id": "0040",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Echoes of the Coliseum: Towards 3D Live streaming of Sports Events",
+  "authors": "Junkai Huang , \nSaswat Subhajyoti Mallick, \nAlejandro Amat, \nMarc Ruiz Olle, \nAlbert Mosella-Montoro, \nBernhard Kerbl, \nFrancisco Vicente Carrasco, Fernando de la Torre ( Carnegie Mellon University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731214"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.youtube.com/watch?v=w3GAuPzxMHo"
+    }
+  ]
+}

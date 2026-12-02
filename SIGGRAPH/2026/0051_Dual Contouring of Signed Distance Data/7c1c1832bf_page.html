@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Dual Contouring of Signed Distance Data</title>
+  <meta name="description" content="Dual Contouring of Signed Distance Data project page." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/projectpage.css" />
+  <link rel="icon" href="../assets/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="../assets/favicon/apple-touch-icon.png">
+
+  <style>
+    .project-page-tight .project-links .disabled-link {
+      pointer-events: none;
+      cursor: not-allowed;
+      background: #e5e7eb;
+      border-color: #cbd5e1;
+      color: #5c616c;
+      box-shadow: none;
+      transform: none;
+    }
+
+    .project-page-tight .project-links .disabled-link:hover {
+      background: #e5e7eb;
+      border-color: #cbd5e1;
+      color: #6b7280;
+      transform: none;
+    }
+
+    @media (min-width: 920px) {
+      .project-page-tight .project-links {
+        flex-wrap: nowrap;
+        gap: 0.4rem;
+      }
+
+      .project-page-tight .project-links a {
+        padding: 6px 14px;
+        white-space: nowrap;
+      }
+
+      .project-page-tight .project-links a i {
+        margin-right: 0.5rem;
+      }
+    }
+
+    .project-page-tight .section {
+      gap: 0.35rem;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+
+    .project-page-tight .section h3 {
+      margin: 0 0 1rem;
+    }
+
+    .project-page-tight .project-text p,
+    .project-page-tight .bibtex-block {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .video-embed {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .video-embed video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+
+  <script src="../assets/scripts/includes.js" defer></script>
+</head>
+<body>
+  <div data-include="../header.html"></div>
+
+  <main class="main project-page project-page-tight">
+
+    <!-- Project Hero -->
+    <section class="project-hero full-width">
+      <div class="project-hero-inner">
+
+        <h1>Dual Contouring of Signed Distance Data</h1>
+
+        <div class="project-authors">
+        <span class="author">
+          <!-- Make the links open in another page-->
+            <a target="_blank" rel="noopener"
+            href="https://xianacarrera.github.io/">Xiana Carrera</a><sup>1</sup>
+        </span>
+        <span>·</span>
+        <span class="author">
+            <a target="_blank" rel="noopener"
+            href="https://ningnawang.github.io/">Ningna Wang</a><sup>1</sup>
+        </span>
+        <span>·</span>
+        <span class="author">
+            <a target="_blank" rel="noopener"
+            href="https://cs.uwaterloo.ca/~c2batty/">Christopher Batty</a><sup>2</sup>
+        </span>
+        <span>·</span>
+        <span class="author">
+            <a target="_blank" rel="noopener"
+            href="https://odedstein.com/">Oded Stein</a><sup>3, 4</sup>
+        </span>
+        <span>·</span>
+        <span class="author">
+            <a target="_blank" rel="noopener"
+            href="https://cs.columbia.edu/~silviasellan">Silvia Sellán</a><sup>1</sup>
+        </span>
+        </div>
+
+        <div class="project-affiliations">
+          <!-- Increase the horizontal space between the spans -->
+        <span><sup>1</sup> Columbia University</span> &nbsp;&nbsp;&nbsp;&nbsp;
+        <span><sup>2</sup> University of Waterloo</span><br/>
+        <span><sup>3</sup> Technion</span> &nbsp;&nbsp;&nbsp;&nbsp;
+        <span><sup>4</sup> University of Southern California</span>
+        </div>
+
+        <div class="project-venue">
+        SIGGRAPH 2026
+        </div>
+
+
+        <div class="project-links links">
+          <a href="../assets/pdf/dcsdd/dcsdd.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Paper</a>
+          <a href="../assets/pdf/dcsdd/dcsdd_compressed.pdf"><i class="fa-solid fa-file-zipper" aria-hidden="true"></i> Paper (compressed)</a>
+          <a href="https://gpytoolbox.org/latest/dual_contouring_of_signed_distance_data/"><i class="fa-solid fa-code" aria-hidden="true"></i> Official implementation</a>
+          <a href="https://github.com/xianacarrera/dual-contouring-of-signed-distance-data"><i class="fa-solid fa-box-archive" aria-hidden="true"></i> Submitted results</a>
+          <a href="https://youtu.be/OFJYBUArVPc" target="_blank" rel="noopener"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Presentation</a>
+          <!-- <a href="#">Dataset</a> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaser -->
+    <section class="section">
+      <div class="project-teaser" style="margin-top: 10px; margin-bottom: 10px;">
+        <img src="../assets/img/dcsdd/dcsdd_teaser.png" alt="Project teaser image" style="border: none;" class="hide-on-mobile" />
+        <img src="../assets/img/dcsdd/dcsdd_teaser_mobile.png" alt="Project teaser image" style="border: none;" class="show-on-mobile" />
+        <p class="caption">
+          Our method reconstructs surfaces with sharp features from discrete signed distance data without the need for gradient information.
+        </p>
+      </div>
+    </section>
+
+    <!-- Abstract -->
+    <section class="section">
+      <h3>Abstract</h3>
+      <div class="project-text" style="text-align: justify;">
+        <p>
+        We propose an algorithm to reconstruct explicit polygonal meshes from discretely sampled Signed Distance Function (SDF) data, which is especially effective at recovering sharp features.
+        Building on the traditional <i>Dual Contouring of Hermite Data</i> method, we design and solve a quadratic optimization problem to decide the optimal placement of the mesh's vertices within each cell of a regular grid.
+        Critically, this optimization relies solely on discretely sampled SDF data, without requiring arbitrary access to the function, gradient information, or training on large-scale datasets.
+        Our method sets a new state of the art in surface reconstruction from SDFs at medium and high resolutions, and opens the door for applications in 3D modeling and design. 
+        </p>
+      </div>
+    </section>
+
+    <!-- BibTeX -->
+    <section class="section">
+      <h3>Cite as</h3>
+      <!-- Override bibtex block to make the code-->
+      <pre class="bibtex-block" style="max-width: 1020px;"><code>@inproceedings{Carrera2026DCSDD,
+  author = {Carrera, Xiana and Wang, Ningna and Batty, Christopher and Stein, Oded and Sell\'{a}n, Silvia},
+  title = {Dual Contouring of Signed Distance Data},
+  year = {2026},
+  isbn = {9798400725548},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3799902.3811116},
+  doi = {10.1145/3799902.3811116},
+  booktitle = {Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+  articleno = {38},
+  numpages = {12},
+  series = {SIGGRAPH Conference Papers '26}
+}</code></pre>
+    </section>
+
+    <section class="section">
+      <!-- <h3>Video Presentation</h3> -->
+      <div class="video-embed">
+        <video controls playsinline preload="metadata">
+          <source src="../assets/videos/dcsdd_trailer.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+      </div>
+    </section>
+
+    <!-- Acknowledgments -->
+    <section class="section">
+      <h3>Acknowledgments</h3>
+      <div class="project-text" style="text-align: justify;">
+        <p>
+        The Geometry and the City lab at Columbia University is supported by generous gifts from nTop, Adobe, Dandy, and Braid Technologies, as well as by a sponsored research project from Dreamsports and the Columbia Engineering Interdisciplinary Research Fund.
+        Christopher Batty acknowledges the generous support from the Natural Sciences and Engineering Research Council of Canada (Grant RGPIN-2021-02524).
+        Oded Stein acknowledges the generous support from the National Science Foundation (award #2335493) and a gift from Adobe.<br/><br/>
+
+        We thank the authors of the 3D models used throughout this paper for making them available for academic use. See the paper for a complete list of the models and their sources.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-include="../footer.html"></div>
+</body>
+</html>
+

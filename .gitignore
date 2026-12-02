@@ -1,0 +1,20 @@
+# 论文原始资料：PDF / 视频 / 压缩包 / 演示文档体积过大，按批次后续单独处理
+*.pdf
+*.mp4
+*.mov
+*.webm
+*.zip
+*.pptx
+*.part
+
+# Python 运行时产物
+__pycache__/
+*.pyc
+_tmp_gui_selftest/
+downloads/
+
+# 系统与编辑器杂项
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

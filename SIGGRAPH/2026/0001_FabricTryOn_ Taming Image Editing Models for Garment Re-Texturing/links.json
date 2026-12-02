@@ -1,0 +1,14 @@
+{
+  "id": "0001",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "FabricTryOn: Taming Image Editing Models for Garment Re-Texturing",
+  "authors": "Jun Ma \n( Zhejiang Sci-Tech University and Style3D Research ), \nQian He \n( State Key Lab of CAD and CG, Zhejiang University and Style3D Research ), \nGaofeng He, \nHuang Chen \n( Style3D Research ), \nChen Liu \n( State Key Lab of CAD and CG, Zhejiang University and Style3D Research ), Xiaogang Jin ( State Key Lab of CAD and CG, Zhejiang University ), Yin Yang ( The University of Utah and Style3D Research ), Huamin Wang ( Style3D Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811105"
+    }
+  ]
+}

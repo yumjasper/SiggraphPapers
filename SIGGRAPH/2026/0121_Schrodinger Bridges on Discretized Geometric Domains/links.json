@@ -1,0 +1,18 @@
+{
+  "id": "0121",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Schrodinger Bridges on Discretized Geometric Domains",
+  "authors": "Leticia Mattos Da Silva , Mohammad Sina Nabizadeh , Justin Solomon ( Massachusetts Institute of Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811314"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://lmattos.com/projects/bridges-geometric-domains.html"
+    }
+  ]
+}

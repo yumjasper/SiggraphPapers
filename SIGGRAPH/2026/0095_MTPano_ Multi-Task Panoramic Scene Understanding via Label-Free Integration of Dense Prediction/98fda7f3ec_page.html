@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLEVHY0HS1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-NLEVHY0HS1');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/project.css">
+    <script>document.documentElement.classList.add('pp-js');</script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <title>MTPano: Multi-Task Panoramic Scene Understanding</title>
+</head>
+
+<body data-bg="pano" data-bg-src="/project_assets/mtpano/bg_results_loop.jpg" style="--accent: #8fb4cc;">
+
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-custom-nav">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                MTPano
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggle">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarToggle">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html#Publications">Other Publications</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container pt-5 text-center">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <h1 class="paper-title">
+                    MTPano: Multi-Task Panoramic Scene Understanding via Label-Free Integration of Dense Prediction Priors
+                </h1>
+                
+                <div class="author-block">
+                    <a href="../index.html">Jingdong Zhang</a><sup>1</sup>, 
+                    <a href="https://xiaohangzhan.github.io/" target="_blank">Xiaohang Zhan</a><sup>2</sup>, 
+                    <a href="https://owenzlz.github.io/" target="_blank">Lingzhi Zhang</a><sup>2</sup>, 
+                    <a href="https://wyzjack.github.io/" target="_blank">Yizhou Wang</a><sup>2</sup>, <br>
+                    <a href="https://yzmblog.github.io/" target="_blank">Zhengming Yu</a><sup>1</sup>, 
+                    <a href="https://shanemankiw.github.io/" target="_blank">Jionghao Wang</a><sup>1</sup>, 
+                    <a href="https://scholar.google.com/citations?user=28shvv0AAAAJ&hl=en" target="_blank">Wenping Wang</a><sup>1</sup>, 
+                    <a href="https://people.tamu.edu/~xinli/" target="_blank">Xin Li</a><sup>1</sup>
+                </div>
+
+                <div class="affiliation-block">
+                    <sup>1</sup>Texas A&M University &nbsp;&nbsp; 
+                    <sup>2</sup>Adobe <br>
+                </div>
+
+                <div class="mb-4">
+                    <img src="../project_assets/mtpano/logo.png" class="img-fluid" style="max-width: 35%;" alt="Affiliation Logos" onerror="this.src='https://placehold.co/600x100?text=Logos+Here';">
+                </div>
+
+                <div class="venue-block">
+                    SIGGRAPH 2026
+                </div>
+
+                <div class="mb-5">
+                    <!-- <a href="https://arxiv.org/abs/2602.05330" class="btn btn-resource"> <i class="fas fa-file-pdf"></i> Paper
+                    </a> -->
+                    <a href="https://arxiv.org/abs/2602.05330" class="btn btn-resource">
+                        <i class="fas fa-file-alt"></i> Arxiv
+                    </a>
+                    <a href="https://github.com/Evergreen0929/MTPano" class="btn btn-resource">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                    <a href="https://huggingface.co/spaces/jdzhang0929/MTPano-demo" class="btn btn-resource">
+                        <i class="fas fa-rocket"></i> Demo
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=eelTL_I3VT8" class="btn btn-resource">
+                        <i class="fab fa-youtube"></i> Video
+                    </a>
+                    <a href="https://huggingface.co/jdzhang0929/MTPano" class="btn btn-resource">
+                        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="18" style="vertical-align: middle; margin-top: -3px; margin-right: 2px;"> Model
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <img src="../project_assets/mtpano/teaser_top.jpg" class="img-fluid teaser-img" alt="MTPano Teaser" onerror="this.src='https://placehold.co/1000x400?text=Please+Upload+teaser.jpg';">
+                
+                <p class="caption">
+                    Panoramic Scene Understanding via MTPano. MTPano is a multi-task foundation model for panoramic dense scene parsing, capable of jointly estimating semantic segmentation, depth, and surface normals.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <h2>Abstract</h2>
+                <div class="abstract-box">
+                    <p>
+                        Panoramic scene understanding suffers from scarce multi-task annotations and severe geometric distortions that hinder the direct use of perspective foundation models. To address this, we propose <b>MTPano</b>, a robust multi-task panoramic foundation model. MTPano leverages a label-free training pipeline to extract perspective dense priors and introduces Panoramic Dual BridgeNet (PD-BridgeNet) to untangle task interference.
+                    </p>
+                    <ul class="highlight-list">
+                        <li>
+                            <i class="fas fa-check-circle text-warning"></i> <b>Label-Free Pipeline:</b> Overcomes data scarcity by extracting accurate pseudo-labels from perspective foundation models via patch-wise projection.
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle text-warning"></i> <b>Feature Disentanglement:</b> PD-BridgeNet explicitly separates rotation-invariant (e.g., depth, semantics) and rotation-variant (e.g., normals) features using geometry-aware modulation.
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle text-warning"></i> <b>Harmonized Interactions:</b> Uses Truncated Gradient Flow to share beneficial cross-task information while blocking conflicting gradients.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <h2>Methodology</h2>
+                
+                <h5 class="mt-4 mb-3 text-center"><b>1. Label-Free Training Pipeline</b></h5>
+                <div class="row mb-4">
+                    <div class="col-12">
+                        <div class="img-container mb-3 text-center">
+                            <img src="../project_assets/mtpano/main_arch_1.png" class="img-fluid" alt="Label-Free Pipeline" onerror="this.src='https://placehold.co/1000x350?text=Please+Upload+pipeline.jpg';">
+                        </div>
+                        
+                        <p class="text-justify">
+                            To overcome the scarcity of annotations, we integrate knowledge from multiple off-the-shelf perspective foundation models. We project the panoramic image into multiple perspective patches to obtain distortion-free pseudo-labels using models like InternImage and MoGe-2, and then re-project them back as spherical patches for patch-wise supervision. This strategy allows us to leverage vast foundational knowledge while preventing overfitting to projection artifacts.
+                        </p>
+                    </div>
+                </div>
+
+                <h5 class="mt-5 mb-3 text-center"><b>2. Panorama-Dual-BridgeNet (PD-BridgeNet)</b></h5>
+                <div class="img-container mb-3 text-center">
+                    <img src="../project_assets/mtpano/main_arch_2.png" class="img-fluid" alt="PD-BridgeNet Architecture" onerror="this.src='https://placehold.co/1000x400?text=Please+Upload+network.jpg';">
+                </div>
+                <p class="text-justify mt-3">
+                    To resolve geometric conflicts on the sphere, we design a dual-branch architecture. It uses an <b>ERP Token Mixer</b> to handle Equirectangular Projection (ERP) distortions and disentangles feature streams by injecting absolute position and ray direction priors into the variant branch via geometry-aware modulation layers. Finally, an asymmetric bridge mechanism with <b>Truncated Gradient Flow</b> ensures beneficial information flows between branches while blocking conflicting gradients.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <h2>Results</h2>
+
+                <div class="img-container mb-5 text-center">
+                    <video src="../project_assets/mtpano/mtpano_demo.mp4" class="img-fluid" style="width: 100%; border-radius: 4px;" autoplay loop muted playsinline>
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="caption mt-3">
+                        <b>Extensive Testing on Synthetic Data (DiT360):</b> MTPano demonstrates robust and highly consistent panoramic scene parsing capabilities, maintaining strict geometric consistency even in highly imaginative, out-of-distribution synthetic environments.
+                    </p>
+                </div>
+
+                <div class="img-container text-center">
+                    <video src="../project_assets/mtpano/mtpano_demo_real.mp4" class="img-fluid" style="width: 100%; border-radius: 4px;" autoplay loop muted playsinline>
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="caption mt-3">
+                        <b>Real-World Generalization on Google Street View:</b> MTPano exhibits exceptional zero-shot generalization to in-the-wild captures, effortlessly handling complex outdoor lighting and severe perspective distortions to deliver high-fidelity 3D priors.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <h2>BibTeX</h2>
+                <pre class="bibtex-box">
+@article{zhang2026mtpano,
+  title={MTPano: Multi-Task Panoramic Scene Understanding via Label-Free Integration of Dense Prediction Priors},
+  author={Zhang, Jingdong and Zhan, Xiaohang and Zhang, Lingzhi and Wang, Yizhou and Yu, Zhengming and Wang, Jionghao and Wang, Wenping and Li, Xin},
+  journal={arXiv preprint arXiv:2602.05330},
+  year={2026}
+}</pre>
+            </div>
+        </div>
+    </section>
+
+    <hr class="mt-5">
+    <footer class="text-center text-muted mb-4">
+        <p>© Jingdong Zhang 2026</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/project.js"></script>
+</body>
+</html>

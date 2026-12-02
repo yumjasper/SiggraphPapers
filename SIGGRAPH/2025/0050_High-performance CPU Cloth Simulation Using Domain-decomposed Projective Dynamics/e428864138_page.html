@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="High performance CPU Cloth"/>
+  <meta property="og:description" content="High performance CPU Cloth"/>
+  <meta property="og:url" content="URL OF THE WEBSITE"/>
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/image/teaser.png" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="CLoth Simulation, CPU Simulation, Projective Dynamics, Domain Decomposition, High Performance Computing, SIGGRAPH 2025">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>Sig2025 CPU Cloth</title>
+  <link rel="icon" type="image/x-icon" href="static/images/fold.ico">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">High-performance CPU Cloth Simulation Using Domain-decomposed Projective Dynamics</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- Paper authors -->
+              <span class="author-block">
+                <a href="https://zixuanvickylu.github.io/" target="_blank">Zixuan Lu</a><sup>1*</sup>, </span>
+                <span class="author-block">
+                  <a href="https://libero0809.github.io/lzh.github.io/" target="_blank">Ziheng Liu</a><sup>1*</sup>, </span>
+                  <span class="author-block">
+                    <a href="https://lanlei.github.io/" target="_blank">Lei Lan</a><sup>1</sup>, </span>
+                  <span class="author-block">
+                        <a href="https://wanghmin.github.io/" target="_blank">Huamin Wang</a><sup>4</sup>, </a></span>
+                  <span class="author-block">
+                        <a href="https://scholar.google.com/citations?user=ECBWZwIAAAAJ&hl=ja" target="_blank">Yuko Ishiwaka</a><sup>5</sup>, </a></span>
+                  <span class="author-block">
+                        <a href="https://www.math.ucla.edu/~cffjiang/" target="_blank">Chenfanfu Jiang</a><sup>3</sup>, </a></span>
+                  <span class="author-block">
+                        <a href="https://kuiwuchn.github.io/" target="_blank">Kui Wu</a><sup>2</sup>, </a></span>
+                  <span class="author-block">
+                        <a href="https://yangzzzy.github.io/" target="_blank">Yin Yang</a><sup>1</sup>. </a></span>
+                  </div>
+
+                  <div class="is-size-5 publication-authors">
+                    <span class="author-block"><small><sup>1</sup> University of Utah, <sup>2</sup> LightSpeed Studios, <sup>3</sup> UCLA, <sup>4</sup> Style3D Research, <sup>5</sup> SoftBank<br>ACM Transactions on Graphics (SIGGRAPH 2025)</small></span>
+                    <span class="eql-cntrb" style="color: red;"><br>[Best paper honorable mention award] [Technical paper trailer]</span>
+                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
+                  </div>
+
+                  <div class="column has-text-centered">
+                    <div class="publication-links">
+                         <!-- Arxiv PDF link -->
+                      <span class="link-block">
+                        <a href="https://drive.google.com/file/d/1q22kqJ1IeNqtCCJQQEVc5ujFtKtJoKSE/view?usp=drive_link" target="_blank"
+                        class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Paper</span>
+                      </a>
+                    </span>
+                      <span class="link-block">
+                        <a href="https://youtu.be/INF-p3T1PZ0?si=y1J4YPwQ3d9Dw57k" target="_blank"
+                           class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-video"></i>
+                        </span>
+                        <span>Video</span>
+                      </a>
+                    </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Teaser image-->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <img src="static/images/teaser.png"
+             alt="Efficient multi-domain cloth simulation on CPU."
+             id="tree"
+             style="width: 100%; height: auto; max-height: 800px; object-fit: cover;">
+        <h2 class="subtitle">
+          This paper introduces a CPU-based high-performance cloth simulation framework based on domain decomposition. The core of our algorithm is a parallel scheme that fits the hardware architecture of the multicore CPU. Our method is able to deliver good runtime performance that is comparable to the state-of-the-art GPU counterparts and high-quality animations.
+        </h2>
+      </div>
+    </div>
+  </section>
+  <!-- End teaser image -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Whenever the concept of high-performance cloth simulation is brought up, GPU acceleration is almost always the first that comes to mind. Leveraging immense parallelization, GPU algorithms have demonstrated significant success recently, whereas CPU methods are somewhat overlooked. Indeed, the need for an efficient CPU simulator is evident and pressing. In many scenarios, high-end GPUs may be unavailable or are already allocated to other tasks, such as rendering and shading. A high-performance CPU alternative can greatly boost the overall system capability and user experience. Inspired by this demand, this paper proposes a CPU algorithm for high-resolution cloth simulation. By partitioning the garment model into multiple (but not massive) sub-meshes or domains, we assign per-domain computations to individual CPU processors. Borrowing the idea of projective dynamics that breaks the computation into global and local steps, our key contribution is a new parallelization paradigm at domains for both global and local steps so that domain-level calculations are sequential and lightweight. The CPU has much fewer processing units than a GPU. Our algorithm mitigates this disadvantage by wisely balancing the scale of the parallelization and convergence. We validate our method in a wide range of simulation problems involving high-resolution garment models. Performance-wise, our method is at least one order faster than existing CPU methods, and it delivers a similar performance compared with the state-of-the-art GPU algorithms in many examples, but without using a GPU.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+
+
+  <!-- Image carousel -->
+  <section class="hero is-small">
+    <div class="hero-body">
+      <div class="container is-max-widescreen">  <!-- Changed from default to max-widescreen -->
+        <div id="results-carousel" class="carousel results-carousel" style="max-width: 1000px; margin: 0 auto;">  <!-- Added max-width constraint -->
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/global_solve.png" alt="MY ALT TEXT" style="max-height: 1000px; width: 100%; object-fit: contain;"/>  <!-- Added object-fit: contain -->
+            <h2 class="subtitle has-text-centered">
+              Multi-domain global solve with different numbers of domains & CPU threads.
+            </h2>
+          </div>
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/curtain_open.png" alt="MY ALT TEXT" style="max-height: 1000px; width: 100%; object-fit: contain;"/>
+            <h2 class="subtitle has-text-centered">
+              We show a high-resolution simulation involving 6M DOFs. The curtains are pulled away from the middle to reveal the view of a city night.
+            </h2>
+          </div>
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/fold.png" alt="MY ALT TEXT" style="max-height: 1000px; width: 100%; object-fit: contain;"/>
+            <h2 class="subtitle has-text-centered">
+              In this scene, four tablecloths fall on the table one by one with different orientations. When stacking on each other, complex selfcollisions are generated.
+            </h2>
+          </div>
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/knot.png" alt="MY ALT TEXT" style="max-height: 1000px; width: 100%; object-fit: contain;"/>
+            <h2 class="subtitle has-text-centered">
+              Two fabric strips are tangled and pulled in opposite directions to form a tight knot.
+            </h2>
+          </div>
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/ship.png" alt="MY ALT TEXT" style="max-height: 1000px; width: 100%; object-fit: contain;"/>
+            <h2 class="subtitle has-text-centered">
+              Our method can also be used in deformable object simulation. In this example, the barbarian ship slides down on a spiral stair.
+            </h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End image carousel -->
+
+
+
+
+<!-- Youtube video -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- Paper video. -->
+      <h2 class="title is-3">Video</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          
+          <div class="publication-video">
+            <!-- Youtube embed code here -->
+            <iframe src="https://youtube.com/embed/INF-p3T1PZ0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End youtube video -->
+
+
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>@article{2025highperformancecpu,
+  title={High-performance CPU Cloth Simulation Using Domain-decomposed Projective Dynamics},
+  author={Lu, Zixuan and Liu, Ziheng and Lan, Lei and Wang, Huamin and Ishiwaka, Yuko and Jiang, Chenfanfu and Wu, Kui and Yang, Yin},
+  journal={ACM Transactions on Graphics},
+  volume={44},
+  number={4},
+  pages={1--17},
+  year={2025},
+  month={August},
+  publisher={ACM},
+  doi={10.1145/3731182},
+  articleno={51}
+}</code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>

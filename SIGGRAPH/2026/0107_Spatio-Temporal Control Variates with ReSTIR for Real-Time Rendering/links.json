@@ -1,0 +1,30 @@
+{
+  "id": "0107",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Spatio-Temporal Control Variates with ReSTIR for Real-Time Rendering",
+  "authors": "Zhong Shi , \nCunhao Wu \n( Tsinghua University ), Lifan Wu ( NVIDIA ), Kun Xu ( Tsinghua University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811113"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://hercier.github.io/restcv/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://hercier.github.io/restcv/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://hercier.github.io/restcv/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Hercier/ReSTCV"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0067",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "GenAnalysis: Joint Shape Analysis by Learning Man-Made Shape Generators with Deformation Regularizations",
+  "authors": "Yuezhi Yang , Haitao Yang ( The University of Texas at Austin ), George Kiyohiro Nakayama ( Stanford University ), Xiangru Huang ( Westlake University ), Leonidas Guibas ( Stanford University ), Qixing Huang ( The University of Texas at Austin )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731164"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yyuezhi.github.io/GenAnalysis/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yyuezhi.github.io/GenAnalysis/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/yyuezhi/GenAnalysis"
+    }
+  ]
+}

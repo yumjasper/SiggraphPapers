@@ -1,0 +1,26 @@
+{
+  "id": "0082",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "LLM-enhanced Scene Graph Learning for Household Rearrangement",
+  "authors": "Wenhao Li*, \nZhiyuan Yu*,\nQijin She*, \nZhinan Yu, \nYuqing Lan, Chenyang Zhu ( National University of Defense Technology ), Ruizhen Hu ( Shenzhen University ), Kai Xu ( National University of Defense Technology ) \n* Indicates Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3795693"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://davit666.github.io/AEG-rearrangement/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://davit666.github.io/AEG-rearrangement/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://davit666.github.io/AEG-rearrangement/"
+    }
+  ]
+}

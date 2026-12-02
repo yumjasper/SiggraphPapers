@@ -1,0 +1,26 @@
+{
+  "id": "0074",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Bernstein Bounds for Caustics",
+  "authors": "Zhimin Fan , \nChen Wang, Yiming Wang, Boxuan Li, Yuxuan Guo \n( State Key Lab for Novel Software Technology, Nanjing University ), Ling-Qi Yan ( University of California, Santa Barbara ), \nYanwen Guo, Jie Guo ( State Key Lab for Novel Software Technology, Nanjing University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://zhiminfan.work/bound_caustics.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://zhiminfan.work/bound_caustics.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://zhiminfan.work/bound_caustics.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/mollnn/bound-caustics"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0097",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Dress-1-to-3: Single Image to Simulation-Ready 3D Outfit with Diffusion Prior and Differentiable Physics",
+  "authors": "Xuan Li *, Chang Yu *, Wenxin Du *, Ying Jiang *, Tianyi Xie , Yunuo Chen ( University of California, Los Angeles ), Yin Yang ( University of Utah ), Chenfanfu Jiang ( University of California, Los Angeles ) \n* Equal Contributions",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://dress-1-to-3.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://dress-1-to-3.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://dress-1-to-3.github.io/"
+    }
+  ]
+}

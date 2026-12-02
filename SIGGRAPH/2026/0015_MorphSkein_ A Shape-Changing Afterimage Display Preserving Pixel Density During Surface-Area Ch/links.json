@@ -1,0 +1,18 @@
+{
+  "id": "0015",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "MorphSkein: A Shape-Changing Afterimage Display Preserving Pixel Density During Surface-Area Changes Across Troposkein-Based Shapes",
+  "authors": "Maxime Daniel ( ESTIA Institute of Technology and University of British Columbia ), Shariff Faleel , Pourang Irani ( University of British Columbia )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811320"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.maximedaniel.me/#international-peer-reviewed-journals"
+    }
+  ]
+}

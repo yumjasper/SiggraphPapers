@@ -1,0 +1,14 @@
+{
+  "id": "0063",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "FLASHand: Feed-forward reLightable and Animatable Single-view Hand Reconstruction",
+  "authors": "Ling-Xiao Zhang, Lin Gao ( Institute of Computing Technology, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), \nWei-Hong He \n( South China University of Technology ), \nYu-Xuan Yang \n( East China Normal University ), \nYunbing Xing \n( Institute of Computing Technology, Chinese Academy of Sciences ), Yu-Kun Lai ( Cardiff University ), \nYiqiang Chen \n( Institute of Computing Technology, Chinese Academy of Sciences )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811039"
+    }
+  ]
+}

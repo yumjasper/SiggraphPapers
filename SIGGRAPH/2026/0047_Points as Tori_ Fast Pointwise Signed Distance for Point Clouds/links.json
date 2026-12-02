@@ -1,0 +1,22 @@
+{
+  "id": "0047",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Points as Tori: Fast Pointwise Signed Distance for Point Clouds",
+  "authors": "Nicole Feng , Ioannis Gkioulekas *, Keenan Crane * \n( Carnegie Mellon University ) \n* indicates equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811385"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://nzfeng.github.io/research/PointsAsTori/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://nzfeng.github.io/research/PointsAsTori/index.html"
+    }
+  ]
+}

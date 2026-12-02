@@ -1,0 +1,14 @@
+{
+  "id": "0071",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Generalized Spherical Harmonics Products using Spherical Grids",
+  "authors": "Di An, \nJiaqi Wu, \nBowen Xu \n( Tsinghua University ), Lingqi Yan ( Mohamed bin Zayed University of Artificial Intelligence ), Kun Xu ( Tsinghua University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811322"
+    }
+  ]
+}

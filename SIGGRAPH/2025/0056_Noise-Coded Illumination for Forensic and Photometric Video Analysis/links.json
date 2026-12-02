@@ -1,0 +1,26 @@
+{
+  "id": "0056",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Noise-Coded Illumination for Forensic and Photometric Video Analysis",
+  "authors": "Peter Michael ( Cornell University ), Zekun Hao ( Cornell Tech ), Serge Belongie ( University of Copenhagen ), Abe Davis ( Cornell University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3742892"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://peterfmichael.com/nci/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://peterfmichael.com/nci/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://peterfmichael.com/nci/"
+    }
+  ]
+}

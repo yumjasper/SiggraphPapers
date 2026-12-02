@@ -1,0 +1,22 @@
+{
+  "id": "0050",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "High-performance CPU Cloth Simulation Using Domain-decomposed Projective Dynamics",
+  "authors": "Zixuan Lu *, Ziheng Liu *, Lei Lan ( University of Utah ), Huamin Wang ( Style3D Research ), Yuko Ishiwaka ( SoftBank ), Chenfanfu Jiang ( University of California, Los Angeles ), Kui Wu ( LightSpeed Studios ), Yin Yang ( University of Utah )\n* Indicates Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://sig25ddmpd.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://sig25ddmpd.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://sig25ddmpd.github.io/"
+    }
+  ]
+}

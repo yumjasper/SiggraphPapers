@@ -1,0 +1,26 @@
+{
+  "id": "0023",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces",
+  "authors": "Baptiste Genest ( Universite Claude Bernard Lyon 1 , CNRS , INSA Lyon ), David Coeurjolly ( CNRS , Universite Claude Bernard Lyon 1 , INSA Lyon )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811280"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/baptiste-genest/GPGP"
+    }
+  ]
+}

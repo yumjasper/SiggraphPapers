@@ -1,0 +1,30 @@
+{
+  "id": "0026",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Gaussian Point Splatting",
+  "authors": "Joris Rijsdijk , \nChristoph Peters, Michael Weinmann , Ricardo Marroquim ( Delft University of Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811272"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://jorisar.nl/gaussian_point_splatting/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://jorisar.nl/gaussian_point_splatting/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://jorisar.nl/gaussian_point_splatting/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/JorisAR/gaussian-point-splatting"
+    }
+  ]
+}

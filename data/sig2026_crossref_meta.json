@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "0001",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811105",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0002",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811114",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0003",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811202",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0004",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811129",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0005",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811361",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0006",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811153",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0007",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811185",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0008",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811367",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0009",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811279",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0010",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811381",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0011",
+  "label": "TOG",
+  "doi": "10.1145/3789511",
+  "volume": "45",
+  "issue": "2",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0012",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811332",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0013",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811351",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0014",
+  "label": "TOG",
+  "doi": "10.1145/3804450",
+  "volume": "45",
+  "issue": "3",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0015",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811320",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0016",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811217",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0017",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811339",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0018",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811389",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0019",
+  "label": "TOG",
+  "doi": "10.1145/3797957",
+  "volume": "45",
+  "issue": "3",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0020",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811323",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0021",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811146",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0022",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811203",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0023",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811280",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0024",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811204",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0025",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811212",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0026",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811272",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0027",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811090",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0028",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811076",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0029",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811198",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0030",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811201",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0031",
+  "label": "TOG",
+  "doi": "10.1145/3770576",
+  "volume": "45",
+  "issue": "1",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0032",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811303",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0033",
+  "label": "TOG",
+  "doi": "10.1145/3793859",
+  "volume": "45",
+  "issue": "3",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0034",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811066",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0035",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811209",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0036",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811042",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0037",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811229",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0038",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811287",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0039",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811324",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0040",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811271",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0041",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811338",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0042",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811131",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0043",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811180",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0044",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811224",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0045",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811098",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0046",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811304",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0047",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811385",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0048",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811176",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0049",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811341",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0050",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811379",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0051",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811116",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0052",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811388",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0053",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811358",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0054",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811363",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0055",
+  "label": "TOG",
+  "doi": "10.1145/3778349",
+  "volume": "45",
+  "issue": "2",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0056",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811394",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0057",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811075",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0058",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811091",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0059",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811326",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0060",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811127",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0061",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811316",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0062",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811070",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0063",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811039",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0064",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811134",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0065",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811047",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0066",
+  "label": "TOG",
+  "doi": "10.1145/3807943",
+  "volume": "45",
+  "issue": "5",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0067",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811136",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0068",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811369",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0069",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811072",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0070",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811160",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0071",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811322",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0072",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811148",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0073",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811188",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0074",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811315",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0075",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811337",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0076",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811230",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0077",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811399",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0078",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811173",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0079",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811053",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0080",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811120",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0081",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811130",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0082",
+  "label": "TOG",
+  "doi": "10.1145/3795693",
+  "volume": "45",
+  "issue": "3",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0083",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811347",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0084",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811124",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0085",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811210",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0086",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811080",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0087",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811317",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0088",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811344",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0089",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811309",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0090",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811362",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0091",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811045",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0092",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811297",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0093",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811195",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0094",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811286",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0095",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811193",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0096",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811112",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0097",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811058",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0098",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811079",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0099",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811099",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0100",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3820375",
+  "volume": "46",
+  "issue": "1",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0101",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811331",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0102",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811353",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0103",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811085",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0104",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811401",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0105",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811055",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0106",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811166",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0107",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811113",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0108",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811359",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0109",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811311",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0110",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811285",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0111",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811040",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0112",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811333",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0113",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811348",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0114",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811087",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0115",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811291",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0116",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811300",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0117",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811368",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0118",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811370",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0119",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811189",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0120",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811371",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0121",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811314",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0122",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811354",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0123",
+  "label": "SIG",
+  "doi": "10.1145/3799902.3811205",
+  "volume": null,
+  "issue": null,
+  "container": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers"
+ },
+ {
+  "id": "0124",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811360",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ },
+ {
+  "id": "0125",
+  "label": "SIG/TOG",
+  "doi": "10.1145/3811312",
+  "volume": "45",
+  "issue": "4",
+  "container": "ACM Transactions on Graphics"
+ }
+]

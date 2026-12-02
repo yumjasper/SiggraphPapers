@@ -1,0 +1,30 @@
+{
+  "id": "0026",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Kinematic Motion Retargeting for Contact-Rich Anthropomorphic Manipulations",
+  "authors": "Arjun Lakshmipathy , Jessica Hodgins , Nancy Pollard ( Carnegie Mellon University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3723872"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2402.04820"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2402.04820"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.youtube.com/watch?v=KszH8-YJayQ"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/lakshmipathyarjun6/kinematic-motion-retargeting"
+    }
+  ]
+}

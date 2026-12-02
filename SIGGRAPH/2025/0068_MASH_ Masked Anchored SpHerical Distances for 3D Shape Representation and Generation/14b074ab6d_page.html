@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASH: Masked Anchored SpHerical Distances for 3D Shape Representation and Generation</title>
+    <style>
+        /* 全局样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: white;
+            color: #333;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 标题样式 */
+        header {
+            text-align: center;
+            padding: 60px 0;
+            background: white;
+            color: #333;
+            margin-bottom: 40px;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .authors {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            text-align: center;
+        }
+
+        .author-name {
+            font-weight: 500;
+            margin-right: 5px;
+        }
+        
+        .author-name a {
+            color: #0078D7;
+            text-decoration: none;
+        }
+        
+        .author-name a:hover {
+            text-decoration: underline;
+        }
+
+        .affiliation-list {
+            text-align: center;
+            margin-top: 5px;
+            font-size: 1.1rem;
+        }
+
+        .affiliation {
+            display: inline;
+            margin-right: 15px;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        sup {
+            font-size: 0.7rem;
+            vertical-align: super;
+            color: #666;
+        }
+
+        .abstract {
+            max-width: 1600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            text-align: justify;
+        }
+
+        /* 内容区域 */
+        .content-section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #444;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, #6e8efb, #a777e3);
+            border-radius: 2px;
+        }
+
+        /* 结果图展示 */
+        .four-col-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .three-col-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        /* 多模态图片布局 */
+        .multi-modal-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .single-image-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .multi-modal-grid .result-item {
+            max-width: 880px;
+            margin: 0 auto;
+        }
+        
+        .multi-modal-grid img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        /* 响应式调整 */
+        @media (max-width: 1200px) {
+            .results-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .results-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .result-item {
+            background: transparent;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .result-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .result-image {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+        }
+
+        .result-content {
+            padding: 20px;
+        }
+
+        .result-title {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .result-description {
+            color: #666;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        /* 视频展示 */
+        .video-container {
+            margin-top: 30px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .result-item {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .video-wrapper {
+            border-radius: 10px;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            /* 16:9 比例 */
+            height: 0;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .video-wrapper iframe,
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .github-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: background 0.3s ease;
+        }
+
+        .github-link:hover {
+            background: #555;
+        }
+
+        /* 动画效果 */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease forwards;
+        }
+        
+        /* BibTeX样式 */
+        .bibtex {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 30px 0;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            text-align: left;
+        }
+        
+        .bibtex-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #444;
+            position: relative;
+            padding-bottom: 10px;
+            text-align: left;
+        }
+        
+        .bibtex-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, #6e8efb, #a777e3);
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="fade-in">
+        <div class="container">
+            <h1><span style="color: #333">MASH</span>: <span style="color: #999"><span style="color: #0078D7">M</span>asked <span style="color: #0078D7">A</span>nchored <span style="color: #0078D7">S</span>p<span style="color: #0078D7">H</span>erical</span> <span style="color: #999">Distances</span><br>
+            <span style="color: #333">for 3D Shape Representation and Generation</span></h1>
+            <div class="authors">
+                <p>
+                    <span class="author-name"><a href="https://565353780.github.io/">Changhao Li</a><sup>1</sup></span>
+                    <span class="author-name">Yu Xin<sup>1</sup></span>
+                    <span class="author-name"><a href="https://xzhou.me/">Xiaowei Zhou</a><sup>2</sup></span>
+                    <span class="author-name"><a href="https://faculty.runi.ac.il/arik/site/index.asp">Ariel Shamir</a><sup>3</sup></span>
+                    <span class="author-name"><a href="https://www.cs.sfu.ca/~haoz/">Hao Zhang</a><sup>4</sup></span>
+                    <span class="author-name"><a href="http://staff.ustc.edu.cn/~lgliu/">Ligang Liu</a><sup>1</sup></span>
+                    <span class="author-name"><a href="https://csse.szu.edu.cn/staff/ruizhenhu/">Ruizhen Hu</a><sup>5</sup></span>
+                </p>
+                <div class="affiliation-list">
+                    <span class="affiliation"><sup>1</sup>USTC</span>
+                    <span class="affiliation"><sup>2</sup>State Key Laboratory of CAD & CG, ZJU</span>
+                    <span class="affiliation"><sup>3</sup>Reichman University</span>
+                    <span class="affiliation"><sup>4</sup>SFU</span>
+                    <span class="affiliation"><sup>5</sup>SZU</span>
+                </div>
+                <a href="https://arxiv.org/abs/2504.09149v1" class="github-link">arXiv</a>
+                <a href="./paper/2025_SIG_MASH.pdf" class="github-link">Paper</a>
+                <a href="./paper/2025_SIG_MASH_Suppl.pdf" class="github-link">Supplementary</a>
+                <a href="https://github.com/565353780/ma-sh" class="github-link">Code of MASH optimization</a>
+                <a href="https://github.com/565353780/mash-diffusion" class="github-link">Code of shape generation</a>
+            </div>
+            <!-- 将 Figure 1 移到这里 -->
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px; max-width: 880px; margin-left: auto; margin-right: auto;">
+                <img src="./images/representative_image.jpg" width="100%">
+                <p class="result-description" style="margin-top: 15px; color: #333; width: 100%;">
+                    MASH represents a 3D shape by fitting a set of Masked Anchored SpHerical distance
+                    functions as observed from the perspective of a fixed number of anchor points in 3D space. Left shows an
+                    iterative optimization of MASH parameters, from an unoriented point cloud, leading to closer and closer
+                    approximations to the ground-truth shape surface. Middle and right show the versatility of MASH in enabling
+                    a variety of downstream applications including shape completion, blending, and conditional 3D generation
+                    from multi-modal inputs including text prompts, point clouds, and single-view images.
+                </p>
+            </div>
+            
+            <div class="abstract">
+                <p>
+                    We introduce Masked Anchored SpHerical Distances (MASH), a novel multi-view and parametrized
+                    representation of 3D shapes. Inspired by multi-view geometry and motivated by the importance of
+                    perceptual shape understanding for learning 3D shapes, MASH represents a 3D shape as a collection of
+                    observable local surface patches, each defined by a spherical distance function emanating from an
+                    anchor point. We further leverage the compactness of spherical harmonics to encode the MASH
+                    functions, combined with a generalized view cone with a parameterized base that masks the spatial
+                    extent of the spherical function to attain locality. We develop a differentiable optimization
+                    algorithm capable of converting any point cloud into a MASH representation accurately approximating
+                    ground-truth surfaces with arbitrary geometry and topology. Extensive experiments demonstrate that
+                    MASH is versatile for multiple applications including surface reconstruction, shape generation,
+                    completion, and blending, achieving superior performance thanks to its unique representation
+                    encompassing both implicit and explicit features.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <div class="container fade-in">
+
+        <!-- MASH核心表示方法 -->
+        <div class="content-section">
+            <h2>MASH Representation</h2>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/MASH_representation.png" style="max-width: 880px; width: 100%;" alt="MASH表示方法">
+            </div>
+            <p class="result-description" style="margin-top: 15px; color: #333;">
+                MASH is a compact parametric representation consisting of a collection of observations of objects from anchors. Each anchor observes objects along direction <strong><em>v</em></strong> from a spatial point <strong><em>p</em></strong>. It uses spherical harmonic coefficients <strong><em>C</em></strong> to encode distance information along different directions, while utilizing trigonometric basis function coefficients <strong><em>V</em></strong> to generate a view cone that constrains the representation range of the spherical distance functions, thereby accurately representing local surface geometry of the object.
+            </p>
+        </div>
+
+        <!-- 技术视频展示 -->
+        <div class="content-section">
+            <h2>Objective function</h2>
+            
+            <!-- 视频4：目标函数 -->
+            <div class="video-container" style="margin-bottom: 30px;">
+                <div class="video-wrapper">
+                    <video width="100%" height="auto" controls loop autoplay muted>
+                        <source src="./video/4_objective_function.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div style="padding: 15px;">
+                    <p class="result-description">
+                        We use a differentiable way to calculate the sampled points on surface patches from MASH parameters, which enables us to optimize MASH parameters by minimizing Fitting Error, Coverage Error and Boundary-continuty Error.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- 视频5：可微分优化 -->
+            <h2>Differentiable Optimization</h2>
+            <div class="video-container" style="margin-bottom: 30px;">
+                <div class="video-wrapper">
+                    <video width="100%" height="auto" controls loop autoplay muted>
+                        <source src="./video/5_diff_opt.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div style="padding: 15px;">
+                    <p class="result-description">
+                        The visualization of MASH optimization process and the differences of representability between varying numbers of anchors.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 内部结构 -->
+        <div class="content-section">
+            <h2>Inner Structure</h2>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/inner_structure.png" style="max-width: 880px; width: 100%;" alt="MASH内部结构">
+            </div>
+            <p class="result-description" style="margin-top: 15px; color: #333;">
+                MASH has no topological constraints and can effectively represent both the internal structures and thin structures of objects.
+            </p>
+        </div>
+
+        <!-- 表面重建 -->
+        <div class="content-section">
+            <h2>Surface Reconstruction</h2>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/recon_1.png" style="max-width: 880px; width: 100%;" alt="Surface Reconstruction 1">
+            </div>
+
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/recon_2.png" style="max-width: 880px; width: 100%;" alt="Surface Reconstruction 2">
+            </div>
+            <p class="result-description" style="margin-top: 15px; color: #333;">
+                Qualitative results on surface reconstruction with different methods.There are two details for each result to show the performance of all methods better.
+            </p>
+        </div>
+
+        <!-- 噪声点云重建 -->
+        <div class="content-section">
+            <h2>Surface Reconstruction with Noisy Point Cloud</h2>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/noisy_recon.png" style="max-width: 880px; width: 100%;" alt="Noisy Point Cloud Reconstruction">
+            </div>
+            <p class="result-description" style="margin-top: 15px; color: #333;">
+                Reconstructions on the chair category with two different noise levels.
+            </p>
+        </div>
+
+        <!-- 形状生成 -->
+        <div class="content-section">
+            <h2>Visualization of Shape Generation</h2>
+            <div class="four-col-grid">
+                <div class="result-item">
+                    <div class="video-wrapper" style="height: 180px;">
+                        <video width="100%" height="100%" controls loop autoplay muted playsinline>
+                            <source src="./video/Gen-MASH-shape-1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="result-content">
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div class="video-wrapper" style="height: 180px;">
+                        <video width="100%" height="100%" controls loop autoplay muted playsinline>
+                            <source src="./video/Gen-MASH-shape-2.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="result-content">
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div class="video-wrapper" style="height: 180px;">
+                        <video width="100%" height="100%" controls loop autoplay muted playsinline>
+                            <source src="./video/Gen-MASH-shape-3.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="result-content">
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div class="video-wrapper" style="height: 180px;">
+                        <video width="100%" height="100%" controls loop autoplay muted playsinline>
+                            <source src="./video/Gen-MASH-shape-4.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="result-content">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 类别条件形状生成 -->
+        <div class="content-section">
+            <h2>Category-conditioned Shape Generation</h2>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/category_gen.png" style="width: 100%;" alt="Category-conditioned Shape Generation">
+            </div>
+            <p class="result-description" style="margin-top: 15px; color: #333;">
+                Qualitative results on category-conditioned generation compared with different methods.            </p>
+        </div>
+
+        <!-- 多模态形状生成 -->
+        <div class="content-section">
+            <h2>Multi-modal Shape Generation on ShapeNet-V2</h2>
+            <div class="three-col-grid">
+                <div class="result-item">
+                    <img src="./images/text_gen.png" class="result-image" alt="Text-conditioned Generation">
+                    <div class="result-content">
+                        <p class="result-description">
+                            Text-conditioned shape generation results.
+                        </p>
+                    </div>
+                </div>
+                <div class="result-item">
+                    <img src="./images/points_gen.png" class="result-image" alt="Point-cloud-conditioned Generation">
+                    <div class="result-content">
+                        <p class="result-description">
+                            Point-cloud-conditioned shape generation results.
+                        </p>
+                    </div>
+                </div>
+                <div class="result-item">
+                    <img src="./images/image_gen_1.png" class="result-image" alt="Image-conditioned Generation">
+                    <div class="result-content">
+                        <p class="result-description">
+                            Image-conditioned shape generation results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <h2>Single Image to 3D</h2>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/image_gen_2.png" style="max-width: 880px; width: 100%;" alt="Single Image to 3D">
+            </div>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/image_gen_3.png" style="max-width: 880px; width: 100%;" alt="Single Image to 3D">
+            </div>
+            <div align="center" style="margin-top: 30px; margin-bottom: 30px;">
+                <img src="./images/image_gen_4.png" style="max-width: 880px; width: 100%;" alt="Single Image to 3D">
+            </div>
+            
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h2 class="bibtex-title">BibTeX</h2>
+            <div class="bibtex">
+                @article{Li-2025-MASH,
+                    title = {MASH: Masked Anchored SpHerical Distances for 3D Shape Representation and Generation},
+                    author = {Changhao Li, Yu Xin, Xiaowei Zhou, Ariel Shamir, Hao Zhang, Ligang Liu, Ruizhen Hu},
+                    journal = {Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers (SIGGRAPH Conference Papers ’25)},
+                    volume = {ACM, New York, NY, USA},
+                    pages = {11 pages},
+                    year = {2025}
+                }
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

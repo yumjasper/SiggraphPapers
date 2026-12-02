@@ -1,0 +1,18 @@
+{
+  "id": "0025",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "AutoKeyframe: Autoregressive Keyframe Generation for Human Motion Synthesis and Editing",
+  "authors": "Bowen Zheng , \nKe Chen \n( Zhejiang University ), \nYuxin Yao \n( University of Cambridge ), \nZijiao Zeng, Xinwei Jiang \n( Tencent Games ), He Wang ( University College London ), Joan Lasenby ( University of Cambridge ), Xiaogang Jin ( Zhejiang University and ZJU-Tencent Game and Intelligent Graphics Innovation Technology Joint Lab)",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cr7st.github.io/AutoKeyframe.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://cr7st.github.io/AutoKeyframe.github.io/"
+    }
+  ]
+}

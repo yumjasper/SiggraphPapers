@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Project page for Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification, accepted to SIGGRAPH 2026.">
+    <title>Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification</title>
+    <style>
+        :root {
+            --bg: #f5f7f8;
+            --surface: #ffffff;
+            --surface-muted: #edf3f2;
+            --ink: #141922;
+            --muted: #596575;
+            --soft: #7c8795;
+            --line: #d8dee7;
+            --accent: #0f766e;
+            --accent-strong: #0b5f59;
+            --accent-soft: #d9eeeb;
+            --warm: #a35f13;
+            --dark: #111827;
+            --video-bg: #030712;
+            --shadow: 0 22px 55px rgba(17, 24, 39, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--accent-strong);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            border-bottom: 1px solid rgba(216, 222, 231, 0.9);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+        }
+
+        .nav {
+            width: min(1180px, calc(100% - 32px));
+            min-height: 62px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+
+        .brand {
+            color: var(--ink);
+            font-size: 0.95rem;
+            font-weight: 800;
+            letter-spacing: 0.01em;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.92rem;
+            font-weight: 700;
+        }
+
+        main {
+            width: 100%;
+        }
+
+        .hero {
+            width: min(1180px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 4rem 0 2.4rem;
+            text-align: center;
+        }
+
+        .paper-status {
+            display: inline-flex;
+            align-items: center;
+            min-height: 32px;
+            padding: 0 12px;
+            border: 1px solid rgba(15, 118, 110, 0.2);
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent-strong);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            max-width: 1120px;
+            margin: 1.1rem auto 1.25rem;
+            color: var(--ink);
+            font-size: clamp(2rem, 4.2vw, 3.8rem);
+            line-height: 1.08;
+            letter-spacing: 0;
+        }
+
+        .author-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.45rem 1rem;
+            margin: 0 0 0.75rem;
+            padding: 0;
+            color: var(--accent-strong);
+            list-style: none;
+            font-size: clamp(1.03rem, 1.8vw, 1.3rem);
+            font-weight: 700;
+        }
+
+        .author-list a {
+            color: inherit;
+        }
+
+        .affiliations {
+            max-width: 980px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        .link-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.6rem;
+        }
+
+        .project-link,
+        .copy-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 42px;
+            padding: 0 16px;
+            border: 1px solid var(--line);
+            border-radius: 7px;
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.94rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+        }
+
+        .project-link.primary {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #ffffff;
+        }
+
+        .project-link:hover,
+        .copy-button:hover {
+            border-color: var(--accent);
+            color: var(--accent-strong);
+            text-decoration: none;
+        }
+
+        .project-link.primary:hover {
+            background: var(--accent-strong);
+            color: #ffffff;
+        }
+
+        .project-link.placeholder {
+            color: var(--soft);
+            cursor: default;
+        }
+
+        .project-link.placeholder:hover {
+            border-color: var(--line);
+            color: var(--soft);
+            text-decoration: none;
+        }
+
+        .teaser {
+            margin: 2.7rem 0 0;
+        }
+
+        .teaser img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--line);
+            background: #f1eee8;
+            box-shadow: var(--shadow);
+        }
+
+        .teaser figcaption {
+            max-width: 1000px;
+            margin: 0.9rem auto 0;
+            color: var(--muted);
+            font-size: 0.98rem;
+            text-align: center;
+        }
+
+        .metric-summary {
+            max-width: 980px;
+            margin: 0 auto 1.35rem;
+            color: #252d3a;
+            font-size: 1.08rem;
+            text-align: center;
+        }
+
+        .table-figure {
+            margin: 0;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            box-shadow: var(--shadow);
+        }
+
+        .table-scroll img {
+            display: block;
+            width: 100%;
+            min-width: 920px;
+            height: auto;
+        }
+
+        .table-figure figcaption {
+            max-width: 1120px;
+            margin: 1rem auto 0;
+            color: var(--muted);
+            font-size: 0.98rem;
+            text-align: center;
+        }
+
+        .content-section {
+            width: min(980px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 3rem 0;
+        }
+
+        .wide-section {
+            width: min(1380px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 3.4rem 0;
+        }
+
+        .band {
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .section-header {
+            max-width: 880px;
+            margin: 0 auto 2rem;
+            text-align: center;
+        }
+
+        h2 {
+            margin: 0 0 0.7rem;
+            color: var(--ink);
+            font-size: clamp(1.65rem, 3.5vw, 2.5rem);
+            line-height: 1.14;
+            letter-spacing: 0;
+        }
+
+        .section-caption {
+            margin: 0;
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .abstract-text {
+            margin: 0;
+            color: #252d3a;
+            font-size: 1.08rem;
+        }
+
+        .video-selector-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .video-btn,
+        .speed-chip,
+        .nav-btn {
+            border: 1px solid var(--line);
+            border-radius: 7px;
+            background: var(--surface);
+            color: var(--muted);
+            cursor: pointer;
+            font-weight: 800;
+            transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+        }
+
+        .video-btn {
+            min-height: 38px;
+            padding: 0 14px;
+            font-size: 0.88rem;
+        }
+
+        .video-btn:hover,
+        .speed-chip:hover,
+        .nav-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent-strong);
+        }
+
+        .video-btn.active,
+        .speed-chip.active,
+        .nav-btn.active {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #ffffff;
+        }
+
+        .speed-controls {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: -0.4rem 0 1.5rem;
+        }
+
+        .speed-chip {
+            min-height: 32px;
+            padding: 0 11px;
+            font-size: 0.78rem;
+        }
+
+        .main-video-container {
+            position: relative;
+            width: 100%;
+            max-width: 1100px;
+            aspect-ratio: 16 / 9;
+            margin: 0 auto;
+            overflow: hidden;
+            border: 1px solid #1f2937;
+            border-radius: 8px;
+            background: var(--video-bg);
+            box-shadow: var(--shadow);
+        }
+
+        .main-video-container video {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .current-video-label {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            z-index: 10;
+            padding: 7px 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 7px;
+            background: rgba(3, 7, 18, 0.78);
+            color: #ffffff;
+            font-size: 0.98rem;
+            font-weight: 800;
+            pointer-events: none;
+        }
+
+        .video-controls {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 2rem 1.2rem 1rem;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
+            opacity: 0;
+            transition: opacity 0.25s ease;
+        }
+
+        .main-video-container:hover .video-controls {
+            opacity: 1;
+        }
+
+        .timeline-slider {
+            flex: 1;
+            height: 4px;
+            margin: 0;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.25);
+            outline: none;
+            cursor: pointer;
+            appearance: none;
+            -webkit-appearance: none;
+        }
+
+        .timeline-slider::-webkit-slider-thumb {
+            width: 13px;
+            height: 13px;
+            border-radius: 999px;
+            background: #ffffff;
+            cursor: pointer;
+            appearance: none;
+            -webkit-appearance: none;
+        }
+
+        .time-display {
+            min-width: 90px;
+            color: #ffffff;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.82rem;
+            font-weight: 800;
+            text-align: right;
+        }
+
+        .comparison-controls {
+            display: grid;
+            gap: 1rem;
+            width: 100%;
+            margin-bottom: 1.6rem;
+        }
+
+        .control-group {
+            display: grid;
+            justify-items: center;
+            gap: 0.55rem;
+        }
+
+        .control-label {
+            color: var(--soft);
+            font-size: 0.76rem;
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .button-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            max-width: 100%;
+        }
+
+        .nav-btn {
+            min-height: 38px;
+            padding: 0 13px;
+            font-size: 0.86rem;
+            white-space: nowrap;
+        }
+
+        .viewer-container {
+            position: relative;
+            width: 100%;
+            max-width: 1280px;
+            aspect-ratio: 16 / 9;
+            margin: 0 auto;
+            overflow: hidden;
+            border: 1px solid #1f2937;
+            border-radius: 8px;
+            background: #000000;
+            box-shadow: var(--shadow);
+            cursor: ew-resize;
+            user-select: none;
+        }
+
+        .image-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .image-layer img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .layer-ours {
+            z-index: 2;
+            width: 50%;
+            overflow: hidden;
+            border-right: 2px solid #ffffff;
+        }
+
+        .layer-ours img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 1280px;
+            max-width: none;
+        }
+
+        .layer-baseline {
+            z-index: 1;
+        }
+
+        .label-badge {
+            position: absolute;
+            top: 1rem;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            padding: 8px 11px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 7px;
+            background: rgba(3, 7, 18, 0.78);
+            color: #ffffff;
+            backdrop-filter: blur(8px);
+        }
+
+        .label-ours {
+            left: 1rem;
+        }
+
+        .label-baseline {
+            right: 1rem;
+            align-items: flex-end;
+        }
+
+        .method-name {
+            font-size: 0.96rem;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .method-stats {
+            font-size: 0.82rem;
+            font-weight: 800;
+        }
+
+        .label-ours .method-stats {
+            color: #86efac;
+        }
+
+        .label-baseline .method-stats {
+            color: #fca5a5;
+        }
+
+        .slider-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            z-index: 20;
+            width: 2px;
+            background: #ffffff;
+            transform: translateX(-50%);
+            box-shadow: 0 0 14px rgba(0, 0, 0, 0.45);
+        }
+
+        .slider-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 999px;
+            background: #ffffff;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+        }
+
+        .slider-circle svg {
+            width: 27px;
+            height: 27px;
+            fill: var(--dark);
+        }
+
+        .slider-input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 30;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            opacity: 0;
+            cursor: ew-resize;
+        }
+
+        .bibtex-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .copy-button {
+            min-height: 36px;
+            padding: 0 13px;
+            font-family: inherit;
+            font-size: 0.86rem;
+        }
+
+        pre {
+            margin: 0;
+            padding: 1.2rem;
+            overflow-x: auto;
+            border: 1px solid #273244;
+            border-radius: 8px;
+            background: #101723;
+            color: #e5eef8;
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        }
+
+        footer {
+            padding: 2.4rem 1rem;
+            border-top: 1px solid var(--line);
+            color: var(--soft);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        @media (max-width: 760px) {
+            .nav {
+                min-height: auto;
+                padding: 0.8rem 0;
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 0.6rem;
+            }
+
+            .nav-links {
+                width: 100%;
+                overflow-x: auto;
+                padding-bottom: 0.1rem;
+            }
+
+            .hero {
+                padding-top: 2.5rem;
+            }
+
+            .link-row {
+                align-items: stretch;
+                flex-direction: column;
+            }
+
+            .project-link {
+                width: 100%;
+            }
+
+            .label-badge {
+                top: 0.55rem;
+                max-width: 45%;
+                padding: 6px 8px;
+            }
+
+            .label-ours {
+                left: 0.55rem;
+            }
+
+            .label-baseline {
+                right: 0.55rem;
+            }
+
+            .method-name {
+                font-size: 0.75rem;
+            }
+
+            .method-stats {
+                font-size: 0.68rem;
+            }
+
+            .slider-circle {
+                width: 38px;
+                height: 38px;
+            }
+
+            .bibtex-header {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Project page navigation">
+            <a class="brand" href="#top">Structure-Aware Densification</a>
+            <div class="nav-links">
+                <a href="#abstract">Abstract</a>
+                <a href="#optimization">Results</a>
+                <a href="#quantitative">Table</a>
+                <a href="#comparison">Comparison</a>
+                <a href="#bibtex">BibTeX</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="paper-status">SIGGRAPH 2026</div>
+            <h1>Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification</h1>
+            <ul class="author-list" aria-label="Authors">
+                <li><a href="https://linjielyu.github.io/" target="_blank" rel="noreferrer">Linjie Lyu</a></li>
+                <li><a href="https://ayushtewari.com/" target="_blank" rel="noreferrer">Ayush Tewari</a></li>
+                <li><a href="https://jcjackch.github.io/" target="_blank" rel="noreferrer">Jianchun Chen</a></li>
+                <li><a href="https://people.mpi-inf.mpg.de/~tleimkue/" target="_blank" rel="noreferrer">Thomas
+                        Leimk&uuml;hler</a></li>
+                <li><a href="https://people.mpi-inf.mpg.de/~theobalt/" target="_blank" rel="noreferrer">Christian
+                        Theobalt</a></li>
+            </ul>
+            <p class="affiliations">
+                Max Planck Institute for Informatics, Cambridge University, and Saarbr&uuml;cken Research Center for
+                Visual
+                Computing, Interaction, and Artificial Intelligence (VIA).
+            </p>
+            <div class="link-row" aria-label="Project resources">
+                <a class="project-link primary" href="pdf/main.pdf">Paper PDF</a>
+                <a class="project-link" href="pdf/suppl.pdf">Supplement</a>
+                <a class="project-link" href="http://arxiv.org/abs/2604.28016" target="_blank"
+                    rel="noreferrer">arXiv</a>
+                <a class="project-link" href="https://github.com/LinjieLyu/SADGS" target="_blank"
+                    rel="noreferrer">GitHub</a>
+            </div>
+
+            <figure class="teaser">
+                <img src="imgs/teaser.png"
+                    alt="Overview of multiscale structure analysis and structure-aware Gaussian densification.">
+                <figcaption>
+                    We analyze multiscale image structure in the input views and use it to guide anisotropic
+                    densification during 3D Gaussian training.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="band" id="abstract">
+            <div class="content-section">
+                <div class="section-header">
+                    <h2>Abstract</h2>
+                </div>
+                <p class="abstract-text">
+                    3D Gaussian Splatting has emerged as a powerful scene representation for real-time novel-view
+                    synthesis. However, its standard adaptive density control relies on screen-space positional
+                    gradients, which do not distinguish between geometric misplacement and frequency aliasing, often
+                    leading to either over-blurred high-frequency textures or inefficient over-densification. We present
+                    a structure-aware densification framework. The key insight is that the decision to subdivide a
+                    Gaussian should be driven by an explicit comparison between its projected screen-space extent and
+                    the
+                    local structure of the texture it seeks to represent. We introduce a multi-scale frequency analysis
+                    combining structure tensors with Laplacian scale space analysis to estimate dominant local
+                    frequency,
+                    define a per-Gaussian, per-axis frequency violation metric, and perform anisotropic splitting with a
+                    multiview consistency criterion. By densifying early and more directly, the method skips lengthy
+                    iterative densification phases and achieves faster convergence with superior reconstruction quality,
+                    particularly in high-frequency regions.
+                </p>
+            </div>
+        </section>
+
+        <section class="wide-section" id="optimization">
+            <div class="section-header">
+                <h2>Real-Time Optimization</h2>
+                <p class="section-caption">
+                    Training visualizations show fast convergence on real-world scenes while preserving perceptual
+                    detail.
+                </p>
+            </div>
+
+            <div class="video-selector-container" id="video-selector-demo"></div>
+
+            <div class="main-video-container">
+                <div id="video-title-demo" class="current-video-label">Loading...</div>
+                <video id="video-player-demo" loop muted playsinline autoplay></video>
+                <div class="video-controls">
+                    <input type="range" class="timeline-slider" id="video-timeline-demo" min="0" max="100" value="0"
+                        aria-label="Video timeline">
+                    <div class="time-display" id="video-time-demo">0:00 / 0:00</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wide-section" id="quantitative">
+            <div class="section-header">
+                <h2>Quantitative Results</h2>
+            </div>
+
+            <p class="metric-summary">
+                Compared with the SOTA baseline FastGS-Big, our method is 2.8x faster on average and improves LPIPS by
+                0.017 absolute, an 8.2% relative reduction.
+            </p>
+
+            <figure class="table-figure">
+                <div class="table-scroll">
+                    <img src="imgs/main_table.png"
+                        alt="Quantitative comparison table on Mip-NeRF360, Deep Blending, and Tanks and Temples.">
+                </div>
+                <figcaption>
+                    Table 1. Quantitative comparisons on Mip-NeRF360, Deep Blending, and Tanks &amp; Temples. We report
+                    optimization time, PSNR, SSIM, LPIPS, the number of Gaussians, and training iterations.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="band">
+            <div class="wide-section">
+                <div class="section-header">
+                    <h2>Convergence Curves</h2>
+                    <p class="section-caption">
+                        The method converges faster than strong acceleration baselines while maintaining image quality.
+                    </p>
+                </div>
+
+                <div class="video-selector-container" id="video-selector-curve"></div>
+
+                <div class="speed-controls" id="speed-selector-curve">
+                    <button class="speed-chip" data-rate="0.1" type="button">1x speed</button>
+                    <button class="speed-chip active" data-rate="0.2" type="button">2x speed</button>
+                    <button class="speed-chip" data-rate="0.4" type="button">4x speed</button>
+                    <button class="speed-chip" data-rate="1.0" type="button">10x speed</button>
+                </div>
+
+                <div class="main-video-container">
+                    <div id="video-title-curve" class="current-video-label">Loading...</div>
+                    <video id="video-player-curve" loop muted playsinline autoplay></video>
+                    <div class="video-controls">
+                        <input type="range" class="timeline-slider" id="video-timeline-curve" min="0" max="100"
+                            value="0" aria-label="Curve video timeline">
+                        <div class="time-display" id="video-time-curve">0:00 / 0:00</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wide-section" id="comparison">
+            <div class="section-header">
+                <h2>Qualitative Comparison</h2>
+                <p class="section-caption">
+                    Compare our reconstruction against baseline methods across representative scenes.
+                </p>
+            </div>
+
+            <div class="comparison-controls">
+                <div class="control-group">
+                    <div class="control-label">Select Scene</div>
+                    <div class="button-row" id="scene-row">
+                        <button class="nav-btn active" data-value="flowers" type="button">Flowers</button>
+                        <button class="nav-btn" data-value="train" type="button">Train</button>
+                        <button class="nav-btn" data-value="treehill" type="button">Treehill</button>
+                        <button class="nav-btn" data-value="bicycle" type="button">Bicycle</button>
+                        <button class="nav-btn" data-value="drjohnson" type="button">DrJohnson</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <div class="control-label">Select Baseline</div>
+                    <div class="button-row" id="baseline-row">
+                        <button class="nav-btn active" data-value="fastgs-big" type="button">FastGS-big</button>
+                        <button class="nav-btn" data-value="taming-big" type="button">Taming-3DGS-big</button>
+                        <button class="nav-btn" data-value="speedy" type="button">Speedy-Splat</button>
+                        <button class="nav-btn" data-value="dash" type="button">DashGaussian</button>
+                        <button class="nav-btn" data-value="gt" type="button">Ground Truth</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="viewer-container" id="container">
+                <div class="label-badge label-ours">
+                    <div class="method-name">Ours</div>
+                    <div id="stats-ours" class="method-stats">Time: 51.9s | LPIPS: 0.300</div>
+                </div>
+                <div class="label-badge label-baseline">
+                    <div id="method-label" class="method-name">FastGS-big</div>
+                    <div id="stats-baseline" class="method-stats">Time: 193s | LPIPS: 0.341</div>
+                </div>
+
+                <div class="image-layer layer-baseline">
+                    <img id="img-baseline" src="slider/flowers/fastgs-big.png" alt="Baseline reconstruction">
+                </div>
+
+                <div class="image-layer layer-ours" id="ours-layer">
+                    <img id="img-ours" src="slider/flowers/ours.png" alt="Our reconstruction">
+                </div>
+
+                <div class="slider-handle" id="handle">
+                    <div class="slider-circle" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M15.41,16.58L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.58Z" />
+                            <path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z" />
+                        </svg>
+                    </div>
+                </div>
+
+                <input type="range" min="0" max="100" value="50" class="slider-input" id="slider"
+                    aria-label="Comparison slider">
+            </div>
+        </section>
+
+        <section class="band" id="bibtex">
+            <div class="content-section">
+                <div class="bibtex-header">
+                    <h2>BibTeX</h2>
+                    <button class="copy-button" id="copy-bibtex" type="button">Copy BibTeX</button>
+                </div>
+                <pre><code id="bibtex-code">@inproceedings{lyu2026faster,
+  author = {Lyu, Linjie and Tewari, Ayush and Chen, Jianchun and Leimk{\"u}hler, Thomas and Theobalt, Christian},
+  title = {Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification},
+  booktitle = {Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+  series = {SIGGRAPH Conference Papers '26},
+  year = {2026},
+  month = jul,
+  location = {Los Angeles, CA, USA},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  isbn = {979-8-4007-2554-8},
+  doi = {10.1145/3799902.3811212},
+  url = {https://doi.org/10.1145/3799902.3811212},
+  numpages = {10}
+}</code></pre>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification.
+    </footer>
+
+    <script>
+        const PERFORMANCE_DATA = {
+            "ours": {
+                "training_time": { "bicycle": 49.5, "drjohnson": 42.5, "flowers": 51.9, "train": 82.6, "treehill": 47.3 },
+                "lpips": { "bicycle": 0.209, "drjohnson": 0.242, "flowers": 0.300, "train": 0.182, "treehill": 0.291 }
+            },
+            "fastgs-big": {
+                "training_time": { "bicycle": 198, "drjohnson": 143, "flowers": 193, "train": 154, "treehill": 171 },
+                "lpips": { "bicycle": 0.245, "drjohnson": 0.247, "flowers": 0.341, "train": 0.209, "treehill": 0.377 }
+            },
+            "taming-big": {
+                "training_time": { "bicycle": 845, "drjohnson": 499, "flowers": 622, "train": 291, "treehill": 630 },
+                "lpips": { "bicycle": 0.220, "drjohnson": 0.238, "flowers": 0.355, "train": 0.204, "treehill": 0.330 }
+            },
+            "speedy": {
+                "training_time": { "bicycle": 769, "drjohnson": 625, "flowers": 707, "train": 330, "treehill": 674 },
+                "lpips": { "bicycle": 0.333, "drjohnson": 0.289, "flowers": 0.418, "train": 0.292, "treehill": 0.462 }
+            },
+            "dash": {
+                "training_time": { "bicycle": 444, "drjohnson": 268, "flowers": 344, "train": 282, "treehill": 364 },
+                "lpips": { "bicycle": 0.221, "drjohnson": 0.251, "flowers": 0.341, "train": 0.210, "treehill": 0.333 }
+            }
+        };
+
+        const METHOD_NAME_MAP = {
+            "ours": "Ours",
+            "fastgs-big": "FastGS-big",
+            "taming-big": "Taming-3DGS-big",
+            "speedy": "Speedy-Splat",
+            "dash": "DashGaussian",
+            "gt": "Ground Truth"
+        };
+
+        const SCENE_NAME_MAP = {
+            "bicycle": "Bicycle",
+            "bonsai": "Bonsai",
+            "counter": "Counter",
+            "drjohnson": "Dr. Johnson",
+            "flowers": "Flowers",
+            "garden": "Garden",
+            "kitchen": "Kitchen",
+            "playroom": "Playroom",
+            "room": "Room",
+            "stump": "Stump",
+            "train": "Train",
+            "treehill": "Treehill",
+            "truck": "Truck"
+        };
+
+        function sceneTitle(filename) {
+            const key = filename.replace(/\.[^.]+$/, "");
+            return SCENE_NAME_MAP[key] || key.charAt(0).toUpperCase() + key.slice(1);
+        }
+
+        class VideoPlayer {
+            constructor(containerId, playerId, titleId, timelineId, timeId, videoList, baseDir, playbackRate = 1.0) {
+                this.container = document.getElementById(containerId);
+                this.player = document.getElementById(playerId);
+                this.title = document.getElementById(titleId);
+                this.timeline = document.getElementById(timelineId);
+                this.timeDisplay = document.getElementById(timeId);
+                this.videoList = videoList;
+                this.baseDir = baseDir;
+                this.playbackRate = playbackRate;
+                this.activeBtn = null;
+                this.errorBanner = null;
+                this.isUserSeeking = false;
+
+                this.init();
+            }
+
+            init() {
+                this.errorBanner = document.createElement("div");
+                this.errorBanner.style.cssText = `
+                    display: none;
+                    background-color: #fff1f2;
+                    border: 1px solid #fda4af;
+                    color: #9f1239;
+                    padding: 1rem;
+                    margin: 1rem auto 0;
+                    max-width: 1100px;
+                    border-radius: 8px;
+                    text-align: center;
+                    font-size: 0.95rem;
+                `;
+                this.container.after(this.errorBanner);
+
+                this.player.addEventListener("error", (event) => this.handleError(event));
+                this.player.playbackRate = this.playbackRate;
+                this.player.addEventListener("loadedmetadata", () => {
+                    this.player.playbackRate = this.playbackRate;
+                    this.updateTimeDisplay();
+                });
+
+                this.player.addEventListener("timeupdate", () => {
+                    if (!this.isUserSeeking) {
+                        const progress = (this.player.currentTime / this.player.duration) * 100;
+                        this.timeline.value = progress || 0;
+                        this.updateTimeDisplay();
+                    }
+                });
+
+                this.timeline.addEventListener("input", () => {
+                    this.isUserSeeking = true;
+                    const time = (this.timeline.value / 100) * this.player.duration;
+                    this.player.currentTime = time;
+                    this.updateTimeDisplay();
+                });
+
+                this.timeline.addEventListener("change", () => {
+                    this.isUserSeeking = false;
+                    this.player.play().catch(() => { });
+                });
+
+                this.videoList.forEach((video, index) => {
+                    const title = sceneTitle(video);
+                    const btn = document.createElement("button");
+                    btn.className = "video-btn";
+                    btn.type = "button";
+                    btn.textContent = title;
+                    btn.onclick = () => this.playVideo(video, title, btn);
+                    this.container.appendChild(btn);
+
+                    if (index === 0) {
+                        this.playVideo(video, title, btn);
+                    }
+                });
+            }
+
+            setPlaybackRate(rate) {
+                this.playbackRate = rate;
+                this.player.playbackRate = rate;
+            }
+
+            formatTime(seconds) {
+                if (Number.isNaN(seconds)) return "0:00";
+                const mins = Math.floor(seconds / 60);
+                const secs = Math.floor(seconds % 60);
+                return `${mins}:${secs.toString().padStart(2, "0")}`;
+            }
+
+            updateTimeDisplay() {
+                this.timeDisplay.textContent = `${this.formatTime(this.player.currentTime)} / ${this.formatTime(this.player.duration)}`;
+            }
+
+            playVideo(filename, title, btnElement) {
+                if (this.activeBtn) this.activeBtn.classList.remove("active");
+                btnElement.classList.add("active");
+                this.activeBtn = btnElement;
+                this.title.textContent = title;
+                this.player.src = `${this.baseDir}/${filename}`;
+                this.timeline.value = 0;
+                this.player.play().catch(() => {
+                    this.handleError({ target: this.player });
+                });
+            }
+
+            handleError() {
+                const error = this.player.error;
+                this.errorBanner.style.display = "block";
+                this.errorBanner.innerHTML = `
+                    <strong>Video Playback Error:</strong><br>
+                    The browser cannot play this video${error ? ` (error code: ${error.code})` : ""}.
+                `;
+            }
+        }
+
+        const demoVideos = ["bicycle.mp4", "stump.mp4", "garden.mp4", "flowers.mp4", "train.mp4", "treehill.mp4", "truck.mp4", "bonsai.mp4", "counter.mp4", "kitchen.mp4", "playroom.mp4", "drjohnson.mp4", "room.mp4"];
+        const curveVideos = ["bicycle.mp4", "train.mp4", "truck.mp4", "bonsai.mp4", "drjohnson.mp4", "playroom.mp4"];
+
+        new VideoPlayer("video-selector-demo", "video-player-demo", "video-title-demo", "video-timeline-demo", "video-time-demo", demoVideos, "demo_videos");
+        const curvePlayer = new VideoPlayer("video-selector-curve", "video-player-curve", "video-title-curve", "video-timeline-curve", "video-time-curve", curveVideos, "curve_videos", 0.2);
+
+        document.querySelectorAll("#speed-selector-curve .speed-chip").forEach((btn) => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll("#speed-selector-curve .speed-chip").forEach((button) => button.classList.remove("active"));
+                btn.classList.add("active");
+                curvePlayer.setPlaybackRate(parseFloat(btn.dataset.rate));
+            });
+        });
+
+        const slider = document.getElementById("slider");
+        const oursLayer = document.getElementById("ours-layer");
+        const imgOurs = document.getElementById("img-ours");
+        const handle = document.getElementById("handle");
+        const container = document.getElementById("container");
+        const sceneBtns = document.querySelectorAll("#scene-row .nav-btn");
+        const baselineBtns = document.querySelectorAll("#baseline-row .nav-btn");
+        const imgOursTag = document.getElementById("img-ours");
+        const imgBaselineTag = document.getElementById("img-baseline");
+        const methodLabel = document.getElementById("method-label");
+        const statsOurs = document.getElementById("stats-ours");
+        const statsBaseline = document.getElementById("stats-baseline");
+
+        let currentScene = "flowers";
+        let currentBaseline = "fastgs-big";
+
+        function updateDisplay() {
+            methodLabel.textContent = METHOD_NAME_MAP[currentBaseline];
+
+            const oTime = PERFORMANCE_DATA.ours.training_time[currentScene];
+            const oLpips = PERFORMANCE_DATA.ours.lpips[currentScene];
+            statsOurs.textContent = `Time: ${oTime}s | LPIPS: ${oLpips.toFixed(3)}`;
+
+            if (currentBaseline === "gt") {
+                statsBaseline.textContent = "Ground Truth Reference";
+            } else {
+                const bTime = PERFORMANCE_DATA[currentBaseline].training_time[currentScene];
+                const bLpips = PERFORMANCE_DATA[currentBaseline].lpips[currentScene];
+                statsBaseline.textContent = `Time: ${bTime}s | LPIPS: ${bLpips.toFixed(3)}`;
+            }
+
+            imgOursTag.src = `slider/${currentScene}/ours.png`;
+            imgBaselineTag.src = `slider/${currentScene}/${currentBaseline}.png`;
+        }
+
+        function updateSliderWidth() {
+            imgOurs.style.width = `${container.clientWidth}px`;
+            imgOurs.style.height = `${container.clientHeight}px`;
+        }
+
+        slider.addEventListener("input", (event) => {
+            const val = event.target.value;
+            oursLayer.style.width = `${val}%`;
+            handle.style.left = `${val}%`;
+        });
+
+        sceneBtns.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                sceneBtns.forEach((button) => button.classList.remove("active"));
+                btn.classList.add("active");
+                currentScene = btn.dataset.value;
+                updateDisplay();
+            });
+        });
+
+        baselineBtns.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                baselineBtns.forEach((button) => button.classList.remove("active"));
+                btn.classList.add("active");
+                currentBaseline = btn.dataset.value;
+                updateDisplay();
+            });
+        });
+
+        window.addEventListener("resize", updateSliderWidth);
+
+        const copyBibtexButton = document.getElementById("copy-bibtex");
+        copyBibtexButton.addEventListener("click", async () => {
+            const originalText = copyBibtexButton.textContent;
+            try {
+                await navigator.clipboard.writeText(document.getElementById("bibtex-code").textContent.trim());
+                copyBibtexButton.textContent = "Copied";
+            } catch {
+                copyBibtexButton.textContent = "Select BibTeX";
+            }
+            window.setTimeout(() => {
+                copyBibtexButton.textContent = originalText;
+            }, 1600);
+        });
+
+        updateSliderWidth();
+        oursLayer.style.width = "50%";
+        handle.style.left = "50%";
+        updateDisplay();
+    </script>
+</body>
+
+</html>

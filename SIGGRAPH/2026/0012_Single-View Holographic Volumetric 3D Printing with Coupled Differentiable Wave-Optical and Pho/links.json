@@ -1,0 +1,26 @@
+{
+  "id": "0012",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization",
+  "authors": "Felix Wechsler , Riccardo Rizzo , Christophe Moser ( EPFL )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811332"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2601.16330"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2601.16330"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/EPFL-LAPD/SHVAM"
+    }
+  ]
+}

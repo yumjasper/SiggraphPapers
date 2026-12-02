@@ -1,0 +1,22 @@
+{
+  "id": "0055",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "FreeShell: A Context-Free 4D Printing Technique for Fabricating Complex 3D Triangle Mesh Shells",
+  "authors": "Chao Yuan, \nShengqi Dang, \nXuejiao Ma, \nNan Cao\n( Tongji University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3778349"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2407.19533"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2407.19533"
+    }
+  ]
+}

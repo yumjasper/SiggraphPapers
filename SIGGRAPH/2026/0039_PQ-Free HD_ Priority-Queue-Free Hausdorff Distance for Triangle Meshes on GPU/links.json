@@ -1,0 +1,30 @@
+{
+  "id": "0039",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "PQ-Free HD: Priority-Queue-Free Hausdorff Distance for Triangle Meshes on GPU",
+  "authors": "Zhihao Hu, Renjie Chen ( University of Science and Technology of China )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811324"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "http://staff.ustc.edu.cn/~renjiec/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "http://staff.ustc.edu.cn/~renjiec/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "http://staff.ustc.edu.cn/~renjiec/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/huzhihao2001/pqfree-hd"
+    }
+  ]
+}

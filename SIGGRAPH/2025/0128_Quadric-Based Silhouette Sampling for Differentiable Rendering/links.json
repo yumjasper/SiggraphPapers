@@ -1,0 +1,22 @@
+{
+  "id": "0128",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Quadric-Based Silhouette Sampling for Differentiable Rendering",
+  "authors": "Mariia Soroka ( Cornell University and Intel ), Christoph Peters ( Delft University of Technology and Intel ), Steve Marschner ( Cornell University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://mariasoroka.github.io/papers/EdgeSampling.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://mariasoroka.github.io/papers/EdgeSampling.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://mariasoroka.github.io/papers/EdgeSampling.html"
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MV-S2V: Multi-View Subject-Consistent Video Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ========== 设计 Token ========== */
+        :root {
+            --bg: #131316;
+            --bg-elev: #1b1b20;
+            --surface: rgba(255, 255, 255, 0.04);
+            --surface-2: rgba(255, 255, 255, 0.07);
+            --border: rgba(255, 255, 255, 0.09);
+            --border-strong: rgba(255, 255, 255, 0.22);
+            --text: #f2f2f5;
+            --text-2: #c0c0c8;
+            --text-3: #8a8a93;
+            --accent: #a5b4fc;            /* indigo-300 */
+            --accent-soft: rgba(165, 180, 252, 0.12);
+            --accent-ring: rgba(165, 180, 252, 0.35);
+            --radius-lg: 16px;
+            --radius: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.25);
+            --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.4);
+            --max-narrow: 880px;
+            --max-wide: 1200px;
+        }
+
+        /* ========== Reset & 基础 ========== */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.6;
+        }
+        ::-webkit-scrollbar { width: 10px; height: 10px; }
+        ::-webkit-scrollbar-track { background: var(--bg); }
+        ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.22); }
+
+        /* ========== Banner（Hero） ========== */
+        .banner {
+            position: relative;
+            width: 100%;
+            min-height: 540px;
+            padding: 6rem 1.5rem 7rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            isolation: isolate;
+        }
+        /* 背景图：底层 */
+        .banner::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("./images/background.png");
+            background-size: cover;
+            background-position: center;
+            opacity: 0.45;
+            z-index: -2;
+        }
+        /* 渐变蒙层：四周压暗 + 底部融入 body 色，消除硬切边 */
+        .banner::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at center, rgba(19,19,22,0) 0%, rgba(19,19,22,0.55) 100%),
+                linear-gradient(180deg, rgba(19,19,22,0.35) 0%, rgba(19,19,22,0) 30%, rgba(19,19,22,0) 60%, var(--bg) 100%);
+            z-index: -1;
+        }
+
+        /* 论文标题 */
+        .paper-title {
+            color: var(--text);
+            font-family: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+            font-style: italic;
+            font-size: clamp(1.9rem, 4vw, 2.8rem);
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+            max-width: 920px;
+            margin-bottom: 1.75rem;
+        }
+
+        /* 作者信息 */
+        .author-section {
+            color: var(--text);
+            font-size: 1.05rem;
+            margin-bottom: 1.25rem;
+            line-height: 1.7;
+            max-width: 1200px;
+        }
+        .author-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.6rem;
+            justify-content: center;
+        }
+        .author-link {
+            color: var(--text);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(255, 255, 255, 0.4);
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        .author-link:hover {
+            color: var(--accent);
+            border-bottom-color: var(--accent);
+        }
+        .author-section sup {
+            font-size: 0.7rem;
+            margin-left: 1px;
+            color: var(--text-2);
+            vertical-align: super;
+        }
+        .institution-index {
+            margin-top: 0.55rem;
+            font-size: 0.85rem;
+            color: var(--text-2);
+            display: flex;
+            flex-wrap: wrap;          /* 极窄屏才换行，正常宽度全部一行 */
+            justify-content: center;
+            column-gap: 1.4rem;
+            row-gap: 0.3rem;
+        }
+        .institution-index .inst-item {
+            white-space: nowrap;       /* 单条机构内部不允许断行 */
+        }
+
+        /* 会议徽章 */
+        .venue-info {
+            display: inline-block;
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.45rem 1.1rem;
+            background: var(--accent-soft);
+            border: 1px solid var(--accent-ring);
+            border-radius: 999px;
+            margin: 0.5rem 0 2rem;
+        }
+
+        /* 链接按钮 */
+        .links {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.7rem 1.4rem;
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text);
+            text-decoration: none;
+            border-radius: 999px;
+            border: 1px solid var(--border-strong);
+            font-size: 0.95rem;
+            font-weight: 500;
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+        }
+        .link-btn:hover {
+            background: var(--text);
+            color: var(--bg);
+            border-color: var(--text);
+            transform: translateY(-1px);
+        }
+
+        /* ========== 通用 Section 标题（带 accent 装饰线） ========== */
+        .abstract-section h2,
+        .video-results-section h2,
+        .comparison-section h2,
+        .citation-section h2 {
+            text-align: center;
+            font-size: clamp(1.5rem, 2.4vw, 1.75rem);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: var(--text);
+            position: relative;
+            padding-bottom: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        .abstract-section h2::after,
+        .video-results-section h2::after,
+        .comparison-section h2::after,
+        .citation-section h2::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), rgba(165, 180, 252, 0.2));
+            border-radius: 2px;
+        }
+
+        /* ========== Abstract ========== */
+        .abstract-section {
+            max-width: var(--max-narrow);
+            margin: 5rem auto 4rem;
+            padding: 0 1.5rem;
+        }
+        .abstract-section p {
+            font-size: 1.05rem;
+            line-height: 1.85;
+            color: var(--text-2);
+            text-align: justify;
+            text-justify: inter-word;
+            margin-top: 0.5rem;
+        }
+
+        /* ========== Video Results ========== */
+        .video-results-section {
+            max-width: var(--max-wide);
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+        }
+        .video-desc {
+            font-size: 1rem;
+            color: var(--text-2);
+            text-align: center;
+            margin-bottom: 2.2rem;
+            line-height: 1.7;
+        }
+
+        /* 父网格：每张卡片占 3 个隐式 row（text / image / video）。
+           同一行的 3 张卡片共享 row track，subgrid 让 text 行、image 行、video 行分别对齐。 */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            column-gap: 1.5rem;
+            row-gap: 1.5rem;
+        }
+        .video-grid-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 1rem;
+            transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .video-grid-item:hover {
+            background: var(--surface-2);
+            border-color: var(--border-strong);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+        /* Subgrid：让同行卡片的 text/image/video 对齐（Chrome 117+/Firefox 71+/Safari 16+） */
+        @supports (grid-template-rows: subgrid) {
+            .video-grid-item {
+                display: grid;
+                grid-row: span 3;
+                grid-template-rows: subgrid;
+                row-gap: 0.75rem;
+            }
+            .video-grid-item > .result-text-container,
+            .video-grid-item > .result-img-container,
+            .video-grid-item > .result-video-container {
+                margin-bottom: 0;     /* subgrid 接管间距，避免叠加 */
+            }
+            .result-text-container { min-height: 0; }   /* 由 subgrid 决定行高 */
+        }
+
+        /* prompt 文本框：serif italic 替换 Comic Sans */
+        .result-text-container {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            color: var(--text-2);
+            padding: 0.9rem 1rem;
+            margin-bottom: 0.75rem;
+            font-family: 'Newsreader', Georgia, serif;
+            font-style: italic;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            min-height: 240px;        /* fallback：不支持 subgrid 时强制对齐基线 */
+        }
+
+        .result-img-container {
+            aspect-ratio: 19.4 / 5.6;
+            overflow: hidden;
+            border-radius: var(--radius-sm);
+            margin-bottom: 0.75rem;
+            background: rgba(0, 0, 0, 0.25);
+        }
+        .result-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .result-video-container {
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: var(--radius);
+            background: #000;
+        }
+        .result-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            background-color: #00000030;
+        }
+
+        /* ========== Comparison ========== */
+        .comparison-section {
+            max-width: var(--max-wide);
+            margin: 4rem auto 5rem;
+            padding: 0 1.5rem;
+        }
+
+        .comparison-carousel {
+            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+        }
+
+        /* Tabs：下划线风格。所有标题底下一条贯穿线，激活的标题文字 + 对应那段下划线高亮 */
+        .carousel-tabs {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: stretch;        /* 所有 tab 等高，对齐底线 */
+            justify-content: center;
+            gap: 0;                       /* tab 之间无缝拼接，底部线条连成一道 */
+            margin-bottom: 1.4rem;
+        }
+        .carousel-tab {
+            flex: 1 1 0;
+            min-width: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.12);  /* 默认贯穿底线 */
+            color: var(--text-2);
+            padding: 0.85rem 0.9rem;
+            font-size: 0.92rem;
+            font-family: inherit;
+            line-height: 1.35;
+            cursor: pointer;
+            white-space: normal;          /* 允许 tab 内文字换行 */
+            overflow-wrap: break-word;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        .carousel-tab:hover {
+            color: var(--text);
+        }
+        .carousel-tab.active {
+            color: var(--accent);
+            border-bottom-color: var(--accent);
+            font-weight: 600;
+        }
+
+        .carousel-wrapper { position: relative; }
+
+        .carousel-item { display: none; }
+        .carousel-item.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 2×3 对比网格 */
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, auto);
+            gap: 1.75rem 1.5rem;
+        }
+
+        /* 左上：文本+参考图。
+           heading-item 默认会被 grid 行 stretch 到视频高度；
+           image 用 margin-top:auto 贴底，使其下沿与右侧第一行视频底部对齐。 */
+        .comparison-grid-item.heading-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+        .comparison-grid-item.heading-item .comparison-img-container {
+            margin-top: auto;
+        }
+        .comparison-text {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            color: var(--text-2);
+            font-family: 'Newsreader', Georgia, serif;
+            font-style: italic;
+            font-size: 0.9rem;
+            line-height: 1.55;
+            padding: 0.85rem 1rem;
+            width: 100%;
+        }
+        .comparison-img-container {
+            width: 100%;
+            aspect-ratio: 19.4 / 5.6;
+            overflow: hidden;
+            border-radius: var(--radius-sm);
+            background: rgba(0, 0, 0, 0.25);
+        }
+        .comparison-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        /* 视频单元 */
+        .comparison-grid-item:not(.heading-item) {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .comparison-video-label {
+            width: 100%;
+            color: var(--text-2);
+            font-family: inherit;
+            font-size: 0.92rem;
+            font-weight: 500;
+            text-align: center;
+            padding: 0.25rem 0.5rem;
+            letter-spacing: 0.02em;
+        }
+        .comparison-video-container {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            background: #000;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .comparison-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            background-color: #00000030;
+        }
+
+        /* "Ours" 高亮 */
+        .comparison-grid-item.is-ours .comparison-video-label {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        .comparison-grid-item.is-ours .comparison-video-container {
+            border: 1px solid var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-soft);
+        }
+
+        /* ========== Citation ========== */
+        .citation-section {
+            max-width: var(--max-narrow);
+            margin: 4rem auto 5rem;
+            padding: 0 1.5rem;
+        }
+        .citation-desc {
+            font-size: 1rem;
+            color: var(--text-2);
+            text-align: center;
+            margin-bottom: 1.4rem;
+            line-height: 1.7;
+        }
+        .citation-wrap { position: relative; }
+        .citation-box {
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            color: var(--text);
+            font-family: 'JetBrains Mono', 'SF Mono', Consolas, Monaco, monospace;
+            font-size: 0.88rem;
+            line-height: 1.7;
+            padding: 1.4rem 1.5rem;
+            padding-right: 4.5rem;
+            border-radius: var(--radius);
+            white-space: pre-wrap;
+            word-break: normal;
+            overflow-wrap: anywhere;
+            user-select: all;
+        }
+        .copy-btn {
+            position: absolute;
+            top: 0.85rem;
+            right: 0.85rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border);
+            color: var(--text-2);
+            padding: 0.4rem 0.8rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.78rem;
+            font-family: inherit;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .copy-btn:hover {
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-color: var(--accent-ring);
+        }
+        .copy-btn.copied {
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-color: var(--accent-ring);
+        }
+
+        /* ========== 响应式 ========== */
+        @media (max-width: 900px) {
+            .comparison-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .banner { min-height: auto; padding: 4rem 1.25rem 5rem; }
+            .paper-title { font-size: 1.7rem; }
+            .author-section { font-size: 0.95rem; }
+            .link-btn { font-size: 0.9rem; padding: 0.6rem 1.1rem; }
+            .links { gap: 0.5rem; }
+            .video-grid { grid-template-columns: 1fr; }
+            .comparison-grid { grid-template-columns: 1fr; }
+            .abstract-section,
+            .video-results-section,
+            .comparison-section,
+            .citation-section { margin: 3rem auto; }
+            .carousel-tabs { flex-wrap: wrap; }
+            .carousel-tab { flex: 1 1 calc(50% - 0.5rem); font-size: 0.8rem; padding: 0.5rem 0.7rem; }
+            .citation-box { padding: 1.1rem 1.1rem; padding-right: 1.1rem; font-size: 0.82rem; }
+            .copy-btn { position: static; display: inline-block; margin-bottom: 0.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部背景图区域 -->
+    <div class="banner">
+        <!-- 论文标题 -->
+        <h1 class="paper-title">MV-S2V: Multi-View Subject-Consistent Video Generation</h1>
+
+        <!-- 作者与机构 -->
+        <div class="author-section">
+            <div class="author-list">
+                <a href="https://szy-young.github.io/" class="author-link">Ziyang Song</a><sup>1</sup>,
+                <a href="https://gongxinyuu.github.io/" class="author-link">Xinyu Gong</a><sup>2</sup>,
+                <a href="https://neutrinoliu.github.io/" class="author-link">Bangya Liu</a><sup>3</sup>,
+                <a href="https://scholar.google.com/citations?user=UDi4V3AAAAAJ&hl=zh-CN" class="author-link">Zelin Zhao</a><sup>4</sup>
+            </div>
+            <div class="institution-index">
+                <span class="inst-item"><sup>1</sup> The Hong Kong Polytechnic University</span>
+                <span class="inst-item"><sup>2</sup> The University of Texas at Austin</span>
+                <span class="inst-item"><sup>3</sup> University of Wisconsin-Madison</span>
+                <span class="inst-item"><sup>4</sup> Georgia Institute of Technology</span>
+            </div>
+        </div>
+
+        <!-- 会议徽章 -->
+        <div class="venue-info">SIGGRAPH 2026</div>
+
+        <!-- 链接按钮 -->
+        <div class="links">
+            <a href="https://arxiv.org/abs/2601.17756" class="link-btn">ArXiv</a>
+            <a href="https://github.com/Szy-Young/MV-S2V" class="link-btn">Code</a>
+            <a href="https://huggingface.co/datasets/youngsong305/MV-S2V-Bench" class="link-btn">Benchmark</a>
+        </div>
+    </div>
+
+
+    <!-- Abstract 模块 -->
+    <div class="abstract-section">
+        <h2>Abstract</h2>
+        <p>Existing Subject-to-Video Generation (S2V) methods have achieved high-fidelity and subject-consistent video generation, yet remain constrained to single-view subject references. This limitation renders the S2V task reducible to an S2I + I2V pipeline, failing to exploit the full potential of video subject control. In this work, we propose and address the challenging Multi-View S2V (MV-S2V) task, which synthesizes videos from multiple reference views to enforce 3D-level subject consistency. Regarding the scarcity of training data, we first develop a synthetic data curation pipeline to generate highly customized synthetic data, complemented by a small-scale real-world captured dataset to boost the training of MV-S2V. Another key issue lies in the potential confusion between cross-subject and cross-view references in conditional generation. To overcome this, we further introduce Temporally Shifted RoPE (TS-RoPE) to distinguish between different subjects and distinct views of the same subject in reference conditioning. Our framework achieves superior 3D subject consistency w.r.t. multi-view reference images and high-quality visual outputs, establishing a new meaningful direction for subject-driven video generation.</p>
+    </div>
+
+
+    <!-- Video Results 模块 -->
+    <div class="video-results-section">
+        <h2>Video Results</h2>
+        <p class="video-desc">Given multi-view reference images for subjects, our MV-S2V can generate videos with multi-view (3D) subject consistency.</p>
+
+        <div class="video-grid">
+            <!-- 网格项1 -->
+            <div class="video-grid-item">
+                <div class="result-text-container">
+                    The video starts with a detailed figurine of a bald eagle with wings spread wide, perched on a textured wooden base in a well-lit rustic study room filled with shelves of old leather-bound books and antique globes.
+                    As the camera smoothly orbits around the eagle figurine, the background gradually reveals a vintage wooden desk adorned with an old brass lamp, a leather-bound journal, and a dried flower arrangement in a ceramic vase.
+                </div>
+                <div class="result-img-container">
+                    <img src="./images/results_1_ref.png" alt="Result 1 Reference Images" class="result-img">
+                </div>
+                <div class="result-video-container">
+                    <video autoplay muted loop controls class="result-video">
+                        <source src="./images/results_1_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <!-- 网格项2 -->
+            <div class="video-grid-item">
+                <div class="result-text-container">
+                    The video starts with a small, decorative food cart model with a green base and a red and white striped canopy, positioned on a wooden desk in a cozy home office.
+                    As the camera smoothly orbits around the food cart, the background gradually reveals shelves filled with colorful books, a vintage desk lamp casting a warm glow, and potted plants adding a touch of greenery to the room.
+                </div>
+                <div class="result-img-container">
+                    <img src="./images/results_2_ref.png" alt="Result 2 Reference Images" class="result-img">
+                </div>
+                <div class="result-video-container">
+                    <video autoplay muted loop controls class="result-video">
+                        <source src="./images/results_2_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <!-- 网格项3 -->
+            <div class="video-grid-item">
+                <div class="result-text-container">
+                    The video starts with a small, wooden activity cube with colorful panels and metal locks, topped with a teal plastic handle, sitting on a child's playroom floor with a soft rug and scattered toys in the background.
+                    As the camera smoothly orbits around the activity cube, the background gradually reveals a low bookshelf filled with children's books and puzzles on one side, and a painted wall adorned with cheerful animal decals and a cozy reading nook with cushions on the other.
+                </div>
+                <div class="result-img-container">
+                    <img src="./images/results_3_ref.png" alt="Result 3 Reference Images" class="result-img">
+                </div>
+                <div class="result-video-container">
+                    <video autoplay muted loop controls class="result-video">
+                        <source src="./images/results_3_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <!-- 网格项4 -->
+            <div class="video-grid-item">
+                <div class="result-text-container">
+                    In a bright, modern playroom filled with colorful shelves and children's books, a young woman dressed in a cream quilted jacket and a soft grey sweater holds a vibrant green and yellow toy truck.
+                    She smoothly rotates the toy truck with her hands, showcasing its details while glancing down at it with an affectionate smile, clearly enjoying the moment.
+                    The background features playful wall art and cozy cushions, creating a warm, inviting atmosphere.
+                </div>
+                <div class="result-img-container">
+                    <img src="./images/results_4_ref.png" alt="Result 4 Reference Images" class="result-img">
+                </div>
+                <div class="result-video-container">
+                    <video autoplay muted loop controls class="result-video">
+                        <source src="./images/results_4_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <!-- 网格项5 -->
+            <div class="video-grid-item">
+                <div class="result-text-container">
+                    In a minimalist room with soft white walls, a young man wearing a cream and black striped knit cardigan holds a wooden nutcracker soldier.
+                    He gently rotates the nutcracker with both hands, showcasing its detailed blue uniform, furry hat, and painted features, then looks down at the figure with an appreciative smile.
+                </div>
+                <div class="result-img-container">
+                    <img src="./images/results_5_ref.png" alt="Result 5 Reference Images" class="result-img">
+                </div>
+                <div class="result-video-container">
+                    <video autoplay muted loop controls class="result-video">
+                        <source src="./images/results_5_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <!-- 网格项6 -->
+            <div class="video-grid-item">
+                <div class="result-text-container">
+                    In a modern minimalist kitchen setting with sleek white cabinets and hanging green plants near a large window, a young man wearing a navy blazer and light gray shirt holds a small wooden toy oven painted in natural wood tones and soft green.
+                    He smoothly rotates the toy oven with both hands, showcasing its detailed front panel and craftsmanship.
+                    As he turns the toy, he smiles confidently and glances at it with a sense of admiration and pride.
+                </div>
+                <div class="result-img-container">
+                    <img src="./images/results_6_ref.png" alt="Result 6 Reference Images" class="result-img">
+                </div>
+                <div class="result-video-container">
+                    <video autoplay muted loop controls class="result-video">
+                        <source src="./images/results_6_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Comparison 模块 -->
+    <div class="comparison-section">
+        <h2>Comparison</h2>
+        <div class="comparison-carousel">
+            <!-- 顶部 Tabs：JS 根据 carousel-item 的 data-title 动态生成 -->
+            <div class="carousel-tabs" role="tablist" aria-label="Comparison examples"></div>
+            <!-- 轮播内容容器 -->
+            <div class="carousel-wrapper">
+                <!-- 轮播项1 -->
+                <div class="carousel-item active" data-title="Object-Centric (OC): Bunny Racer">
+                    <div class="comparison-grid">
+                        <div class="comparison-grid-item heading-item">
+                            <div class="comparison-text">
+                                The video starts with a small, wooden toy mouse on green wheels placed on a light-colored table in a cozy children's playroom filled with colorful cushions and shelves of neatly arranged toys.
+                                As the camera smoothly orbits around the toy mouse, the background gradually reveals a soft rug beneath the table, framed children's books on low shelves, and a pastel-painted wall adorned with playful animal decals.
+                            </div>
+                            <div class="comparison-img-container">
+                                <img src="./images/comp_1_ref.png" alt="Comparison 1 Reference" class="comparison-img">
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_1_phsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_1_phmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item is-ours">
+                            <div class="comparison-video-label">Ours</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_1_ours.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_1_magsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_1_magmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 轮播项2 -->
+                <div class="carousel-item" data-title="Object-Centric (OC): Chicken Racer">
+                    <div class="comparison-grid">
+                        <div class="comparison-grid-item heading-item">
+                            <div class="comparison-text">
+                                The video starts with a small, colorful wooden toy car shaped like a duck, featuring a red body and blue wheels, placed on a smooth wooden play table in a bright children's playroom.
+                                As the camera smoothly orbits around the toy, the background gradually reveals shelves stocked with neatly arranged books and colorful building blocks, along with a soft rug and cheerful wall decals creating a lively and inviting atmosphere.
+                            </div>
+                            <div class="comparison-img-container">
+                                <img src="./images/comp_2_ref.png" alt="Comparison 2 Reference" class="comparison-img">
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_2_phsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_2_phmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item is-ours">
+                            <div class="comparison-video-label">Ours</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_2_ours.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_2_magsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_2_magmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 轮播项3 -->
+                <div class="carousel-item" data-title="Human-Object Interaction (HOI): Fire Truck">
+                    <div class="comparison-grid">
+                        <div class="comparison-grid-item heading-item">
+                            <div class="comparison-text">
+                                In a cozy, modern living room with wooden shelves filled with books and a soft gray couch in the background, a young man wearing a dark plaid shirt and a black tee holds a small red and white toy fire truck.
+                                He smoothly rotates the toy in his hands, highlighting its bright yellow button and detailed design.
+                                As he turns the toy, he smiles warmly and glances down at it with a satisfied, nostalgic expression.
+                            </div>
+                            <div class="comparison-img-container">
+                                <img src="./images/comp_3_ref.png" alt="Comparison 3 Reference" class="comparison-img">
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_3_phsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_3_phmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item is-ours">
+                            <div class="comparison-video-label">Ours</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_3_ours.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_3_magsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_3_magmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 轮播项4 -->
+                <div class="carousel-item" data-title="Human-Object Interaction (HOI): Remote-control Toy Car">
+                    <div class="comparison-grid">
+                        <div class="comparison-grid-item heading-item">
+                            <div class="comparison-text">
+                                In a bright, minimalistic room with soft natural light, a young woman wearing a lavender sweatshirt holds a small red and yellow toy race car in her hands.
+                                She smoothly rotates the car, showcasing its vibrant colors and detailed design from various angles.
+                                She then looks down at the toy with a gentle smile, clearly delighted by its charming craftsmanship.
+                            </div>
+                            <div class="comparison-img-container">
+                                <img src="./images/comp_4_ref.png" alt="Comparison 4 Reference" class="comparison-img">
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_4_phsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">Phantom-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_4_phmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item is-ours">
+                            <div class="comparison-video-label">Ours</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_4_ours.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-SV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_4_magsv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        <div class="comparison-grid-item">
+                            <div class="comparison-video-label">MAGREF-MV</div>
+                            <div class="comparison-video-container">
+                                <video autoplay muted loop class="comparison-video">
+                                    <source src="./images/comp_4_magmv.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Citation 模块 -->
+    <div class="citation-section">
+        <h2>Citation</h2>
+        <p class="citation-desc">If you find this project useful in your research, please consider citing:</p>
+        <div class="citation-wrap">
+            <button class="copy-btn" id="copy-cite" aria-label="Copy citation">Copy</button>
+            <div class="citation-box" id="citation-text">@inproceedings{song2026mvs2v,
+  title     = {MV-S2V: Multi-View Subject-Consistent Video Generation},
+  author    = {Song, Ziyang and Gong, Xinyu and Liu, Bangya and Zhao, Zelin},
+  booktitle = {ACM SIGGRAPH},
+  year      = {2026}
+}</div>
+        </div>
+    </div>
+
+
+    <!-- Comparison tabs 切换 + Citation 复制按钮脚本 -->
+    <script>
+        // Tabs 控制：标题点击切换例子
+        (function() {
+            const items = document.querySelectorAll('.carousel-item');
+            const tabsContainer = document.querySelector('.carousel-tabs');
+            if (!tabsContainer || !items.length) return;
+
+            const tabs = [];
+            items.forEach(function(item, i) {
+                const tab = document.createElement('button');
+                tab.className = 'carousel-tab' + (i === 0 ? ' active' : '');
+                tab.type = 'button';
+                tab.setAttribute('role', 'tab');
+                tab.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+                tab.textContent = item.getAttribute('data-title') || ('Example ' + (i + 1));
+                tab.addEventListener('click', function() { showItem(i); });
+                tabsContainer.appendChild(tab);
+                tabs.push(tab);
+            });
+
+            function showItem(index) {
+                items.forEach(function(item, i) {
+                    const isActive = i === index;
+                    item.classList.toggle('active', isActive);
+                    tabs[i].classList.toggle('active', isActive);
+                    tabs[i].setAttribute('aria-selected', isActive ? 'true' : 'false');
+                });
+            }
+        })();
+
+        // Citation 复制按钮
+        (function() {
+            const btn = document.getElementById('copy-cite');
+            const text = document.getElementById('citation-text');
+            if (!btn || !text) return;
+            btn.addEventListener('click', function() {
+                const content = text.textContent;
+                const finish = function() {
+                    const orig = 'Copy';
+                    btn.textContent = 'Copied!';
+                    btn.classList.add('copied');
+                    setTimeout(function() {
+                        btn.textContent = orig;
+                        btn.classList.remove('copied');
+                    }, 1500);
+                };
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(content).then(finish).catch(function() {
+                        // 兜底
+                        const range = document.createRange();
+                        range.selectNode(text);
+                        window.getSelection().removeAllRanges();
+                        window.getSelection().addRange(range);
+                        try { document.execCommand('copy'); finish(); } catch (e) {}
+                        window.getSelection().removeAllRanges();
+                    });
+                } else {
+                    const range = document.createRange();
+                    range.selectNode(text);
+                    window.getSelection().removeAllRanges();
+                    window.getSelection().addRange(range);
+                    try { document.execCommand('copy'); finish(); } catch (e) {}
+                    window.getSelection().removeAllRanges();
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="We propose a highly efficient and robust differentiable fluid framework that significantly reduces computational and memory overhead by leveraging a novel physics-informed surrogate gradient method based on flow map structural advantages.">
+  <meta name="keywords" content="DiffSurFlow, Differentiable Fluid Optimization, Flow Map, Surrogate Gradient, Fluid Simulation">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiffSurFlow: Efficient and Robust Differentiable Fluid Optimization via Surrogate Strategy on Flow Map</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">DiffSurFlow: Efficient and Robust Differentiable Fluid Optimization via Surrogate Strategy on Flow Map</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://illusionarydream.github.io/" target="_blank" rel="noopener noreferrer">Yuhao Quan</a><sup>1,*</sup>,</span>
+            <span class="author-block">
+              <a href="https://hhuiwangg.github.io/" target="_blank" rel="noopener noreferrer">Hui Wang</a><sup>1,*</sup>,</span>
+            <span class="author-block">
+              Weile Lian<sup>1</sup>,</span>
+            <span class="author-block">
+              Zhi Wang<sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="http://dalab.se.sjtu.edu.cn/www/home/" target="_blank" rel="noopener noreferrer">Xubo Yang</a><sup>1</sup></span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Shanghai Jiao Tong University</span>
+          </div>
+          <div class="is-size-6 publication-authors">
+            <span class="author-note"><sup>*</sup>Equal contribution.</span>
+          </div>
+
+          <div class="is-size-5 publication-venue">
+            SIGGRAPH 2026 (Journal Track)
+          </div>
+
+          <p class="publication-description">
+            We propose a highly efficient and robust differentiable fluid framework that significantly reduces computational and memory overhead by leveraging a novel physics-informed surrogate gradient method based on flow map structural advantages.
+          </p>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://dl.acm.org/doi/10.1145/3811337"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-alt"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/illusionarydream/DiffSurFlow"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Project</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#BibTeX"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-quote-right"></i>
+                  </span>
+                  <span>BibTeX</span>
+                </a>
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img class="teaser-figure"
+           src="./static/images/teaser.png"
+           alt="DiffSurFlow teaser showing smoke morphing, airfoil design, city building optimization, and trefoil velocity inference.">
+      <p class="caption has-text-justified">
+        Our DiffSurFlow framework effectively addresses a diverse range of fluid optimization tasks characterized by long-term temporal horizons and complex vortex dynamics, as demonstrated by the Dragon-to-SIG2026 smoke morphing via initial velocity field optimization (Top), airfoil shape design for optimizing the lift-to-drag ratio (Middle Left), a large city scenario optimizing building orientations to minimize pressure under a fixed wind field (Middle Right), and a trefoil scenario where the initial velocity is inferred end-to-end to produce a trefoil velocity field (Bottom).
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            This paper presents a highly efficient and robust differentiable fluid framework centered on a novel surrogate gradient method that utilizes the flow map structural advantages. Our key insight reveals a significant misalignment between computational intensity and gradient importance during the backward pass. Specifically, we identify a physical duality within the adjoint process, revealing that the cross-step connections inherent in the flow map act as dominant gradient "highways" that propagate sensitivities over long horizons with high fidelity. Leveraging these insights, we develop a surrogate gradient model that retains these critical connections while pruning redundant adjoint computations in a physics-informed manner. Integrated with tailored acceleration techniques, our framework is successfully applied to diverse, challenging optimization tasks characterized by long time horizons and rich vorticity. Results demonstrate significant speedups and memory reductions while maintaining nearly-identical gradients compared to the full-gradient baseline.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Video</h2>
+        <video class="publication-video-local" controls playsinline preload="metadata">
+          <source src="./figures/DiffSurFlow.web.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{quan2026diffsurflow,
+  author    = {Quan, Yuhao and Wang, Hui and Lian, Weile and Wang, Zhi and Yang, Xubo},
+  title     = {DiffSurFlow: Efficient and Robust Differentiable Fluid Optimization via Surrogate Strategy on Flow Map},
+  journal   = {ACM Transactions on Graphics},
+  year      = {2026},
+}</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered">
+          <p>
+            Copyright © 2026 DiffSurFlow Authors.
+          </p>
+          <p>
+            This website is based on the Nerfies project page template.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

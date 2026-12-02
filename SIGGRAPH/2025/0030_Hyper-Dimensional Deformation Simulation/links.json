@@ -1,0 +1,26 @@
+{
+  "id": "0030",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Hyper-Dimensional Deformation Simulation",
+  "authors": "Alvin Shi , Haomiao Wu , Theodore Kim ( Yale University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://alvin.pizza/hyperdimensional-deformation/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://alvin.pizza/hyperdimensional-deformation/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://alvin.pizza/hyperdimensional-deformation/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://alvin.pizza/hyperdimensional-deformation/"
+    }
+  ]
+}

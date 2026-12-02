@@ -1,0 +1,26 @@
+{
+  "id": "0143",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Stable Cosserat Rods",
+  "authors": "Jerry Hsu ( University of Utah ), Tongtong Wang , Kui Wu ( LightSpeed Studios ), Cem Yuksel ( University of Utah )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://jerryhsu.io/projects/StableCosseratRods/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://jerryhsu.io/projects/StableCosseratRods/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://jerryhsu.io/projects/StableCosseratRods/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/jerry060599/YarnBall"
+    }
+  ]
+}

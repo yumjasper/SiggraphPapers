@@ -1,0 +1,877 @@
+[
+ {
+  "id": "0001",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811105",
+  "title": "FabricTryOn: Taming Image Editing Models for Garment Re-Texturing",
+  "authors": "Jun Ma ( Zhejiang Sci-Tech University and Style3D Research ), Qian He ( State Key Lab of CAD and CG, Zhejiang University and Style3D Research ), Gaofeng He, Huang Chen ( Style3D Research ), Chen Liu ( State Key Lab of CAD and CG, Zhejiang University and Style3D Research ), Xiaogang Jin ( State Key Lab of CAD and CG, Zhejiang University ), Yin Yang ( The University of Utah and Style3D Research ), H"
+ },
+ {
+  "id": "0002",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811114",
+  "title": "DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning",
+  "authors": "Mingshuang Luo ( ByteDance and Institute of Computing Technology, Chinese Academy of Sciences ), Shuang Liang, Yuxuan Luo, Zhengkun Rong, Tianshu Hu ( ByteDance ), Ruibing Hou, Hong Chang ( Institute of Computing Technology, Chinese Academy of Sciences ), Yong Li ( School of Computer Science and Engineer, Southeast University ), Yuan Zhang, Mingyuan Gao ( ByteDance )"
+ },
+ {
+  "id": "0003",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811202",
+  "title": "MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video Generation",
+  "authors": "Kaixing Yang ( Renmin University of China ), Jiashu Zhu ( Alibaba Group and AMAP ), Xulong Tang ( Malou Tech Inc ), Ziqiao Peng ( Renmin University of China ), Xiangyue Zhang ( Wuhan University ), Puwei Wang ( Renmin University of China ), Jiahong Wu, Xiangxiang Chu ( Alibaba Group and AMAP ), Hongyan Liu ( Tsinghua University ), Jun He ( Renmin University of China )"
+ },
+ {
+  "id": "0004",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811129",
+  "title": "Composing People Together: Iterative Pose-Image Generation for Multi-Person Interaction Scenes",
+  "authors": "Wenxuan Peng , Bharath Hariharan , Hadar Averbuch-Elor ( Cornell University )"
+ },
+ {
+  "id": "0005",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811361",
+  "title": "HumanFlow: Controllable Human Image Generation via Flow Matching",
+  "authors": "Wenzhuo Fan, Hongsheng Zheng, Jianchi Sun ( Wuhan University ), Fei Fang ( Wuhan Textile University ), Hong Ding ( Guangxi University of Finance and Economic ), Chunxia Xiao ( Wuhan University )"
+ },
+ {
+  "id": "0006",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811153",
+  "title": "Boundary-aware Neural Model Reduction for PDEs",
+  "authors": "Li Liao *, Pengfei Shen *, Yifan Peng ( The University of Hong Kong ) * Equal contribution"
+ },
+ {
+  "id": "0007",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811185",
+  "title": "Learning Laplacian Eigenspace with Mass-Aware Neural Operators on Point Clouds",
+  "authors": "Zherui Yang ( University of Science and Technology of China ), Tao Du ( Tsinghua University and Shanghai Qi Zhi Institute ), Ligang Liu ( University of Science and Technology of China )"
+ },
+ {
+  "id": "0008",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811367",
+  "title": "Efficient Multiscale Lanczos Eigenpair Extraction",
+  "authors": "Theo Braune ( Adobe Research and LIX, Ecole Polytechnique, ), Jeremie Dumas , Jean-Marc Thiery ( Adobe Research )"
+ },
+ {
+  "id": "0009",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811279",
+  "title": "Component Modes Synthesis Method with Multiple Partitions for Large-scale Eigenvalue Problem",
+  "authors": "Chongyao Zhao ( State Key Lab of CAD and CG, Zhejiang University ), Junzhou Yin (Independent Researcher), Hujun Bao , Jin Huang ( State Key Lab of CAD and CG, Zhejiang University )"
+ },
+ {
+  "id": "0010",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811381",
+  "title": "Invisible Holographic Window: Full-color 3D Image Reconstruction from Transparent Surface-relief Computer-generated Holograms",
+  "authors": "Ryo Higashida, Masato Miura, Teruyoshi Nobukawa, Yuta Yamaguchi, Ken-ichi Aoshima, Nobuhiko Funabashi ( Japan Broadcasting Corporation (NHK) ), Masahiro Yamaguchi ( Institute of Science Tokyo )"
+ },
+ {
+  "id": "0011",
+  "track": "TOG",
+  "doi": "10.1145/3789511",
+  "title": "PAColorHolo: A Perceptually-Aware Color Management Framework for Holographic Displays",
+  "authors": "Chun Chen, Minseok Chae ( Seoul National University ), Seung-Woo Nam ( Stanford University ), Myeong-Ho Choi, Minseong Kim, Eunbi Lee, Yoonchan Jeong, Jae-Hyeung Park ( Seoul National University )"
+ },
+ {
+  "id": "0012",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811332",
+  "title": "Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization",
+  "authors": "Felix Wechsler , Riccardo Rizzo , Christophe Moser ( EPFL )"
+ },
+ {
+  "id": "0013",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811351",
+  "title": "HoloPathTracer: Fast and Accurate Wave Path Tracing for Holography",
+  "authors": "Wenbin Zhou *, Xiangyu Meng * ( The University of Hong Kong ), Jiankai Xing ( The University of Hong Kong and Tsinghua University ), Xin Liu ( The University of Hong Kong ), Suyeon Choi ( Stanford University and Seoul National University ), Yifan Peng ( The University of Hong Kong ) * Equal contribution"
+ },
+ {
+  "id": "0014",
+  "track": "TOG",
+  "doi": "10.1145/3804450",
+  "title": "Complex-Valued Holographic Radiance Fields",
+  "authors": "Yicheng Zhan ( University College London ), Dong-Ha Shin , Seung-Hwan Baek ( POSTECH ), Kaan Aksit ( University College London )"
+ },
+ {
+  "id": "0015",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811320",
+  "title": "MorphSkein: A Shape-Changing Afterimage Display Preserving Pixel Density During Surface-Area Changes Across Troposkein-Based Shapes",
+  "authors": "Maxime Daniel ( ESTIA Institute of Technology and University of British Columbia ), Shariff Faleel , Pourang Irani ( University of British Columbia )"
+ },
+ {
+  "id": "0016",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811217",
+  "title": "CoherentRaster: Efficient 3D Gaussian Splatting for Light Field Displays",
+  "authors": "Gyujin Sim, Seungjoo Shin ( POSTECH ), Hosung Jeon, Gwangsoon Lee, Hyon-Gon Choo ( ETRI ), Sunghyun Cho ( POSTECH )"
+ },
+ {
+  "id": "0017",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811339",
+  "title": "Fast and Exact Winding Numbers for Triangle Meshes",
+  "authors": "Peiyuan Xie, Christian Hafner , Chris Wojtan ( Institute of Science and Technology Austria (ISTA) )"
+ },
+ {
+  "id": "0018",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811389",
+  "title": "Spatially Accelerated Winding Numbers for Curved Geometry",
+  "authors": "Jacob Spainhour, Brad Whitlock, Kenneth Weiss ( Lawrence Livermore National Laboratory )"
+ },
+ {
+  "id": "0019",
+  "track": "TOG",
+  "doi": "10.1145/3797957",
+  "title": "Robust containment queries over collections of trimmed NURBS surfaces via generalized winding numbers",
+  "authors": "Jacob Spainhour, Kenneth Weiss ( Lawrence Livermore National Laboratory )"
+ },
+ {
+  "id": "0020",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811323",
+  "title": "The Antipodal Method: Fast, Accurate, and Robust 3D Generalized Winding Numbers",
+  "authors": "Cedric Martens * ( Universite de Montreal ), Philip Trettner * ( Shaped Code GmbH ), Mikhail Bessmeltsev ( Universite de Montreal ) * Equal Contribution"
+ },
+ {
+  "id": "0021",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811146",
+  "title": "ADS: Random Sampling of Occupancy Functions using Adaptive Delaunay Scaffolding",
+  "authors": "Suzuran Takikawa , Leo Foord-Kelcey , Oliver Oxford ( University of British Columbia ), Nicholas Vining ( NVIDIA and University of British Columbia ), Alla Sheffer ( University of British Columbia )"
+ },
+ {
+  "id": "0022",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811203",
+  "title": "Differentiable Voxelization of Surface Representations",
+  "authors": "Tobias Djuren , Ugo Finnendahl , Markus Worchel , Hendrik Meyer , Marc Alexa ( TU Berlin )"
+ },
+ {
+  "id": "0023",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811280",
+  "title": "Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces",
+  "authors": "Baptiste Genest ( Universite Claude Bernard Lyon 1 , CNRS , INSA Lyon ), David Coeurjolly ( CNRS , Universite Claude Bernard Lyon 1 , INSA Lyon )"
+ },
+ {
+  "id": "0024",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811204",
+  "title": "Hybrid Gaussian Wang Tiles for Class-aware Authoring and Rendering",
+  "authors": "Yunfan Zeng ( The Hong Kong University of Science and Technology ), Li Ma ( Eyeline ), Pedro V. Sander ( The Hong Kong University of Science and Technology )"
+ },
+ {
+  "id": "0025",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811212",
+  "title": "Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification",
+  "authors": "Linjie Lyu ( Max Planck Institute for Informatics ), Ayush Tewari ( Cambridge University ), Jianchun Chen , Thomas Leimkuhler , Christian Theobalt ( Max Planck Institute for Informatics )"
+ },
+ {
+  "id": "0026",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811272",
+  "title": "Gaussian Point Splatting",
+  "authors": "Joris Rijsdijk , Christoph Peters, Michael Weinmann , Ricardo Marroquim ( Delft University of Technology )"
+ },
+ {
+  "id": "0027",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811090",
+  "title": "SHARP-GS: Scalable High-fidelity Accelerated Rendering Pipeline for Ultra-high Resolution 3D Gaussian Splatting",
+  "authors": "JunRan Ding, WeiHang Liu, YuKe Li Yizhou Wang, Antong Li, Qihan Ding, Xin Lou , Jingyi Yu ( ShanghaiTech University )"
+ },
+ {
+  "id": "0028",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811076",
+  "title": "A LoD of Gaussians: Out-of-Core Training and Rendering for Seamless Ultra-Large Scene Reconstruction",
+  "authors": "Felix Windisch , Thomas Kohler, Lukas Radl , Mattia D'Urso Michael Steiner ( Graz University of Technology ), Dieter Schmalstieg ( Graz University of Technology and University of Stuttgart ), Markus Steinberger ( Graz University of Technology )"
+ },
+ {
+  "id": "0029",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811198",
+  "title": "Mobile3DGS^3: Accelerate Mobile 3DGS Rendering via Gradient-Aware Super-Sampling and Frame Interpolation",
+  "authors": "Fan Gao, Yibo Zhao, Changhao Song, Jiarui Wen, Yuxuan Song, Youcheng Cai, Ligang Liu ( University of Science and Technology of China )"
+ },
+ {
+  "id": "0030",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811201",
+  "title": "Topologically Consistent Multi-view 3D Head Reconstruction via Coarse-Guided Layered Surface Sampling",
+  "authors": "Timo Bolkart , Daoye Wang, Prashanth Chandran ( Google )"
+ },
+ {
+  "id": "0031",
+  "track": "TOG",
+  "doi": "10.1145/3770576",
+  "title": "Emotion Manipulation for Talking-Head Videos via Facial Landmarks",
+  "authors": "Kwanggyoon Seo ( Flawless AI ), Rene Jotham Culaway ( Burt Intelligence ), ByeongUk Lee ( Amazon Robotics ), Junyong Noh ( Visual Media Lab, KAIST )"
+ },
+ {
+  "id": "0032",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811303",
+  "title": "Learning a Delighting Prior for Facial Appearance Capture in the Wild",
+  "authors": "Yuxuan Han , Xin Ming , Tianxiao Li , Zhuofan Shen ( Tsinghua University ), Qixuan Zhang, Lan Xu ( ShanghaiTech Unviersity ), Feng Xu ( Tsinghua University )"
+ },
+ {
+  "id": "0033",
+  "track": "TOG",
+  "doi": "10.1145/3793859",
+  "title": "Bringing Diversity from Diffusion Models to Semantic-Guided Face Asset Generation",
+  "authors": "Yunxuan Cai, Sitao Xiang, Zongjian Li , Haiwei Chen, Yajie Zhao ( University of Southern California Institute for Creative Technologies )"
+ },
+ {
+  "id": "0034",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811066",
+  "title": "EchoAvatar: Real-time Generative Avatar Animation from Audio Streams Authors",
+  "authors": "Bohong Chen , Yumeng Li, Yinglin Xu, Youyi Zheng , Yanlin Weng , Kun Zhou ( State Key Lab of CAD and CG, Zhejiang University )"
+ },
+ {
+  "id": "0035",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811209",
+  "title": "See-through: Single-image Layer Decomposition for Anime Characters",
+  "authors": "Jian Lin , Chengze Li ( Saint Francis University ), Haoyun Qin ( University of Pennsylvania / Spellbrush / Shitagaki Lab), Kwun Wang Chan ( Saint Francis University ), Yanghua Jin ( Spellbrush ), Hanyuan Liu , Stephen Chun Wang Choy, Xueting Liu ( Saint Francis University )"
+ },
+ {
+  "id": "0036",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811042",
+  "title": "gCDT: A Highly Parallel GPU Algorithm for Large-Scale Constrained Delaunay Triangulation",
+  "authors": "Peng Fan ( Zhejiang University ), Min Tang ( Zhejiang University and Zhejiang Sci-Tech University ), Ruofeng Tong ( Zhejiang University ), Lili He ( Zhejiang Sci-Tech University ), Peng Du ( Zhejiang University ), Hailong Li ( Shenzhen Poisson Software Co., Ltd. )"
+ },
+ {
+  "id": "0037",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811229",
+  "title": "Scalable GPU Construction of 3D Voronoi and Power Diagrams",
+  "authors": "Bernardo Taveira *, Carl Lindstrom * ( Chalmers University of Technology and Zenseact ), Maryam Fatemi ( Zenseact ), Lars Hammarstrand , Fredrik Kahl ( Chalmers University of Technology ) * Denotes equal contribution"
+ },
+ {
+  "id": "0038",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811287",
+  "title": "GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes",
+  "authors": "Haopeng Fan ( Zhejiang University ), Min Tang ( Zhejiang University and Zhejiang Sci-Tech University ), Leonardo Sacht ( Universidade Federal de Santa Catarina ), Qiang Zou , Ruofeng Tong , Peng Du ( Zhejiang University )"
+ },
+ {
+  "id": "0039",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811324",
+  "title": "PQ-Free HD: Priority-Queue-Free Hausdorff Distance for Triangle Meshes on GPU",
+  "authors": "Zhihao Hu, Renjie Chen ( University of Science and Technology of China )"
+ },
+ {
+  "id": "0040",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811271",
+  "title": "Manifold k-NN: Accelerated k-NN Queries for Manifold Point Clouds",
+  "authors": "Pengfei Wang, Qinghao Guo, Haisen Zhao , Shiqing Xin ( Shandong University ), Shuangmin Chen ( Qingdao University of Science and Technology ), Changhe Tu ( Shandong University ), Wenping Wang ( Texas A&M University )"
+ },
+ {
+  "id": "0041",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811338",
+  "title": "Locality-Aware Automatic Differentiation on the GPU for Mesh-Based Computations",
+  "authors": "Ahmed H. Mahmoud , Rahul Goel , Jonathan Ragan-Kelley , Justin Solomon ( Massachusetts Institute of Technology )"
+ },
+ {
+  "id": "0042",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811131",
+  "title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
+  "authors": "Ziyang Song ( The Hong Kong Polytechnic University ), Xinyu Gong ( The University of Texas at Austin ), Bangya Liu ( University of Wisconsin-Madison ), Zelin Zhao ( Georgia Institute of Technology )"
+ },
+ {
+  "id": "0043",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811180",
+  "title": "OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation",
+  "authors": "Yuheng Liu ( UC Irvine ), Xin Lin ( UC San Diego ), Xinke Li ( City University of Hong Kong ), Baihan Yang ( UC San Diego ), Chen Wang ( University of Pennsylvania ), Kalyan Sunkavalli , Yannick Hold-Geoffroy , Hao Tan , Kai Zhang ( Adobe Research ), Xiaohui Xie ( UC Irvine ), Zifan Shi , Yiwei Hu ( Adobe Research )"
+ },
+ {
+  "id": "0044",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811224",
+  "title": "ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation",
+  "authors": "Omar El Khalifi, Thomas Rossi, Oscar Fossey, Thibault Fouque, Ulysse Mizrahi (Kinetix), Philip Torr ( University of Oxford ), Ivan Laptev , Fabio Pizzati ( MBZUAI ), Baptiste Bellot-Gurlet (Kinetix)"
+ },
+ {
+  "id": "0045",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811098",
+  "title": "HL-OutPaint: Coarse-to-Fine Video Outpainting for High-Resolution Long-Range Videos",
+  "authors": "Jeongeun Park , Janghyeok Han , Geonung Kim ( POSTECH ), Hyun-Seung Lee, Kyuha Choi, Youngseok Han (Visual Display Business, Samsung Electronics), Sunghyun Cho ( POSTECH )"
+ },
+ {
+  "id": "0046",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811304",
+  "title": "UniVidX: A Unified Multimodal Framework for Versatile Video Generation via Diffusion Priors",
+  "authors": "Houyuan Chen ( MMLab, HKUST ), Hong Li (BUAA), Xianghao Kong ( MMLab, HKUST ), Tianrui Zhu (NJU), Yuwei Guo ( CUHK ), Weiqing Xiao (NJU), Shaocong Xu (BAAI), Chongjie Ye (FNii, CUHKSZ), Lvmin Zhang ( Stanford University ), Hao Zhao (AIR,THU), Anyi Rao (MMLab, HKUST)"
+ },
+ {
+  "id": "0047",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811385",
+  "title": "Points as Tori: Fast Pointwise Signed Distance for Point Clouds",
+  "authors": "Nicole Feng , Ioannis Gkioulekas *, Keenan Crane * ( Carnegie Mellon University ) * indicates equal contribution"
+ },
+ {
+  "id": "0048",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811176",
+  "title": "SuperSDF:Sparse SDF Super-Resolution for Surface Extraction",
+  "authors": "Sagar Panwar*, Nissim Maruani * ( INRIA ), Celine Loscos (L Research), Mathieu Desbrun , Pierre Alliez ( INRIA )"
+ },
+ {
+  "id": "0049",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811341",
+  "title": "SAND: Spatially Adaptive Network Depth for Fast Sampling of Neural Implicit Surfaces",
+  "authors": "Chuanxiang Yang ( Shandong University ), Junhui Hou ( City University of Hong Kong ), Yuan Liu ( Hong Kong University of Science and Technology ), Siyu Ren ( City University of Hong Kong ), Guangshun Wei ( Shandong University ), Taku Komura ( The University of Hong Kong ), Yuanfeng Zhou ( Shandong University ), Wenping Wang ( Texas A&M University )"
+ },
+ {
+  "id": "0050",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811379",
+  "title": "The PhaseTree: Multiphase Signed Distance Fields",
+  "authors": "Eric Galin , Pierre Hubert-Brierre ( Universite Claude Bernard Lyon 1 and LIRIS ), Marie-Paule Cani ( LIX - Laboratoire d'Informatique de l'Ecole Polytechnique ), Adrien Peytavie ( Universite Claude Bernard Lyon 1 and LIRIS ), Eric Guerin , Hugo Schott ( INSA, Lyon and LIRIS )"
+ },
+ {
+  "id": "0051",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811116",
+  "title": "Dual Contouring of Signed Distance Data",
+  "authors": "Xiana Carrera , Ningna Wang ( Columbia University ), Christopher Batty ( University of Waterloo ), Oded Stein ( Technion and University of Southern California ), Silvia Sellan ( Columbia University )"
+ },
+ {
+  "id": "0052",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811388",
+  "title": "Dual Contouring over Expanded Cubes (DCx) for Zero-Level Set Extraction from Neural Unsigned Distance Functions",
+  "authors": "Qingchao Bao, Xuhui Chen ( Institute of Software, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Jingpeng Yin ( Dalian University of Technology ), Fei Hou , Wencheng Wang ( Institute of Software, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Hong Qin ( Stony Brook University ), Ying He ( Nanyang Technological University )"
+ },
+ {
+  "id": "0053",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811358",
+  "title": "Subgrid Marching Tetrahedra",
+  "authors": "Hossein Baktash ( Carnegie Mellon University ), Mark Gillespie ( Inria and University of Utah ), Keenan Crane ( Carnegie Mellon University and Roblox )"
+ },
+ {
+  "id": "0054",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811363",
+  "title": "AtomSlicer: Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF",
+  "authors": "Giovanni Cocco , Vincent Belle, Eric Garner, Sylvain Lefebvre , Xavier Chermain (Universite de Lorraine, CNRS, Inria, LORIA)"
+ },
+ {
+  "id": "0055",
+  "track": "TOG",
+  "doi": "10.1145/3778349",
+  "title": "FreeShell: A Context-Free 4D Printing Technique for Fabricating Complex 3D Triangle Mesh Shells",
+  "authors": "Chao Yuan, Shengqi Dang, Xuejiao Ma, Nan Cao ( Tongji University )"
+ },
+ {
+  "id": "0056",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811394",
+  "title": "Mechanical Cloaking of Halftoned Imagery",
+  "authors": "Jonas MartÃ­nez ( Inria ), Brisard Sebastien ( Aix Marseille Universite ), Kostas Danas (LMS, CNRS, Ecole Polytechnique), Eric Garner ( Inria ), Sid Kumar ( TU Delft ), Sylvain Lefebvre ( Inria )"
+ },
+ {
+  "id": "0057",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811075",
+  "title": "Shellular Metamaterial Design via Compact Electric Potential Parametrization",
+  "authors": "Tianyi Huang, Chang Liu, Bohan Wang ( National University of Singapore )"
+ },
+ {
+  "id": "0058",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811091",
+  "title": "DeepMill++: Neural Guidance Meets Rasterization for Efficient Accessibility Analysis",
+  "authors": "Fanchao Zhong , Yao Zhang, Guanze Xin ( Shandong University ), Peng-shuai Wang ( Peking University ), Lin Lu , Changhe Tu , Haisen Zhao ( Shandong University )"
+ },
+ {
+  "id": "0059",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811326",
+  "title": "Uniformly Deployable Kirigami on Arbitrary Planar Graphs",
+  "authors": "Aviv Segall , Jing Ren , Olga Sorkine-Hornung ( ETH Zurich )"
+ },
+ {
+  "id": "0060",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811127",
+  "title": "IsoGami: Rigid-Deployable Kirigami Materials From Isohedral Tilings",
+  "authors": "Guo Han, Juan Sebastian Montes Maestre, Logan Numerow, Ronan Hinchet, Stelian Coros , Bernhard Thomaszewski ( ETH Zurich )"
+ },
+ {
+  "id": "0061",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811316",
+  "title": "TwinPose: Person-Specific Subspaces for Multi-View 3D Pose Estimation",
+  "authors": "Wenwu Yang, Tianyi He, Jiwei Ding, Xun Wang, Rong Zhang ( Zhejiang Gongshang University ), Kun Zhou ( Zhejiang University )"
+ },
+ {
+  "id": "0062",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811070",
+  "title": "AMOR: Airborne Motion Reconstruction via Homotopy-Aware Trajectory Optimization",
+  "authors": "Chanha Kim , Jungdam Won ( Seoul National University )"
+ },
+ {
+  "id": "0063",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811039",
+  "title": "FLASHand: Feed-forward reLightable and Animatable Single-view Hand Reconstruction",
+  "authors": "Ling-Xiao Zhang, Lin Gao ( Institute of Computing Technology, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Wei-Hong He ( South China University of Technology ), Yu-Xuan Yang ( East China Normal University ), Yunbing Xing ( Institute of Computing Technology, Chinese Academy of Sciences ), Yu-Kun Lai ( Cardiff University ), Yiqiang Chen ( Institute of Computing Techno"
+ },
+ {
+  "id": "0064",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811134",
+  "title": "AGILE: Hand-object Interaction Reconstruction from Video via Agentic Generation",
+  "authors": "Jin-Chuan Shi *, Binhong Ye*, Tao Liu, Xiaoyang Liu, Yangjinhui Xu, Junzhe He, Zeju Li Hao Chen ( State Key Lab of CAD and CG, Zhejiang University ), Chunhua Shen ( State Key Lab of CAD and CG, Zhejiang University and Zhejiang University of Technology ), * Equal contribution"
+ },
+ {
+  "id": "0065",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811047",
+  "title": "EgoForce: Forearm-Guided Camera-Space 3D Hand Pose from a Monocular Egocentric Camera",
+  "authors": "Christen Millerdurai ( German Research Center for Artificial Intelligence (DFKI) ), Shaoxiang Wang ( German Research Center for Artificial Intelligence (DFKI) and Rhineland-Palatinate Technical University of Kaiserslautern-Landau ), Yaxu Xie ( German Research Center for Artificial Intelligence (DFKI) ), Vladislav Golyanik ( Max Planck Institute for Informatics ), Didier Stricker ( German Research "
+ },
+ {
+  "id": "0066",
+  "track": "TOG",
+  "doi": "10.1145/3807943",
+  "title": "OmniHands: Robust Motion Capture of Interactive Hands via A Versatile Transformer",
+  "authors": "Dixuan Lin ( Beijing Normal University and Tsinghua University ), Yuxiang Zhang, Mengcheng Li ( Tsinghua University ), Qi Yan, Qianying Wang ( Lenovo ), Yebin Liu ( Tsinghua University ), Wei Jing ( Lenovo ), Hongwen Zhang ( Beijing Normal University )"
+ },
+ {
+  "id": "0067",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811136",
+  "title": "Streaming of rendered content with adaptive frame rate and resolution",
+  "authors": "Yaru Liu , Joseph March , Rafal K. Mantiuk ( University of Cambridge )"
+ },
+ {
+  "id": "0068",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811369",
+  "title": "Gabor Fields: Orientation-Selective Level-of-Detail for Volume Rendering",
+  "authors": "Jorge Condor , Nicolai Hermann , Mehmet Ata Yurtsever, Piotr Didyk ( Universita della Svizzera italiana ) * Equal effort"
+ },
+ {
+  "id": "0069",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811072",
+  "title": "LightOpt: Lights Optimization for Real-time Rendering",
+  "authors": "Tuo Chen ( Tsinghua University ), Luyan Cao, Kui Wu ( LIGHTSPEED ), Shimin Hu ( Tsinghua University )"
+ },
+ {
+  "id": "0070",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811160",
+  "title": "DPF: Differentiable Polyphase Filtering for Large-Kernel Approximation",
+  "authors": "Zhe Cao, Zhizhen Wu ( State Key Lab of CAD and CG, Zhejiang University ), Zhonggui Chen ( Xiamen University ), Rui Wang Yuchi Huo ( State Key Lab of CAD and CG, Zhejiang University )"
+ },
+ {
+  "id": "0071",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811322",
+  "title": "Generalized Spherical Harmonics Products using Spherical Grids",
+  "authors": "Di An, Jiaqi Wu, Bowen Xu ( Tsinghua University ), Lingqi Yan ( Mohamed bin Zayed University of Artificial Intelligence ), Kun Xu ( Tsinghua University )"
+ },
+ {
+  "id": "0072",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811148",
+  "title": "GauSmoke: Hybrid Physics-Optical Gaussian Splatting for Sparse Smoke Reconstruction",
+  "authors": "Wenran Zhang, Yuxiang Cai ( Nankai University ), Letian Huang , Dongwei Ye, Jie Guo ( Nanjing University ), Bo Ren ( Nankai University )"
+ },
+ {
+  "id": "0073",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811188",
+  "title": "LagrangianSplats: Divergence-Free Transport of Gaussian Primitives for Fluid Reconstruction",
+  "authors": "Ningxiao Tao , Baoquan Chen Mengyu Chu ( Peking University )"
+ },
+ {
+  "id": "0074",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811315",
+  "title": "Fast VEM Fluid Simulation",
+  "authors": "Runze Zhang, Bo Ren ( Nankai University )"
+ },
+ {
+  "id": "0075",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811337",
+  "title": "DiffSurFlow: Efficient and Robust Differentiable Fluid Optimization via Surrogate Strategy on Flow Map",
+  "authors": "Yuhao Quan *, Hui Wang *, Weile Lian, Zhi Wang, Xubo Yang ( Shanghai Jiao Tong University ) * Equal contribution"
+ },
+ {
+  "id": "0076",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811230",
+  "title": "Generic Variational Spacetime Optimization of Vortex Core Manifolds",
+  "authors": "Xingdi Zhang , Peter Rautek , Markus Hadwiger ( KAUST )"
+ },
+ {
+  "id": "0077",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811399",
+  "title": "SegviGen: Repurposing 3D Generative Model for Part Segmentation",
+  "authors": "Lin Li* ( Renmin University of China ), Haoran Feng* ( Tsinghua University ), Zehuan Huang, Haohua Chen, Wenbo Nie, Shaohua Hou, Keqing Fan, Pan Hu ( Beihang University ), Sheng Wang, Buyu Li ( Bambu Lab ), Lu Sheng ( Beihang University ) * Equal Contribution"
+ },
+ {
+  "id": "0078",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811173",
+  "title": "SimArt: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
+  "authors": "Chuanrui Zhang ( ByteDance Seed and Nanyang Technological University ), Minghan Qin , Yuang Wang , Baifeng Xie, Hang Li ( ByteDance Seed ), Ziwei Wang ( Nanyang Technological University )"
+ },
+ {
+  "id": "0079",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811053",
+  "title": "Neural Cellular Automata: From Cells to Pixels",
+  "authors": "Ehsan Pajouheshgar , Yitao Xu , Ali Abbasi ( EPFL ), Alexander Mordvintsev ( Google Research ), Wenzel Jakob , Sabine SÃ¼sstrunk ( EPFL )"
+ },
+ {
+  "id": "0080",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811120",
+  "title": "PixTex: Consistent 3D Texturing via Pixel-Space Multi-View Diffusion",
+  "authors": "Yuqing Zhang ( State Key Lab of CAD and CG, Zhejiang University ), Yan-Pei Cao (VAST), Hao Xu Yiqian Wu Sirui Lin, Yuqing Wang ( State Key Lab of CAD and CG, Zhejiang University ), Ding Liang Yuan-Chen Guo (VAST), Xiaogang Jin ( State Key Lab of CAD and CG, Zhejiang University )"
+ },
+ {
+  "id": "0081",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811130",
+  "title": "Generative 3D Gaussians with Learned Density Control",
+  "authors": "Runjie Yan ( Institute for Interdisciplinary Information Sciences, Tsinghua University ), Yan-Pei Cao Peng Wang, Ding Liang, Yuan-Chen Guo (VAST)"
+ },
+ {
+  "id": "0082",
+  "track": "TOG",
+  "doi": "10.1145/3795693",
+  "title": "LLM-enhanced Scene Graph Learning for Household Rearrangement",
+  "authors": "Wenhao Li*, Zhiyuan Yu*, Qijin She*, Zhinan Yu, Yuqing Lan, Chenyang Zhu ( National University of Defense Technology ), Ruizhen Hu ( Shenzhen University ), Kai Xu ( National University of Defense Technology ) * Indicates Equal Contribution"
+ },
+ {
+  "id": "0083",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811347",
+  "title": "CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation Modeling",
+  "authors": "Yingrui Wu (MAIS, Institute of Automation, Chinese Academy of Sciences and School of Artificial Intelligence, University of Chinese Academy of Sciences ), Youkang Kong ( Tsinghua University ), Mingyang Zhao (SKLMS, Academy of Mathematics and Systems Science, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Weize Quan , Dong-Ming Yan (MAIS, Institute of Automation, Chine"
+ },
+ {
+  "id": "0084",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811124",
+  "title": "Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction",
+  "authors": "Hao Phung , Hadar Averbuch-Elor ( Cornell University )"
+ },
+ {
+  "id": "0085",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811210",
+  "title": "Toward Richer Material Generation via Procedural Data Enhancement",
+  "authors": "Yunchen Yu ( Cornell University and NVIDIA ), Jacob Munkberg , Jon Hasselgren , Chris Cummings ( NVIDIA ), Steve Marschner ( Cornell University and NVIDIA ), Andrea Weidlich ( NVIDIA )"
+ },
+ {
+  "id": "0086",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811080",
+  "title": "InfiniteDiffusion: Bridging Learned Fidelity and Procedural Utility for Open-World Terrain Generation",
+  "authors": "Alexander Goslin (Independent Researcher)"
+ },
+ {
+  "id": "0087",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811317",
+  "title": "RCGP: Resource Contracts for Graphics Programming",
+  "authors": "Venkataram Sivaram ( MIT CSAIL ), Sai Praveen Bangaru ( NVIDIA ), Ravi Ramamoorthi , Tzu-Mao Li ( University of California San Diego ), Jonathan Ragan-Kelley , Fredo Durand ( MIT CSAIL )"
+ },
+ {
+  "id": "0088",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811344",
+  "title": "Nexus: Native Mesh Generation with Diffusion",
+  "authors": "Hanxiao Wang ( Institute of Automation, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Ying-Tian Liu, Yuan-Chen Guo (VAST), Qi-Yuan Feng ( Tsinghua University ), Zi-Xin Zou, Ding Liang (VAST), Biao Zhang ( Xiâ€™an Jiaotong University ), Yan-Pei Cao (VAST)"
+ },
+ {
+  "id": "0089",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811309",
+  "title": "Matern Noise for Triangulation-Agnostic Flow Matching on Meshes",
+  "authors": "Tianshu Kuai ( University of Montreal & Mila ), Arman Maesumi , Daniel Ritchie ( Brown University ), Noam Aigerman ( University of Montreal & Mila )"
+ },
+ {
+  "id": "0090",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811362",
+  "title": "Tempo3D: Efficient Temporal-Aware Fine-Tuning and Multi-View Latent Aggregation for 3D Generation",
+  "authors": "Huizhi Zhu, Jiongming Qin ( Wuhan University ), Yusen Wang (DFRD, Dongfeng Motor Corporation Research & Development Institute), Chunxia Xiao ( Wuhan University )"
+ },
+ {
+  "id": "0091",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811045",
+  "title": "PEGAsus: 3D Personalization of Geometry and Appearance",
+  "authors": "Jingyu Hu ( The Chinese University of Hong Kong ), Bin Hu ( The University of Hong Kong ), Ka-Hei Hui ( Autodesk Research ), Haipeng Li ( The Hong Kong University of Science and Technology ), Zhengzhe Liu ( Lingnan University ), Daniel Cohen-Or ( Tel Aviv University ), Chi-Wing Fu ( The Chinese University of Hong Kong )"
+ },
+ {
+  "id": "0092",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811297",
+  "title": "AniGen: Unified S³ Fields for Animatable 3D Asset Generation",
+  "authors": "Yi-Hua Huang ( The University of Hong Kong ), Zi-Xin Zou (VAST), Yuting He ( The Chinese University of Hong Kong ), Chirui Chang ( The University of Hong Kong ), Cheng-Feng Pu ( Tsinghua University ), Ziyi Yang ( The University of Hong Kong ), Yuan-Chen Guo, Yan-Pei Cao (VAST), Xiaojuan Qi ( The University of Hong Kong )"
+ },
+ {
+  "id": "0093",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811195",
+  "title": "MeshFlow: Mesh Generation with Equivariant Flow Matching",
+  "authors": "Qi Sun ( City University of Hong Kong ), Kiyohiro Nakayama ( Stanford University ), Jing Nathan Yan ( Cornell Tech ), Qixing Huang ( The University of Texas at Austin ), Alexander Rush ( Cornell Tech ), Leonidas Guibas , Gordon Wetzstein ( Stanford University ), Jing Liao ( City University of Hong Kong ), Guandao Yang ( The University of Texas at Austin )"
+ },
+ {
+  "id": "0094",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811286",
+  "title": "Strips as Tokens: Artist Mesh Generation with Native UV Segmentation",
+  "authors": "Rui Xu *, Dafei Qin * ( The University of Hong Kong and Deemos Technology Co., Ltd., ), Kaichun Qiao ( ShanghaiTech University and Deemos Technology Co., Ltd., ), Qiujie Dong ( Shandong University ), Huaijin Pi ( The University of Hong Kong ), Qixuan Zhang Longwen Zhang ( ShanghaiTech University and Deemos Technology Co., Ltd., ), Lan Xu , Jingyi Yu ( ShanghaiTech University ), Wenping Wang ( Texa"
+ },
+ {
+  "id": "0095",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811193",
+  "title": "MTPano: Multi-Task Panoramic Scene Understanding via Label-Free Integration of Dense Prediction Priors",
+  "authors": "Jingdong Zhang ( Texas A&M University ), Xiaohang Zhan , Lingzhi Zhang , Yizhou Wang ( Adobe ), Zhengming Yu , Jionghao Wang , Wenping Wang , Xin Li ( Texas A&M University )"
+ },
+ {
+  "id": "0096",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811112",
+  "title": "SmoothMotionVectors: Optimizing Your Content for Video Codecs in Free View Video Compression",
+  "authors": "Mingyang Song ( Disney Research Studios and ETH Zurich ), Yang Zhang ( Disney Research Studios ), Siyu Tang ( ETH Zurich ), Tunc Ozan Aydin ( Disney Research Studios )"
+ },
+ {
+  "id": "0097",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811058",
+  "title": "CAGS: Color-Adaptive Volumetric Video Streaming with Dynamic 3D Gaussian Splatting",
+  "authors": "Daheng Yin ( Simon Fraser University ), Yili Jin ( McGill University and Simon Fraser University ), Jianxin Shi ( Nankai University and Simon Fraser University ), Isaac Ding, Miao Zhang ( Simon Fraser University ), Fangxin Wang ( The Chinese University of Hong Kong ), Zhaowu Huang ( Fuzhou University and Southeast University ), Cong Zhang, Jiangchuan Liu ( Simon Fraser University ), Fang Dong ( So"
+ },
+ {
+  "id": "0098",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811079",
+  "title": "TSMC: Time-varying 4D Scene Mesh Compression",
+  "authors": "Guodong Chen ( Northeastern University ), Libor Vasa ( University of West Bohemia ), Amrita Mazumdar ( NVIDIA ), Mallesham Dasari ( Northeastern University )"
+ },
+ {
+  "id": "0099",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811099",
+  "title": "Sparse-to-Complete: From Sparse Image Captures to Complete 3D Scenes",
+  "authors": "Yiyang Shen ( State Key Lab of CAD and CG, Zhejiang University ), Yin Yang ( University of Utah ), Kun Zhou , Tianjia Shao ( State Key Lab of CAD and CG, Zhejiang University and Hangzhou Research Institute of Holographic and AI Technology)"
+ },
+ {
+  "id": "0100",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3820375",
+  "title": "Articulate That Object Part (ATOP): 3D Part Articulation from Text and via Motion Personalization",
+  "authors": "Aditya Vora , Sauradip Nag, Kai Wang, Hao (Richard) Zhang ( Simon Fraser University )"
+ },
+ {
+  "id": "0101",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811331",
+  "title": "Explicit flows for implicit surfaces",
+  "authors": "Camille Buonomo , Julie Digne ( CNRS ), Raphaelle Chaine ( Universite Lyon 1 )"
+ },
+ {
+  "id": "0102",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811353",
+  "title": "Physics-inspired procedural texturing of extremely deformable surfaces",
+  "authors": "Aleksei Kalinov , Mickael Ly , Christian Hafner , Chris Wojtan ( Institute of Science and Technology Austria (ISTA) )"
+ },
+ {
+  "id": "0103",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811085",
+  "title": "Graphical X Splatting (GraphiXS): A Graphical Model for 4D Gaussian Splatting under Uncertainty",
+  "authors": "Doga YÄ±lmaz ( University College London ), Jialin Zhu ( Baidu Inc. ), Deshan Gong ( The University of Hong Kong ), He Wang ( University College London )"
+ },
+ {
+  "id": "0104",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811401",
+  "title": "Surface Power Diagrams for Knit Singularity Placement",
+  "authors": "Rahul Mitra *, Matteo Couplet *, Ruichen Liu ( Boston University ), Jonathan Ng, Ruza Markov, Will Samosir ( VARIANT3D ), Megan Hofmann ( Northeastern University ), Edward Chien ( Boston University ) * Both authors contributed equally to this research"
+ },
+ {
+  "id": "0105",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811055",
+  "title": "Learning Sewing Patterns via Latent Flow Matching of Implicit Fields",
+  "authors": "Cong Cao * ( MBZUAI ), Ren Li * ( MBZUAI and SUSTECH ), Corentin Dumery ( EPFL ), Hao Li ( Pinscreen and MBZUAI ) * Equal contribution"
+ },
+ {
+  "id": "0106",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811166",
+  "title": "B-repLer: Language-guided Editing of CAD Models",
+  "authors": "Yilin Liu , Niladri Shekhar Dutt ( University College London ), Changjian Li ( University of Edinburgh ), Niloy Mitra ( University College London and Adobe Research )"
+ },
+ {
+  "id": "0107",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811113",
+  "title": "Spatio-Temporal Control Variates with ReSTIR for Real-Time Rendering",
+  "authors": "Zhong Shi , Cunhao Wu ( Tsinghua University ), Lifan Wu ( NVIDIA ), Kun Xu ( Tsinghua University )"
+ },
+ {
+  "id": "0108",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811359",
+  "title": "Lifting Lines and Tone: Image-space Stylization in Path-space",
+  "authors": "Rex West ( Aoyama Gakuin University ), Sayan Mukherjee ( The University of Tokyo ), Yonghao Yue ( Aoyama Gakuin University )"
+ },
+ {
+  "id": "0109",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811311",
+  "title": "Bounding Stratified Bernoulli Impulses for Ray Marching Gaussian Process Implicit Surfaces",
+  "authors": "Junjie Chen, Zhimin Fan ( Nanjing University ), Ling-Qi Yan ( Mohamed bin Zayed University of Artificial Intelligence ), Junqiu Zhu ( Shandong University ), Yanwen Guo ( Nanjing University ), Kun Zhou ( Zhejiang University ), Jie Guo ( Nanjing University )"
+ },
+ {
+  "id": "0110",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811285",
+  "title": "ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models",
+  "authors": "Rui Xu , Jiepeng Wang ( The University of Hong Kong ), Hao Pan ( Microsoft Research Asia and Tsinghua University ), Yang Liu , Xin Tong ( Microsoft Research Asia ), Shiqing Xin , Changhe Tu ( Shandong University ), Taku Komura ( The University of Hong Kong ), Wenping Wang ( Texas A&M University )"
+ },
+ {
+  "id": "0111",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811040",
+  "title": "Autoregressive B-Rep Shape Generation with Parametric Surfaces",
+  "authors": "Dafei Qin , Rui Xu ( The University of Hong Kong ), Zeyu Shen ( University of Chinese Academy of Sciences ), Kaichun Qiao , Hongyang Lin , Qixuan Zhang ( ShanghaiTech University ), Huaijin Pi ( The University of Hong Kong ), Lan Xu , Jingyi Yu ( ShanghaiTech University ), Wenping Wang ( Texas A&M University ), Taku Komura ( The University of Hong Kong )"
+ },
+ {
+  "id": "0112",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811333",
+  "title": "GMT: A Geometric Multigrid Transformer Solver for Microstructure Homogenization",
+  "authors": "Yu Xing ( Shandong University ), Yang Liu ( Microsoft Research Asia ), Tianyang Xue ( The University of Hong Kong ), Lin Lu ( Shandong University )"
+ },
+ {
+  "id": "0113",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811348",
+  "title": "SQuadGen: Generating Simple Quad Layouts via Chart Distance Fields",
+  "authors": "Youkang Kong ( Tsinghua University and Microsoft Research Asia ), Yang Liu , Yue Dong , Xin Tong , Heung-Yeung Shum ( Microsoft Research Asia )"
+ },
+ {
+  "id": "0114",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811087",
+  "title": "C0 Generalized Coons Volumes over Arbitrary Polyhedra",
+  "authors": "Kaikai Qin, Zeqi Ge, Peter Salvi, Chenhao Ying, Huibiao Wen, Kepeng Xu ( ), ( ), ( ), ( ), Shiqing Xin ( Shandong University ), Chongyang Deng ( )"
+ },
+ {
+  "id": "0115",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811291",
+  "title": "Structural MAT: Clean and Scalable Medial Axis Simplification via Explicit Surface Correspondence",
+  "authors": "Pengfei Wang, Shuangmin Chen, ( ), ( ), Dong-Ming Yan (MAIS, Institute of Automation, Chinese Academy of Sciences and School of Artificial Intelligence, University of Chinese Academy of Sciences ), Ying He ( ), Shiqing Xin , Changhe Tu ( Shandong University ), Wenping Wang ( Texas A&M University )"
+ },
+ {
+  "id": "0116",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811300",
+  "title": "PR-Cage: Progressive Feasibility Relaxation for Tight Bounding Cage Generation",
+  "authors": "Huibiao Wen ( Shandong University and University of Health and Rehabilitation Sciences ), Kaikai Qin ( Hangzhou Dianzi University ), Xinxin Su (Shandong Huayun Technology Co., Ltd.), Jingcheng Mei ( HoteamSoft ), Shuangmin Chen ( Qingdao University of Science and Technology and Shandong Key Laboratory of Deep Sea Equipment Intelligent Networking), Chongyang Deng ( Hangzhou Dianzi University ), Cha"
+ },
+ {
+  "id": "0117",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811368",
+  "title": "Implicit Minimal Surfaces for Bijective Correspondences",
+  "authors": "Etienne Corman (Universite de Lorraine, CNRS, Inria, LORIA ), ( ), ( ), Yousuf Soliman ( Side Effects Software ), Robin Magnet ( Inria, Universite Paris Cite ), Mark Gillespie ( Inria and University of Utah )"
+ },
+ {
+  "id": "0118",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811370",
+  "title": "Constant Mean Curvature Surfaces from Discrete Harmonic Maps",
+  "authors": "Yousuf Soliman ( Side Effects Software ), Peter Schroder ( University of Bonn and Caltech ), Ulrich Pinkall ( TU Berlin )"
+ },
+ {
+  "id": "0119",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811189",
+  "title": "Fast Sparse Matrix Permutation for Mesh-Based Direct Solvers",
+  "authors": "Behrooz Zarebavani * ( University of Toronto ), Ahmed H. Mahmoud *, Ana Dodik ( Massachusetts Institute of Technology ), Changcheng Yuan ( Texas A&M University ), Serban D. Porumbescu , John D. Owens ( University of California, Davis ), Maryam Mehri Dehnavi ( University of Toronto and NVIDIA Research ), Justin Solomon ( Massachusetts Institute of Technology ) * indicate joint 1st author"
+ },
+ {
+  "id": "0120",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811371",
+  "title": "Iskra: A System for Inverse Geometry Processing",
+  "authors": "Ana Dodik , Ahmed H. Mahmoud , Justin Solomon ( Massachusetts Institute of Technology )"
+ },
+ {
+  "id": "0121",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811314",
+  "title": "Schrodinger Bridges on Discretized Geometric Domains",
+  "authors": "Leticia Mattos Da Silva , Mohammad Sina Nabizadeh , Justin Solomon ( Massachusetts Institute of Technology )"
+ },
+ {
+  "id": "0122",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811354",
+  "title": "Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance",
+  "authors": "Soojin Choi , Seokhyeon Hong , Chaelin Kim , Junghyun Nam , Junhyuk Jeon , Junyong Noh ( Visual Media Lab, KAIST )"
+ },
+ {
+  "id": "0123",
+  "track": "SIG",
+  "doi": "10.1145/3799902.3811205",
+  "title": "Stylized Text-to-Motion Generation via Hypernetwork-Driven Low-Rank Adaptation",
+  "authors": "Junhyuk Jeon *, Seokhyeon Hong *, Junyong Noh ( Visual Media Lab, KAIST ) * Equal contribution"
+ },
+ {
+  "id": "0124",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811360",
+  "title": "StyleID: A Perception-Aware Dataset and Metric for Stylization-Agnostic Facial Identity Recognition",
+  "authors": "Kwan Yun , Changmin Lee, Ayeong Jeong, Youngseo Kim, Seungmi Lee, Junyong Noh ( Visual Media Lab, KAIST )"
+ },
+ {
+  "id": "0125",
+  "track": "SIG/TOG",
+  "doi": "10.1145/3811312",
+  "title": "Mixwell: Sharp 2D Fluid Brushes for Progressive Physics-Based Mixing",
+  "authors": "Doug L. James ( Stanford University ), Ethan James (Independent Researcher)"
+ }
+]

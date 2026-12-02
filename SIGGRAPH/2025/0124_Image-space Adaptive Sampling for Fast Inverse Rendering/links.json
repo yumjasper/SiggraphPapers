@@ -1,0 +1,22 @@
+{
+  "id": "0124",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Image-space Adaptive Sampling for Fast Inverse Rendering",
+  "authors": "Kai Yan ( University of California Irvine ), Cheng Zhang , Sebastien Speierer ( Meta Reality Labs Research ), Guangyan Cai ( University of California Irvine ), Yufeng Zhu , Zhao Dong ( Meta Reality Labs Research ), Shuang Zhao ( University of California Irvine )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730627"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://guangyancai.me/publication/yan-image-space-2025/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://shuangz.com/publications.htm"
+    }
+  ]
+}

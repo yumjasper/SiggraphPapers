@@ -1,0 +1,22 @@
+{
+  "id": "0008",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Efficient Multiscale Lanczos Eigenpair Extraction",
+  "authors": "Theo Braune ( Adobe Research and LIX, Ecole Polytechnique, ), Jeremie Dumas , Jean-Marc Thiery ( Adobe Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811367"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://theofbraune.github.io/blog/publications/projects/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://theofbraune.github.io/blog/publications/projects/index.html"
+    }
+  ]
+}

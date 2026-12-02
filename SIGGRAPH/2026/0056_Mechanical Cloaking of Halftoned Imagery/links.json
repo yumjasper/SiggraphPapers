@@ -1,0 +1,30 @@
+{
+  "id": "0056",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Mechanical Cloaking of Halftoned Imagery",
+  "authors": "Jonas MartÃ­nez ( Inria ), \nBrisard Sebastien \n( Aix Marseille Universite ), \nKostas Danas\n(LMS, CNRS, Ecole Polytechnique), \nEric Garner \n( Inria ), Sid Kumar ( TU Delft ), Sylvain Lefebvre ( Inria )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811394"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://hal.science/hal-05669445v1"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://hal.science/hal-05669445v1"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.youtube.com/watch?v=vjE0_ofYhMw"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/jonasmb/halftone-mech-cloak"
+    }
+  ]
+}

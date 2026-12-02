@@ -1,0 +1,22 @@
+{
+  "id": "0055",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "HoloChrome: Polychromatic Illumination for Speckle Reduction in Holographic Near-Eye Displays",
+  "authors": "Florian Schiffers ( Northwestern University and Meta Reality Labs ), \nGrace Kuo, \nNathan Matsuda, \nDouglas Lanman, Oliver Cossairt ( Meta Reality Labs )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3732935"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2410.24144"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2410.24144"
+    }
+  ]
+}

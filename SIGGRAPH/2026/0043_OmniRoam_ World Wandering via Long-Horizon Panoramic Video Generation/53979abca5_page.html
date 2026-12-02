@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniRoam</title>
+  <meta name="description" content="OmniRoam: A controllable panoramic video generation framework enabling long-horizon scene wandering with rich per-frame coverage and inherent consistency.">
+
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://kit.fontawesome.com/766b4d68b2.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+
+  <link rel="stylesheet" href="style.css?v=20260802f">
+  <script type="module" src="/shared/project-analytics.js"></script>
+</head>
+<body>
+
+  <!-- ==================== NAV BAR ==================== -->
+  <nav id="navbar">
+    <div class="nav-float">
+      <a href="#hero" class="nav-logo-circle">
+        <img src="res/images/logo.png" alt="OmniRoam" class="nav-logo-img">
+      </a>
+      <div class="nav-pill" id="nav-pill">
+        <div class="nav-pill-glow" id="nav-pill-glow"></div>
+        <div class="nav-links">
+          <a href="#presentation">Presentation</a>
+          <a href="#studio">Studio</a>
+          <a href="#overview">Overview</a>
+          <a href="#preview-results">Visualization</a>
+          <a href="#method">Method</a>
+          <a href="#loop-consistency">Metrics</a>
+          <a href="#extensions">Extensions</a>
+        </div>
+        <button id="mobile-menu-toggle" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#presentation">Presentation</a>
+      <a href="#studio">Studio</a>
+      <a href="#overview">Overview</a>
+      <a href="#preview-results">Visualization</a>
+      <a href="#method">Method</a>
+      <a href="#loop-consistency">Metrics</a>
+      <a href="#extensions">Extensions</a>
+      <div class="mobile-menu-actions">
+        <a href="https://arxiv.org/abs/2603.30045" target="_blank" class="glass-btn"><i class="fa-solid fa-file-lines"></i> Paper</a>
+        <a href="https://github.com/yuhengliu02/OmniRoam" target="_blank" class="glass-btn"><i class="fa-brands fa-github"></i> Code</a>
+        <a href="https://huggingface.co/Yuheng02/OmniRoam" target="_blank" class="glass-btn"><i class="fa-solid fa-cube"></i> Models</a>
+        <a href="https://youtu.be/JDR5lGxArgs" target="_blank" class="glass-btn"><i class="fa-brands fa-youtube"></i> Youtube</a>
+        <a href="https://youtu.be/DqjE-Ur3LNk?si=9txr6PR40l-Nyo9p" target="_blank" rel="noopener noreferrer" class="glass-btn"><i class="fa-solid fa-person-chalkboard"></i> Presentation</a>
+        <a href="../../images/posters/OmniRoam_poster_244x122cm_v2.pdf" target="_blank" rel="noopener noreferrer" class="glass-btn"><i class="fa-solid fa-image"></i> Poster</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO / BANNER ==================== -->
+  <section id="hero">
+    <canvas id="ripple-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-left" id="hero-left">
+        <h1 class="hero-title">
+          <span class="hero-venue">S I G G R A P H  2 0 2 6</span>
+          <span class="hero-title-main">OmniRoam</span>
+          <span class="hero-title-sub">World Wandering via Long-Horizon Panoramic Video Generation</span>
+        </h1>
+        <p class="hero-authors">
+          <a href="https://yuheng.ink/" target="_blank">Yuheng Liu</a><sup>1</sup>, <a href="https://linxin0.github.io/" target="_blank">Xin Lin</a><sup>2</sup>, <a href="https://shinke-li.github.io/" target="_blank">Xinke Li</a><sup>3<span class="corresponding-author-mark" role="img" aria-label="Corresponding author" title="Corresponding author">&#9993;</span></sup>, Baihan Yang<sup>2</sup>, <a href="https://cwchenwang.github.io/" target="_blank">Chen Wang</a><sup>4</sup>, <a href="https://www.kalyans.org/" target="_blank">Kalyan Sunkavalli</a><sup>5</sup>, <a href="https://yannickhold.com/" target="_blank">Yannick Hold-Geoffroy</a><sup>5</sup>, <a href="https://research.adobe.com/person/hao-tan/" target="_blank">Hao Tan</a><sup>5</sup>, <a href="https://kai-46.github.io/website/" target="_blank">Kai Zhang</a><sup>5</sup>, <a href="https://xhx.github.io/" target="_blank">Xiaohui Xie</a><sup>1*</sup>, <a href="https://vivianszf.github.io/" target="_blank">Zifan Shi</a><sup>5*</sup>, <a href="https://yiweihu.netlify.app/" target="_blank">Yiwei Hu</a><sup>5*</sup>
+        </p>
+        <p class="hero-affiliations">
+          <sup>1</sup>UC Irvine &nbsp;&nbsp; <sup>2</sup>UC San Diego &nbsp;&nbsp; <sup>3</sup>City University of Hong Kong &nbsp;&nbsp; <sup>4</sup>University of Pennsylvania &nbsp;&nbsp; <sup>5</sup>Adobe Research
+        </p>
+        <div class="hero-buttons">
+          <a href="https://arxiv.org/abs/2603.30045" target="_blank" class="glass-btn hero-btn"><i class="fa-solid fa-file-lines"></i> Paper</a>
+          <a href="https://github.com/yuhengliu02/OmniRoam" target="_blank" class="glass-btn hero-btn"><i class="fa-brands fa-github"></i> Code</a>
+          <a href="https://huggingface.co/Yuheng02/OmniRoam" target="_blank" class="glass-btn hero-btn"><i class="fa-solid fa-cube"></i> Models</a>
+          <a href="https://youtu.be/JDR5lGxArgs" target="_blank" class="glass-btn hero-btn"><i class="fa-brands fa-youtube"></i> Youtube</a>
+          <a href="https://youtu.be/DqjE-Ur3LNk?si=9txr6PR40l-Nyo9p" target="_blank" rel="noopener noreferrer" class="glass-btn hero-btn"><i class="fa-solid fa-person-chalkboard"></i> Presentation</a>
+          <a href="../../images/posters/OmniRoam_poster_244x122cm_v2.pdf" target="_blank" rel="noopener noreferrer" class="glass-btn hero-btn"><i class="fa-solid fa-image"></i> Poster</a>
+        </div>
+      </div>
+      <div class="hero-right" id="hero-right">
+        <div id="sphere-container"></div>
+      </div>
+    </div>
+    <div class="scroll-hint" id="scroll-hint">
+      <span>Scroll to explore</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Panoramic Video Modal -->
+  <div id="pano-modal" class="pano-modal">
+    <div class="pano-modal-backdrop"></div>
+    <div class="pano-modal-content" id="pano-modal-content">
+      <div class="pano-drag-hint" id="pano-drag-hint">
+        <i class="fa-solid fa-hand-pointer"></i>
+        <span>Drag to look around</span>
+      </div>
+      <a-scene id="pano-scene" embedded vr-mode-ui="enabled: false" loading-screen="enabled: false">
+        <a-videosphere id="pano-videosphere" rotation="0 180 0"></a-videosphere>
+        <a-entity id="pano-yaw-rig" rotation="0 -90 0">
+          <a-camera
+            id="pano-camera"
+            look-controls="reverseMouseDrag: false; touchEnabled: true"
+            wasd-controls="enabled: false"></a-camera>
+        </a-entity>
+      </a-scene>
+    </div>
+    <button id="pano-close" class="glass-btn pano-close-btn">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- ==================== PRESENTATION ==================== -->
+  <section id="presentation" class="section section-alt">
+    <div class="section-container">
+      <h2 class="section-title">Presentation</h2>
+      <p class="section-subtitle">Watch the OmniRoam presentation from SIGGRAPH 2026.</p>
+      <div class="presentation-video">
+        <iframe
+          src="https://www.youtube.com/embed/DqjE-Ur3LNk?si=9txr6PR40l-Nyo9p"
+          title="OmniRoam presentation"
+          loading="lazy"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OMNIROAM STUDIO ==================== -->
+  <section id="studio" class="section">
+    <div class="section-container">
+      <h2 class="section-title">OmniRoam Studio</h2>
+      <p class="section-subtitle">Experience panoramic video generation in action</p>
+      <div class="studio-layout">
+        <div class="studio-selector">
+          <button class="glass-btn studio-tab active" data-studio="preview">
+            <i class="fa-solid fa-eye"></i>
+            <span>Preview-stage Generation</span>
+          </button>
+          <button class="glass-btn studio-tab" data-studio="full">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Full-pipeline Generation</span>
+          </button>
+          <button class="glass-btn studio-tab" data-studio="realtime">
+            <i class="fa-solid fa-bolt"></i>
+            <span>Real-time Generation</span>
+          </button>
+          <a href="https://github.com/yuhengliu02/OmniRoam/tree/main/Studio" target="_blank" class="studio-cta-btn">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Try Our Studio</span>
+          </a>
+        </div>
+        <div class="studio-video-wrapper">
+          <div class="studio-video-container">
+            <video class="studio-video active" data-studio-video="preview" src="res/studio-videos/preview.mp4" autoplay loop muted playsinline></video>
+            <video class="studio-video" data-studio-video="full" src="res/studio-videos/full.mp4" loop muted playsinline></video>
+            <video class="studio-video" data-studio-video="realtime" src="res/studio-videos/realtime.mp4" loop muted playsinline></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OVERVIEW ==================== -->
+  <section id="overview" class="section section-alt">
+    <div class="section-container">
+      <h2 class="section-title">Overview</h2>
+      <div class="overview-layout">
+        <div class="overview-text">
+          <h3>Abstract</h3>
+          <p>
+            Modeling scenes using video generation models has garnered growing research interest in recent years. However, most existing approaches rely on perspective video models that synthesize only limited observations of a scene, leading to issues of completeness and global consistency.
+            We propose <strong>OmniRoam</strong>, a controllable panoramic video generation framework that exploits the rich per-frame scene coverage and inherent long-term spatial and temporal consistency of panoramic representation, enabling long-horizon scene wandering. Our framework begins with a <em>preview</em> stage, where a trajectory-controlled video generation model creates a quick overview of the scene from a given input image or video. Then, in the <em>refine</em> stage, this video is temporally extended and spatially upsampled to produce long-range, high-resolution videos, thus enabling high-fidelity world wandering.
+            To train our model, we introduce two panoramic video datasets that incorporate both synthetic and real-world captured videos. Experiments show that our framework consistently outperforms state-of-the-art methods in terms of visual quality, controllability, and long-term scene consistency, both qualitatively and quantitatively. We further showcase several extensions of this framework, including real-time video generation and 3D reconstruction.
+          </p>
+        </div>
+        <div class="overview-image">
+          <div class="overview-image-card">
+            <img src="res/images/teaser.jpg" alt="OmniRoam Teaser" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PREVIEW STAGE RESULTS ==================== -->
+  <section id="preview-results" class="section section-dark">
+    <div class="section-container">
+      <h2 class="section-title light">Preview Stage Results</h2>
+      <p class="section-subtitle light">
+        Given an input image or video along with a camera trajectory, the preview stage generates an 81-frame panoramic video at 480 &times; 960 resolution.
+      </p>
+      <div class="stage-carousel">
+        <button class="glass-btn stage-nav-btn stage-prev" data-target="preview">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="stage-canvas-wrap" id="preview-canvas-wrap"></div>
+        <button class="glass-btn stage-nav-btn stage-next" data-target="preview">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="stage-trajectory-wrap" id="preview-trajectory-wrap">
+        <span class="trajectory-label" id="preview-trajectory-label">Forward</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REFINE STAGE RESULTS ==================== -->
+  <section id="refine-results" class="section section-dark">
+    <div class="section-container">
+      <h2 class="section-title light">Refine Stage Results</h2>
+      <p class="section-subtitle light">
+        The refine stage temporally extends and spatially upsamples the preview output, producing 641-frame panoramic videos at 720 &times; 1440 resolution for high-fidelity scene wandering.
+      </p>
+      <div class="stage-carousel">
+        <button class="glass-btn stage-nav-btn stage-prev" data-target="refine">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="stage-canvas-wrap" id="refine-canvas-wrap"></div>
+        <button class="glass-btn stage-nav-btn stage-next" data-target="refine">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="stage-trajectory-wrap" id="refine-trajectory-wrap">
+        <span class="trajectory-label" id="refine-trajectory-label">Forward</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== METHOD ==================== -->
+  <section id="method" class="section">
+    <div class="section-container">
+      <h2 class="section-title">How Preview and Refine Stages Work</h2>
+      <div class="method-image">
+        <img src="res/images/method.png" alt="OmniRoam Method Overview" loading="lazy">
+      </div>
+      <div class="method-description">
+        <p>
+          OmniRoam utilizes a two-stage global-to-local pipeline for long-horizon panoramic video generation. The Preview Stage rapidly constructs a mid-resolution, accelerated overview by decoupling trajectory conditioning into orthogonal flow (direction) and scale (speed) components. The Refine Stage then transforms this preview into a high-fidelity, normal-speed video by using scale alignment and visibility masks as structural guidance to segmentally perform both temporal extension and spatial upsampling.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOOP CONSISTENCY ==================== -->
+  <section id="loop-consistency" class="section section-alt">
+    <div class="section-container">
+      <h2 class="section-title">Loop Consistency</h2>
+
+      <div class="loop-section">
+        <h3 class="loop-subtitle">Why Loop Consistency Matters</h3>
+        <p>
+          When a camera traverses a closed-loop trajectory and returns to its starting point, the final frames of the generated panoramic video must seamlessly match the initial frame. This principle of loop consistency is essential for evaluating long-horizon video generation, as it explicitly ensures strict spatial and temporal coherence across the entire sequence and prevents structural drift during extended scene exploration.
+        </p>
+      </div>
+
+      <div class="loop-section">
+        <h3 class="loop-subtitle">Quantitative Results</h3>
+        <div class="loop-result-image">
+          <img src="res/images/loop-consistency.png" alt="Loop Consistency Results" loading="lazy">
+        </div>
+        <p class="caption">CLIP Similarity over Loop Trajectories. We show temporal CLIP similarity to the first frame under loop trajectories for long-horizon generation (641 frames). Our method shows the expected trend: similarity decreases as the camera moves away and recovers as the trajectory closes the loop; whereas (a) the autoregressive variant exhibits a largely monotonic decline (drift from the initial view) and (b) the perspective-video variant shows weaker recovery with noticeable structural degradation. Representative frames are shown alongside the curves.</p>
+      </div>
+
+      <div class="loop-section">
+        <h3 class="loop-subtitle">Visual Comparison</h3>
+        <div class="comparison-grid">
+          <div class="comparison-pair">
+            <h4>Autoregressive vs. Ours</h4>
+            <div class="comparison-videos">
+              <div class="comparison-video-item">
+                <p class="comparison-label">Autoregressive</p>
+                <div class="comparison-video-wrapper">
+                  <video src="res/loop-consistency-videos/autogressive.mp4" autoplay loop muted playsinline></video>
+                  <button class="glass-btn perspective-toggle-btn" data-video="res/loop-consistency-videos/autogressive.mp4" title="Switch to perspective view">
+                    <i class="fa-solid fa-vr-cardboard"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="comparison-video-item">
+                <p class="comparison-label">Ours</p>
+                <div class="comparison-video-wrapper">
+                  <video src="res/loop-consistency-videos/ours1.mp4" autoplay loop muted playsinline></video>
+                  <button class="glass-btn perspective-toggle-btn" data-video="res/loop-consistency-videos/ours1.mp4" title="Switch to perspective view">
+                    <i class="fa-solid fa-vr-cardboard"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comparison-pair">
+            <h4>Perspective vs. Ours</h4>
+            <div class="comparison-videos">
+              <div class="comparison-video-item">
+                <p class="comparison-label">Perspective</p>
+                <div class="comparison-video-wrapper">
+                  <video src="res/loop-consistency-videos/perspective.mp4" autoplay loop muted playsinline></video>
+                </div>
+              </div>
+              <div class="comparison-video-item">
+                <p class="comparison-label">Ours</p>
+                <div class="comparison-video-wrapper comparison-perspective-embed">
+                  <!-- Inline perspective (ERP → view inside sphere); 16:9 frame; button opens full modal -->
+                  <a-scene
+                    class="comparison-inline-pano-scene"
+                    embedded
+                    vr-mode-ui="enabled: false"
+                    loading-screen="enabled: false"
+                    renderer="antialias: true; alpha: false">
+                    <a-assets>
+                      <video
+                        id="comparison-embed-ours2-erp"
+                        src="res/loop-consistency-videos/ours2.mp4"
+                        autoplay
+                        loop
+                        muted
+                        playsinline
+                        preload="auto"
+                        crossorigin="anonymous"
+                        webkit-playsinline></video>
+                    </a-assets>
+                    <a-videosphere src="#comparison-embed-ours2-erp" rotation="0 180 0"></a-videosphere>
+                    <!-- Parent rig carries default yaw; look-controls must not wipe this (camera alone was ignored) -->
+                    <a-entity id="comparison-embed-yaw-rig" rotation="0 -90 0">
+                      <a-camera
+                        id="comparison-embed-camera"
+                        look-controls="reverseMouseDrag: false; touchEnabled: true"
+                        wasd-controls="enabled: false"
+                        camera="fov: 72"></a-camera>
+                    </a-entity>
+                  </a-scene>
+                  <button type="button" class="glass-btn perspective-toggle-btn" data-video="res/loop-consistency-videos/ours2.mp4" title="Open full perspective view">
+                    <i class="fa-solid fa-vr-cardboard"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== QUANTITATIVE RESULTS ==================== -->
+  <section id="quantitative" class="section">
+    <div class="section-container">
+      <h2 class="section-title">Quantitative Results</h2>
+      <div class="tables-grid">
+        <div class="table-item">
+          <img src="res/images/table1.png" alt="Quantitative Results Table 1" loading="lazy">
+          <p class="caption">Quantitative Comparison. Our method consistently outperforms prior approaches across all evaluated metrics, achieving superior visual quality, stronger trajectory controllability, and higher loop consistency. FAED, SSIM, and LPIPS are evaluated on 81 frames, while loop consistency is reported on the full sequences.</p>
+        </div>
+        <div class="table-item">
+          <img src="res/images/table2.png" alt="Quantitative Results Table 2" loading="lazy">
+          <p class="caption">Design Analysis. We analyze key design choices, including video representation (ours: panoramic vs. perspective) and generation strategy (ours: global-to-local vs. direct autoregressive). We report FAED, SSIM, LPIPS, and loop consistency over the full video sequences. For long videos (641 frames), we additionally report the average PSNR over extended temporal windows, specifically frames 610–615 (PSNR'615) and 630–635 (PSNR'635).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXTENSIONS ==================== -->
+  <section id="extensions" class="section section-alt">
+    <div class="section-container">
+      <h2 class="section-title">Extensions</h2>
+
+      <div class="extension-item">
+        <div class="extension-text">
+          <h3>Self-forcing Real-time Generation</h3>
+          <p>
+            To achieve real-time panoramic video generation, OmniRoam employs a self-forcing distillation technique that compresses the full model into a lightweight autoregressive previewer. By using the model's own predictions as conditioning for subsequent frames and matching the teacher model's distribution, this approach drastically accelerates generation speed—producing an 81-frame sequence in mere seconds—while successfully preserving the overall scene structure.
+          </p>
+        </div>
+        <div class="extension-image">
+          <img src="res/images/self-forcing.png" alt="Self-forcing Real-time Generation" loading="lazy">
+          <p class="caption">The top row shows the input first frame, followed by generated frames along the specified camera trajectories.</p>
+        </div>
+      </div>
+
+      <div class="extension-item reverse">
+        <div class="extension-text">
+          <h3>3D Scene Reconstruction</h3>
+          <p>
+            Beyond video synthesis, OmniRoam's globally consistent panoramic outputs serve as a robust foundation for 3D scene reconstruction. By extracting multi-view perspective crops from the generated long-horizon sequences, we can apply 3D Gaussian Splatting (3DGS) to reconstruct 3D environments. Thanks to the inherent long-range spatial coherence of our generated videos, the resulting 3D scenes maintain coherent structures across viewpoints.
+          </p>
+        </div>
+        <div class="extension-image">
+          <img src="res/images/3drecon.png" alt="3D Scene Reconstruction" loading="lazy">
+          <p class="caption">Left: reconstructed 3DGS; right: sampled panoramic video frames used for reconstruction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CITATION ==================== -->
+  <section id="citation" class="section">
+    <div class="section-container">
+      <h2 class="section-title">Citation</h2>
+      <div class="citation-block">
+        <pre id="bibtex-content"><code>@article{omniroam2026,
+  title   = {OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation},
+  author  = {Yuheng Liu and Xin Lin and Xinke Li and Baihan Yang and Chen Wang and Kalyan Sunkavalli and Yannick Hold-Geoffroy and Hao Tan and Kai Zhang and Xiaohui Xie and Zifan Shi and Yiwei Hu},
+  journal = {SIGGRAPH},
+  year    = {2026},
+}</code></pre>
+        <button class="glass-btn copy-btn" id="copy-bibtex" aria-label="Copy BibTeX">
+          <i class="fa-regular fa-copy"></i> Copy
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section post-citation-image" aria-label="Teaser">
+    <div class="post-citation-image-inner">
+      <div class="post-citation-visual">
+        <div class="post-citation-img-frame">
+          <img src="res/images/tlp.png" alt="" loading="lazy">
+        </div>
+        <div class="post-citation-overlay">
+          <h2 class="post-citation-overlay-title">OmniRoam</h2>
+          <a
+            class="post-citation-cta"
+            href="https://github.com/yuhengliu02/OmniRoam"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span class="post-citation-cta-label">Try OmniRoam on GitHub</span>
+            <span class="post-citation-cta-icon" aria-hidden="true">
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer">
+    <a href="https://clustrmaps.com/site/1c9lk"  title="ClustrMaps" style="visibility: hidden"><img src="//www.clustrmaps.com/map_v2.png?d=uiSVyGHX9By9-D9w0End2L8FtuAlR9AuJqwsz0iE_7Y&cl=ffffff" style="display: none"/></a>
+    <div class="footer-glow"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">OmniRoam</span>
+        <p class="footer-tagline">World Wandering via Long-Horizon Panoramic Video Generation</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://arxiv.org/abs/2603.30045" target="_blank"><i class="fa-solid fa-file-lines"></i> Paper</a>
+        <a href="https://github.com/yuhengliu02/OmniRoam" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="https://huggingface.co/Yuheng02/OmniRoam" target="_blank"><i class="fa-solid fa-cube"></i> Models</a>
+        <a href="https://youtu.be/JDR5lGxArgs" target="_blank"><i class="fa-brands fa-youtube"></i> Youtube</a>
+        <a href="https://youtu.be/DqjE-Ur3LNk?si=9txr6PR40l-Nyo9p" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-person-chalkboard"></i> Presentation</a>
+        <a href="../../images/posters/OmniRoam_poster_244x122cm_v2.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-image"></i> Poster</a>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 cilix. All rights reserved.</p>
+        <p>This website is supported by cilix.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js?v=20260802c"></script>
+</body>
+</html>

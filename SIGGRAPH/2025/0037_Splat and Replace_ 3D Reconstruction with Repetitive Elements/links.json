@@ -1,0 +1,26 @@
+{
+  "id": "0037",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Splat and Replace: 3D Reconstruction with Repetitive Elements",
+  "authors": "Nicolas Violante , Andr茅as Meuleman , Alban Gauthier ( Inria and Universite Cote d'Azur ), Fredo Durand ( CSAIL ), Thibault Groueix ( Adobe Research ), George Drettakis",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730727"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://repo-sam.inria.fr/nerphys/splat-and-replace/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://repo-sam.inria.fr/nerphys/splat-and-replace/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://repo-sam.inria.fr/nerphys/splat-and-replace/"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0062",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "AMOR: Airborne Motion Reconstruction via Homotopy-Aware Trajectory Optimization",
+  "authors": "Chanha Kim , Jungdam Won ( Seoul National University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811070"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://chkim1011.github.io/AMOR/"
+    }
+  ]
+}

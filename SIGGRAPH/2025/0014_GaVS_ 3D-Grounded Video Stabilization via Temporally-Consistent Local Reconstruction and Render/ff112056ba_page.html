@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html class="fontawesome-i2svg-active fontawesome-i2svg-complete"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="description" content="A simple training-free approach adapting DUSt3R for dynamic scenes.">
+    <meta name="keywords" content="GaVS">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GaVS: 3D-Grounded Video Stabilization via Temporally-Consistent Local Reconstruction and Rendering</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+    <style type="text/css">svg:not(:root).svg-inline--fa{overflow:visible}.svg-inline--fa{display:inline-block;font-size:inherit;height:1em;overflow:visible;vertical-align:-.125em}.svg-inline--fa.fa-lg{vertical-align:-.225em}.svg-inline--fa.fa-w-1{width:.0625em}.svg-inline--fa.fa-w-2{width:.125em}.svg-inline--fa.fa-w-3{width:.1875em}.svg-inline--fa.fa-w-4{width:.25em}.svg-inline--fa.fa-w-5{width:.3125em}.svg-inline--fa.fa-w-6{width:.375em}.svg-inline--fa.fa-w-7{width:.4375em}.svg-inline--fa.fa-w-8{width:.5em}.svg-inline--fa.fa-w-9{width:.5625em}.svg-inline--fa.fa-w-10{width:.625em}.svg-inline--fa.fa-w-11{width:.6875em}.svg-inline--fa.fa-w-12{width:.75em}.svg-inline--fa.fa-w-13{width:.8125em}.svg-inline--fa.fa-w-14{width:.875em}.svg-inline--fa.fa-w-15{width:.9375em}.svg-inline--fa.fa-w-16{width:1em}.svg-inline--fa.fa-w-17{width:1.0625em}.svg-inline--fa.fa-w-18{width:1.125em}.svg-inline--fa.fa-w-19{width:1.1875em}.svg-inline--fa.fa-w-20{width:1.25em}.svg-inline--fa.fa-pull-left{margin-right:.3em;width:auto}.svg-inline--fa.fa-pull-right{margin-left:.3em;width:auto}.svg-inline--fa.fa-border{height:1.5em}.svg-inline--fa.fa-li{width:2em}.svg-inline--fa.fa-fw{width:1.25em}.fa-layers svg.svg-inline--fa{bottom:0;left:0;margin:auto;position:absolute;right:0;top:0}.fa-layers{display:inline-block;height:1em;position:relative;text-align:center;vertical-align:-.125em;width:1em}.fa-layers svg.svg-inline--fa{-webkit-transform-origin:center center;transform-origin:center center}.fa-layers-counter,.fa-layers-text{display:inline-block;position:absolute;text-align:center}.fa-layers-text{left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);-webkit-transform-origin:center center;transform-origin:center center}.fa-layers-counter{background-color:#ff253a;border-radius:1em;-webkit-box-sizing:border-box;box-sizing:border-box;color:#fff;height:1.5em;line-height:1;max-width:5em;min-width:1.5em;overflow:hidden;padding:.25em;right:0;text-overflow:ellipsis;top:0;-webkit-transform:scale(.25);transform:scale(.25);-webkit-transform-origin:top right;transform-origin:top right}.fa-layers-bottom-right{bottom:0;right:0;top:auto;-webkit-transform:scale(.25);transform:scale(.25);-webkit-transform-origin:bottom right;transform-origin:bottom right}.fa-layers-bottom-left{bottom:0;left:0;right:auto;top:auto;-webkit-transform:scale(.25);transform:scale(.25);-webkit-transform-origin:bottom left;transform-origin:bottom left}.fa-layers-top-right{right:0;top:0;-webkit-transform:scale(.25);transform:scale(.25);-webkit-transform-origin:top right;transform-origin:top right}.fa-layers-top-left{left:0;right:auto;top:0;-webkit-transform:scale(.25);transform:scale(.25);-webkit-transform-origin:top left;transform-origin:top left}.fa-lg{font-size:1.3333333333em;line-height:.75em;vertical-align:-.0667em}.fa-xs{font-size:.75em}.fa-sm{font-size:.875em}.fa-1x{font-size:1em}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-6x{font-size:6em}.fa-7x{font-size:7em}.fa-8x{font-size:8em}.fa-9x{font-size:9em}.fa-10x{font-size:10em}.fa-fw{text-align:center;width:1.25em}.fa-ul{list-style-type:none;margin-left:2.5em;padding-left:0}.fa-ul>li{position:relative}.fa-li{left:-2em;position:absolute;text-align:center;width:2em;line-height:inherit}.fa-border{border:solid .08em #eee;border-radius:.1em;padding:.2em .25em .15em}.fa-pull-left{float:left}.fa-pull-right{float:right}.fa.fa-pull-left,.fab.fa-pull-left,.fal.fa-pull-left,.far.fa-pull-left,.fas.fa-pull-left{margin-right:.3em}.fa.fa-pull-right,.fab.fa-pull-right,.fal.fa-pull-right,.far.fa-pull-right,.fas.fa-pull-right{margin-left:.3em}.fa-spin{-webkit-animation:fa-spin 2s infinite linear;animation:fa-spin 2s infinite linear}.fa-pulse{-webkit-animation:fa-spin 1s infinite steps(8);animation:fa-spin 1s infinite steps(8)}@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes fa-spin{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}.fa-rotate-90{-webkit-transform:rotate(90deg);transform:rotate(90deg)}.fa-rotate-180{-webkit-transform:rotate(180deg);transform:rotate(180deg)}.fa-rotate-270{-webkit-transform:rotate(270deg);transform:rotate(270deg)}.fa-flip-horizontal{-webkit-transform:scale(-1,1);transform:scale(-1,1)}.fa-flip-vertical{-webkit-transform:scale(1,-1);transform:scale(1,-1)}.fa-flip-both,.fa-flip-horizontal.fa-flip-vertical{-webkit-transform:scale(-1,-1);transform:scale(-1,-1)}:root .fa-flip-both,:root .fa-flip-horizontal,:root .fa-flip-vertical,:root .fa-rotate-180,:root .fa-rotate-270,:root .fa-rotate-90{-webkit-filter:none;filter:none}.fa-stack{display:inline-block;height:2em;position:relative;width:2.5em}.fa-stack-1x,.fa-stack-2x{bottom:0;left:0;margin:auto;position:absolute;right:0;top:0}.svg-inline--fa.fa-stack-1x{height:1em;width:1.25em}.svg-inline--fa.fa-stack-2x{height:2em;width:2.5em}.fa-inverse{color:#fff}.sr-only{border:0;clip:rect(0,0,0,0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.sr-only-focusable:active,.sr-only-focusable:focus{clip:auto;height:auto;margin:0;overflow:visible;position:static;width:auto}.svg-inline--fa .fa-primary{fill:var(--fa-primary-color,currentColor);opacity:1;opacity:var(--fa-primary-opacity,1)}.svg-inline--fa .fa-secondary{fill:var(--fa-secondary-color,currentColor);opacity:.4;opacity:var(--fa-secondary-opacity,.4)}.svg-inline--fa.fa-swap-opacity .fa-primary{opacity:.4;opacity:var(--fa-secondary-opacity,.4)}.svg-inline--fa.fa-swap-opacity .fa-secondary{opacity:1;opacity:var(--fa-primary-opacity,1)}.svg-inline--fa mask .fa-primary,.svg-inline--fa mask .fa-secondary{fill:#000}.fad.fa-inverse{color:#fff}</style><link rel="icon" type="image/x-icon" href="./static/icon/gavs.png">
+    <script async="" src="./gavs_files/js"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'G-FVDSP8EYWQ');
+    </script>
+
+    <meta property="og:image" content="./static/icon/gavs.png">
+    <!-- <meta property="og:image" content="static/images/icon.png"> -->
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GaVS: 3D-Grounded Video Stabilization via Temporally-Consistent Local Reconstruction and Rendering">
+    <meta name="twitter:description" content="A reformuted video stabilization method with 3D reconstruction and Gaussian Splatting.">
+    <meta name="twitter:image" content="./static/icon/gavs.png">
+    <!-- <meta name="twitter:image" content="static/images/icon.png"> -->
+    <link href="./gavs_files/css" rel="stylesheet">
+    <link href="./gavs_files/modern-normalize.min.css" rel="stylesheet">
+    <link href="./gavs_files/tabler-icons-outline.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./gavs_files/bulma.min.css">
+    <link rel="stylesheet" href="./gavs_files/bulma-carousel.min.css">
+    <link rel="stylesheet" href="./gavs_files/bulma(1).min.css">
+    <link rel="stylesheet" href="./gavs_files/bulma-carousel(1).min.css">
+    <link rel="stylesheet" href="./gavs_files/bulma(2).min.css">
+    <link rel="stylesheet" href="./gavs_files/bulma-carousel(2).min.css">
+    <link rel="stylesheet" href="./gavs_files/fontawesome.all.min.css">
+    <link rel="stylesheet" href="./gavs_files/academicons.min.css">
+    <link rel="stylesheet" href="./gavs_files/index.css">
+    <script src="./gavs_files/jquery.min.js"></script>
+    <script defer="" src="./gavs_files/fontawesome.all.min.js"></script>
+    <script defer="" src="./gavs_files/bulma-carousel.min.js"></script>
+    <script src="./gavs_files/index.js"></script>
+    <!-- <script defer src="./static/js/lazy.js"></script> -->
+    <script defer="" src="./gavs_files/video-compare.js"></script>
+    <style>
+        .center-image {
+            display: block;
+            margin: 0 auto;
+        }
+
+        .item {
+            margin: 10px;
+        }
+
+        .blend-img-background {
+            mix-blend-mode: multiply;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 10px 0;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+ 
+        nav {
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px auto;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            width: 100%;
+            gap: 10px;
+        }
+
+        nav ul li {
+            flex: 1;
+            display: flex;
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f5f5f5;
+            color: #363636;
+            padding: 10px 20px;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            min-height: 50px;
+            flex-grow: 1;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+
+        nav ul li a:hover {
+            background-color: #e4e4e4;
+            transform: scale(1.05);
+        }
+
+        nav ul li a:active {
+            background-color: #d3d3d3;
+            transform: scale(0.95);
+        }
+
+        nav ul li a.active {
+            background-color: #cccccc;
+            color: #000000;
+        }
+
+
+        .dynamic-section {
+            display: block;
+        }
+
+        .panel-style {
+            background-color: #fafafa;
+            padding: 20px;
+            margin: 20px auto;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .thumbnail-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px auto 10px;
+            max-width: 100%;
+        }
+
+        .video-container {
+            position: relative;
+            width: 95%;
+            margin: 0 auto;
+        }
+
+        .video-labels {
+            display: flex;
+            justify-content: space-between;
+            margin-top: auto;
+            align-items: center;
+        }
+
+        .video-label {
+            flex: 1;
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .content-text {
+            max-width: 90%;
+            margin: 0 auto;
+            text-align: justify;
+        }
+
+        .math-formula {
+            max-width: 90%;
+            margin: 0 auto;
+            text-align: center;
+        }
+        #carousel-results {
+            visibility: hidden;
+        }
+
+        @media screen and (max-width: 768px) {
+            #compare-video, #compare-video-das3r, #compare-video-cut3r {
+                width: 90% !important;
+                /* height: 200px !important; */
+            }
+            
+            #compare-description, #compare-description-das3r, #compare-description-cut3r {
+                height: auto !important;
+                min-height: auto !important;
+                max-height: none !important;
+                overflow: visible !important;
+            }
+            
+            .thumbnail {
+                width: 80px !important;
+            }
+        }
+        
+        @media screen and (min-width: 769px) {
+            #compare-video, #compare-video-das3r, #compare-video-cut3r {
+                width: 90% !important;
+                /* height: 500px !important; */
+            }
+            
+            #compare-description, #compare-description-das3r, #compare-description-cut3r {
+                height: 60px !important;
+                overflow: auto !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+            }
+        }
+    </style>
+<style>
+    .thumbnail {
+        border-radius: 6px;
+        box-shadow: 0 0 4px #888;
+        width: 100px;
+        height: 70px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+        vertical-align: bottom;
+        cursor: pointer;
+    }
+
+    .thumbnail:hover {
+        transform: scale(1.1);
+    }
+</style><style>
+        .thumbnail {
+            border-radius: 6px;
+            border: 2px solid #fff;
+            box-shadow: 0 0 4px #888;
+            width: 100px;
+            height: 70px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .thumbnail:hover { transform: scale(1.1); }
+    </style>
+    <!-- <script src="./gavs_files/MathJax.js"></script> -->
+    <style>
+        .thumbnail {
+            border-radius: 6px;
+            border: 2px solid #fff;
+            box-shadow: 0 0 4px #888;
+            width: 100px;
+            height: 70px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .thumbnail:hover { transform: scale(1.1); }
+    </style><style>
+        .thumbnail {
+            border-radius: 6px;
+            border: 2px solid #fff;
+            box-shadow: 0 0 4px #888;
+            width: 100px;
+            height: 70px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .thumbnail:hover { transform: scale(1.1); }
+    </style><style>.resizable-component[data-v-761d614a]{position:absolute}.resizable-component>.resizable-r[data-v-761d614a]{cursor:e-resize;height:100%;top:0;width:6px;z-index:90}.resizable-component>.resizable-r[data-v-761d614a],.resizable-component>.resizable-rb[data-v-761d614a]{display:block;position:absolute;right:-6px;touch-action:none;-ms-user-select:none;user-select:none;-moz-user-select:none;-webkit-user-select:none}.resizable-component>.resizable-rb[data-v-761d614a]{bottom:-6px;cursor:se-resize;height:12px;width:12px;z-index:91}.resizable-component>.resizable-b[data-v-761d614a]{cursor:s-resize;left:0;width:100%;z-index:90}.resizable-component>.resizable-b[data-v-761d614a],.resizable-component>.resizable-lb[data-v-761d614a]{bottom:-6px;display:block;height:12px;position:absolute;touch-action:none;-ms-user-select:none;user-select:none;-moz-user-select:none;-webkit-user-select:none}.resizable-component>.resizable-lb[data-v-761d614a]{cursor:sw-resize;left:-6px;width:12px;z-index:91}.resizable-component>.resizable-l[data-v-761d614a]{cursor:w-resize;height:100%;top:0;z-index:90}.resizable-component>.resizable-l[data-v-761d614a],.resizable-component>.resizable-lt[data-v-761d614a]{display:block;left:-6px;position:absolute;touch-action:none;-ms-user-select:none;user-select:none;-moz-user-select:none;-webkit-user-select:none;width:12px}.resizable-component>.resizable-lt[data-v-761d614a]{cursor:nw-resize;height:12px;top:-6px;z-index:91}.resizable-component>.resizable-t[data-v-761d614a]{cursor:n-resize;left:0;width:100%;z-index:90}.resizable-component>.resizable-rt[data-v-761d614a],.resizable-component>.resizable-t[data-v-761d614a]{display:block;height:12px;position:absolute;top:-6px;touch-action:none;-ms-user-select:none;user-select:none;-moz-user-select:none;-webkit-user-select:none}.resizable-component>.resizable-rt[data-v-761d614a]{cursor:ne-resize;right:-6px;width:12px;z-index:91}</style><style>.it-language-settings{--it-lang-settings-bg:#c7ccd1;--it-lang-settings-btn-rad:15px;--it-lang-settings-cnt-rad:16px;border-radius:999rem;display:flex;font-size:13px;height:32px;min-width:240px;position:relative}.it-language-settings>main{margin-left:4px}.it-language-settings>.it-btn,.it-language-settings>section .it-btn{height:32px}.it-language-settings>section{background-color:var(--it-lang-settings-bg);flex-grow:1;margin-left:4px;margin-top:2px;padding:0 1px;position:relative;width:50%}.it-language-settings>section[aria-current=false]{border-radius:var(--it-lang-settings-cnt-rad) var(--it-lang-settings-cnt-rad) 0 0}.it-language-settings>section>label{background:var(--it-lang-settings-bg);color:inherit;font-size:8px;font-weight:600;left:0;letter-spacing:.01em;line-height:1.2;margin:0;padding:3px 5px 2px;position:absolute;text-align:center;text-transform:uppercase;top:100%}.it-language-settings>section .it-btn,.it-language-settings>section>label{border-radius:0 0 var(--it-lang-settings-btn-rad) var(--it-lang-settings-btn-rad);width:100%}.it-language-settings>section .it-btn{box-shadow:none;font-size:13px;margin:0!important}.it-language-settings>section .it-btn:last-child{border-radius:var(--it-lang-settings-btn-rad)}.it-language-settings>section .it-btn>svg{--it-btn-icon-size:16px;position:absolute;right:5px;top:50%;transform:translateY(-50%)}.it-language-settings>section>div[role=dialog]{background:var(--it-lang-settings-bg);border-radius:var(--it-lang-settings-cnt-rad) var(--it-lang-settings-cnt-rad) 0 0;bottom:100%;display:flex;flex-direction:column;left:0;padding:1px 1px 0;position:absolute;width:100%;z-index:1000}.it-language-settings>section>div[role=dialog]>.it-btn{border-radius:0}.it-language-settings>section>div[role=dialog]>.it-btn:first-child{border-radius:var(--it-lang-settings-btn-rad) var(--it-lang-settings-btn-rad) 0 0}</style><style>:root{--it-color-primary:#3d81d1;--it-color-primary-darker:#316bae;--it-color-white:#fff;--it-color-gray-200:#eff2f7;--it-color-gray-800:#3c4858;--it-color-green:#5cb945;--it-color-red:#e2757a;--it-color-text:#2e3238;--it-color-contrast-low:var(--it-color-gray-200);--it-color-contrast-medium:var(--it-color-gray-800);--it-color-bg-change-highlight:#3d81d126;--it-radius:.3em;--it-radius-md:var(--it-radius,0.25em);--it-font-primary:"Inter",sans-serif;--it-font-size-base:15px;--it-top-toolbar-height:44px;--it-bottom-toolbar-height:50px;--it-space-unit:17px;--it-space-xxxxs:calc(var(--it-space-unit)*0.125);--it-space-xxxs:calc(var(--it-space-unit)*0.25);--it-space-xxs:calc(var(--it-space-unit)*0.375);--it-space-xs:calc(var(--it-space-unit)*0.5);--it-space-sm:calc(var(--it-space-unit)*0.75);--it-space-md:calc(var(--it-space-unit)*1.25);--it-space-lg:calc(var(--it-space-unit)*2);--it-space-xl:calc(var(--it-space-unit)*3.25);--it-space-xxl:calc(var(--it-space-unit)*5.25);--it-space-xxxl:calc(var(--it-space-unit)*8.5);--it-space-xxxxl:calc(var(--it-space-unit)*13.75);--it-scrollbar-width:6px;--it-shadow-xs:0 0.1px 0.3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.12);--it-shadow-sm:0 0.3px 0.4px rgba(0,0,0,.025),0 0.9px 1.5px rgba(0,0,0,.05),0 3.5px 6px rgba(0,0,0,.1);--it-shadow-md:0 0.9px 1.5px rgba(0,0,0,.03),0 3.1px 5.5px rgba(0,0,0,.08),0 14px 25px rgba(0,0,0,.12);--it-shadow-lg:0 1.2px 1.9px -1px rgba(0,0,0,.014),0 3.3px 5.3px -1px rgba(0,0,0,.038),0 8.5px 12.7px -1px rgba(0,0,0,.085),0 30px 42px -1px rgba(0,0,0,.15);--it-shadow-xl:0 1.5px 2.1px -6px rgba(0,0,0,.012),0 3.6px 5.2px -6px rgba(0,0,0,.035),0 7.3px 10.6px -6px rgba(0,0,0,.07),0 16.2px 21.9px -6px rgba(0,0,0,.117),0 46px 60px -6px rgba(0,0,0,.2)}.it-btn,a.it-btn{--it-btn-padding-x:var(--it-space-sm);--it-btn-padding-y:var(--it-space-xxs);--it-btn-radius:999em;--it-btn-icon-size:18px;--it-btn-color:#fff;-webkit-font-smoothing:antialiased;align-items:center;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:var(--it-color-primary);background-image:none;border:0;border:2px solid var(--it-color-primary);border-radius:0;border-radius:var(--it-btn-radius);box-shadow:none;color:#fff;cursor:pointer;display:inline-flex;font-size:14px;font-weight:400;font-weight:500;height:auto;justify-content:center;line-height:normal;margin:0;padding:var(--it-btn-padding-y) var(--it-btn-padding-x);position:relative;text-align:center;text-decoration:none;transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .1s;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;vertical-align:middle;white-space:nowrap;width:auto}.it-btn:disabled,a.it-btn:disabled{opacity:.6;pointer-events:none}.it-btn.it-btn-outline,a.it-btn.it-btn-outline{background-color:transparent;color:var(--it-color-primary)}.it-btn:active,a.it-btn:active{transform:scale(.95)}.it-btn.hover,.it-btn.it-btn-outline.hover,.it-btn.it-btn-outline:active,.it-btn.it-btn-outline:hover,.it-btn:active,.it-btn:hover,a.it-btn.hover,a.it-btn.it-btn-outline.hover,a.it-btn.it-btn-outline:active,a.it-btn.it-btn-outline:hover,a.it-btn:active,a.it-btn:hover{background-color:var(--it-color-primary-darker);border-color:var(--it-color-primary-darker);color:#fff;text-decoration:none}.it-btn>mark,a.it-btn>mark{align-items:center;background:#273444!important;border-radius:2px;bottom:100%;color:var(--it-btn-color);cursor:pointer;font-size:13px;font-style:normal;font-weight:400;left:50%;line-height:1.5;margin:0;padding:3px 8px;pointer-events:none;position:absolute;transform:translate(-50%);transition:visibility 0s;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;visibility:hidden;z-index:9999}.it-btn>mark:after,a.it-btn>mark:after{border:4px solid rgba(136,183,213,0);border-top-color:#273444;content:"";height:0;left:50%;margin-left:-4px;pointer-events:none;position:absolute;top:100%;width:0}.it-btn.hover>mark,.it-btn:active>mark,.it-btn:hover>mark,a.it-btn.hover>mark,a.it-btn:active>mark,a.it-btn:hover>mark{transition-delay:1s;visibility:visible}.it-btn.it-btn-wide,a.it-btn.it-btn-wide{padding-left:calc(var(--it-btn-padding-x)*2);padding-right:calc(var(--it-btn-padding-x)*2)}.it-btn-group .it-btn{background-color:#fff;border-color:rgba(0,0,0,.12);border-width:1px;box-shadow:var(--it-shadow-sm);color:var(--it-color-contrast-medium);font-size:16px;height:36px;padding:8px}.it-btn-group .it-btn.it-btn-sm{font-size:13px;height:30px;padding:6px 10px}.it-btn-group .it-btn.it-btn-primary{background-color:var(--it-color-primary);border-color:var(--it-color-primary);color:var(--it-color-white);font-weight:500;padding:8px 16px}.it-btn-group .it-btn.it-btn-primary.hover,.it-btn-group .it-btn.it-btn-primary:active,.it-btn-group .it-btn.it-btn-primary:hover{background-color:var(--it-color-primary-darker);border-color:var(--it-color-primary-darker);color:var(--it-color-white)}.it-btn-group .it-btn:not(:first-child){margin-left:5px}[dir=rtl] .it-btn-group .it-btn:not(:first-child){margin-left:0;margin-right:5px}.it-btn-group .it-btn.hover,.it-btn-group .it-btn:active,.it-btn-group .it-btn:hover{background-color:#dee3ef;color:#2e72c2}.it-btn-group .it-btn.hover>svg use,.it-btn-group .it-btn:active>svg use,.it-btn-group .it-btn:hover>svg use{fill:#2e72c2}.it-btn-group-inline{align-items:center;display:inline-flex;position:relative;vertical-align:middle}.it-btn-group-inline .it-btn{background-color:rgba(229,233,242,0);border-color:rgba(229,233,242,.5);border-width:0;display:inline-flex;padding:6px}.it-btn-group-inline .it-btn.hover,.it-btn-group-inline .it-btn:active,.it-btn-group-inline .it-btn:hover{background-color:rgba(222,227,239,.5);border-color:rgba(222,227,239,.5)}.it-btn-group-inline .it-btn.hover>mark,.it-btn-group-inline .it-btn:active>mark,.it-btn-group-inline .it-btn:hover>mark{transition-delay:1s;visibility:visible}.it-btn-group-inline .it-btn.hover>svg use,.it-btn-group-inline .it-btn:active>svg use,.it-btn-group-inline .it-btn:hover>svg use{fill:#2e72c2}.it-btn-group-inline .it-btn:not(:first-child){margin-left:2px}[dir=rtl] .it-btn-group-inline .it-btn:not(:first-child){margin-left:0;margin-right:2px}.it-btn-group-inline .it-btn>svg,.it-btn-group .it-btn>svg{height:var(--it-btn-icon-size);max-width:none;width:var(--it-btn-icon-size)}.it-btn-group-inline .it-btn>svg:first-child+span,.it-btn-group .it-btn>svg:first-child+span{margin-left:4px}[dir=rtl] .it-btn-group-inline .it-btn>svg:first-child+span,[dir=rtl] .it-btn-group .it-btn>svg:first-child+span{margin-left:0;margin-right:4px}.it-btn-group-inline .it-btn>svg use,.it-btn-group .it-btn>svg use{fill:var(--it-color-contrast-medium)}.it-margin-bottom-base{margin-bottom:var(--it-space-unit)}.it-margin-bottom-sm{margin-bottom:var(--it-space-sm)}.it-margin-bottom-lg,.it-margin-bottom-md{margin-bottom:var(--it-space-md)}.it-margin-top-base{margin-top:var(--it-space-unit)}.it-margin-top-sm{margin-top:var(--it-space-sm)}.it-margin-top-lg,.it-margin-top-md{margin-top:var(--it-space-md)}.it-text-link{color:var(--it-color-primary);cursor:pointer;font-weight:600;text-decoration:none;transition:color .2s}.it-text-link:active,.it-text-link:hover{color:var(--it-color-primary-darker)}:root{--it-editor-width:clamp(28rem,30vw,36rem);--it-editor-height:clamp(14rem,35vh,24rem);--it-editor-padding-top:calc(0.5rem + var(--it-top-toolbar-height));--it-editor-padding-bottom:calc(0.5rem + var(--it-bottom-toolbar-height)*0.5);--it-editor-padding-left:clamp(24px,3%,100px);--it-editor-padding-right:var(--it-editor-padding-left);--it-editor-msg-bottom-padding:10px;--it-editor-color-bg:var(--it-color-white);--it-editor-color-bg-semi-transparent:hsla(0,0%,100%,.9);--it-editor-color-scrollbar-bg:#ddd;--it-editor-added-bg:rgba(92,185,69,.1);--it-editor-added:#5cb945;--it-editor-removed:#cc3434}.it-editor,.it-editor-wrapper{display:flex}.it-editor{background-color:var(--it-editor-color-bg);border:2px solid var(--it-color-primary);border-radius:var(--it-radius);box-shadow:var(--it-shadow-lg);color:var(--it-color-text);flex-direction:column;font-size:var(--it-font-size-base);height:100%;margin-left:auto;margin-top:auto;outline:none;position:relative;transition:width .15s,height .15s,border-color .25s;width:100%}[dir=rtl] .it-editor{margin-left:0;margin-right:auto}.it-editor .it-reqs{display:flex;flex-wrap:wrap;font-size:12px;justify-content:space-between;justify-content:flex-end;margin-right:8px;text-align:right}[dir=rtl] .it-editor .it-reqs{margin-left:8px;margin-right:0}.it-editor .it-reqs>a{margin-left:5px}[dir=rtl] .it-editor .it-reqs>a{margin-left:0;margin-right:5px}.it-editor.it-editor-loading{height:calc(90px + var(--it-editor-msg-bottom-padding));width:320px}.it-editor.it-editor-error{width:320px}.it-editor.it-editor-error.it-editor-error-lg{height:auto;width:350px}.it-editor .it-limit-notice{font-size:13px;padding:10px 20px 20px}.it-editor .it-limit-notice h3{font-size:16px;font-weight:500}.it-editor .it-limit-notice>div{margin-top:12px}.it-editor .it-limit-notice svg{height:auto;margin-bottom:12px;max-width:90px}.it-editor ::-webkit-scrollbar{height:var(--it-scrollbar-width);width:var(--it-scrollbar-width);z-index:99999999}.it-editor ::-webkit-scrollbar-track,.it-editor :hover::-webkit-scrollbar-track{background:var(--it-editor-color-scrollbar-bg)}.it-editor ::-webkit-scrollbar-thumb{background:var(--it-color-primary)}.it-editor ::-webkit-scrollbar-thumb:active,.it-editor ::-webkit-scrollbar-thumb:hover{background:var(--it-color-primary-darker);cursor:-webkit-grab;cursor:grab}.it-editor .noTextDiff span mark{display:none!important}.it-editor .noTextDiff span.api-removed{display:none}.it-editor .noTextDiff span.api-added{background-color:transparent;color:inherit}.it-editor *{font-family:var(--it-font-primary)!important}.it-editor pre{border:0;box-sizing:border-box;flex:1;font-family:inherit!important;font-size:16px;line-height:1.7;margin:0;max-height:100%;outline:none;overflow-x:hidden;overflow-y:scroll;padding:var(--it-editor-padding-top) var(--it-editor-padding-right) var(--it-editor-padding-bottom) var(--it-editor-padding-left);white-space:pre-wrap;width:100%}.it-editor pre span.original>mark{display:none}.it-editor pre span.api-added,.it-editor pre span.api-removed{position:relative}.it-editor pre span.api-added>*,.it-editor pre span.api-removed>*{display:inline-block;position:relative}.it-editor pre span.api-added>*>mark,.it-editor pre span.api-removed>*>mark{align-items:center;border-radius:2px;bottom:100%;box-shadow:var(--it-shadow-md);cursor:pointer;display:flex;left:50%;line-height:1.5;margin:0;padding:0;position:absolute;transform:translate(-50%);-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;white-space:nowrap;z-index:9999}.it-editor pre span.api-added>*>mark .accept-icon,.it-editor pre span.api-added>*>mark .reject-icon,.it-editor pre span.api-removed>*>mark .accept-icon,.it-editor pre span.api-removed>*>mark .reject-icon{align-items:center;background:var(--it-editor-color-bg);border-radius:2px;display:inline-flex;padding:4px 8px;position:relative}.it-editor pre span.api-added>*>mark .accept-icon.hover,.it-editor pre span.api-added>*>mark .accept-icon:hover,.it-editor pre span.api-added>*>mark .reject-icon.hover,.it-editor pre span.api-added>*>mark .reject-icon:hover,.it-editor pre span.api-removed>*>mark .accept-icon.hover,.it-editor pre span.api-removed>*>mark .accept-icon:hover,.it-editor pre span.api-removed>*>mark .reject-icon.hover,.it-editor pre span.api-removed>*>mark .reject-icon:hover{background-color:var(--it-color-contrast-low)}.it-editor pre span.api-added>*>mark .accept-icon svg,.it-editor pre span.api-added>*>mark .reject-icon svg,.it-editor pre span.api-removed>*>mark .accept-icon svg,.it-editor pre span.api-removed>*>mark .reject-icon svg{height:22px;max-width:none;pointer-events:none;width:22px}.it-editor pre span.api-added>*>mark .accept-icon svg use,.it-editor pre span.api-added>*>mark .reject-icon svg use,.it-editor pre span.api-removed>*>mark .accept-icon svg use,.it-editor pre span.api-removed>*>mark .reject-icon svg use{fill:var(--it-color-primary)}.it-editor pre span.api-added>*>mark .reject-icon,.it-editor pre span.api-removed>*>mark .reject-icon{border-bottom-left-radius:0;border-left:1px solid var(--it-color-contrast-low);border-top-left-radius:0}.it-editor pre span.api-added>*>mark .accept-icon,.it-editor pre span.api-removed>*>mark .accept-icon{border-bottom-right-radius:0;border-top-right-radius:0}.it-editor pre span.api-added>*>mark>i,.it-editor pre span.api-removed>*>mark>i{font-size:16px;margin-left:3px}.it-editor pre span.api-added>*>mark:after,.it-editor pre span.api-removed>*>mark:after{border:4px solid transparent;border-top:4px solid var(--it-color-contrast-medium);content:"";height:0;left:50%;margin-left:-4px;pointer-events:none;position:absolute;top:100%;width:0}.it-editor pre span.api-added.active,.it-editor pre span.api-removed.active{background-color:var(--it-color-bg-change-highlight)}.it-editor pre span.api-added{background-color:var(--it-editor-added-bg);border-bottom:2px solid var(--it-editor-added);line-height:1.15;position:relative}.it-editor pre span.api-removed{position:relative;text-decoration:line-through}.it-editor pre span.api-removed:before{content:"";pointer-events:none}.it-editor pre span.api-removed.selected>span{background-color:var(--it-web-selection-color)}.it-editor pre span.api-removed>span.word{display:inline}.it-editor pre span.api-removed+span:not(.it-ss){margin-left:4px}.it-editor pre span.api-removed>span:after{color:var(--it-editor-removed);content:attr(data-removedtext);pointer-events:none;text-decoration:line-through}.it-editor pre span.api-added:not(.it-es)+span.api-removed:not(.it-noss),.it-editor pre span.original:not(.it-es)+span.api-removed:not(.it-noss){margin-left:4px}.it-editor .it-editor-top-toolbar{background-image:linear-gradient(to bottom,var(--it-editor-color-bg) 50%,transparent 100%);border-top-left-radius:var(--it-radius);border-top-right-radius:var(--it-radius);height:var(--it-top-toolbar-height);padding:10px 16px 5px;top:0;z-index:99}.it-editor .it-editor-bottom-toolbar{bottom:0;height:var(--it-bottom-toolbar-height);padding:10px 16px;transform:translateY(50%)}.it-editor .it-editor-bottom-toolbar,.it-editor .it-editor-bottom-toolbar:before{border-bottom-left-radius:var(--it-radius);border-bottom-right-radius:var(--it-radius)}.it-editor .it-editor-bottom-toolbar:before{background-image:linear-gradient(to top,var(--it-editor-color-bg) 15%,transparent 100%);content:"";height:80%;left:0;position:absolute;top:10%;transform:translateY(-50%);width:100%}.it-editor .it-editor-error-msg,.it-editor .it-editor-loader{align-items:center;display:flex;font-size:14px;height:100%;justify-content:center;padding:1.2rem;pointer-events:none;position:relative;text-align:center;width:100%;z-index:100}.it-editor .it-editor-error-msg>svg,.it-editor .it-editor-loader>svg{margin-right:10px}[dir=rtl] .it-editor .it-editor-error-msg>svg,[dir=rtl] .it-editor .it-editor-loader>svg{margin-left:10px;margin-right:0}.it-editor .it-editor-error-msg{padding:1.2rem 1.2rem calc(1.2rem + var(--it-editor-msg-bottom-padding))}.it-pointer-events-all{pointer-events:all!important}.it-editor-toolbar{display:flex;justify-content:space-between;left:0;position:absolute;right:var(--it-scrollbar-width);z-index:100}[dir=rtl] .it-editor-toolbar{left:var(--it-scrollbar-width);right:0}.it-editor-close-warning,.it-editor-toolbar .it-editor-drag{height:100%;left:0;position:absolute;top:0;width:100%}.it-editor-close-warning{align-items:center;background-color:var(--it-editor-color-bg-semi-transparent);border-radius:var(--it-radius);display:flex;justify-content:center;overflow:hidden;text-align:center;z-index:100}.it-editor-close-warning .it-editor-drag{height:100%;left:0;position:absolute;top:0;width:100%}</style><style>:root{--it-color-primary:#3d81d1;--it-color-primary-darker:#316bae;--it-color-white:#fff;--it-color-gray-200:#eff2f7;--it-color-gray-800:#3c4858;--it-color-green:#5cb945;--it-color-red:#e2757a;--it-color-text:#2e3238;--it-color-contrast-low:var(--it-color-gray-200);--it-color-contrast-medium:var(--it-color-gray-800);--it-color-bg-change-highlight:#3d81d126;--it-radius:.3em;--it-radius-md:var(--it-radius,0.25em);--it-font-primary:"Inter",sans-serif;--it-font-size-base:15px;--it-top-toolbar-height:44px;--it-bottom-toolbar-height:50px;--it-space-unit:17px;--it-space-xxxxs:calc(var(--it-space-unit)*0.125);--it-space-xxxs:calc(var(--it-space-unit)*0.25);--it-space-xxs:calc(var(--it-space-unit)*0.375);--it-space-xs:calc(var(--it-space-unit)*0.5);--it-space-sm:calc(var(--it-space-unit)*0.75);--it-space-md:calc(var(--it-space-unit)*1.25);--it-space-lg:calc(var(--it-space-unit)*2);--it-space-xl:calc(var(--it-space-unit)*3.25);--it-space-xxl:calc(var(--it-space-unit)*5.25);--it-space-xxxl:calc(var(--it-space-unit)*8.5);--it-space-xxxxl:calc(var(--it-space-unit)*13.75);--it-scrollbar-width:6px;--it-shadow-xs:0 0.1px 0.3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.12);--it-shadow-sm:0 0.3px 0.4px rgba(0,0,0,.025),0 0.9px 1.5px rgba(0,0,0,.05),0 3.5px 6px rgba(0,0,0,.1);--it-shadow-md:0 0.9px 1.5px rgba(0,0,0,.03),0 3.1px 5.5px rgba(0,0,0,.08),0 14px 25px rgba(0,0,0,.12);--it-shadow-lg:0 1.2px 1.9px -1px rgba(0,0,0,.014),0 3.3px 5.3px -1px rgba(0,0,0,.038),0 8.5px 12.7px -1px rgba(0,0,0,.085),0 30px 42px -1px rgba(0,0,0,.15);--it-shadow-xl:0 1.5px 2.1px -6px rgba(0,0,0,.012),0 3.6px 5.2px -6px rgba(0,0,0,.035),0 7.3px 10.6px -6px rgba(0,0,0,.07),0 16.2px 21.9px -6px rgba(0,0,0,.117),0 46px 60px -6px rgba(0,0,0,.2)}.it-btn,a.it-btn{--it-btn-padding-x:var(--it-space-sm);--it-btn-padding-y:var(--it-space-xxs);--it-btn-radius:999em;--it-btn-icon-size:18px;--it-btn-color:#fff;-webkit-font-smoothing:antialiased;align-items:center;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:var(--it-color-primary);background-image:none;border:0;border:2px solid var(--it-color-primary);border-radius:0;border-radius:var(--it-btn-radius);box-shadow:none;color:#fff;cursor:pointer;display:inline-flex;font-size:14px;font-weight:400;font-weight:500;height:auto;justify-content:center;line-height:normal;margin:0;padding:var(--it-btn-padding-y) var(--it-btn-padding-x);position:relative;text-align:center;text-decoration:none;transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .1s;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;vertical-align:middle;white-space:nowrap;width:auto}.it-btn:disabled,a.it-btn:disabled{opacity:.6;pointer-events:none}.it-btn.it-btn-outline,a.it-btn.it-btn-outline{background-color:transparent;color:var(--it-color-primary)}.it-btn:active,a.it-btn:active{transform:scale(.95)}.it-btn.hover,.it-btn.it-btn-outline.hover,.it-btn.it-btn-outline:active,.it-btn.it-btn-outline:hover,.it-btn:active,.it-btn:hover,a.it-btn.hover,a.it-btn.it-btn-outline.hover,a.it-btn.it-btn-outline:active,a.it-btn.it-btn-outline:hover,a.it-btn:active,a.it-btn:hover{background-color:var(--it-color-primary-darker);border-color:var(--it-color-primary-darker);color:#fff;text-decoration:none}.it-btn>mark,a.it-btn>mark{align-items:center;background:#273444!important;border-radius:2px;bottom:100%;color:var(--it-btn-color);cursor:pointer;font-size:13px;font-style:normal;font-weight:400;left:50%;line-height:1.5;margin:0;padding:3px 8px;pointer-events:none;position:absolute;transform:translate(-50%);transition:visibility 0s;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;visibility:hidden;z-index:9999}.it-btn>mark:after,a.it-btn>mark:after{border:4px solid rgba(136,183,213,0);border-top-color:#273444;content:"";height:0;left:50%;margin-left:-4px;pointer-events:none;position:absolute;top:100%;width:0}.it-btn.hover>mark,.it-btn:active>mark,.it-btn:hover>mark,a.it-btn.hover>mark,a.it-btn:active>mark,a.it-btn:hover>mark{transition-delay:1s;visibility:visible}.it-btn.it-btn-wide,a.it-btn.it-btn-wide{padding-left:calc(var(--it-btn-padding-x)*2);padding-right:calc(var(--it-btn-padding-x)*2)}.it-btn-group .it-btn{background-color:#fff;border-color:rgba(0,0,0,.12);border-width:1px;box-shadow:var(--it-shadow-sm);color:var(--it-color-contrast-medium);font-size:16px;height:36px;padding:8px}.it-btn-group .it-btn.it-btn-sm{font-size:13px;height:30px;padding:6px 10px}.it-btn-group .it-btn.it-btn-primary{background-color:var(--it-color-primary);border-color:var(--it-color-primary);color:var(--it-color-white);font-weight:500;padding:8px 16px}.it-btn-group .it-btn.it-btn-primary.hover,.it-btn-group .it-btn.it-btn-primary:active,.it-btn-group .it-btn.it-btn-primary:hover{background-color:var(--it-color-primary-darker);border-color:var(--it-color-primary-darker);color:var(--it-color-white)}.it-btn-group .it-btn:not(:first-child){margin-left:5px}[dir=rtl] .it-btn-group .it-btn:not(:first-child){margin-left:0;margin-right:5px}.it-btn-group .it-btn.hover,.it-btn-group .it-btn:active,.it-btn-group .it-btn:hover{background-color:#dee3ef;color:#2e72c2}.it-btn-group .it-btn.hover>svg use,.it-btn-group .it-btn:active>svg use,.it-btn-group .it-btn:hover>svg use{fill:#2e72c2}.it-btn-group-inline{align-items:center;display:inline-flex;position:relative;vertical-align:middle}.it-btn-group-inline .it-btn{background-color:rgba(229,233,242,0);border-color:rgba(229,233,242,.5);border-width:0;display:inline-flex;padding:6px}.it-btn-group-inline .it-btn.hover,.it-btn-group-inline .it-btn:active,.it-btn-group-inline .it-btn:hover{background-color:rgba(222,227,239,.5);border-color:rgba(222,227,239,.5)}.it-btn-group-inline .it-btn.hover>mark,.it-btn-group-inline .it-btn:active>mark,.it-btn-group-inline .it-btn:hover>mark{transition-delay:1s;visibility:visible}.it-btn-group-inline .it-btn.hover>svg use,.it-btn-group-inline .it-btn:active>svg use,.it-btn-group-inline .it-btn:hover>svg use{fill:#2e72c2}.it-btn-group-inline .it-btn:not(:first-child){margin-left:2px}[dir=rtl] .it-btn-group-inline .it-btn:not(:first-child){margin-left:0;margin-right:2px}.it-btn-group-inline .it-btn>svg,.it-btn-group .it-btn>svg{height:var(--it-btn-icon-size);max-width:none;width:var(--it-btn-icon-size)}.it-btn-group-inline .it-btn>svg:first-child+span,.it-btn-group .it-btn>svg:first-child+span{margin-left:4px}[dir=rtl] .it-btn-group-inline .it-btn>svg:first-child+span,[dir=rtl] .it-btn-group .it-btn>svg:first-child+span{margin-left:0;margin-right:4px}.it-btn-group-inline .it-btn>svg use,.it-btn-group .it-btn>svg use{fill:var(--it-color-contrast-medium)}.it-margin-bottom-base{margin-bottom:var(--it-space-unit)}.it-margin-bottom-sm{margin-bottom:var(--it-space-sm)}.it-margin-bottom-lg,.it-margin-bottom-md{margin-bottom:var(--it-space-md)}.it-margin-top-base{margin-top:var(--it-space-unit)}.it-margin-top-sm{margin-top:var(--it-space-sm)}.it-margin-top-lg,.it-margin-top-md{margin-top:var(--it-space-md)}.it-text-link{color:var(--it-color-primary);cursor:pointer;font-weight:600;text-decoration:none;transition:color .2s}.it-text-link:active,.it-text-link:hover{color:var(--it-color-primary-darker)}.it-editor.it-editor-onboarding{--it-editor-onboarding-list-bullet-size:20px;bottom:48px;font-size:14px;font-weight:500;height:auto;padding:20px;position:absolute;right:32px;width:315px}.it-editor.it-editor-onboarding .it-editor-bottom-toolbar:before{display:none}.it-editor.it-editor-onboarding>main>p{margin-bottom:10px;margin-top:20px;text-align:center}.it-editor.it-editor-onboarding>main>p>span{border:1px solid #ccc;border-radius:6px;font-weight:700;margin:0 2px;padding:3px 5px}.it-editor.it-editor-onboarding header{border-bottom:1px solid #ddd;display:flex;margin-bottom:12px;padding-bottom:12px}.it-editor.it-editor-onboarding header h3{font-size:1.15em;margin:0}.it-editor.it-editor-onboarding header p{margin:3px 0 0}.it-editor.it-editor-onboarding header div:first-child{min-width:calc(var(--it-editor-onboarding-list-bullet-size)*1.5)}.it-editor.it-editor-onboarding header div:first-child svg{height:24px;width:24px}.it-editor-onboarding-list{counter-reset:item;font-size:.95em;margin-left:0;padding-left:0}.it-editor-onboarding-list li{align-items:center;display:flex;margin-bottom:8px}.it-editor-onboarding-list li:before{align-items:center;background-color:#4b5058;border-radius:999rem;color:#f4f4f6;content:counter(item);counter-increment:item;display:inline-flex;font-size:.9em;font-weight:600;height:var(--it-editor-onboarding-list-bullet-size);justify-content:center;margin-right:calc(var(--it-editor-onboarding-list-bullet-size)*.5);min-width:var(--it-editor-onboarding-list-bullet-size)}</style><style>@import url(https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap);</style><style>#it-editor{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;bottom:2rem;left:1rem;pointer-events:none;position:fixed;right:1rem;top:1rem;z-index:9999999}#it-editor>div{height:100%;pointer-events:none;width:100%}#it-editor>div>*{pointer-events:all}#it-editor *{box-sizing:border-box}#it-editor h1,#it-editor h2,#it-editor h3,#it-editor h4{font-weight:500}#it-editor .it-pointer-events-none{pointer-events:none}.fadeup-enter-active,.fadeup-leave-active{transform:translateY(0);transition:opacity .1s ease,transform .1s}.fadeup-enter-from,.fadeup-leave-to{opacity:0;transform:translateY(1rem)}.fade-enter-active,.fade-leave-active{transition:opacity .1s}.fade-enter-from,.fade-leave-to{opacity:0}</style><style type="text/css">.MathJax_Hover_Frame {border-radius: .25em; -webkit-border-radius: .25em; -moz-border-radius: .25em; -khtml-border-radius: .25em; box-shadow: 0px 0px 15px #83A; -webkit-box-shadow: 0px 0px 15px #83A; -moz-box-shadow: 0px 0px 15px #83A; -khtml-box-shadow: 0px 0px 15px #83A; border: 1px solid #A6D ! important; display: inline-block; position: absolute}
+.MathJax_Menu_Button .MathJax_Hover_Arrow {position: absolute; cursor: pointer; display: inline-block; border: 2px solid #AAA; border-radius: 4px; -webkit-border-radius: 4px; -moz-border-radius: 4px; -khtml-border-radius: 4px; font-family: 'Courier New',Courier; font-size: 9px; color: #F0F0F0}
+.MathJax_Menu_Button .MathJax_Hover_Arrow span {display: block; background-color: #AAA; border: 1px solid; border-radius: 3px; line-height: 0; padding: 4px}
+.MathJax_Hover_Arrow:hover {color: white!important; border: 2px solid #CCC!important}
+.MathJax_Hover_Arrow:hover span {background-color: #CCC!important}
+</style><style type="text/css">#MathJax_About {position: fixed; left: 50%; width: auto; text-align: center; border: 3px outset; padding: 1em 2em; background-color: #DDDDDD; color: black; cursor: default; font-family: message-box; font-size: 120%; font-style: normal; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; z-index: 201; border-radius: 15px; -webkit-border-radius: 15px; -moz-border-radius: 15px; -khtml-border-radius: 15px; box-shadow: 0px 10px 20px #808080; -webkit-box-shadow: 0px 10px 20px #808080; -moz-box-shadow: 0px 10px 20px #808080; -khtml-box-shadow: 0px 10px 20px #808080; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+#MathJax_About.MathJax_MousePost {outline: none}
+.MathJax_Menu {position: absolute; background-color: white; color: black; width: auto; padding: 5px 0px; border: 1px solid #CCCCCC; margin: 0; cursor: default; font: menu; text-align: left; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; z-index: 201; border-radius: 5px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -khtml-border-radius: 5px; box-shadow: 0px 10px 20px #808080; -webkit-box-shadow: 0px 10px 20px #808080; -moz-box-shadow: 0px 10px 20px #808080; -khtml-box-shadow: 0px 10px 20px #808080; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+.MathJax_MenuItem {padding: 1px 2em; background: transparent}
+.MathJax_MenuArrow {position: absolute; right: .5em; padding-top: .25em; color: #666666; font-size: .75em}
+.MathJax_MenuActive .MathJax_MenuArrow {color: white}
+.MathJax_MenuArrow.RTL {left: .5em; right: auto}
+.MathJax_MenuCheck {position: absolute; left: .7em}
+.MathJax_MenuCheck.RTL {right: .7em; left: auto}
+.MathJax_MenuRadioCheck {position: absolute; left: .7em}
+.MathJax_MenuRadioCheck.RTL {right: .7em; left: auto}
+.MathJax_MenuLabel {padding: 1px 2em 3px 1.33em; font-style: italic}
+.MathJax_MenuRule {border-top: 1px solid #DDDDDD; margin: 4px 3px}
+.MathJax_MenuDisabled {color: GrayText}
+.MathJax_MenuActive {background-color: #606872; color: white}
+.MathJax_MenuDisabled:focus, .MathJax_MenuLabel:focus {background-color: #E8E8E8}
+.MathJax_ContextMenu:focus {outline: none}
+.MathJax_ContextMenu .MathJax_MenuItem:focus {outline: none}
+#MathJax_AboutClose {top: .2em; right: .2em}
+.MathJax_Menu .MathJax_MenuClose {top: -10px; left: -10px}
+.MathJax_MenuClose {position: absolute; cursor: pointer; display: inline-block; border: 2px solid #AAA; border-radius: 18px; -webkit-border-radius: 18px; -moz-border-radius: 18px; -khtml-border-radius: 18px; font-family: 'Courier New',Courier; font-size: 24px; color: #F0F0F0}
+.MathJax_MenuClose span {display: block; background-color: #AAA; border: 1.5px solid; border-radius: 18px; -webkit-border-radius: 18px; -moz-border-radius: 18px; -khtml-border-radius: 18px; line-height: 0; padding: 8px 0 6px}
+.MathJax_MenuClose:hover {color: white!important; border: 2px solid #CCC!important}
+.MathJax_MenuClose:hover span {background-color: #CCC!important}
+.MathJax_MenuClose:hover:focus {outline: none}
+</style><style type="text/css">.MathJax_Preview .MJXf-math {color: inherit!important}
+</style><style type="text/css">.MJX_Assistive_MathML {position: absolute!important; top: 0; left: 0; clip: rect(1px, 1px, 1px, 1px); padding: 1px 0 0 0!important; border: 0!important; height: 1px!important; width: 1px!important; overflow: hidden!important; display: block!important; -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none}
+.MJX_Assistive_MathML.MJX_Assistive_MathML_Block {width: 100%!important}
+</style><style type="text/css">#MathJax_Zoom {position: absolute; background-color: #F0F0F0; overflow: auto; display: block; z-index: 301; padding: .5em; border: 1px solid black; margin: 0; font-weight: normal; font-style: normal; text-align: left; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; -webkit-box-sizing: content-box; -moz-box-sizing: content-box; box-sizing: content-box; box-shadow: 5px 5px 15px #AAAAAA; -webkit-box-shadow: 5px 5px 15px #AAAAAA; -moz-box-shadow: 5px 5px 15px #AAAAAA; -khtml-box-shadow: 5px 5px 15px #AAAAAA; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+#MathJax_ZoomOverlay {position: absolute; left: 0; top: 0; z-index: 300; display: inline-block; width: 100%; height: 100%; border: 0; padding: 0; margin: 0; background-color: white; opacity: 0; filter: alpha(opacity=0)}
+#MathJax_ZoomFrame {position: relative; display: inline-block; height: 0; width: 0}
+#MathJax_ZoomEventTrap {position: absolute; left: 0; top: 0; z-index: 302; display: inline-block; border: 0; padding: 0; margin: 0; background-color: white; opacity: 0; filter: alpha(opacity=0)}
+</style><style type="text/css">.MathJax_Preview {color: #888}
+#MathJax_Message {position: fixed; left: 1em; bottom: 1.5em; background-color: #E6E6E6; border: 1px solid #959595; margin: 0px; padding: 2px 8px; z-index: 102; color: black; font-size: 80%; width: auto; white-space: nowrap}
+#MathJax_MSIE_Frame {position: absolute; top: 0; left: 0; width: 0px; z-index: 101; border: 0px; margin: 0px; padding: 0px}
+.MathJax_Error {color: #CC0000; font-style: italic}
+</style><style type="text/css">.MJXp-script {font-size: .8em}
+.MJXp-right {-webkit-transform-origin: right; -moz-transform-origin: right; -ms-transform-origin: right; -o-transform-origin: right; transform-origin: right}
+.MJXp-bold {font-weight: bold}
+.MJXp-italic {font-style: italic}
+.MJXp-scr {font-family: MathJax_Script,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-frak {font-family: MathJax_Fraktur,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-sf {font-family: MathJax_SansSerif,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-cal {font-family: MathJax_Caligraphic,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-mono {font-family: MathJax_Typewriter,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-largeop {font-size: 150%}
+.MJXp-largeop.MJXp-int {vertical-align: -.2em}
+.MJXp-math {display: inline-block; line-height: 1.2; text-indent: 0; font-family: 'Times New Roman',Times,STIXGeneral,serif; white-space: nowrap; border-collapse: collapse}
+.MJXp-display {display: block; text-align: center; margin: 1em 0}
+.MJXp-math span {display: inline-block}
+.MJXp-box {display: block!important; text-align: center}
+.MJXp-box:after {content: " "}
+.MJXp-rule {display: block!important; margin-top: .1em}
+.MJXp-char {display: block!important}
+.MJXp-mo {margin: 0 .15em}
+.MJXp-mfrac {margin: 0 .125em; vertical-align: .25em}
+.MJXp-denom {display: inline-table!important; width: 100%}
+.MJXp-denom > * {display: table-row!important}
+.MJXp-surd {vertical-align: top}
+.MJXp-surd > * {display: block!important}
+.MJXp-script-box > *  {display: table!important; height: 50%}
+.MJXp-script-box > * > * {display: table-cell!important; vertical-align: top}
+.MJXp-script-box > *:last-child > * {vertical-align: bottom}
+.MJXp-script-box > * > * > * {display: block!important}
+.MJXp-mphantom {visibility: hidden}
+.MJXp-munderover, .MJXp-munder {display: inline-table!important}
+.MJXp-over {display: inline-block!important; text-align: center}
+.MJXp-over > * {display: block!important}
+.MJXp-munderover > *, .MJXp-munder > * {display: table-row!important}
+.MJXp-mtable {vertical-align: .25em; margin: 0 .125em}
+.MJXp-mtable > * {display: inline-table!important; vertical-align: middle}
+.MJXp-mtr {display: table-row!important}
+.MJXp-mtd {display: table-cell!important; text-align: center; padding: .5em 0 0 .5em}
+.MJXp-mtr > .MJXp-mtd:first-child {padding-left: 0}
+.MJXp-mtr:first-child > .MJXp-mtd {padding-top: 0}
+.MJXp-mlabeledtr {display: table-row!important}
+.MJXp-mlabeledtr > .MJXp-mtd:first-child {padding-left: 0}
+.MJXp-mlabeledtr:first-child > .MJXp-mtd {padding-top: 0}
+.MJXp-merror {background-color: #FFFF88; color: #CC0000; border: 1px solid #CC0000; padding: 1px 3px; font-style: normal; font-size: 90%}
+.MJXp-scale0 {-webkit-transform: scaleX(.0); -moz-transform: scaleX(.0); -ms-transform: scaleX(.0); -o-transform: scaleX(.0); transform: scaleX(.0)}
+.MJXp-scale1 {-webkit-transform: scaleX(.1); -moz-transform: scaleX(.1); -ms-transform: scaleX(.1); -o-transform: scaleX(.1); transform: scaleX(.1)}
+.MJXp-scale2 {-webkit-transform: scaleX(.2); -moz-transform: scaleX(.2); -ms-transform: scaleX(.2); -o-transform: scaleX(.2); transform: scaleX(.2)}
+.MJXp-scale3 {-webkit-transform: scaleX(.3); -moz-transform: scaleX(.3); -ms-transform: scaleX(.3); -o-transform: scaleX(.3); transform: scaleX(.3)}
+.MJXp-scale4 {-webkit-transform: scaleX(.4); -moz-transform: scaleX(.4); -ms-transform: scaleX(.4); -o-transform: scaleX(.4); transform: scaleX(.4)}
+.MJXp-scale5 {-webkit-transform: scaleX(.5); -moz-transform: scaleX(.5); -ms-transform: scaleX(.5); -o-transform: scaleX(.5); transform: scaleX(.5)}
+.MJXp-scale6 {-webkit-transform: scaleX(.6); -moz-transform: scaleX(.6); -ms-transform: scaleX(.6); -o-transform: scaleX(.6); transform: scaleX(.6)}
+.MJXp-scale7 {-webkit-transform: scaleX(.7); -moz-transform: scaleX(.7); -ms-transform: scaleX(.7); -o-transform: scaleX(.7); transform: scaleX(.7)}
+.MJXp-scale8 {-webkit-transform: scaleX(.8); -moz-transform: scaleX(.8); -ms-transform: scaleX(.8); -o-transform: scaleX(.8); transform: scaleX(.8)}
+.MJXp-scale9 {-webkit-transform: scaleX(.9); -moz-transform: scaleX(.9); -ms-transform: scaleX(.9); -o-transform: scaleX(.9); transform: scaleX(.9)}
+.MathJax_PHTML .noError {vertical-align: ; font-size: 90%; text-align: left; color: black; padding: 1px 3px; border: 1px solid}
+</style><style type="text/css">.MathJax_Display {text-align: center; margin: 1em 0em; position: relative; display: block!important; text-indent: 0; max-width: none; max-height: none; min-width: 0; min-height: 0; width: 100%}
+.MathJax .merror {background-color: #FFFF88; color: #CC0000; border: 1px solid #CC0000; padding: 1px 3px; font-style: normal; font-size: 90%}
+.MathJax .MJX-monospace {font-family: monospace}
+.MathJax .MJX-sans-serif {font-family: sans-serif}
+#MathJax_Tooltip {background-color: InfoBackground; color: InfoText; border: 1px solid black; box-shadow: 2px 2px 5px #AAAAAA; -webkit-box-shadow: 2px 2px 5px #AAAAAA; -moz-box-shadow: 2px 2px 5px #AAAAAA; -khtml-box-shadow: 2px 2px 5px #AAAAAA; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true'); padding: 3px 4px; z-index: 401; position: absolute; left: 0; top: 0; width: auto; height: auto; display: none}
+.MathJax {display: inline; font-style: normal; font-weight: normal; line-height: normal; font-size: 100%; font-size-adjust: none; text-indent: 0; text-align: left; text-transform: none; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; direction: ltr; max-width: none; max-height: none; min-width: 0; min-height: 0; border: 0; padding: 0; margin: 0}
+.MathJax:focus, body :focus .MathJax {display: inline-table}
+.MathJax.MathJax_FullWidth {text-align: center; display: table-cell!important; width: 10000em!important}
+.MathJax img, .MathJax nobr, .MathJax a {border: 0; padding: 0; margin: 0; max-width: none; max-height: none; min-width: 0; min-height: 0; vertical-align: 0; line-height: normal; text-decoration: none}
+img.MathJax_strut {border: 0!important; padding: 0!important; margin: 0!important; vertical-align: 0!important}
+.MathJax span {display: inline; position: static; border: 0; padding: 0; margin: 0; vertical-align: 0; line-height: normal; text-decoration: none; box-sizing: content-box}
+.MathJax nobr {white-space: nowrap!important}
+.MathJax img {display: inline!important; float: none!important}
+.MathJax * {transition: none; -webkit-transition: none; -moz-transition: none; -ms-transition: none; -o-transition: none}
+.MathJax_Processing {visibility: hidden; position: fixed; width: 0; height: 0; overflow: hidden}
+.MathJax_Processed {display: none!important}
+.MathJax_test {font-style: normal; font-weight: normal; font-size: 100%; font-size-adjust: none; text-indent: 0; text-transform: none; letter-spacing: normal; word-spacing: normal; overflow: hidden; height: 1px}
+.MathJax_test.mjx-test-display {display: table!important}
+.MathJax_test.mjx-test-inline {display: inline!important; margin-right: -1px}
+.MathJax_test.mjx-test-default {display: block!important; clear: both}
+.MathJax_ex_box {display: inline-block!important; position: absolute; overflow: hidden; min-height: 0; max-height: none; padding: 0; border: 0; margin: 0; width: 1px; height: 60ex}
+.MathJax_em_box {display: inline-block!important; position: absolute; overflow: hidden; min-height: 0; max-height: none; padding: 0; border: 0; margin: 0; width: 1px; height: 60em}
+.mjx-test-inline .MathJax_left_box {display: inline-block; width: 0; float: left}
+.mjx-test-inline .MathJax_right_box {display: inline-block; width: 0; float: right}
+.mjx-test-display .MathJax_right_box {display: table-cell!important; width: 10000em!important; min-width: 0; max-width: none; padding: 0; border: 0; margin: 0}
+.MathJax .MathJax_HitBox {cursor: text; background: white; opacity: 0; filter: alpha(opacity=0)}
+.MathJax .MathJax_HitBox * {filter: none; opacity: 1; background: transparent}
+#MathJax_Tooltip * {filter: none; opacity: 1; background: transparent}
+@font-face {font-family: MathJax_Blank; src: url('about:blank')}
+.MathJax .noError {vertical-align: ; font-size: 90%; text-align: left; color: black; padding: 1px 3px; border: 1px solid}
+</style></head>
+
+<body><div style="visibility: hidden; overflow: hidden; position: absolute; top: 0px; height: 1px; width: auto; padding: 0px; border: 0px; margin: 0px; text-align: left; text-indent: 0px; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal;"><div id="MathJax_Hidden"></div></div><div id="MathJax_Message" style="display: none;"></div>
+    <section class="hero" style="margin-bottom: 0; padding-bottom: 0;">
+        <div class="hero-body" style="padding-bottom: 1rem;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered" style="margin-bottom: 0">
+                    <div class="column is-max-desktop has-text-centered">
+                        <img src="./static/icon/gavs.png" alt="ICON" style="max-width: 96px; vertical-align: middle;">
+                        <h1 class="title is-3 publication-title" style="margin-bottom:0rem; max-width: 85%; margin-left: auto; margin-right: auto;">
+                            <!-- <img src="./static/icon/gavs.png" alt="ICON" style="max-width: 96px; vertical-align: middle;"> -->
+                            <strong>GaVS: 3D-Grounded Video Stabilization</strong>
+                        </h1>
+                        <h2 class="title is-4 publication-title" style="margin-bottom:0rem; max-width: 85%; margin-left: auto; margin-right: auto;">
+                            via Temporally-Consistent Local Reconstruction and Rendering
+                        </h2>
+                    </div>
+                </div>
+                <div class="columns is-centered">
+                    <div class="column is-four-fifths has-text-centered">
+                        <div class="is-size-5 publication-authors">
+                            <span class="author-block">
+                                <a href="https://sinoyou.github.io/">Zinuo 
+                                    You</a><sup>1</sup></span>&nbsp;&nbsp;&nbsp;&nbsp;
+                            <span class="author-block">
+                                <a href="https://scholar.google.be/citations?user=a5GBXkEAAAAJ&hl=en">Stamatios 
+                                    Georgoulis</a><sup>2</sup>&nbsp;&nbsp;&nbsp;&nbsp;
+                            </span>
+                            <span class="author-block">
+                                <a href="https://apchenstu.github.io/">Anpei 
+                                    Chen</a><sup>1,3</sup>&nbsp;&nbsp;&nbsp;&nbsp;
+                            </span>
+                            <span class="author-block">
+                                <a href="https://vlg.inf.ethz.ch/team/Prof-Dr-Siyu-Tang.html">Siyu 
+                                    Tang</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;
+                            </span>
+                            <span class="author-block">
+                                <a href="https://scholar.google.ch/citations?user=T51W57YAAAAJ&hl=en">Dengxin 
+                                    Dai</a><sup>2</sup>&nbsp;&nbsp;&nbsp;&nbsp;
+                            </span>
+                        </div>
+
+                        <div class="is-size-5 publication-authors">
+                            <span class="author-block"><sup>1</sup>ETH Zurich</span>
+                            &nbsp;&nbsp;&nbsp;&nbsp;
+                            <span class="author-block"><sup>2</sup>Huawei Research Center, Zurich</span>
+                            &nbsp;&nbsp;&nbsp;&nbsp;
+                            <span class="author-block"><sup>3</sup>University of Tübingen, Tübingen AI Center</span>
+                        </div>
+
+                        <div class="column has-text-centered">
+                            <h2 class="title is-4 publication-title" style="margin-bottom:0rem; max-width: 85%; margin-left: auto; margin-right: auto;">
+                                <strong>SIGGRAPH 2025</strong>
+                            </h2>
+                        </div>
+
+
+                        <div class="column has-text-centered">
+                            <div class="publication-links">
+                                <span class="link-block">
+                                    <a href="https://arxiv.org/abs/2506.23957" class="external-link button is-normal is-rounded is-dark">
+                                        <span class="icon">
+                                            <i class="fas fa-file-pdf"></i>
+                                        </span>
+                                        <span>arXiv</span>
+                                    </a>
+                                </span>
+                                <span class="link-block">
+                                    <a href="https://github.com/sinoyou/GaVS" class="external-link button is-normal is-rounded is-dark">
+                                        <span class="icon">
+                                            <i class="fab fa-github"></i>
+                                        </span>
+                                        <span>Code</span>
+                                    </a>
+                                </span>
+                                <span class="link-block">
+                                    <a href="https://huggingface.co/datasets/sinoyou/gavs-data/tree/main/dataset" class="external-link button is-normal is-rounded is-dark">
+                                        <span class="icon">
+                                            <i class="ai ai-open-data"></i>
+                                        </span>
+                                        <span>Dataset</span>
+                                    </a>
+                                </span>
+                                <span class="link-block">
+                                    <a href="https://huggingface.co/datasets/sinoyou/gavs-data/tree/main/result_and_comparison" class="external-link button is-normal is-rounded is-dark">
+                                        <span class="icon">
+                                            <i class="ai ai-open-data"></i>
+                                        </span>
+                                        <span>Result Collection</span>
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="hero teaser">
+        <div class="container fluid">
+            <div class="hero-body is-max-widescreen">
+                <!-- <center>
+                    <video id="teaser" preload="auto" autoplay="" muted="" loop="" playsinline="" width="100%" style="pointer-events: none; display: block; margin-top: 0; margin-bottom: 0;">
+                        <source src="./static/videos/teaser.mp4" type="video/mp4">
+                    </video>
+                </center> -->
+
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <div style="width: 100%; margin-bottom: 5px;">
+                            <video id="disentangle-video" autoplay="" muted="" loop="" playsinline="" style="width: 100%; aspect-ratio: 3/1;">
+                                <source src="static/teaser/dynamic_downstairs.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; max-width: 100%;">
+                            <img src="./static/teaser/dynamic_downstairs.png" data-video="static/teaser/dynamic_downstairs.mp4" class="thumbnail disentangle-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/teaser/ego_forest.png" data-video="static/teaser/ego_forest.mp4" class="thumbnail disentangle-video-thumbnail" alt="joker" style="cursor: pointer; width: 100px;">
+                            <img src="./static/teaser/intense_roadside.png" data-video="static/teaser/intense_roadside.mp4" class="thumbnail disentangle-video-thumbnail" alt="car-shadow" style="cursor: pointer; width: 100px;">
+                            <img src="./static/teaser/dynamic_dance.png" data-video="static/teaser/dynamic_dance.mp4" class="thumbnail disentangle-video-thumbnail" alt="car-shadow" style="cursor: pointer; width: 100px;">
+                            <img src="./static/teaser/intense_slerp.png" data-video="static/teaser/intense_slerp.mp4" class="thumbnail disentangle-video-thumbnail" alt="car-shadow" style="cursor: pointer; width: 100px;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="columns is-centered">
+                    <div class="column is-centered">
+                        <div class="notification is-centered is-info is-rounded" style="text-align: center; padding-bottom: 8px; padding-top: 8px; border-radius: 10px;">
+                            <h6 class="title is-2 publication-title" style="margin-bottom:0rem; text-align: center; color:#ffffff; font-size: 17px; margin-left: auto; margin-right: auto;">
+                                TL;DR: We reformulate video stabilization task with feed-forward 3DGS reconstruction, ensuring robustness to diverse motions, full-frame rendering and high geometry consistency. 
+                            </h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="section has-background-light">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Abstract</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                            Video stabilization is pivotal for video processing, as it removes unwanted shakiness while preserving the original user motion intent. Existing approaches, depending on the domain they operate, suffer from several issues (e.g. geometric distortions, excessive cropping, poor generalization) that degrade the user experience. 
+                        </p>
+                        <p>
+                            To address these issues, we introduce <strong>GaVS</strong>, a novel 3D-grounded approach that reformulates video stabilization as a temporally-consistent `local reconstruction and rendering' paradigm. Given 3D camera poses, we augment a reconstruction model to predict Gaussian Splatting primitives, and finetune it at test-time, with multi-view dynamics-aware photometric supervision and cross-frame regularization, to produce temporally-consistent local reconstructions. The model are then used to render each stabilized frame. We utilize a scene extrapolation module to avoid frame cropping. 
+                        </p>
+                        <p>
+                            Our method is evaluated on a repurposed dataset, instilled with 3D-grounded information, covering samples with diverse camera motions and scene dynamics. Quantitatively, our method is competitive with or superior to state-of-the-art 2D and 2.5D approaches in terms of conventional task metrics and new geometry consistency. Qualitatively, our method produces noticeably better results compared to alternatives, validated by the user study.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Method Overview</h2>
+                    <img src="./static/images/pipeline.png" alt="ICON" style="vertical-align: middle;">
+                    <div class="content has-text-justified">
+                        <p>
+                            We stabilize a video in two phases. <strong>1. Test-Time Finetuning.</strong> We finetune a pretrained reconstruction model that first predicts a local 3DGS scene reconstruction in a feed-forward manner. During the test-time finetuning, we only update the decoder, which predicts position offsets and extra 3DGS attributes other than positions. Local reconstructions are firstly extrapolated by video completion on the image domain, providing initial reconstruction. Then each local reconstruction is supervised on original images with a multi-view photometric loss to improve quality and reduce distortions. The loss contains compensation for dynamic objects. Furthermore, local reconstructions within a dilated temporal window are regularized by encouraging similarity in their primitives matched through dense correspondences from optical flow.
+                            <strong>2. Inference.</strong> Each extrapolated reconstruction is rendered with its corresponding stabilized pose to get the stabilized full-frame video.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section has-background-light">
+        <div class="container is-max-desktop content">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Introduction Video</h2>
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/KNNdiv-Ea9g?si=L0dEzZ-MhTCUdhiu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="section">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Qualitative Comparison</h2>
+                    <p style="max-width: 100%; margin: 0 auto; text-align: center;">
+                        We introduce the spatial and temporal attention mechanism behind DUSt3R, enabling robust dynamic object segmentation. <br>
+                        This segmentation efficiently disentangles object and camera motion, enabling DUSt3R to robustly reconstruct 4D.
+                    </p>
+                </div>
+            </div>
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-full panel-style">
+                    <div style="width: 100%; margin-bottom: 20px;">
+                        <div style="
+                            display: flex;
+                            justify-content: space-between;
+                            margin-top: 5px;
+                            margin-bottom: 5px;
+                            padding: 0 10%;
+                        ">
+                            <p style="text-align: center; font-size: 20px; font-weight: bold; flex: 1.5;">4D Reconstruction</p>
+                            <p style="text-align: center; font-size: 20px; font-weight: bold; flex: 2;">Static Scene</p>
+                            <p style="text-align: center; font-size: 20px; font-weight: bold; flex: 0.8;">Dynamic Object</p>
+                        </div>
+
+                        <video id="disentangle-video" autoplay="" muted="" loop="" playsinline="" style="width: 100%; aspect-ratio: 3/1;">
+                            <source src="static/videos/disentangle/breakdance-flare.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    
+                    <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 5px; margin-bottom: 5px; max-width: 100%;">
+                        <img src="./gavs_files/breakdance-flare.jpg" data-video="static/videos/disentangle/breakdance-flare.mp4" class="thumbnail disentangle-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./gavs_files/car-shadow.jpg" data-video="static/videos/disentangle/car-shadow.mp4" class="thumbnail disentangle-video-thumbnail" alt="car-shadow" style="cursor: pointer; width: 100px;">
+                        <img src="./gavs_files/dance6.jpg" data-video="static/videos/disentangle/joker.mp4" class="thumbnail disentangle-video-thumbnail" alt="joker" style="cursor: pointer; width: 100px;">
+                        <img src="./gavs_files/fighting6.jpg" data-video="static/videos/disentangle/fighting6.mp4" class="thumbnail disentangle-video-thumbnail" alt="fighting6" style="cursor: pointer; width: 100px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Qualitative Results</h2>
+                    <!-- <p style="max-width: 100%; margin: 0 auto; margin-bottom: 0px; text-align: center;">
+                        Here, we visualize cross-frame aligned static scenes with dynamic point clouds at a selected timestamp. <br>
+                        Instead of using <strong>GT dynamic masks</strong>, we use the <strong>estimated</strong> dynamic masks to filter out points at other timestamps.<br>
+                        Click tabs below to explore the results for each baseline. 
+                    </p> -->
+                    <div style="display: flex; align-items: center; justify-content: center;">
+                        <span style="margin-right: 10px; font-weight: bold; font-size: 16px;">Comparison Method:</span>
+                        <nav style="flex: 1;">
+                            <ul>
+                                <li><a id="nav1" href="javascript:void(0);" onclick="showSection('vs_unstable');setActive('nav1');" class="active">Unstable Video</a></li>
+                                <li><a id="nav2" href="javascript:void(0);" onclick="showSection('vs_metastab');setActive('nav2');">MetaStab(2D)</a></li>
+                                <li><a id="nav3" href="javascript:void(0);" onclick="showSection('vs_fusta');setActive('nav3');">FuSta(2D)</a></li>
+                                <li><a id="nav4" href="javascript:void(0);" onclick="showSection('vs_deep3d');setActive('nav4');">Deep3D(2.5D)</a></li>
+                                <li><a id="nav5" href="javascript:void(0);" onclick="showSection('vs_l1');setActive('nav5');">L1(2D)</a></li>
+                                <li><a id="nav6" href="javascript:void(0);" onclick="showSection('vs_yu');setActive('nav6');">Yu(2D)</a></li>
+                                <li><a id="nav7" href="javascript:void(0);" onclick="showSection('vs_dfrint');setActive('nav7');">DIFRINT(2D)</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script defer="" src="./gavs_files/nav.js"></script>
+    
+    
+        <section id="vs_unstable" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-unstable" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            Our method (GaVS) is robust to diverse camera motions and dynamics, while ensuring full frame and temporal consistency across local 3D reconstructions
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-unstable" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-unstable" src="./static/qualitative/vs_unstable/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">Unstable Video</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_unstable/dynamic_dance.mp4" class="thumbnail compare-thumbnail-unstable" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_unstable/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-unstable" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_unstable/ego_forest2.mp4" class="thumbnail compare-thumbnail-unstable" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_unstable/intense_roadside.mp4" class="thumbnail compare-thumbnail-unstable" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_unstable/intense_forward2.mp4" class="thumbnail compare-thumbnail-unstable" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_unstable/intense_forward3.mp4" class="thumbnail compare-thumbnail-unstable" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_unstable/mild_building.mp4" class="thumbnail compare-thumbnail-unstable" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_unstable/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-unstable" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_unstable/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-unstable" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_unstable/dynamic_walk.mp4" class="thumbnail compare-thumbnail-unstable" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_unstable/intense_forward.mp4" class="thumbnail compare-thumbnail-unstable" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_unstable/intense_slerp.mp4" class="thumbnail compare-thumbnail-unstable" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_unstable/mild_bush.mp4" class="thumbnail compare-thumbnail-unstable" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_unstable/mild_rotation.mp4" class="thumbnail compare-thumbnail-unstable" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_unstable/mild_rotation2.mp4" class="thumbnail compare-thumbnail-unstable" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_unstable/mild_walk.mp4" class="thumbnail compare-thumbnail-unstable" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_unstable/ego_university1.mp4" class="thumbnail compare-thumbnail-unstable" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_unstable/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-unstable" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_unstable/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-unstable" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section id="vs_fusta" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-fusta" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            Build upon flow-based Yu, FuSta fuses multiple frames via flow chaining for full-frame stabilization, but suffers from geometric distortions due to 2D modeling.
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-fusta" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-fusta" src="./static/qualitative/vs_fusta/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">Fusta</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_fusta/dynamic_dance.mp4" class="thumbnail compare-thumbnail-fusta" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_fusta/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-fusta" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_fusta/ego_forest2.mp4" class="thumbnail compare-thumbnail-fusta" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_fusta/intense_roadside.mp4" class="thumbnail compare-thumbnail-fusta" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_fusta/intense_forward2.mp4" class="thumbnail compare-thumbnail-fusta" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_fusta/intense_forward3.mp4" class="thumbnail compare-thumbnail-fusta" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_fusta/mild_building.mp4" class="thumbnail compare-thumbnail-fusta" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_fusta/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-fusta" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_fusta/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-fusta" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_fusta/dynamic_walk.mp4" class="thumbnail compare-thumbnail-fusta" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_fusta/intense_forward.mp4" class="thumbnail compare-thumbnail-fusta" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_fusta/intense_slerp.mp4" class="thumbnail compare-thumbnail-fusta" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_fusta/mild_bush.mp4" class="thumbnail compare-thumbnail-fusta" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_fusta/mild_rotation.mp4" class="thumbnail compare-thumbnail-fusta" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_fusta/mild_rotation2.mp4" class="thumbnail compare-thumbnail-fusta" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_fusta/mild_walk.mp4" class="thumbnail compare-thumbnail-fusta" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_fusta/ego_university1.mp4" class="thumbnail compare-thumbnail-fusta" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_fusta/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-fusta" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_fusta/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-fusta" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    
+        <section id="vs_metastab" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-metastab" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            MetaStab uses test-time optimization to fine-tune frame interpolation method - DIFRINT, which produces high-fidelity frames for out-of-domain videos. However, it isn't robust to intense camera motions, leading to blurry boundaries and unnatural artifacts for scene dynamics.
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-metastab" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-metastab" src="./static/qualitative/vs_metastab/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">MetaStab</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_metastab/dynamic_dance.mp4" class="thumbnail compare-thumbnail-metastab" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_metastab/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-metastab" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_metastab/ego_forest2.mp4" class="thumbnail compare-thumbnail-metastab" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_metastab/intense_roadside.mp4" class="thumbnail compare-thumbnail-metastab" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_metastab/intense_forward2.mp4" class="thumbnail compare-thumbnail-metastab" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_metastab/intense_forward3.mp4" class="thumbnail compare-thumbnail-metastab" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_metastab/mild_building.mp4" class="thumbnail compare-thumbnail-metastab" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_metastab/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-metastab" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_metastab/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-metastab" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_metastab/dynamic_walk.mp4" class="thumbnail compare-thumbnail-metastab" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_metastab/intense_forward.mp4" class="thumbnail compare-thumbnail-metastab" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_metastab/intense_slerp.mp4" class="thumbnail compare-thumbnail-metastab" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_metastab/mild_bush.mp4" class="thumbnail compare-thumbnail-metastab" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_metastab/mild_rotation.mp4" class="thumbnail compare-thumbnail-metastab" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_metastab/mild_rotation2.mp4" class="thumbnail compare-thumbnail-metastab" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_metastab/mild_walk.mp4" class="thumbnail compare-thumbnail-metastab" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_metastab/ego_university1.mp4" class="thumbnail compare-thumbnail-metastab" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_metastab/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-metastab" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_metastab/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-metastab" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vs_deep3d" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-deep3d" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            Deep3D optimizes per-scene to estimate coarse geometry (depth) using dense correspondences from optical flows. However, its per-frame warping causes cropping and doesn't handle dynamic objects.
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-deep3d" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-deep3d" src="./static/qualitative/vs_deep3d/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">Deep3D</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_deep3d/dynamic_dance.mp4" class="thumbnail compare-thumbnail-deep3d" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_deep3d/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-deep3d" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_deep3d/ego_forest2.mp4" class="thumbnail compare-thumbnail-deep3d" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_deep3d/intense_roadside.mp4" class="thumbnail compare-thumbnail-deep3d" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_deep3d/intense_forward2.mp4" class="thumbnail compare-thumbnail-deep3d" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_deep3d/intense_forward3.mp4" class="thumbnail compare-thumbnail-deep3d" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_deep3d/mild_building.mp4" class="thumbnail compare-thumbnail-deep3d" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_deep3d/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-deep3d" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_deep3d/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-deep3d" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_deep3d/dynamic_walk.mp4" class="thumbnail compare-thumbnail-deep3d" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_deep3d/intense_forward.mp4" class="thumbnail compare-thumbnail-deep3d" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_deep3d/intense_slerp.mp4" class="thumbnail compare-thumbnail-deep3d" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_deep3d/mild_bush.mp4" class="thumbnail compare-thumbnail-deep3d" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_deep3d/mild_rotation.mp4" class="thumbnail compare-thumbnail-deep3d" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_deep3d/mild_rotation2.mp4" class="thumbnail compare-thumbnail-deep3d" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_deep3d/mild_walk.mp4" class="thumbnail compare-thumbnail-deep3d" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_deep3d/ego_university1.mp4" class="thumbnail compare-thumbnail-deep3d" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_deep3d/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-deep3d" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_deep3d/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-deep3d" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vs_l1" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-l1" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            L1 is an early video stabilization algorithm that tracks 2D sparse features and optimizes for a global homography with cropping constraints. This approach, however, often leads to significant cropping and noticeable geometry distortions. 
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-l1" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-l1" src="./static/qualitative/vs_l1/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">L1</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_l1/dynamic_dance.mp4" class="thumbnail compare-thumbnail-l1" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_l1/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-l1" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_l1/ego_forest2.mp4" class="thumbnail compare-thumbnail-l1" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_l1/intense_roadside.mp4" class="thumbnail compare-thumbnail-l1" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_l1/intense_forward2.mp4" class="thumbnail compare-thumbnail-l1" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_l1/intense_forward3.mp4" class="thumbnail compare-thumbnail-l1" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_l1/mild_building.mp4" class="thumbnail compare-thumbnail-l1" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_l1/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-l1" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_l1/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-l1" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_l1/dynamic_walk.mp4" class="thumbnail compare-thumbnail-l1" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_l1/intense_forward.mp4" class="thumbnail compare-thumbnail-l1" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_l1/intense_slerp.mp4" class="thumbnail compare-thumbnail-l1" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_l1/mild_bush.mp4" class="thumbnail compare-thumbnail-l1" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_l1/mild_rotation.mp4" class="thumbnail compare-thumbnail-l1" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_l1/mild_rotation2.mp4" class="thumbnail compare-thumbnail-l1" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_l1/mild_walk.mp4" class="thumbnail compare-thumbnail-l1" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_l1/ego_university1.mp4" class="thumbnail compare-thumbnail-l1" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_l1/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-l1" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_l1/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-l1" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vs_yu" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-yu" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            Yu proposed a learning-based method to predict per-pixel warping fields, which aimed to improve flexibility and reduce distortions. However, this method struggles with severe cropping and efficiency issues.
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-yu" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-yu" src="./static/qualitative/vs_yu/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">Yu</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_yu/dynamic_dance.mp4" class="thumbnail compare-thumbnail-yu" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_yu/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-yu" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_yu/ego_forest2.mp4" class="thumbnail compare-thumbnail-yu" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_yu/intense_roadside.mp4" class="thumbnail compare-thumbnail-yu" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_yu/intense_forward2.mp4" class="thumbnail compare-thumbnail-yu" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_yu/intense_forward3.mp4" class="thumbnail compare-thumbnail-yu" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_yu/mild_building.mp4" class="thumbnail compare-thumbnail-yu" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_yu/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-yu" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_yu/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-yu" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_yu/dynamic_walk.mp4" class="thumbnail compare-thumbnail-yu" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_yu/intense_forward.mp4" class="thumbnail compare-thumbnail-yu" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_yu/intense_slerp.mp4" class="thumbnail compare-thumbnail-yu" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_yu/mild_bush.mp4" class="thumbnail compare-thumbnail-yu" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_yu/mild_rotation.mp4" class="thumbnail compare-thumbnail-yu" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_yu/mild_rotation2.mp4" class="thumbnail compare-thumbnail-yu" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_yu/mild_walk.mp4" class="thumbnail compare-thumbnail-yu" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_yu/ego_university1.mp4" class="thumbnail compare-thumbnail-yu" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_yu/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-yu" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_yu/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-yu" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vs_dfrint" class="section dynamic-section" style="padding-top: 1rem; display: none;">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered has-text-centered">
+                    <div class="column is-full panel-style">
+                        <p id="compare-description-deep3d" style="max-width: 90%; margin: 0px auto; text-align: center; height: 50px; overflow: auto; display: flex; align-items: center; justify-content: center;">
+                            DIFRINT is the pioneering work that introduces frame interpolation for the video stabilization. It synthesizes intermediate and smooth frames between selected key frames. However, the frame synthesis generalizes poorly and it fails to handle intense motions and dynamics. 
+                        </p>
+                        <br>
+                        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%;">
+                            
+                            <video id="compare-video-dfrint" width="90%" height="auto" preload="none" autoplay="" loop="" playsinline="" muted="" disableremoteplayback="" style="pointer-events: none; margin: 0px auto; object-fit: cover; background-color: rgb(255, 255, 255); display: block; width: 90%; height: auto;">
+                            <source id="compare-video-source-dfrint" src="./static/qualitative/vs_dfrint/dynamic_dance.mp4" type="video/mp4">
+                            </video>
+    
+                            <div style="display: flex; justify-content: space-evenly; width: 90%; margin: 5px auto;">
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">DIFRINT</div>
+                                <div style="font-size: 20px; font-weight: bold; flex: 1; text-align: center; margin-bottom: 10px;">GaVS(ours)</div>
+                            </div>
+                        </div>
+    
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 0px; margin-bottom: 10px; max-width: 100%;">
+                                <!-- selected -->
+                                <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/qualitative/vs_dfrint/dynamic_dance.mp4" class="thumbnail compare-thumbnail-dfrint" alt="dynamic dance" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                                <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/qualitative/vs_dfrint/dynamic_downstairs.mp4" class="thumbnail compare-thumbnail-dfrint" alt="dynamic downstairs" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/ego_forest2.png" data-video="./static/qualitative/vs_dfrint/ego_forest2.mp4" class="thumbnail compare-thumbnail-dfrint" alt="ego forest2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/qualitative/vs_dfrint/intense_roadside.mp4" class="thumbnail compare-thumbnail-dfrint" alt="intense roadside" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/qualitative/vs_dfrint/intense_forward2.mp4" class="thumbnail compare-thumbnail-dfrint" alt="intense forward2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/qualitative/vs_dfrint/intense_forward3.mp4" class="thumbnail compare-thumbnail-dfrint" alt="intense forward3" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_building.png" data-video="./static/qualitative/vs_dfrint/mild_building.mp4" class="thumbnail compare-thumbnail-dfrint" alt="mild building" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/qualitative/vs_dfrint/dynamic_vehicle.mp4" class="thumbnail compare-thumbnail-dfrint" alt="dynamic vehicle" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/qualitative/vs_dfrint/dynamic_fountain.mp4" class="thumbnail compare-thumbnail-dfrint" alt="dynamic fountain" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/qualitative/vs_dfrint/dynamic_walk.mp4" class="thumbnail compare-thumbnail-dfrint" alt="dynamic walk" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_forward.png" data-video="./static/qualitative/vs_dfrint/intense_forward.mp4" class="thumbnail compare-thumbnail-dfrint" alt="intense forward" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/qualitative/vs_dfrint/intense_slerp.mp4" class="thumbnail compare-thumbnail-dfrint" alt="intense slerp" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_bush.png" data-video="./static/qualitative/vs_dfrint/mild_bush.mp4" class="thumbnail compare-thumbnail-dfrint" alt="mild bush" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation.png" data-video="./static/qualitative/vs_dfrint/mild_rotation.mp4" class="thumbnail compare-thumbnail-dfrint" alt="mild rotation" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_rotation2.png" data-video="./static/qualitative/vs_dfrint/mild_rotation2.mp4" class="thumbnail compare-thumbnail-dfrint" alt="mild rotation2" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/mild_walk.png" data-video="./static/qualitative/vs_dfrint/mild_walk.mp4" class="thumbnail compare-thumbnail-dfrint" alt="mild walk" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/ego_university1.png" data-video="./static/qualitative/vs_dfrint/ego_university1.mp4" class="thumbnail compare-thumbnail-dfrint" alt="ego university1" style="cursor: pointer; width: 100px;">
+
+                                <img src="./static/qualitative/images/extra_mild-day9.png" data-video="./static/qualitative/vs_dfrint/extra_mild-day9.mp4" class="thumbnail compare-thumbnail-dfrint" alt="extra mild day9" style="cursor: pointer; width: 100px;">
+                                <img src="./static/qualitative/images/extra_mild-panning1_43.png" data-video="./static/qualitative/vs_dfrint/extra_mild-panning1_43.mp4" class="thumbnail compare-thumbnail-dfrint" alt="extra mild panning143" style="cursor: pointer; width: 100px;">
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    </section>
+    
+    
+    <!-- <section class="section has-background-light"> -->
+    <section class="section">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Evaluation</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                           Besides conventional video stabilization metrics - distortion, stability and cropping ratio, we further introduce sparse and dense geometry consistency metrics to evaluate 'how 3D space is distorted in the stabilized videos'. 
+                        </p>
+                        <p>
+                            As shown in the comparision radar map below, GaVS stands out as the most comprehensive method, performing on par with or exceeding the top-performing approaches across all metrics. This is particularly evident in challenging scenarios characterized by intense motion and dynamics. The user study results further confirm that GaVS is overwhelmingly preferred. 
+                        </p>
+                    </div>
+                    <img src="./static/images/evaluation.png" style="vertical-align: middle;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Stability Control</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                            By explicitly modeling 3D camera motions, GaVS can control the stability of the output video. The following videos show how GaVS can produce videos with different levels of stability by adjusting the stability control parameter.
+                        </p>
+                    </div>
+                    <div class="column is-full">
+                        <div style="width: 100%; margin-bottom: 5px;">
+                            <video id="stability-video" autoplay="" muted="" loop="" playsinline="" style="width: 100%; ">
+                                <source src="static/stability/intense_forward2.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; max-width: 100%;">
+                            <img src="./static/qualitative/images/intense_forward2.png" data-video="./static/stability/intense_forward2.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/dynamic_dance.png" data-video="./static/stability/dynamic_dance.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/intense_forward.png" data-video="./static/stability/intense_forward.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/intense_roadside.png" data-video="./static/stability/intense_roadside.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/dynamic_downstairs.png" data-video="./static/stability/dynamic_downstairs.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+
+                            <img src="./static/qualitative/images/intense_forward3.png" data-video="./static/stability/intense_forward3.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/intense_slerp.png" data-video="./static/stability/intense_slerp.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/dynamic_vehicle.png" data-video="./static/stability/dynamic_vehicle.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/dynamic_fountain.png" data-video="./static/stability/dynamic_fountain.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/dynamic_walk.png" data-video="./static/stability/dynamic_walk.mp4" class="thumbnail stability-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Limitations</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                            GaVS is a full-frame video stabilization method that works well for most videos. However, it may struggle with videos that have extreme camera motion or inaccurate 3D camera tracking. In the following video, we show some examples where GaVS fails to produce satisfactory results. 
+                        </p>
+                    </div>
+                    <div class="column is-full">
+                        <div style="width: 100%; margin-bottom: 5px;">
+                            <video id="limitation-video" autoplay="" muted="" loop="" playsinline="" style="width: 100%; ">
+                                <source src="static/limitation/extra_leonardo.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        
+                        <div class="thumbnail-container" style="display: flex; flex-wrap: wrap; justify-content: center; max-width: 100%;">
+                            <img src="./static/qualitative/images/extra_leonardo.png" data-video="static/limitation/extra_leonardo.mp4" class="thumbnail limitation-video-thumbnail active" alt="breakdance-flare" style="cursor: pointer; width: 100px; border: 3px solid rgb(146, 168, 209);">
+                            <img src="./static/qualitative/images/extra_mild-outdoor_panning_169.png" data-video="static/limitation/extra_outdoor_panning_169.mp4" class="thumbnail limitation-video-thumbnail" alt="joker" style="cursor: pointer; width: 100px;">
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 5rem;">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Related Work</h2>
+                    <div class="content has-text-justified">
+                        We compare GaVS with the following video stabilization methods:
+                        <li><a href="https://github.com/MKashifAli/MetaVideoStab">Harnessing Meta-Learning for Improving Full-Frame Video Stabilization (a.k.a MetaStab, CVPR 2024)</a></li>
+                        <li><a href="https://alex04072000.github.io/FuSta/">Hybrid Neural Fusion for Full-frame Video Stabilization (ak.k.a FuSta, ICCV 2021)
+                        </a></li>
+                        <li><a href="https://github.com/yaochih/Deep3D-Stabilizer-release">3D Video Stabilization with Depth Estimation by CNN-based Optimization (a.k.a Deep3D, CVPR 2021)</a></li>
+                        <li><a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/37041.pdf">Auto-directed video stabilization with robust l1 optimal camera paths (a.k.a L1, CVPR 2011)</a></li>   
+                        <li><a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Yu_Learning_Video_Stabilization_Using_Optical_Flow_CVPR_2020_paper.html">Learning Video Stabilization Using Optical Flow (a.k.a Yu, CVPR 2020)</a></li>   
+                        <li><a href="https://github.com/jinsc37/DIFRINT"> Deep Iterative Frame Interpolation for Full-Frame Video Stabilization (a.k.a DIFRINT, ToG 2020)</a></li>   
+                    </div>
+                    <div class="content has-text-justified">
+                        The video demos are credited to the following works:
+                        <li><a href="https://zhmeishi.github.io/dvs/">Deep Online Fused Video Stabilization (WACV 2022)</a></li>
+                        <li><a href="https://localrf.github.io/">Progressively Optimized Local Radiance Fields for Robust View Synthesis (LocalRF, CVPR 2023)
+                        </a></li>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Acknowledgements</h2>
+                    <div class="content has-text-justified">
+                        This work is partly done during Zinuo You's internship at Huawei Research Center, Switzerland. We thank the members of Computer Vision Lab, Huawei ZRC and VLG, ETH Zurich for their support and discussions. 
+                        Anpei Chen is supported by the ERC Starting Grant LEGO-3D (850533) and DFG EXC number 2064/1 - project number 390727645.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="BibTeX">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-justified">
+                <div class="column is-four-fifths">
+
+                    <h2 class="title">BibTeX</h2>
+                    <pre><code>
+@article{you2025gavs,
+    title={GaVS: 3D-Grounded Video Stabilization via Temporally-Consistent Local Reconstruction and Rendering},
+    author={You, Zinuo and Georgoulis, Stamatios and Chen, Anpei and Tang, Siyu and Dai, Dengxin},
+    journal={arXiv preprint arXiv:2506.23957},
+    year={2025}
+}
+                    </code></pre>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer" style="background-color: transparent; padding-top: 2rem; padding-bottom: 2rem;">
+        <div align="center" class="container">
+            <div class="columns is-centered">
+                <div class="content">
+                    Design borrowed from <a href="https://github.com/nerfies/nerfies.github.io">nerfies</a> and <a href="https://easi3r.github.io/">Easi3R</a>.
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        document.getElementById('nav1').classList.add('active');
+        showSection('vs_unstable');
+        // loadComparisonIframes('mon');
+    });
+
+    Element.prototype.contains = function(text) {
+        return this.textContent.includes(text);
+    };
+    </script>
+
+
+
+<div style="position: absolute; width: 0px; height: 0px; overflow: hidden; padding: 0px; border: 0px; margin: 0px;"><div id="MathJax_Font_Test" style="position: absolute; visibility: hidden; top: 0px; left: 0px; width: auto; min-width: 0px; max-width: none; padding: 0px; border: 0px; margin: 0px; white-space: nowrap; text-align: left; text-indent: 0px; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; font-size: 40px; font-weight: normal; font-style: normal; font-size-adjust: none; font-family: STIXSizeOneSym, sans-serif;"></div></div></body></html>

@@ -1,0 +1,26 @@
+{
+  "id": "0070",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "OctGPT: Octree-based Multiscale Autoregressive Models for 3D Shape Generation",
+  "authors": "Si-Tong Wei, \nRui-Huan Wang, \nChuan-Zhi Zhou \n(Wangxuan Institute of Computer Technology, Peking University ), Baoquan Chen (School of Intelligent Science and Technology, Peking University ) Peng-Shuai Wang (Wangxuan Institute of Computer Technology, Peking University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730601"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2504.09975"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2504.09975"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/octree-nn/octgpt"
+    }
+  ]
+}

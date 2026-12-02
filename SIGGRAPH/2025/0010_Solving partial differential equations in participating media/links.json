@@ -1,0 +1,18 @@
+{
+  "id": "0010",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Solving partial differential equations in participating media",
+  "authors": "Bailey Miller ( Carnegie Mellon University ), Rohan Sawhney ( NVIDIA ), Keenan Crane , Ioannis Gkioulekas ( Carnegie Mellon University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://imaging.cs.cmu.edu/volumetric_walk_on_spheres/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://imaging.cs.cmu.edu/volumetric_walk_on_spheres/"
+    }
+  ]
+}

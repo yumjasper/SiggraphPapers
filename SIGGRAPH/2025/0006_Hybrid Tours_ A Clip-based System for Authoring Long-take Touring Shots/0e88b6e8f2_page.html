@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="Hybrid Tours, SIGGRAPH 2025 / ACM TOG"/>
+  <meta property="og:description" content="A Clip-based System for Authoring Long-take Touring Shots"/>
+  <meta property="og:url" content="https://www.cs.cornell.edu/abe/projects/hybridtours/"/>
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/images/HybridToursTeaser.jpg" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+
+  <meta name="twitter:title" content="Hybrid Tours, SIGGRAPH 2025 / ACM TOG">
+  <meta name="twitter:description" content="A Clip-based System for Authoring Long-take Touring Shots">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/HybridToursTeaser.jpg">
+<!--  <meta name="twitter:card" content="summary_large_image">-->
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="Graphics Rendering Computer Vision">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>Hybrid Tours</title>
+  <link rel="icon" type="image/x-icon" href="static/images/camera.ico">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-size-1 publication-title">Hybrid Tours: A Clip-based System for Authoring Long-take Touring Shots</h1>
+          <br>
+          <div class="is-size-5 publication-authors">
+            <!-- Paper authors -->
+            <span class="author-block"><a href="https://liuxr0831.github.io/" target="_blank">Xinrui Liu</a>,</span>
+            <span class="author-block">Longxiulin Deng,</span>
+            <span class="author-block"><a href="https://abedavis.com/" target="_blank">Abe Davis</a></span>
+          </div>
+
+          <div class="is-size-6 publication-authors">
+            <span class="author-block">
+              <a href="https://www.cs.cornell.edu/" target="_blank">Department of Computer Science</a>,
+              <a href="https://cis.cornell.edu/" target="_blank">Cornell Ann S. Bowers College of Computing and Information Science</a>,
+              <a href="https://www.cornell.edu/" target="_blank">Cornell University</a>
+              <br>
+              <br>
+              <p class="is-size-5">Published in ACM Transaction on Graphics</p>
+            </span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- High-quality PDF -->
+              <span class="link-block">
+                <a href="https://www.cs.cornell.edu/abe/projects/hybridtours/Hybrid_Tours_HQ.pdf" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fas fa-file-pdf"></i>
+                </span>
+                <span>Paper - 108.9 MB</span>
+                </a>
+              </span>
+
+              <!-- Compressed PDF -->
+              <span class="link-block">
+                <a href="https://www.cs.cornell.edu/abe/projects/hybridtours/Hybrid_Tours_Compressed.pdf" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fas fa-file-pdf"></i>
+                </span>
+                <span>Paper (Compressed) - 3.6 MB</span>
+                </a>
+              </span>
+
+              <!-- Supplementary PDF link -->
+              <span class="link-block">
+                <a href="https://dl.acm.org/doi/suppl/10.1145/3731423/suppl_file/supplemental.zip" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fas fa-folder"></i>
+                </span>
+                <span>Supplemental Material (451.6 MB)</span>
+                </a>
+              </span>
+
+              <!-- Github link -->
+              <span class="link-block">
+                <a href="https://github.com/liuxr0831/Hybrid-Tours" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fab fa-github"></i>
+                </span>
+                <span>Code and Data</span>
+                </a>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Teaser Image -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <img src="static/images/HybridToursTeaser.jpg" alt="This figure illustrates the workflow of the Hybrid Tours. The upper left section illustrates the input video capture step. A human holding a camera in its hand representing the cameraman is shown on the left. Many curly arrows and a stack of images are shown on the right to represent the candidate clips. In the top middle section, there is an arrow pointing to the right with text Registration and Low-Fidelity Reconstruction representing the initial 3D registration and reconstruction process. The right section shows the Hybrid Tours editing interface with numbers and text explaining the components. An arrow pointing to the left with text Hi-Fidelity Reconstruction and Rendering in the lower middle section represents the final video rendering process. The bottom left section shows a curve with an arrow head whose color transitions back and forth between yellow and blue, which represents the final camera trajectory containing both real footage (shown in yellow) and virtual frames (shown in blue). This curve is drawn on top of a bunch of faded curved arrows which represent the original candidate clips."/>
+      <br>
+      <br>
+      <h2 class="content is-size-6">
+        We present Hybrid Tours, a tool for creating long-take touring shots from short hand-captured video clips. Users start by capturing candidate clips (top-left) that approximate different segments of potential touring camera trajectories. Then, a coarse subset of these frames is used to reconstruct a low-cost high-speed pre-visualization of the scene for path planning. Our editing interface (right) then lets users design longer camera trajectories by filtering, combining, and re-timing candidate clips. Finally, once the user is satisfied with the pre-visualized video, we optimize additional reconstruction of the scene around their chosen camera trajectory to render a final high-quality hybrid long-take touring video (bottom-left).
+      </h2>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Abstract</h2></div>
+        <br>
+        <div class="content is-size-6">
+            Long-take touring (LTT) shots are characterized by smooth camera motion over a long distance that seamlessly connects different views of the captured scene. These shots offer a compelling way to visualize 3D spaces. However, filming LTT shots directly is very difficult, and rendering them based on a virtual reconstruction of a scene is resource-intensive and prone to many visual artifacts. We propose Hybrid Tours, a hybrid approach to creating LTT shots that combines the capture of short clips representing potential tour segments with a custom interactive application that lets users filter and combine these segments into longer camera trajectories. We show that Hybrid Tours makes capturing LTT shots much easier than the traditional single-take approach, and that clip-based authoring and reconstruction leads to higher-fidelity results at a lower cost than common image-based rendering workflows.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column" id="MainVideoDiv">
+
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Video</h2></div>
+        <br>
+        <div class="publication-video">
+          <!-- Youtube embed code here -->
+          <!-- <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/tt6B76naznE?si=zgn15jLlMVFor0Js" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+
+        <div class="content is-size-6">
+            Note: The result videos on this webpage are compressed, which affects their quality. If you want to watch the videos in their original quality, please download them <a href="https://drive.google.com/file/d/1u8X6-r3Dnz_ftb7QzWFbWP2aBA81-nfc/view?usp=sharing" target="_blank" style="color:blue">here from Google Drive (608.3 MB)</a>. If you would like to access the raw data and create our own videos, please check our github repository at the top of this page.
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Results - Tabletop</h2></div>
+        <br>
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-video1">
+            <div class="publication-video">
+              <iframe src="https://www.youtube.com/embed/FV8Z-20KjKA?si=X1mNbxE_mU3J_-PD" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              day_to_night.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video2">
+            <video poster="" id="video2" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/tabletop/1234567.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              1234567.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video3">
+            <video poster="" id="video3" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/tabletop/123489X.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              123489X.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video4">
+            <video poster="" id="video4" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/tabletop/567.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              567.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Results - Library</h2></div>
+        <br>
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-video1">
+            <video poster="" id="video1" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/library/1236789.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              1236789.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video2">
+            <video poster="" id="video2" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/library/123X.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              123X.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Results - Stairway</h2></div>
+        <br>
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-video1 has-text-centered">
+            <video poster="" id="video1" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/stairway/245678.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              245678.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video2 has-text-centered">
+            <video poster="" id="video2" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/stairway/29X.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              29X.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Results - Garage</h2></div>
+        <br>
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-video1">
+            <video poster="" id="video1" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/garage/134.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              134.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video2">
+            <video poster="" id="video2" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/garage/135.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              135.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video3">
+            <video poster="" id="video3" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/garage/16.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              16.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+          <div class="item item-video4">
+            <video poster="" id="video4" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/garage/78.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              78.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+           <div class="item item-video5">
+            <video poster="" id="video5" autoplay controls muted loop height="100%">
+              <!-- Your video file here -->
+              <source src="static/videos/garage/AB.mp4"
+              type="video/mp4">
+            </video>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+            <div class="content is-size-6 has-text-centered">
+              AB.mp4
+            </div>
+            <div class="content is-size-6 has-text-centered">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+
+        <br>
+        <div class="columns is-centered has-text-centered"><h2 class="title is-3">Results - Floor</h2></div>
+        <br>
+        <br>
+        <video poster="" id="video1" autoplay controls muted loop height="100%">
+          <!-- Your video file here -->
+          <source src="static/videos/floor/1234.mp4"
+          type="video/mp4">
+          <div class="content is-size-6 has-text-centered">
+            1234.mp4
+          </div>
+        </video>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+pre code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+</style>
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <div class="column">
+        <div class="container is-max-desktop content">
+          <br>
+          <div class="columns is-centered has-text-centered"><h2 class="title is-3">BibTeX Citation</h2></div>
+          <pre><code>@article{10.1145/3731423,
+author = {Liu, Xinrui and Deng, Longxiulin and Davis, Abe},
+title = {Hybrid Tours: A Clip-based System for Authoring Long-take Touring Shots},
+year = {2025},
+issue_date = {August 2025},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {44},
+number = {4},
+issn = {0730-0301},
+url = {https://doi.org/10.1145/3731423},
+doi = {10.1145/3731423},
+abstract = {Long-take touring (LTT) shots are characterized by smooth camera motion over a long distance that seamlessly connects different views of the captured scene. These shots offer a compelling way to visualize 3D spaces. However, filming LTT shots directly is very difficult, and rendering them based on a virtual reconstruction of a scene is resource-intensive and prone to many visual artifacts. We propose Hybrid Tours, a hybrid approach to creating LTT shots that combines the capture of short clips representing potential tour segments with a custom interactive application that lets users filter and combine these segments into longer camera trajectories. We show that Hybrid Tours makes capturing LTT shots much easier than the traditional single-take approach, and that clip-based authoring and reconstruction leads to higher-fidelity results at a lower cost than common image-based rendering workflows.},
+journal = {ACM Trans. Graph.},
+month = jul,
+articleno = {36},
+numpages = {13},
+keywords = {long-take shots, 3D gaussian splatting, video editing}
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page. This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>

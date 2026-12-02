@@ -1,0 +1,26 @@
+{
+  "id": "0032",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "A Platform for Interactive AI Character Experiences",
+  "authors": "Rafael Wampfler, \nChen Yang, \nDillon Elste, \nNikola Kovacevic, \nPhiline Witzig, Markus Gross ( ETH Zurich )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730762"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cgl.ethz.ch/publications/papers/paperWam25a.php"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cgl.ethz.ch/publications/papers/paperWam25a.php"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://cgl.ethz.ch/publications/papers/paperWam25a.php"
+    }
+  ]
+}

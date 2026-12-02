@@ -1,0 +1,34 @@
+{
+  "id": "0039",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Radiance Surfaces: Optimizing Surface Representations with a 5D Radiance Field Loss",
+  "authors": "Ziyi Zhang , Nicolas Roussel ( EPFL ), Thomas Muller , Tizian Zeltner , Merlin Nimier-David , Fabrice Rousselle ( NVIDIA Research ), Wenzel Jakob ( EPFL )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730713"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://rgl.epfl.ch/publications/Zhang2025Radiance"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://rgl.epfl.ch/publications/Zhang2025Radiance"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://rgl.epfl.ch/publications/Zhang2025Radiance"
+    },
+    {
+      "kind": "Paper Presentation",
+      "url": "https://rgl.epfl.ch/publications/Zhang2025Radiance"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/ziyi-zhang/INGP-RFL"
+    }
+  ]
+}

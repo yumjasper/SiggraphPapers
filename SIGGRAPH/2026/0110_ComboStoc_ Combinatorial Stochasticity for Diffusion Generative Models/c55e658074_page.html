@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models. We study the combinatorial complexity of diffusion generative models and present a simple fix that fully exploits the combinatorial structures, significantly accelerating network training across diverse data modalities, including images and 3D structured shapes.">
+  <meta name="keywords" content="Diffusion Generative Models, Combinatorial Stochasticity, Image Generation, 3D Shape Generation, Controllable Generation">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMWE7LB99M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PMWE7LB99M');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body { font-family: "Google Sans", "Noto Sans", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "PingFang SC", "Microsoft Yahei", sans-serif; font-size: 19px; }
+    .publication-title { font-family: "Castoro", serif; }
+    .hero.is-light { background: #fafafa; }
+    .publication-links .button { margin: 6px 6px 0 0; }
+    .teaser-img, .fig-img { border: 1px solid #e5e7eb; border-radius: 8px; }
+    .fig-video { border: 1px solid #e5e7eb; border-radius: 8px; max-width: 100%; height: auto; }
+    .caption { color: #6b7280; font-size: 1.05rem; margin-top: 6px; }
+    .content p { line-height: 1.8; }
+    .center { text-align: center; }
+    .container.is-max-desktop { max-width: 1400px; }
+    .publication-authors { font-size: 1.25rem; }
+    .is-size-7 { font-size: 1.1rem !important; }
+    .logo-strip { display: flex; align-items: center; justify-content: center; gap: 28px; padding: 6px 0; }
+    .logo-strip img { height: 99px; object-fit: contain; filter: none; }
+    @media (min-width: 1024px) { .logo-strip img { height: 117px; } }
+    .hero:first-of-type .hero-body { padding-top: 1.2rem; }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top logos -->
+  <section>
+    <div class="container is-max-desktop">
+      <div class="logo-strip">
+        <a href="https://www.hku.hk/" target="_blank"><img src="https://xrvitd.github.io/html/ComboStoc/logos/Logo_HKU.png" alt="The University of Hong Kong (HKU)"></a>
+        <a href="https://www.msra.cn/" target="_blank"><img src="https://xrvitd.github.io/html/ComboStoc/logos/Logo_MSRA.png" alt="Microsoft Research Asia (MSRA)"></a>
+        <a href="https://www.tsinghua.edu.cn/en/" target="_blank"><img src="https://xrvitd.github.io/html/ComboStoc/logos/THU.png" alt="Tsinghua University (THU)"></a>
+        <a href="https://www.en.sdu.edu.cn/" target="_blank"><img src="https://xrvitd.github.io/html/ComboStoc/logos/Logo_SDU.png" alt="Shandong University (SDU)"></a>
+        <a href="https://www.tamu.edu/" target="_blank"><img src="https://xrvitd.github.io/html/ComboStoc/logos/Logo_TAMU.png" alt="Texas A&amp;M University (TAMU)"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-2 publication-title">ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models</h1>
+            <div class="is-size-5 publication-authors">
+              <div class="is-size-8">
+                <span class="author-block"><a href="https://xrvitd.github.io/index.html" target="_blank">Rui Xu</a><sup>1</sup>,</span>
+                <span class="author-block"> <a href="https://jiepengwang.github.io/" target="_blank">Jiepeng Wang</a><sup>1</sup>,</span>
+                <span class="author-block"> <a href="https://haopan.github.io/" target="_blank">Hao Pan</a><sup>2,3</sup>,</span>
+                <span class="author-block"> <a href="https://xueyuhanlang.github.io/" target="_blank">Yang Liu</a><sup>2</sup>,</span>
+                <span class="author-block"> <a href="https://scholar.google.com/citations?user=P91a-UQAAAAJ&hl=en" target="_blank">Xin Tong</a><sup>2</sup>,</span>
+                <span class="author-block"> <a href="http://irc.cs.sdu.edu.cn/~shiqing/index.html" target="_blank">Shiqing Xin</a><sup>4</sup>,</span>
+                <span class="author-block"> <a href="http://irc.cs.sdu.edu.cn/~chtu/index.html">Changhe Tu</a><sup>4</sup>,</span> <br>
+                <span class="author-block"> <a href="https://www.cs.hku.hk/index.php/people/academic-staff/taku">Taku Komura</a><sup>1</sup>,</span>
+                <span class="author-block"> <a href="https://engineering.tamu.edu/cse/profiles/Wang-Wenping.html">Wenping Wang</a><sup>5</sup></span>
+              </div>
+              <div class="is-size-7" style="margin-top:8px;">
+                <sup>1</sup><a href="https://www.hku.hk/" target="_blank">The University of Hong Kong</a>,
+                <sup>2</sup><a href="https://www.msra.cn/" target="_blank">Microsoft Research Asia</a>,
+                <sup>3</sup><a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a>,
+                <sup>4</sup><a href="https://www.en.sdu.edu.cn/" target="_blank">Shandong University</a>,
+                <sup>5</sup><a href="https://www.tamu.edu/" target="_blank">Texas A&amp;M University</a>
+              </div>
+              <div class="is-size-6" style="margin-top:6px; font-weight:600;">ACM Transactions on Graphics, SIGGRAPH 2026.</div>
+            </div>
+
+            <div class="publication-links">
+              <a href="https://arxiv.org/abs/2405.13729" class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                <span class="icon"><i class="fa-regular fa-file-pdf"></i></span>
+                <span>Paper</span>
+              </a>
+              <a href="https://github.com/Xrvitd/ComboStoc" class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                <span class="icon"><i class="fab fa-github"></i></span>
+                <span>Code</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teaser -->
+        <div class="columns is-centered" style="margin-top:18px;">
+          <div class="column is-full has-text-centered">
+            <img class="teaser-img" src="https://xrvitd.github.io/html/ComboStoc/figs/gallary_Final.png" alt="ComboStoc teaser" style="width:100%;">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Abstract -->
+  <section class="hero is-light is-small">
+    <div class="container is-max-desktop">
+      <h2 class="title is-4 center">Abstract</h2>
+      <div class="content has-text-justified">
+        <p>
+          In this paper, we study an under-explored but important factor of diffusion generative models, i.e., the combinatorial complexity. Data samples are generally
+          high-dimensional, and for various structured generation tasks, there are additional
+          attributes which are combined to associate with data samples. We show that the
+          space spanned by the combination of dimensions and attributes is insufficiently sampled by existing training scheme of diffusion generative models, causing degraded
+          test time performance. We present a simple fix to this problem by constructing
+          stochastic processes that fully exploit the combinatorial structures, hence the name
+          <b>ComboStoc</b>. Using this simple strategy, we show that network training is significantly accelerated across diverse data modalities, including images and 3D
+          structured shapes. Moreover, <b>ComboStoc</b> enables a new way of test time generation which uses asynchronous time steps for different dimensions and attributes,
+          thus allowing for varying degrees of control over them.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Controllable completion video -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <video class="fig-video" src="https://xrvitd.github.io/images/CONTROL.mp4" autoplay muted loop playsinline></video>
+          <div class="caption">Given base parts (left), our network can complete the
+missing parts conditioned on a shape category name (chair in this example). While the completed
+parts show great diversity, the given parts are preserved faithfully.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 center">Introduction</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <img class="fig-img" src="https://xrvitd.github.io/html/ComboStoc/figs/pipe.png" alt="ComboStoc pipeline illustration" style="width:100%;">
+          <div class="caption"><b>ComboStoc enables better coverage of the whole path space.</b> Assuming two-dimensional
+            data samples. (a) the standard linear one-sided interpolant model reduces its density as it approaches
+            individual data samples; the low density regions are not well trained and once sampled would produce
+            low-quality predictions. (b) using ComboStoc, for each pair of source and target sample points, a
+            whole linear subspace spanned with their connection as the diagonal will be sufficiently sampled, so
+            that there are fewer low-density regions not well trained. (c) when the network is trained to predict
+            velocity x1 − z, on an off-diagonal sample point xt, a compensation drift (green vector) is
+            needed to pull the trajectory back to diagonal.</div>
+        </div>
+      </div>
+      <div class="columns is-centered has-text-centered" style="margin-top:18px;">
+        <div class="column is-full">
+          <img class="fig-img" src="https://xrvitd.github.io/html/ComboStoc/figs/comp1.png" alt="Comparison on image generation with respect to training steps" style="width:100%;">
+          <div class="caption"><b>Comparison on image generation with respect to training steps.</b> (a) plots the baseline
+SiT and our model, as well as DiT for reference; all models are of the scale XL/2. (b) plots the
+different settings using varying degrees of combinatorial stochasticity.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 center">Results</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <video class="fig-video" src="https://xrvitd.github.io/images/3d.mp4" autoplay muted loop playsinline></video>
+          <div class="caption"><b>Class-conditioned generation of structured 3D shapes.</b> From top to bottom the classes
+are: chair, laptop, table and display.</div>
+        </div>
+      </div>
+      <div class="columns is-centered has-text-centered" style="margin-top:18px;">
+        <div class="column is-full">
+          <img class="fig-img" src="https://xrvitd.github.io/html/ComboStoc/figs/comp3.png" alt="Image generation using different weights of preservation" style="width:100%;">
+          <div class="caption"><b>Image generation using different weights of preservation.</b> Each reference image (right)
+is split into two vertical halves (left), and the left half is given the preservation weights while the right
+region starts from scratch.</div>
+        </div>
+      </div>
+      <div class="columns is-centered has-text-centered" style="margin-top:18px;">
+        <div class="column is-full">
+          <img class="fig-img" src="https://xrvitd.github.io/html/ComboStoc/figs/comp4.png" alt="Image generation with spatially different preservation weights" style="width:100%;">
+          <div class="caption"><b>Image generation with spatially different preservation weights.</b> As shown in the left
+column, the four quadrants use t0 = 0, 0.25, 0.5, 0.75, respectively. The sampling iterations converge
+to results that preserve the corresponding quadrants from the reference images (right) differently.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BibTeX -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title is-4">BibTeX</h2>
+      <pre><code>@article{xu2024combostoc,
+  title={ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models}, 
+  author={Rui Xu and Jiepeng Wang and Hao Pan and Yang Liu and Xin Tong and Shiqing Xin and Changhe Tu and Taku Komura and Wenping Wang},
+  year={2024},
+  eprint={2405.13729},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
+}</code></pre>
+    </div>
+  </section>
+
+</body>
+
+</html>

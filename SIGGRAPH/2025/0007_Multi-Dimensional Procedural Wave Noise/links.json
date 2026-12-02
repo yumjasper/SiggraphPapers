@@ -1,0 +1,26 @@
+{
+  "id": "0007",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Multi-Dimensional Procedural Wave Noise",
+  "authors": "Pascal Guehl ( LIX , Ecole Polytechnique , CNRS , Institut Polytechnique de Paris ), Remi Allegre ( ICube , Universite de Strasbourg , CNRS ), Guillaume Gilet ( Universite de Sherbrooke ), Basile Sauvage ( ICube , Universite de Strasbourg , CNRS ), Marie-Paule Cani ( LIX , Ecole Polytechnique , CNRS , Institut Polytechnique de Paris ), Jean-Michel Dischler ( ICube , Universite de Strasbourg , CNRS )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730928"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://pascalguehl.github.io/siggraph2025-wave-noise/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://pascalguehl.github.io/siggraph2025-wave-noise/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://pascalguehl.github.io/siggraph2025-wave-noise/"
+    }
+  ]
+}

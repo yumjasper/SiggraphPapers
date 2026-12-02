@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8"/>
+	<title>Shape Space Spectra</title>
+	<meta name="author" content="Yue Chang, Otman Benchekroun, Maurizio M. Chiaramonte, Peter Yichen Chen, Eitan Grinspun"/>
+<meta property="og:image" content="assets/sss.png" />
+<meta property="og:description" content="We introduce the first eigenanalysis method for continuously parameterized shape families. Given a parametric shape, our method constructs spatial neural fields that represent eigenfunctions across the entire shape space. It is agnostic to the specific shape representation, requiring only an inside/outside indicator function that depends on shape parameters."/>
+<meta name="twitter:card" content="summary_large_image"></meta>
+<meta name="og:title" content="Shape Space Spectra"></meta>
+	<link type="text/css" rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<h1>
+  Shape Space Spectra <br>
+  <em>SIGGRAPH North America 2025</em> <br>
+  <span style="font-size: 0.75em; font-weight: bold"> Best Paper Award </span>
+</h1>
+<div class=authors>
+
+<p>Yue Chang<sup>1</sup>, Otman Benchekroun<sup>1</sup>, Maurizio M. Chiaramonte<sup>2</sup>, Peter Yichen Chen<sup>3</sup>, Eitan Grinspun<sup>1</sup></p>
+
+<p><sup>1</sup>University of Toronto, <sup>2</sup>Meta Reality Labs Research, <sup>3</sup>MIT CSAIL</p>
+</div>
+
+<figure>
+<img src="assets/sss.png" alt="" />
+</figure>
+
+<h2 id="abstract">Abstract</h2>
+<div class="abstract-expandable">
+  <p>
+    We introduce the first eigenanalysis method for continuously parameterized shape families. Given a parametric shape, our method constructs spatial neural fields that represent eigenfunctions across the entire shape space. It is agnostic to the specific shape representation, requiring only an inside/outside indicator function that depends on shape parameters.
+     </p>
+    <span class="abstract-extra-inline" style="display:none;">
+    <p>
+      Eigenfunctions are computed by minimizing a variational principle over nested spaces with orthogonality constraints. Since eigenvalues may swap dominance at points of multiplicity, we jointly train multiple eigenfunctions while dynamically reordering them based on their eigenvalues at each step. Through <em> causal gradient filtering </em>, this reordering is reflected in backpropagation.
+      </p>
+    </span>
+  
+  <div class="abstract-extra">
+  <p>
+      Our method enables applications to operate over shape space, providing a single ROM that encapsulates vibration modes for all shapes, including previously unseen ones. Since our eigenanalysis is differentiable with respect to shape parameters, it facilitates eigenfunction-aware shape optimization. We evaluate our approach on shape optimization for sound synthesis and locomotion, as well as reduced-order modeling for elastodynamic simulation.
+  </p>
+  </div>
+  <div class="abstract-toggle-wrapper">
+    <button class="abstract-toggle" onclick="toggleAbstract()" title="Expand/collapse abstract">
+      <img src="assets/chevron-down.svg" alt="expand/collapse" class="icon" style="width:1em;height:1em;vertical-align:middle;" />
+      <span class="toggle-text">Show more</span>
+    </button>
+  </div>
+</div>
+
+<script>
+function toggleAbstract() {
+  var extraInline = document.querySelector('.abstract-extra-inline');
+  var extra = document.querySelector('.abstract-extra');
+  var btn = document.querySelector('.abstract-toggle');
+  var text = btn.querySelector('.toggle-text');
+  var expanded = extraInline.style.display !== 'none' && extra.style.maxHeight !== '0px' && extra.style.maxHeight !== '';
+
+  if (!expanded) {
+    extraInline.style.display = 'inline';
+    extra.style.maxHeight = extra.scrollHeight + 'px';
+    text.textContent = 'Show less';
+    btn.classList.add('expanded');
+  } else {
+    extraInline.style.display = 'none';
+    extra.style.maxHeight = '0';
+    text.textContent = 'Show more';
+    btn.classList.remove('expanded');
+  }
+}
+</script>
+
+
+<section>
+  <h2 id="downloads">Downloads</h2>
+  <div class="downloads-wrapper"></div>
+  <ul>
+  <li><a href="assets/sss.pdf">Paper (Author's Version)</a></li>
+  <li><a href="assets/Video.mp4">Video</a></li>
+  <li><a href="https://colab.research.google.com/drive/1bdeap8sxdQXVUGOM1YUbO0ZhRnHxMPsR?usp=sharing">Google Colab Notebook (Code Example)</a></li>
+  </ul>
+</section>
+
+
+<script>
+  function copyText() {
+    var text = document.getElementById("citation-content")
+    navigator.clipboard.writeText(text.innerText)
+  }
+</script>
+
+<section>
+  <h2>BibTeX</h2>
+  <div class="bibtex-wrapper">
+    <button class="copy" onclick="copyText()" title="Copy BibTeX">
+      <img src="assets/clipboard.svg" alt="Copy icon" class="icon" /> Copy BibTeX
+    </button>
+    <pre><code id="citation-content">@article{chang2025shapespacespectra,
+  title = {Shape Space Spectra},
+  author = {Yue Chang and Otman Benchekroun and Maurizio M. Chiaramonte and Peter Yichen Chen and Eitan Grinspun},
+  year = {2025},
+  journal = {ACM Transactions on Graphics}
+}</code></pre>
+  </div>
+</section>
+
+<h2 id="acknowledgements">Acknowledgements</h2>
+
+<p>We thank Max Wardetzky for valuable discussions about the Min-Max Theorem and the spectral properties of the Laplace operator. We are also grateful to Mengfei Liu for narrating the video and to Vishnu Nittoor for proofreading the paper. We thank Abhishek Madan, David Levin, Jonathan Panuelos, Silvia Sellán, and Zhecheng Wang for their helpful feedback on the title. We would also like to thank our lab system administrator, John Hancock, and our financial officer, Xuan Dam, for their invaluable administrative support in making this research possible. This work was supported by the Natural Sciences and Engineering Research Council of Canada (NSERC), grant RGPIN-2021-03733. </p>
+
+</body>
+</html>

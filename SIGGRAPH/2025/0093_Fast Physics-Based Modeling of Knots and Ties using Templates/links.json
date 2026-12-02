@@ -1,0 +1,22 @@
+{
+  "id": "0093",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Fast Physics-Based Modeling of Knots and Ties using Templates",
+  "authors": "Dewen Guo \n( Peking University and Style3D Research ), \nZhendong Wang, \nZegao Liu \n( Style3D Research ), \nSheng Li, Guoping Wang ( Peking University ), Yin Yang ( University of Utah ), Huamin Wang ( Style3D Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://wanghmin.github.io/publication/guo-2025-fpb/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://wanghmin.github.io/publication/guo-2025-fpb/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://wanghmin.github.io/publication/guo-2025-fpb/"
+    }
+  ]
+}

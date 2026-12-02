@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <title>Hyper-Dimensional Deformation Simulation</title>
+<meta property="og:title" content="Hyper-Dimensional Deformation Simulation"/>
+<meta property="og:image" content="https://alvin.pizza/hyperdimensional-deformation/repImage.png"/>
+<meta property="og:description" content='Alvin Shi, Yale Graphics Group. Hyper-Dimensional Deformation Simulation Project Page!'/>
+<meta property="og:url" content="alvin.pizza"/>
+<meta property="og:image:width" content="648" />
+<meta property="og:image:height" content="501" />
+<meta property="og:type" content="website"/>
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.3.2/jquery.min.js"></script>
+        <script src="content/scripts.js"></script>
+        <link rel="stylesheet" href="/content/style.css">
+    </head>
+<body>
+    <header class="topbar">
+        <h1 class="papertitle">Hyper-Dimensional Deformation Simulation</h1>
+        <p class="authors"><A HREF = "../">Alvin Shi</A>, <a href="https://www.cs.yale.edu/homes/wu-haomiao/">Haomiao Wu</a>, and <a href="https://tkim.graphics">Theodore Kim</a></p>
+    </header>
+
+    <main class="topbar">
+        <img class="teaser" src="repImage.png" alt="Hyper-Dimensional Teaser Figure: two armadillos fail to hug"/>
+        <p class="teasercaption">
+	Two 4D armadillo prisms brush past each other. In the top left, a 3D slice 
+	where the armadillos are most visible. Bottom left, a different 3D slice 
+	reveals the extrusion direction. In the middle are two stills from a 
+	four-dimensional rotation about their collision at frame 800. On the 
+	right, they have failed to hug and instead have passed through each other.
+        </p>
+    </main>
+    <main class="content">
+        <h2 class="section">Abstract</h2>
+        <p>
+	We present a method for simulating deformable bodies in four spatial dimensions. 
+	To accomplish this, we generalize several pieces of the traditional simulation 
+	pipeline. Starting from the meshing stage, we propose a simple method for 
+	generating a pentachoral mesh, the 4D analog of a tetrahedral mesh. Next, we 
+	show how to generalize the deformation invariants, allowing us to construct 4D 
+	hyperelastic energies that lead directly to hyper-dimensional deformation forces. 
+	Finally, we formulate collision detection and response in 4D. Our eigenanalyses 
+	of the resulting deformation and collision energies generalize to arbitrarily 
+	higher dimensions. The resulting simulations display a variety of previously 
+	unseen visual phenomena.
+        </p>
+
+        
+        <div class="assetList">
+            <section class="assetListRow">
+                <div class="assetCol">
+                    <inline class="link">
+                        <img class="video-badge inline-logo" src="/media/icon/VidIcon.png" alt="video icon">
+                        <a href="https://youtu.be/FVoaGXAiiLU">Supplement Video (YouTube)</a>
+                    </inline>
+                    <inline class="link">
+                        <img class="document-badge inline-logo" src="/media/icon/DocumentIcon.png" alt="document icon">
+                        <a href="/hyperdimensional-deformation/hyperdimensionalDeformationFullPaper-compressed.pdf">PDF(Compressed)</a>
+                    </inline>
+                    <inline class="link">
+                        <img class="document-badge inline-logo" src="/media/icon/DocumentIcon.png" alt="document icon">
+                        <a href="/hyperdimensional-deformation/hyperdimensionalDeformationSupplement-compressed.pdf">Supplement(Compressed)</a>
+                    </inline>
+                    <inline class="link">
+                        <img class="code-badge inline-logo" src="/media/icon/CodeIcon.png" alt="document icon">
+                        <a href="/hyperdimensional-deformation/N-DIM_suppCode.zip">Coding Resources</a>
+                    </inline>
+                </div>
+            </section>
+        </div>
+
+        <h2 class="section">Raw Videos</h2>
+        <div class="assetList">
+            <div class="assetListRow">
+                    <div class="assetCol"><b>Bunny Rotations</b> - a bunny rotates on several planes</div>
+                    <div class="assetCol">
+                        <a href="/hyperdimensional-deformation/vids/loneBunny15s.mp4">Bunny Rotation</a>
+                    </div>
+            </div>
+            <div class="assetListRow">
+                    <div class="assetCol"><b>Armadillo Hugging</b> - two armadillo cylinders brush past eachother</div>
+                    <div class="assetCol">
+                        <a href="/hyperdimensional-deformation/vids/regHugArmadillo.mp4">Hug Phasing</a>,
+                        <a href="/hyperdimensional-deformation/vids/shadowlessArmadilloRotoCyls.mp4">Hug Cylinder View</a>,
+                        <a href="/hyperdimensional-deformation/vids/matrixTurnArmadillo.mp4">Frame 800 4D Turnaround</a>
+                    </div>
+            </div>
+            <div class="assetListRow">
+                    <div class="assetCol"><b>Twist Compression</b> - various cylinders get twisted on out-of-slice caps</div>
+                    <div class="assetCol">
+                        <a href="/hyperdimensional-deformation/vids/AlienInvisTwist.mp4">Alien Twist</a>,
+                        <a href="/hyperdimensional-deformation/vids/AlienVisTwist.mp4">Alien Twist Cylinder View</a>,
+                        <a href="/hyperdimensional-deformation/vids/OctoInvisTwist.mp4">Octopus Twist</a>,
+                        <a href="/hyperdimensional-deformation/vids/OctoVisTwist.mp4">Octopus Twist Cylinder View</a>
+                    </div>
+            </div>
+            <div class="assetListRow">
+                    <div class="assetCol"><b>Thin/Thick Wringing</b> - wringing a thin and thick octopus cylinder yields different visual results</div>
+                    <div class="assetCol">
+                        <a href="/hyperdimensional-deformation/vids/thinWring.mp4">Thin Wring</a>,
+                        <a href="/hyperdimensional-deformation/vids/thinWringAlt.mp4">Thin Wring Cylinder View</a>,
+                        <a href="/hyperdimensional-deformation/vids/thickOctoWring.mp4">Thick Wring</a>,
+                        <a href="/hyperdimensional-deformation/vids/thickAltAngRing.mp4">Thick Wring Cylinder View</a>
+                    </div>
+            </div>
+            <div class="assetListRow">
+                    <div class="assetCol"><b>4D Noodles</b> - spherical cylinders fall into a hyperspherical bowl with different deformation energies</div>
+                    <div class="assetCol">
+                        <a href="/hyperdimensional-deformation/vids/loneSNH.mp4">SNH</a>,
+                        <a href="/hyperdimensional-deformation/vids/SNHAltView.mp4">SNH(Alternate View)</a>,
+                        <a href="/hyperdimensional-deformation/vids/noodleWSlide.mp4">SNH(Slice Slide)</a>,
+                        <a href="/hyperdimensional-deformation/vids/loneARAP.mp4">ARAP</a>,
+                        <a href="/hyperdimensional-deformation/vids/loneSTVK.mp4">STVK(Inverts)</a>
+                    </div>
+            </div>
+            <div class="assetListRow">
+                    <div class="assetCol"><b>Cantilevers</b> - cantilever beams of different stiffness parameters droop and phase through the viewing slice</div>
+                    <div class="assetCol">
+                        <a href="/hyperdimensional-deformation/vids/cantileversE275.mp4">E275</a>,
+                        <a href="/hyperdimensional-deformation/vids/cantileversE550.mp4">E550</a>,
+                        <a href="/hyperdimensional-deformation/vids/cantileversE1010.mp4">E1010</a>,
+                        <a href="/hyperdimensional-deformation/vids/cantileversE2000.mp4">E2000</a>,
+                        <a href="/hyperdimensional-deformation/vids/cantileversE4000.mp4">E4000</a>
+                    </div>
+            </div>
+        </div>
+
+        <h2 class="section">Acknowledgements</h2>
+        <p>
+            This work was supported by The Teng and Han Family Fund and NSF IIS-2132280. 
+            Any opinions, findings, and conclusions or recommendations expressed in this 
+            material are those of the authors and do not necessarily reflect the views 
+            of the National Science Foundation.
+        </p>
+
+    </main>
+</body>
+
+</html>

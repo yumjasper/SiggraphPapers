@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Order Matters: Learning Element Ordering for Graphic Design Generation - A novel approach to improve graphic design generation by learning optimal element ordering strategies">
+  <link rel="icon" type="image/png" href="images/o-letter.png" />
+  <meta name="keywords" content="graphic design, deep learning, generative models, transformer, neural order, element ordering, design generation, ACM TOG, SIGGRAPH 2025">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Matters: Learning Element Ordering for Graphic Design Generation</title>
+  
+  <!-- Academic-specific meta tags for Google Scholar -->
+  <meta name="citation_title" content="Order Matters: Learning Element Ordering for Graphic Design Generation">
+  <meta name="citation_author" content="Bo Yang">
+  <meta name="citation_author" content="Ying Cao">
+  <meta name="citation_publication_date" content="2025/08">
+  <meta name="citation_journal_title" content="ACM Trans. Graph.">
+  <meta name="citation_volume" content="44">
+  <meta name="citation_issue" content="4">
+  <meta name="citation_firstpage" content="1">
+  <meta name="citation_lastpage" content="16">
+  <meta name="citation_doi" content="10.1145/3730858">
+  <meta name="citation_pdf_url" content="https://borisyang326.github.io/project/ordermatters/pdf/ordermatters_tog.pdf">
+  <meta name="citation_abstract" content="We propose a Generative Order Learner (GOL) that optimizes element ordering for graphic design generation. Our approach learns a content-aware neural order, which can significantly improve graphic generation quality, generalize across different types of generative models and help design generators scale up greatly.">
+  <meta name="citation_keywords" content="graphic design, deep learning, generative models, transformer, neural order, element ordering, design generation">
+  <meta name="citation_issn" content="0730-0301">
+  <meta name="citation_article_number" content="34">
+  <meta name="citation_publisher" content="Association for Computing Machinery">
+  
+  <!-- Schema.org structured data for Google Scholar -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Order Matters: Learning Element Ordering for Graphic Design Generation",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Bo Yang",
+        "url": "https://borisyang326.github.io"
+      },
+      {
+        "@type": "Person", 
+        "name": "Ying Cao",
+        "url": "https://www.ying-cao.com/"
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Association for Computing Machinery"
+    },
+    "journalName": "ACM Trans. Graph.",
+    "publicationDate": "2025-08",
+    "volume": "44",
+    "issue": "4",
+    "pageStart": "1",
+    "pageEnd": "16",
+    "doi": "10.1145/3730858",
+    "issn": "0730-0301",
+    "articleNumber": "34",
+    "url": "https://borisyang326.github.io/ordermatters.html",
+    "pdfUrl": "https://borisyang326.github.io/project/ordermatters/pdf/ordermatters_tog.pdf",
+    "description": "We propose a Generative Order Learner (GOL) that optimizes element ordering for graphic design generation. Our approach learns a content-aware neural order, which can significantly improve graphic generation quality, generalize across different types of generative models and help design generators scale up greatly.",
+    "keywords": "graphic design, deep learning, generative models, transformer, neural order, element ordering, design generation"
+  }
+  </script>
+  
+  <!-- Additional meta tags for better SEO -->
+  <meta name="author" content="Bo Yang, Ying Cao">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Order Matters: Learning Element Ordering for Graphic Design Generation">
+  <meta property="og:description" content="We propose a Generative Order Learner (GOL) that optimizes element ordering for graphic design generation.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://borisyang326.github.io/ordermatters.html">
+  <meta property="og:site_name" content="Bo Yang's Research">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Order Matters: Learning Element Ordering for Graphic Design Generation">
+  <meta name="twitter:description" content="We propose a Generative Order Learner (GOL) that optimizes element ordering for graphic design generation.">
+
+  <!-- Fonts and Styles -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+  
+  <!-- Bulma CSS Framework -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  
+  <!-- MathJax -->
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="project/ordermatters/styles.css">
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">
+            <span>Order Matters: Learning Element Ordering</span>
+            <span>for Graphic Design Generation</span>
+          </h1>
+          <div class="publication-venue">
+            ACM Trans. Graph. (SIGGRAPH 2025)
+          </div>
+          <div class="publication-authors">
+            <span class="author-block">
+                <a href="https://borisyang326.github.io">Bo Yang</a><sup>1</sup>,</span>
+            <span class="author-block">
+                <a href="https://www.ying-cao.com/">Ying Cao</a><sup>1,†</sup></span>
+            <span class="corresponding-note"><sup>†</sup>Corresponding Author</span>
+          </div>
+          <div class="institution-logos">
+            <span><sup>1</sup><img style="height:65px" src="images/shanghaitech-logo-horizon.png" alt="ShanghaiTech University"></span>
+          </div>
+          
+          <div class="publication-links">
+            <!-- Paper Link -->
+            <span class="link-block">
+              <!-- <a href="project/ordermatters/pdf/ordermatters_tog.pdf" class="external-link button"> -->
+                <a href="https://dl.acm.org/doi/10.1145/3730858" class="external-link button">
+                <!-- <a href="#" class="external-link button"> -->
+                <span class="icon">
+                    <i class="fas fa-file-pdf"></i>
+                </span>
+                <span>Paper</span>
+              </a>
+            </span>
+            <!-- Code Link -->
+            <span class="link-block">
+              <a href="https://github.com/BorisYang326/OrderGOL" class="external-link button">
+                <span class="icon">
+                    <i class="fab fa-github"></i>
+                </span>
+                <span>Code</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="project/ordermatters/pdf/ordermatters_suppl_tog.pdf" class="external-link button">
+                <!-- <a href="#" class="external-link button"> -->
+                <span class="icon">
+                    <i class="fas fa fa-file-code"></i>
+                </span>
+                <span>Supplementary Material</span>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Teaser -->
+<section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <img src="project/ordermatters/figs/teaser_v5.jpg" alt="Project Teaser" class="teaser-image">
+<!-- <p>Comparison of graphic design sampled from our autoregressive generator trained with different approaches for ordering elements in training design sequences, including random, raster and our neural order. Our neural order shows significantly improved visual quality compared to random order and raster order, resulting in high-quality designs with favorable properties, such as rich visual contents, well-aligned elements, avoiding occlusion of important image regions, great layout variations and harmonious colors.</p> -->
+      </div>
+    </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3 section-title">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            The past few years have witnessed an emergent interest in building generative models for the graphic design domain. 
+            For adoption of powerful deep generative models with Transformer-based neural backbones, prior approaches formulate designs as ordered sequences of elements, 
+            and simply order the elements in a random or raster manner. We argue that such naive ordering methods are sub-optimal and there is room for improving sample 
+            quality through a better choice of order between graphic design elements.
+          </p>
+          <p>
+            In this paper, we seek to explore the space of orderings to find the ordering strategy that optimizes the performance of graphic design generation models. 
+            For this, we propose a model, namely <strong>G</strong>enerative <strong>O</strong>rder <strong>L</strong>earner (GOL), which trains an autoregressive 
+            generator on design sequences, jointly with an ordering network that sort design elements to maximize the generation quality.
+          </p>
+          <p>
+            With unsupervised training on vector graphic design data, our model is capable of learning a content-adaptive ordering approach, called neural order. 
+            Our experiments show that the generator trained with our neural order converges faster, achieving remarkably improved generation quality compared with 
+            using alternative ordering baselines. We conduct comprehensive analysis of our learned order to have a deeper understanding of its ordering behaviors. 
+            In addition, our learned order can generalize well to diffusion-based generative models and help design generators scale up excellently.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- <hr> -->
+    <!-- Method -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3 section-title">Method</h2>
+        <div class="content has-text-justified">
+          <p>
+            Given a training dataset of vector graphic designs (or rasterized
+            graphic designs with element-level annotations), we aim to order
+            the elements within each design so that the performance of a design
+            generator, trained on the reordered design data, can be maximized.
+            Instead of enforcing any heuristic rules as in existing works, we seek
+            to learn an ordering approach from graphic design data, without any
+            human annotations on element ordering. 
+          </p>
+          
+          <div class="columns">
+            <div class="column is-half">
+              <div class="content has-text-centered">
+                <img src="project/ordermatters/figs/data_repre-v3.jpg" alt="Design Representation" style="max-width: 100%; height: auto;">
+              </div>
+            </div>
+            <div class="column is-half" style="display: flex; align-items: center;">
+              <div class="content has-text-justified">
+                <p>
+                  Design representation. A graphic design is decomposed into a canvas and a set of basic element. Each element is represented as a subsequence of discrete attribute tokens, starting with either [TXT] (text) or [NTXT] (non-text) to indicate its general category. The canvas is also converted into a discrete subsequence with [CAV] at the beginning. All the subsequences are concatenated to produce a sequential representation of the design.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="content has-text-centered">
+            <img src="project/ordermatters/figs/full_pipe-v4.png" alt="GOL Framework" class="results-image">
+          </div>
+
+          <p>
+            Our framework consists of a design generator along with an ordering network inside it. With designs being formatted as sequences of discrete tokens, the design generator learns a generative model of design sequences based on a Transformer backbone that captures contextual relationships between design tokens. The ordering network learns to permute the elements in a design according to their geometric and visual properties, for training the design generator. The weights of both design generator and ordering network are updated simultaneously in training for mutual improvements—a stronger design generator is able to provide more useful supervisory signal for the ordering network while a better ordering network can contribute the performance improvement of the design generator.
+          </p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- <hr> -->
+
+    <!-- Results -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3 section-title">Results</h2>
+        <div class="content has-text-centered">
+          <img src="project/ordermatters/figs/results-v3.jpg" alt="Visual Results" class="results-image">
+        </div>
+        <p>
+        Qualitative comparison of samples generated from models trained with different orders. Training with our neural order yields noticeable improvements
+        in generation quality.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!--BibTex citation -->
+<hr>
+<div class="container is-max-desktop content">
+  <h2 class="title">BibTeX</h2>
+  <div class="bibtex-container">
+    <pre><button class="copy-button" onclick="copyBibTeX(event)">Copy</button><code id="bibtex-code">@article{yang2025order,
+  author = {Yang, Bo and Cao, Ying},
+  title = {Order Matters: Learning Element Ordering for Graphic Design Generation},
+  year = {2025},
+  issue_date = {August 2025},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  volume = {44},
+  number = {4},
+  issn = {0730-0301},
+  url = {https://doi.org/10.1145/3730858},
+  doi = {10.1145/3730858},
+  journal = {ACM Trans. Graph.},
+  articleno = {34},
+  numpages = {16}
+}</code></pre>
+  </div>
+</div>
+<!--End BibTex citation -->
+
+
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered">
+          <p>
+            Project page inspired by <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> website. We thank the authors for sharing the source code.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+.bibtex-container {
+  margin-top: 1rem;
+}
+
+.copy-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  outline: 0;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 4px;
+  font-size: 13px;
+  height: 30px;
+  background-color: #0000000d;
+  color: #0e0e10;
+  padding: 0 20px;
+  transition: background-color 0.2s ease;
+  z-index: 10;
+}
+
+.copy-button:hover {
+  background-color: #0000001a;
+}
+
+.copy-button.copied {
+  background-color: #28a745;
+  color: white;
+}
+
+.copy-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+#bibtex-code {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.4;
+  white-space: pre;
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+pre {
+  position: relative;
+  margin: 0;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+}
+</style>
+
+<script>
+function copyBibTeX(event) {
+  const target = event.currentTarget;
+  const pre = target.closest('pre');
+  
+  if (pre === null) {
+    console.log('Code not found');
+    return;
+  }
+  
+  // Get only the code element content, not the button text
+  const codeElement = pre.querySelector('code');
+  if (codeElement === null) {
+    console.log('Code element not found');
+    return;
+  }
+  
+  const code = codeElement.textContent;
+  const originalText = target.textContent;
+  
+  // Check if the browser supports the Clipboard API
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    // Use modern Clipboard API
+    navigator.clipboard
+      .writeText(code)
+      .then(() => {
+        // Update button appearance
+        target.textContent = 'Copied!';
+        target.classList.add('copied');
+        target.disabled = true;
+        
+        // Reset button after 800ms
+        setTimeout(() => {
+          target.textContent = originalText;
+          target.classList.remove('copied');
+          target.disabled = false;
+        }, 800);
+      })
+      .catch(error => {
+        console.error('Failed to save text to clipboard:', error);
+        // Fallback to old method if Clipboard API fails
+        fallbackCopyTextToClipboard(code, target, originalText);
+      });
+  } else {
+    console.log('Clipboard API not supported, using fallback');
+    // Fallback for older browsers
+    fallbackCopyTextToClipboard(code, target, originalText);
+  }
+}
+
+function fallbackCopyTextToClipboard(text, target, originalText) {
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  document.body.appendChild(textarea);
+  
+  textarea.select();
+  document.execCommand('copy');
+  
+  document.body.removeChild(textarea);
+  
+  // Update button appearance
+  target.textContent = 'Copied!';
+  target.classList.add('copied');
+  target.disabled = true;
+  
+  // Reset button after 800ms
+  setTimeout(() => {
+    target.textContent = originalText;
+    target.classList.remove('copied');
+    target.disabled = false;
+  }, 800);
+}
+</script>
+
+</body>
+</html>

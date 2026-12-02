@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en-US" class="no-js page">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--[if lt IE 9]>
+    <script src="https://research.adobe.com/wp-content/themes/adobe-research-2026/js/html5.js"></script>
+    <![endif]-->
+
+<script>
+		  window.alloy_all = window.alloy_all || {};
+		  window.alloy_all.data = window.alloy_all.data || {};
+		  window.alloy_all.data._adobe_corpnew = window.alloy_all.data._adobe_corpnew || {};
+		  window.alloy_all.data._adobe_corpnew.digitalData = window.alloy_all.data._adobe_corpnew.digitalData || {};
+		  window.alloy_all.data._adobe_corpnew.digitalData.page =   window.alloy_all.data._adobe_corpnew.digitalData.page || {};
+		  window.alloy_all.data._adobe_corpnew.digitalData.page.pageInfo = window.alloy_all.data._adobe_corpnew.digitalData.page.pageInfo || {};
+		  window.alloy_all.data._adobe_corpnew.digitalData.page.pageInfo.language = 'eng-US'; // language related to geo
+</script>
+<script>
+var launchURL = "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js";
+edgeConfigId = '72b074a6-76d2-43de-a210-124acc734f1c'; // varies as per site
+
+/*
+if( Site is stage){
+  edgeConfigId = '72b074a6-76d2-43de-a210-124acc734f1c'; // varies as per site
+  launchURL = "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-2c94beadc94f-development.min.js";
+}
+*/
+ window.marketingtech = {
+    adobe: {
+      launch: {
+        url: launchURL ,
+        controlPageLoad :true,   // If pageload is controlled by page and Launch will wait for 10 seconds to listen a pageload call from page
+        disablePageUnload: false // Need to be set true if page unload call is not needed
+       },
+      alloy: {
+        edgeConfigId: edgeConfigId,
+      },
+      target: true,
+      audienceManager: true
+  },
+  sophia:false,
+  marketingTags: {
+    disableGlobalTags: false,   // Need to be set true if third party pixels are not needed
+    disableContentsquare: false // Need to be set true if Contentsquare is not needed
+  }
+  };
+ </script>
+
+<script src="https://www.adobe.com/marketingtech/main.standard.min.js"></script>
+<script>
+//If any custom properties needs to be added for pageload, we need to send those details in secondary parameter in pageload call as shown below.
+
+_satellite.track('pageload', {
+  xdm: {},
+  data: {
+    _adobe_corpnew: {
+      digitalData: {} // any custom properties needed for pageload call needs to be added inside digitalData
+    }
+  }
+});
+
+
+//If there is no specific custom properties needed for pageload call use below code to make pageload call or
+
+_satellite.track('pageload')
+
+</script>
+
+<script src="https://use.typekit.net/sxd6aqj.js"></script>
+<script>try{Typekit.load({ async: true });}catch(e){}</script>
+
+    <title>
+	Adobe Research &raquo; EditDuet: A Multi-Agent System for Video Non-Linear Editing	</title>
+	    <meta name="description" content="  EditDuet: A Multi-Agent System for Video Non-Linear Editing">
+    <meta name="copyright" content="Copyright (c)2025 Adobe Systems Incorporated. All rights reserved." />
+    <meta charset="UTF-8">
+	
+ 	
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:site" content="@AdobeResearch">
+		<meta name="twitter:creator" content="@AdobeResearch">
+			 <meta name="twitter:title" content="EditDuet: A Multi-Agent System for Video Non-Linear Editing">
+			 <meta name="twitter:description" content="Marcelo Sandoval-Castañeda Bryan Russell Josef Sivic Gregory Shakhnarovich Fabian Caba Heilbron SIGGRAPH 2025">
+			 <meta name="twitter:player" content="" />
+			 <meta name="twitter:image" content="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/facebook-default.jpg">
+			 <meta property="og:title" content="EditDuet: A Multi-Agent System for Video Non-Linear Editing" />
+			 <meta property="og:image:alt" content="EditDuet: A Multi-Agent System for Video Non-Linear Editing" />
+			 <meta property="og:image" content="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/facebook-default.jpg" />
+		<meta property="og:type" content="article" />
+			 <meta property="og:video" content="" />
+			 <meta property="og:description" content="Marcelo Sandoval-Castañeda Bryan Russell Josef Sivic Gregory Shakhnarovich Fabian Caba Heilbron SIGGRAPH 2025" />
+		<meta property="og:url" content="https://research.adobe.com/publication/editduet-a-multi-agent-system-for-video-non-linear-editing" />
+		<meta property="og:site_name" content="Adobe Research" />    <meta name='robots' content='max-image-preview:large' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='ep_general_styles-css' href='https://research.adobe.com/wp-content/plugins/elasticpress/dist/css/general-styles.css?ver=66295efe92a630617c00' media='all' />
+<link rel='stylesheet' id='adobe-research-2026-style-css' href='https://research.adobe.com/wp-content/themes/adobe-research-2026/assets/css/style.css?ver=1793313624' media='all' />
+<link rel='stylesheet' id='adoberesearch-publication-updates-css' href='https://research.adobe.com/wp-content/themes/adobe-research-2026/assets/css/publication-updates.css?ver=1793313624' media='all' />
+<link rel='stylesheet' id='adobe-research-2026-navigation-containment-css' href='https://research.adobe.com/wp-content/themes/adobe-research-2026/assets/css/navigation-containment.css?ver=1792687073' media='all' />
+<script id="jquery-core-js" src="https://research.adobe.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://research.adobe.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-js-after">
+var $ = jQuery;
+//# sourceURL=jquery-js-after
+</script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://research.adobe.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-datepicker-js" src="https://research.adobe.com/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-datepicker-js-after">
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":0,"isRTL":false});});
+//# sourceURL=jquery-ui-datepicker-js-after
+</script>
+<script id="jquery-ui-menu-js" src="https://research.adobe.com/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2"></script>
+<script id="wp-dom-ready-js" src="https://research.adobe.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://research.adobe.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://research.adobe.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://research.adobe.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="jquery-ui-autocomplete-js" src="https://research.adobe.com/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.14.2"></script>
+<script id="mainAll-js" src="https://research.adobe.com/wp-content/themes/adobe-research-2026/assets/js/all-min.js?ver=1792687074"></script>
+
+<script>
+if (self.location.hostname == "research.adobe.com") {
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-74885207-1', 'auto');
+  ga('send', 'pageview');
+}
+</script>
+
+<link rel="icon" href="https://research.adobe.com/wp-content/uploads/2016/03/cropped-favicon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://research.adobe.com/wp-content/uploads/2016/03/cropped-favicon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://research.adobe.com/wp-content/uploads/2016/03/cropped-favicon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://research.adobe.com/wp-content/uploads/2016/03/cropped-favicon-270x270.png" />
+</head>
+
+<body class="wp-singular publication-template-default single single-publication postid-29060 wp-theme-adobe-research-2026" data-spy="scroll" data-target=".navbar" data-offset="1">
+
+<div id="top" class="site">
+
+<header class="site-nav site-nav--solid" id="site-nav">
+	<div class="site-nav__inner">
+		<a href="https://research.adobe.com/" class="site-nav__logo" aria-label="Adobe Research">
+			<svg viewBox="0 0 186 31" fill="none" xmlns="http://www.w3.org/2000/svg" class="site-nav__logo-svg">
+	<path d="M83.8652 25H80.0902C79.8902 25 79.8402 24.925 79.8402 24.75V9.025C79.8402 8.9 79.8652 8.775 80.0402 8.775H85.8402C90.2152 8.775 92.5402 10.675 92.5402 13.75C92.5402 15.9 91.1652 17.275 89.6402 18.025C90.5902 19.4 92.8152 23.225 93.7152 24.675C93.8402 24.825 93.8402 25 93.6402 25H89.1902C88.9152 25 88.8152 24.975 88.7402 24.825C88.0652 23.625 86.6902 21.05 85.9152 19.675C85.7402 19.325 85.5902 19.225 85.1152 19.225H84.1152V24.75C84.1152 24.925 84.0402 25 83.8652 25ZM84.1152 15.65H85.8152C87.2652 15.65 88.1902 15.1 88.1902 13.95C88.1902 12.75 87.3402 12.3 85.9402 12.3H84.1152V15.65ZM103.099 19.875H98.549C98.649 20.825 99.574 21.75 101.724 21.75C102.924 21.75 103.849 21.575 104.824 21.225C104.899 21.2 104.974 21.2 104.974 21.375V24.125C104.974 24.35 104.924 24.425 104.799 24.5C103.699 24.975 102.499 25.2 100.749 25.2C95.874 25.2 94.099 21.975 94.099 18.875C94.099 15.45 96.199 12.225 100.399 12.225C104.449 12.225 106.024 15.15 106.024 17.85C106.024 18.525 105.974 19.175 105.899 19.575C105.874 19.675 105.799 19.75 105.674 19.775C105.349 19.825 104.499 19.875 103.099 19.875ZM98.499 17.1H100.899C101.449 17.1 101.849 17.075 101.924 17.05C101.949 16.175 101.399 15.325 100.299 15.325C99.074 15.325 98.524 16.25 98.499 17.1ZM115.899 16.225C114.899 15.7 113.774 15.5 112.749 15.5C111.949 15.5 111.574 15.725 111.574 15.975C111.574 16.225 111.624 16.375 113.124 16.925C115.974 18.025 116.949 19.175 116.949 21.075C116.949 23.475 115.124 25.25 111.499 25.25C109.899 25.25 108.874 25.025 107.899 24.625C107.749 24.575 107.699 24.45 107.699 24.275V21.075C107.699 20.925 107.824 20.875 107.924 20.925C109.149 21.725 110.524 22 111.374 22C112.349 22 112.749 21.8 112.749 21.475C112.749 21.15 112.524 20.95 111.149 20.4C108.399 19.325 107.574 18.1 107.574 16.3C107.574 14.175 109.199 12.225 112.874 12.225C114.049 12.225 115.274 12.375 115.999 12.675C116.149 12.725 116.174 12.875 116.174 13.075V16C116.174 16.2 116.074 16.325 115.899 16.225ZM127.293 19.875H122.743C122.843 20.825 123.768 21.75 125.918 21.75C127.118 21.75 128.043 21.575 129.018 21.225C129.093 21.2 129.168 21.2 129.168 21.375V24.125C129.168 24.35 129.118 24.425 128.993 24.5C127.893 24.975 126.693 25.2 124.943 25.2C120.068 25.2 118.293 21.975 118.293 18.875C118.293 15.45 120.393 12.225 124.593 12.225C128.643 12.225 130.218 15.15 130.218 17.85C130.218 18.525 130.168 19.175 130.093 19.575C130.068 19.675 129.993 19.75 129.868 19.775C129.543 19.825 128.693 19.875 127.293 19.875ZM122.693 17.1H125.093C125.643 17.1 126.043 17.075 126.118 17.05C126.143 16.175 125.593 15.325 124.493 15.325C123.268 15.325 122.718 16.25 122.693 17.1ZM138.625 22.025V19.75C138.4 19.725 138.175 19.675 137.525 19.675C136.35 19.675 135.675 20.175 135.675 20.9C135.675 21.725 136.275 22.2 137.475 22.2C137.925 22.2 138.375 22.125 138.625 22.025ZM142.825 17.375V21.75C142.825 22.5 142.85 23.125 142.925 23.85C142.925 23.875 142.925 23.925 142.85 23.95C140.875 24.775 138.85 25.25 136.775 25.25C133.85 25.25 131.425 24.075 131.425 21.025C131.425 18.375 133.7 16.925 137.25 16.925C137.8 16.925 138.375 16.95 138.625 16.95V16.8C138.625 16.45 138.25 15.625 136.425 15.625C135.25 15.625 133.975 15.95 132.975 16.375C132.85 16.425 132.725 16.375 132.725 16.225V13.375C132.725 13.225 132.75 13.125 132.925 13.05C134.2 12.5 135.9 12.225 137.325 12.225C141.05 12.225 142.825 14.375 142.825 17.375ZM145.63 12.45H149.03C149.23 12.45 149.305 12.525 149.38 12.725C149.53 13.05 149.655 13.75 149.705 14.325C150.605 13.1 152.155 12.275 153.755 12.225C153.93 12.225 153.98 12.275 153.98 12.45V16.375C153.98 16.55 153.93 16.625 153.73 16.625C152.305 16.575 150.68 17 149.905 17.8V24.75C149.905 24.95 149.855 25 149.655 25H145.83C145.63 25 145.555 24.925 145.555 24.725V16.2C145.555 15.1 145.505 13.625 145.43 12.625C145.43 12.5 145.48 12.45 145.63 12.45ZM164.737 21.625V24.6C164.737 24.75 164.712 24.825 164.587 24.875C163.787 25.2 162.687 25.25 161.837 25.25C157.712 25.25 155.037 22.575 155.037 18.775C155.037 15 157.987 12.225 162.412 12.225C163.287 12.225 164.237 12.325 164.662 12.475C164.787 12.55 164.812 12.575 164.812 12.775L164.762 15.725C164.762 15.925 164.662 15.95 164.537 15.9C164.037 15.75 163.362 15.675 162.762 15.675C160.712 15.675 159.537 16.85 159.537 18.675C159.537 20.8 161.062 21.675 162.862 21.675C163.812 21.675 164.212 21.55 164.537 21.475C164.687 21.425 164.737 21.525 164.737 21.625ZM166.722 24.75V7.65C166.722 7.5 166.772 7.45 166.947 7.45H170.872C171.022 7.45 171.072 7.5 171.072 7.65V12.975C171.747 12.575 172.697 12.225 174.022 12.225C176.372 12.225 178.522 13.575 178.522 17.475V24.75C178.522 24.925 178.422 25 178.247 25H174.422C174.222 25 174.147 24.925 174.147 24.75V17.575C174.147 16.375 173.647 15.7 172.597 15.7C172.022 15.7 171.522 15.875 171.072 16.175V24.775C171.072 24.95 171.022 25 170.872 25H166.947C166.772 25 166.722 24.925 166.722 24.75Z" fill="currentColor"/>
+	<path d="M0 24.7557L7.08322 8.4846H12.0474L19.0779 24.7557H13.8116L9.37671 13.948L6.45257 21.0392H9.9303L11.3153 24.7557H0ZM25.5771 25C21.6208 25 18.2688 22.8389 18.2688 18.54C18.2688 14.2411 21.5194 11.8611 24.8977 11.8611C25.427 11.8611 25.9563 11.91 26.5099 12.0311V8H30.8941V24.0289C29.8862 24.4666 27.7448 25 25.5771 25ZM25.4777 21.5023C25.8549 21.5023 26.2098 21.4534 26.5119 21.3557V15.4546C26.2098 15.3334 25.8569 15.2611 25.4534 15.2611C23.9913 15.2611 22.655 16.3046 22.655 18.4657C22.655 20.6269 24.0156 21.5023 25.4777 21.5023ZM38.7053 24.9746C35.0268 24.9746 31.9506 22.5946 31.9506 18.4169C31.9506 14.2392 35.0247 11.8592 38.7053 11.8592C42.3858 11.8592 45.4843 14.2392 45.4843 18.4169C45.4843 22.5946 42.3858 24.9746 38.7053 24.9746ZM38.7053 21.4534C39.9909 21.4534 41.1245 20.4823 41.1245 18.4188C41.1245 16.3554 39.9909 15.3823 38.7053 15.3823C37.4196 15.3823 36.3124 16.3534 36.3124 18.4188C36.3124 20.4843 37.4216 21.4534 38.7053 21.4534ZM51.7848 25C50.0713 25 47.9035 24.66 46.5429 24.0523V8H50.9291V12.0077C51.4847 11.91 52.0383 11.8377 52.5675 11.8377C56.021 11.8377 59.1965 14.0223 59.1965 18.2489C59.1965 22.7177 55.7938 25 51.7868 25H51.7848ZM50.927 15.48V21.3577C51.2048 21.4554 51.5313 21.5043 51.9105 21.5043C53.3969 21.5043 54.8083 20.4843 54.8083 18.2977C54.8083 16.2577 53.4476 15.2866 51.9856 15.2866C51.582 15.2866 51.2555 15.3589 50.927 15.48ZM60.1983 18.3934C60.1983 14.3369 63.1468 11.8611 66.6752 11.8611C69.9765 11.8611 73 13.9011 73 18.0046C73 18.5634 72.9757 19.0969 72.8986 19.6323H64.6575C65.1361 21.0646 66.4481 21.7446 68.0866 21.7446C69.4229 21.7446 70.6579 21.428 72.0429 20.8457V24.0757C70.7572 24.7069 69.2201 24.9746 67.6323 24.9746C63.4489 24.9746 60.1983 22.5457 60.1983 18.3934ZM64.6088 16.9846H68.8936C68.6665 15.5992 67.7094 15.0423 66.7259 15.0423C65.7424 15.0423 64.9353 15.6246 64.6088 16.9846Z" fill="currentColor"/>
+</svg>
+		</a>
+
+		<nav class="site-nav__links" id="site-nav-links">
+								<a href="https://research.adobe.com/news">News</a>
+										<a href="https://research.adobe.com/publications">Publications</a>
+										<a href="https://research.adobe.com/research">Research Areas</a>
+										<div class="site-nav__careers" id="site-nav-careers">
+						<a class="site-nav__careers-trigger" href="https://research.adobe.com/careers" aria-haspopup="true" aria-expanded="false">Careers</a>
+						<div class="site-nav__megamenu" role="menu">
+							<div class="site-nav__megamenu-inner site-nav__megamenu-inner--four">
+								<a class="site-nav__mega-col" role="menuitem" href="https://research.adobe.com/gem-fellowship">
+									<span class="site-nav__mega-title">GEM Fellowship</span>
+									<span class="site-nav__mega-img" style="background-image:url('https://research.adobe.com/wp-content/uploads/2021/06/04-new-gem-banner-1024x247.png'); background-position: 85% center;"></span>
+								</a>
+								<a class="site-nav__mega-col" role="menuitem" href="https://research.adobe.com/india-ai-research-fellowship">
+									<span class="site-nav__mega-title">India AI Research Fellowship</span>
+									<span class="site-nav__mega-img" style="background-image:url('https://research.adobe.com/wp-content/themes/adobe-research-2026/images/india_research_fellowship.png');"></span>
+								</a>
+								<a class="site-nav__mega-col" role="menuitem" href="https://research.adobe.com/careers/internships">
+									<span class="site-nav__mega-title">Internships</span>
+									<span class="site-nav__mega-img" style="background-image:url('https://research.adobe.com/wp-content/themes/adobe-research-2026/images/career-internships-join-us.png');"></span>
+								</a>
+								<a class="site-nav__mega-col" role="menuitem" href="https://research.adobe.com/careers/fulltime">
+									<span class="site-nav__mega-title">Full-Time Positions</span>
+									<span class="site-nav__mega-img" style="background-image:url('https://research.adobe.com/wp-content/themes/adobe-research-2026/images/career-fulltime-join-us.jpg'); background-position: 70% center;"></span>
+								</a>
+							</div>
+						</div>
+					</div>
+										<a href="https://research.adobe.com/people">People</a>
+								<form class="site-nav__search-form-mobile" action="https://research.adobe.com/" method="get">
+				<input type="search" name="s" value="" placeholder="Search" aria-label="Search Adobe Research" autocomplete="off">
+			</form>
+		</nav>
+
+		<div class="site-nav__actions">
+			<button type="button" class="site-nav__search-toggle" id="site-nav-search-toggle" aria-label="Search">
+				<svg width="16" height="16" viewBox="0 0 18 18"><use xlink:href="#nav-search-icon" /></svg>
+			</button>
+			<form action="https://research.adobe.com/" method="get" id="site-nav-search-form" class="site-nav__search-form">
+				<input type="search" name="s" id="site-nav-search-input" value="" placeholder="Search" aria-label="Search Adobe Research" autocomplete="off">
+			</form>
+			<button type="button" class="site-nav__menu-toggle" id="site-nav-menu-toggle" aria-label="Menu" aria-controls="site-nav-links" aria-expanded="false">
+				<span></span><span></span><span></span>
+			</button>
+		</div>
+	</div>
+</header>
+
+<svg style="display:none">
+	<symbol id="nav-search-icon" viewBox="0 0 18 18">
+		<path fill="currentColor" d="M16.5865,15.107,12.7,11.2215A6.413,6.413,0,1,0,11.2215,12.7l3.886,3.886a1.05,1.05,0,0,0,1.479-1.479ZM3,7.5A4.5,4.5,0,1,1,7.5,12,4.5,4.5,0,0,1,3,7.5Z" />
+	</symbol>
+</svg>
+
+<script>
+(function() {
+	var menuToggle = document.getElementById('site-nav-menu-toggle');
+	var navLinks = document.getElementById('site-nav-links');
+	var nav = document.getElementById('site-nav');
+	var desktopMedia = window.matchMedia('(min-width: 1201px)');
+	function updateDropdownBounds() {
+		nav.style.setProperty('--nav-dropdown-top', Math.max(0, nav.getBoundingClientRect().bottom) + 'px');
+	}
+	menuToggle.addEventListener('click', function() {
+		updateDropdownBounds();
+		var isOpen = navLinks.classList.toggle('is-open');
+		nav.classList.toggle('site-nav--menu-open', isOpen);
+		menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+	});
+
+	var searchToggle = document.getElementById('site-nav-search-toggle');
+	var searchForm = document.getElementById('site-nav-search-form');
+	var searchInput = document.getElementById('site-nav-search-input');
+	searchToggle.addEventListener('click', function() {
+		var isOpen = searchForm.classList.toggle('is-open');
+		if (isOpen) { searchInput.focus(); }
+	});
+
+	var scrollThreshold = 40;
+	function updateNavScrolledState() {
+		nav.classList.toggle('site-nav--scrolled', window.scrollY > scrollThreshold);
+		updateDropdownBounds();
+	}
+	updateNavScrolledState();
+	window.addEventListener('scroll', updateNavScrolledState, { passive: true });
+
+	var peopleLink = navLinks.querySelector(':scope > a:last-of-type');
+	function updatePeopleGutter() {
+		if (!peopleLink || !desktopMedia.matches) { return; }
+		var rightGutter = document.documentElement.clientWidth - peopleLink.getBoundingClientRect().right;
+		document.documentElement.style.setProperty('--nav-people-right-gutter', Math.max(0, rightGutter) + 'px');
+	}
+	updatePeopleGutter();
+	window.addEventListener('resize', updatePeopleGutter, { passive: true });
+	window.addEventListener('resize', updateDropdownBounds, { passive: true });
+	desktopMedia.addEventListener('change', function() {
+		navLinks.classList.remove('is-open');
+		nav.classList.remove('site-nav--menu-open');
+		menuToggle.setAttribute('aria-expanded', 'false');
+		if (careers) {
+			clearTimeout(megaTimer);
+			careers.classList.remove('is-open');
+			setExpanded(false);
+		}
+	});
+	document.addEventListener('keydown', function(event) {
+		if (event.key === 'Escape' && navLinks.classList.contains('is-open')) {
+			navLinks.classList.remove('is-open');
+			nav.classList.remove('site-nav--menu-open');
+			menuToggle.setAttribute('aria-expanded', 'false');
+			menuToggle.focus();
+		}
+	});
+	document.fonts.ready.then(updatePeopleGutter);
+
+	// Careers mega-menu (desktop). The "Careers" trigger is a real link to the
+	// /careers landing — clicking (or Enter) navigates there. Hovering (or
+	// keyboard focus) transiently opens the mega-menu so the four sub-pages are
+	// reachable. A short close delay bridges the gap between the trigger and the
+	// full-width panel.
+	var careers = document.getElementById('site-nav-careers');
+	if (careers) {
+		var careersTrigger = careers.querySelector('.site-nav__careers-trigger');
+		var megaTimer;
+		var isDesktop = function() { return desktopMedia.matches; };
+		function setExpanded(v) { if (careersTrigger) { careersTrigger.setAttribute('aria-expanded', v ? 'true' : 'false'); } }
+		function openMega() {
+			if (!isDesktop()) { return; }
+			clearTimeout(megaTimer);
+			careers.classList.add('is-open');
+			setExpanded(true);
+		}
+		function closeMega() {
+			megaTimer = setTimeout(function() {
+				careers.classList.remove('is-open');
+				setExpanded(false);
+			}, 160);
+		}
+		careers.addEventListener('mouseenter', openMega);
+		careers.addEventListener('mouseleave', closeMega);
+		careers.addEventListener('focusin', openMega);
+		careers.addEventListener('focusout', closeMega);
+		// Pressing Esc closes the (hover/focus) menu.
+		document.addEventListener('keydown', function(ev) {
+			if (ev.key === 'Escape') { clearTimeout(megaTimer); careers.classList.remove('is-open'); setExpanded(false); }
+		});
+	}
+})();
+</script>
+
+<div id="content" class="site-content content">
+
+<main class="single-pub" style="--pub-gradient:linear-gradient(90deg, #2098F6, #EC4899);">
+
+	<header class="single-pub__banner">
+		<div class="single-pub__banner-inner">
+			<div class="single-pub__banner-main">
+									<div class="single-pub__tags">
+													<a class="single-pub__tag" href="https://research.adobe.com/research/graphics-2d-3d/">Graphics (2D &amp; 3D)</a>
+													<a class="single-pub__tag" href="https://research.adobe.com/research/intelligent-agents-assistants/">Intelligent Agents &amp; Assistants</a>
+											</div>
+				
+									<p class="single-pub__venue">SIGGRAPH 2025</p>
+				
+				<h1 class="single-pub__title">EditDuet: A Multi-Agent System for Video Non-Linear Editing</h1>
+									<p class="single-pub__date"><time datetime="2025-08-11">August 11, 2025</time></p>
+				
+									<p class="single-pub__authors">Marcelo Sandoval-Castañeda, <a href="https://research.adobe.com/person/bryan-russell">Bryan Russell</a>, Josef Sivic, Gregory Shakhnarovich, <a href="https://research.adobe.com/person/fabian-caba-heilbron">Fabian Caba Heilbron</a></p>
+				
+									<a class="single-pub__cta" href="https://dl.acm.org/doi/10.1145/3721238.3730761" target="_blank" rel="noopener noreferrer">Read Research Paper</a>
+							</div>
+
+							<div class="single-pub__banner-icons" aria-hidden="true">
+											<img class="single-pub__banner-icon" src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/graphics-2d-3d.png" alt="" />
+											<img class="single-pub__banner-icon" src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/intelligent-agents-assistants.png" alt="" />
+									</div>
+					</div>
+	</header>
+
+		<div class="single-pub__body">
+		<div class="single-pub__body-inner">
+			<div class="single-pub__body-text">
+				
+									<div class="single-pub__content"><p>Automated tools for video editing and assembly have applications ranging from filmmaking and advertisement to content creation for social media. Previous video editing work has mainly focused on either retrieval or user interfaces, leaving actual editing to the user. In contrast, we propose to automate the core task of video editing, formulating it as sequential decision making process. Ours is a multi-agent approach. We design an Editor agent and a Critic agent. The Editor takes as input a collection of video clips together with natural language instructions and uses tools commonly found in video editing software to produce an edited sequence. On the other hand, the Critic gives natural language feedback to the editor based on the produced sequence or renders it if it is satisfactory. We introduce a learning-based approach for enabling effective communication across specialized agents to address the language-driven video editing task. Finally, we explore an LLM-as-a-judge metric for evaluating the quality of video editing system and compare it with general human preference. We evaluate our system’s output video sequences qualitatively and quantitatively through a user study and find that our system vastly outperforms existing approaches in terms of coverage, time constraint satisfaction, and human preference. Please see our companion supplemental video for qualitative results.</p>
+</div>
+							</div>
+
+					</div>
+	</div>
+
+</main>
+
+<footer class="site-footer">
+	<div class="site-footer__inner">
+		<div class="site-footer__top">
+			<div class="site-footer__social">
+				<a href="https://twitter.com/AdobeResearch" target="_blank" rel="noopener noreferrer" aria-label="Adobe Research on X">
+					<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+				</a>
+				<a href="https://www.facebook.com/AdobeResearch/" target="_blank" rel="noopener noreferrer" aria-label="Adobe Research on Facebook">
+					<svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.02 3.657 9.184 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562v1.878h2.773l-.443 2.91h-2.33V22c4.78-.756 8.437-4.92 8.437-9.94z"/></svg>
+				</a>
+			</div>
+			<div class="site-footer__links">
+				<div class="site-footer__link-column">
+										<a href="https://research.adobe.com/news">News</a>
+										<a href="https://research.adobe.com/publications">Publications</a>
+										<a href="https://research.adobe.com/research">Research Areas</a>
+										<a href="https://research.adobe.com/people">People</a>
+				</div>
+				<div class="site-footer__link-column">
+										<a href="https://research.adobe.com/careers" class="site-footer__link-column-heading">Careers</a>
+										<a href="https://research.adobe.com/careers/internships">Internships</a>
+										<a href="https://research.adobe.com/careers/fulltime">Full Time Positions</a>
+										<a href="https://research.adobe.com/india-ai-research-fellowship">India AI Fellowship</a>
+										<a href="https://research.adobe.com/gem-fellowship">GEM Fellowship</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="site-footer__wordmark-wrap">
+		<div class="site-footer__float-icons" aria-hidden="true">
+							<span class="site-footer__float-icon" style="left:7%;top:40%;--rot:-8deg;--float-delay:0.00s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/video.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:17%;top:18%;--rot:6deg;--float-delay:0.35s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/audio.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:27%;top:52%;--rot:-4deg;--float-delay:0.70s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/computer-vision-imaging-video.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:37%;top:24%;--rot:7deg;--float-delay:1.05s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/content-intelligence.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:46%;top:58%;--rot:-6deg;--float-delay:1.40s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/document-intelligence.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:55%;top:22%;--rot:5deg;--float-delay:1.75s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/data-intelligence.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:65%;top:50%;--rot:-5deg;--float-delay:2.10s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/graphics-2d-3d.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:73%;top:20%;--rot:8deg;--float-delay:2.45s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/systems-languages.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:82%;top:54%;--rot:-4deg;--float-delay:2.80s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/intelligent-agents-assistants.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:90%;top:34%;--rot:6deg;--float-delay:3.15s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/natural-language-processing.svg" alt="" loading="lazy" />
+				</span>
+							<span class="site-footer__float-icon" style="left:33%;top:72%;--rot:-7deg;--float-delay:3.50s;">
+					<img src="https://research.adobe.com/wp-content/themes/adobe-research-2026/images/research-areas/human-computer-interaction.svg" alt="" loading="lazy" />
+				</span>
+					</div>
+		<div class="site-footer__wordmark">
+			<svg viewBox="0 0 178.52 31" fill="none" xmlns="http://www.w3.org/2000/svg" class="site-footer__wordmark-svg">
+	<path d="M83.8652 25H80.0902C79.8902 25 79.8402 24.925 79.8402 24.75V9.025C79.8402 8.9 79.8652 8.775 80.0402 8.775H85.8402C90.2152 8.775 92.5402 10.675 92.5402 13.75C92.5402 15.9 91.1652 17.275 89.6402 18.025C90.5902 19.4 92.8152 23.225 93.7152 24.675C93.8402 24.825 93.8402 25 93.6402 25H89.1902C88.9152 25 88.8152 24.975 88.7402 24.825C88.0652 23.625 86.6902 21.05 85.9152 19.675C85.7402 19.325 85.5902 19.225 85.1152 19.225H84.1152V24.75C84.1152 24.925 84.0402 25 83.8652 25ZM84.1152 15.65H85.8152C87.2652 15.65 88.1902 15.1 88.1902 13.95C88.1902 12.75 87.3402 12.3 85.9402 12.3H84.1152V15.65ZM103.099 19.875H98.549C98.649 20.825 99.574 21.75 101.724 21.75C102.924 21.75 103.849 21.575 104.824 21.225C104.899 21.2 104.974 21.2 104.974 21.375V24.125C104.974 24.35 104.924 24.425 104.799 24.5C103.699 24.975 102.499 25.2 100.749 25.2C95.874 25.2 94.099 21.975 94.099 18.875C94.099 15.45 96.199 12.225 100.399 12.225C104.449 12.225 106.024 15.15 106.024 17.85C106.024 18.525 105.974 19.175 105.899 19.575C105.874 19.675 105.799 19.75 105.674 19.775C105.349 19.825 104.499 19.875 103.099 19.875ZM98.499 17.1H100.899C101.449 17.1 101.849 17.075 101.924 17.05C101.949 16.175 101.399 15.325 100.299 15.325C99.074 15.325 98.524 16.25 98.499 17.1ZM115.899 16.225C114.899 15.7 113.774 15.5 112.749 15.5C111.949 15.5 111.574 15.725 111.574 15.975C111.574 16.225 111.624 16.375 113.124 16.925C115.974 18.025 116.949 19.175 116.949 21.075C116.949 23.475 115.124 25.25 111.499 25.25C109.899 25.25 108.874 25.025 107.899 24.625C107.749 24.575 107.699 24.45 107.699 24.275V21.075C107.699 20.925 107.824 20.875 107.924 20.925C109.149 21.725 110.524 22 111.374 22C112.349 22 112.749 21.8 112.749 21.475C112.749 21.15 112.524 20.95 111.149 20.4C108.399 19.325 107.574 18.1 107.574 16.3C107.574 14.175 109.199 12.225 112.874 12.225C114.049 12.225 115.274 12.375 115.999 12.675C116.149 12.725 116.174 12.875 116.174 13.075V16C116.174 16.2 116.074 16.325 115.899 16.225ZM127.293 19.875H122.743C122.843 20.825 123.768 21.75 125.918 21.75C127.118 21.75 128.043 21.575 129.018 21.225C129.093 21.2 129.168 21.2 129.168 21.375V24.125C129.168 24.35 129.118 24.425 128.993 24.5C127.893 24.975 126.693 25.2 124.943 25.2C120.068 25.2 118.293 21.975 118.293 18.875C118.293 15.45 120.393 12.225 124.593 12.225C128.643 12.225 130.218 15.15 130.218 17.85C130.218 18.525 130.168 19.175 130.093 19.575C130.068 19.675 129.993 19.75 129.868 19.775C129.543 19.825 128.693 19.875 127.293 19.875ZM122.693 17.1H125.093C125.643 17.1 126.043 17.075 126.118 17.05C126.143 16.175 125.593 15.325 124.493 15.325C123.268 15.325 122.718 16.25 122.693 17.1ZM138.625 22.025V19.75C138.4 19.725 138.175 19.675 137.525 19.675C136.35 19.675 135.675 20.175 135.675 20.9C135.675 21.725 136.275 22.2 137.475 22.2C137.925 22.2 138.375 22.125 138.625 22.025ZM142.825 17.375V21.75C142.825 22.5 142.85 23.125 142.925 23.85C142.925 23.875 142.925 23.925 142.85 23.95C140.875 24.775 138.85 25.25 136.775 25.25C133.85 25.25 131.425 24.075 131.425 21.025C131.425 18.375 133.7 16.925 137.25 16.925C137.8 16.925 138.375 16.95 138.625 16.95V16.8C138.625 16.45 138.25 15.625 136.425 15.625C135.25 15.625 133.975 15.95 132.975 16.375C132.85 16.425 132.725 16.375 132.725 16.225V13.375C132.725 13.225 132.75 13.125 132.925 13.05C134.2 12.5 135.9 12.225 137.325 12.225C141.05 12.225 142.825 14.375 142.825 17.375ZM145.63 12.45H149.03C149.23 12.45 149.305 12.525 149.38 12.725C149.53 13.05 149.655 13.75 149.705 14.325C150.605 13.1 152.155 12.275 153.755 12.225C153.93 12.225 153.98 12.275 153.98 12.45V16.375C153.98 16.55 153.93 16.625 153.73 16.625C152.305 16.575 150.68 17 149.905 17.8V24.75C149.905 24.95 149.855 25 149.655 25H145.83C145.63 25 145.555 24.925 145.555 24.725V16.2C145.555 15.1 145.505 13.625 145.43 12.625C145.43 12.5 145.48 12.45 145.63 12.45ZM164.737 21.625V24.6C164.737 24.75 164.712 24.825 164.587 24.875C163.787 25.2 162.687 25.25 161.837 25.25C157.712 25.25 155.037 22.575 155.037 18.775C155.037 15 157.987 12.225 162.412 12.225C163.287 12.225 164.237 12.325 164.662 12.475C164.787 12.55 164.812 12.575 164.812 12.775L164.762 15.725C164.762 15.925 164.662 15.95 164.537 15.9C164.037 15.75 163.362 15.675 162.762 15.675C160.712 15.675 159.537 16.85 159.537 18.675C159.537 20.8 161.062 21.675 162.862 21.675C163.812 21.675 164.212 21.55 164.537 21.475C164.687 21.425 164.737 21.525 164.737 21.625ZM166.722 24.75V7.65C166.722 7.5 166.772 7.45 166.947 7.45H170.872C171.022 7.45 171.072 7.5 171.072 7.65V12.975C171.747 12.575 172.697 12.225 174.022 12.225C176.372 12.225 178.522 13.575 178.522 17.475V24.75C178.522 24.925 178.422 25 178.247 25H174.422C174.222 25 174.147 24.925 174.147 24.75V17.575C174.147 16.375 173.647 15.7 172.597 15.7C172.022 15.7 171.522 15.875 171.072 16.175V24.775C171.072 24.95 171.022 25 170.872 25H166.947C166.772 25 166.722 24.925 166.722 24.75Z" fill="currentColor"/>
+	<path d="M0 24.7557L7.08322 8.4846H12.0474L19.0779 24.7557H13.8116L9.37671 13.948L6.45257 21.0392H9.9303L11.3153 24.7557H0ZM25.5771 25C21.6208 25 18.2688 22.8389 18.2688 18.54C18.2688 14.2411 21.5194 11.8611 24.8977 11.8611C25.427 11.8611 25.9563 11.91 26.5099 12.0311V8H30.8941V24.0289C29.8862 24.4666 27.7448 25 25.5771 25ZM25.4777 21.5023C25.8549 21.5023 26.2098 21.4534 26.5119 21.3557V15.4546C26.2098 15.3334 25.8569 15.2611 25.4534 15.2611C23.9913 15.2611 22.655 16.3046 22.655 18.4657C22.655 20.6269 24.0156 21.5023 25.4777 21.5023ZM38.7053 24.9746C35.0268 24.9746 31.9506 22.5946 31.9506 18.4169C31.9506 14.2392 35.0247 11.8592 38.7053 11.8592C42.3858 11.8592 45.4843 14.2392 45.4843 18.4169C45.4843 22.5946 42.3858 24.9746 38.7053 24.9746ZM38.7053 21.4534C39.9909 21.4534 41.1245 20.4823 41.1245 18.4188C41.1245 16.3554 39.9909 15.3823 38.7053 15.3823C37.4196 15.3823 36.3124 16.3534 36.3124 18.4188C36.3124 20.4843 37.4216 21.4534 38.7053 21.4534ZM51.7848 25C50.0713 25 47.9035 24.66 46.5429 24.0523V8H50.9291V12.0077C51.4847 11.91 52.0383 11.8377 52.5675 11.8377C56.021 11.8377 59.1965 14.0223 59.1965 18.2489C59.1965 22.7177 55.7938 25 51.7868 25H51.7848ZM50.927 15.48V21.3577C51.2048 21.4554 51.5313 21.5043 51.9105 21.5043C53.3969 21.5043 54.8083 20.4843 54.8083 18.2977C54.8083 16.2577 53.4476 15.2866 51.9856 15.2866C51.582 15.2866 51.2555 15.3589 50.927 15.48ZM60.1983 18.3934C60.1983 14.3369 63.1468 11.8611 66.6752 11.8611C69.9765 11.8611 73 13.9011 73 18.0046C73 18.5634 72.9757 19.0969 72.8986 19.6323H64.6575C65.1361 21.0646 66.4481 21.7446 68.0866 21.7446C69.4229 21.7446 70.6579 21.428 72.0429 20.8457V24.0757C70.7572 24.7069 69.2201 24.9746 67.6323 24.9746C63.4489 24.9746 60.1983 22.5457 60.1983 18.3934ZM64.6088 16.9846H68.8936C68.6665 15.5992 67.7094 15.0423 66.7259 15.0423C65.7424 15.0423 64.9353 15.6246 64.6088 16.9846Z" fill="currentColor"/>
+</svg>
+		</div>
+	</div>
+	<div class="site-footer__inner site-footer__inner--legal">
+		<div class="site-footer__legal">
+						<a href="https://www.adobe.com/products/catalog/software.html">Products</a>
+						<a href="https://www.adobe.com/downloads.html">Downloads</a>
+						<a href="https://helpx.adobe.com/support.html">Learn &amp; Support</a>
+			<a href="https://www.adobe.com/legal/terms.html">Terms of Use</a>
+			<a href="https://www.adobe.com/privacy.html">Privacy</a>
+			<a href="https://www.adobe.com/privacy/cookies.html">Cookies</a>
+			<span class="site-footer__copyright">Copyright &copy; 2026 Adobe. All rights reserved.</span>
+		</div>
+	</div>
+</footer>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/adobe-research-2026/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<script>
+	(function () {
+		if (window.matchMedia && !window.matchMedia('(hover: hover)').matches) { return; }
+		var PREVIEW_MS = 10000;
+		function bind(el) {
+			var timer = null, iframe = null;
+			function stop() {
+				if (timer) { clearTimeout(timer); timer = null; }
+				if (iframe) { if (iframe.parentNode) { iframe.parentNode.removeChild(iframe); } iframe = null; }
+				el.classList.remove('has-hover-video');
+			}
+			function start() {
+				if (iframe) { return; }
+				var src = el.getAttribute('data-hover-video');
+				if (!src) { return; }
+				iframe = document.createElement('iframe');
+				iframe.className = 'news-hover-video';
+				iframe.setAttribute('src', src);
+				iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
+				iframe.setAttribute('frameborder', '0');
+				iframe.setAttribute('tabindex', '-1');
+				iframe.setAttribute('aria-hidden', 'true');
+				el.appendChild(iframe);
+				el.classList.add('has-hover-video');
+				timer = setTimeout(stop, PREVIEW_MS);
+			}
+			el.addEventListener('mouseenter', start);
+			el.addEventListener('mouseleave', stop);
+		}
+		var els = document.querySelectorAll('[data-hover-video]');
+		Array.prototype.forEach.call(els, bind);
+	})();
+	</script>
+	</body>
+</html>

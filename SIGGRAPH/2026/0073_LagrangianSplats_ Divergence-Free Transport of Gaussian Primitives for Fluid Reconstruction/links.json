@@ -1,0 +1,34 @@
+{
+  "id": "0073",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "LagrangianSplats: Divergence-Free Transport of Gaussian Primitives for Fluid Reconstruction",
+  "authors": "Ningxiao Tao , Baoquan Chen Mengyu Chu \n( Peking University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811188"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://taoningxiao.github.io/lagrangiansplats/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://taoningxiao.github.io/lagrangiansplats/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://taoningxiao.github.io/lagrangiansplats/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://huggingface.co/datasets/tnx123/LagrangianSplats-Dataset"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/taoningxiao/LagrangianSplats"
+    }
+  ]
+}

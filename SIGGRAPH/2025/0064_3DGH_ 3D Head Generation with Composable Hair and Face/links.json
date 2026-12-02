@@ -1,0 +1,22 @@
+{
+  "id": "0064",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "3DGH: 3D Head Generation with Composable Hair and Face",
+  "authors": "Chengan He ( Yale University ), Junxuan Li ( Meta Codec Avatars Lab ), Tobias Kirschstein , Artem Sevastopolskiy ( Technical University of Munich ), Shunsuke Saito , Qingyang Tan , \nJavier Romero, Chen Cao ( Meta Codec Avatars Lab ), Holly Rushmeier ( Yale University ), Giljoo Nam ( Meta Codec Avatars Lab )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731211"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://c-he.github.io/projects/3dgh/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://c-he.github.io/projects/3dgh/"
+    }
+  ]
+}

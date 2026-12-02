@@ -1,0 +1,26 @@
+{
+  "id": "0077",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "SegviGen: Repurposing 3D Generative Model for Part Segmentation",
+  "authors": "Lin Li* \n( Renmin University of China ), \nHaoran Feng* \n( Tsinghua University ), \nZehuan Huang, \nHaohua Chen, \nWenbo Nie, \nShaohua Hou, \nKeqing Fan, \nPan Hu \n( Beihang University ), \nSheng Wang, \nBuyu Li \n( Bambu Lab ), Lu Sheng ( Beihang University ) \n* Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811399"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://fenghora.github.io/SegviGen-Page/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://fenghora.github.io/SegviGen-Page/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Nelipot-Lee/SegviGen"
+    }
+  ]
+}

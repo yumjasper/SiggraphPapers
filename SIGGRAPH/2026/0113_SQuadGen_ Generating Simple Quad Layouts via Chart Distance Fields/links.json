@@ -1,0 +1,22 @@
+{
+  "id": "0113",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "SQuadGen: Generating Simple Quad Layouts via Chart Distance Fields",
+  "authors": "Youkang Kong ( Tsinghua University and Microsoft Research Asia ), Yang Liu , Yue Dong , Xin Tong , Heung-Yeung Shum ( Microsoft Research Asia )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811348"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://youkang-kong.github.io/squadgen/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://youkang-kong.github.io/squadgen/"
+    }
+  ]
+}

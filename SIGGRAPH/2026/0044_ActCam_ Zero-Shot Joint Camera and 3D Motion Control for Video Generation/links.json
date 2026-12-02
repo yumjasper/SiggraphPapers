@@ -1,0 +1,26 @@
+{
+  "id": "0044",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation",
+  "authors": "Omar El Khalifi, \nThomas Rossi, \nOscar Fossey, \nThibault Fouque, \nUlysse Mizrahi \n(Kinetix), Philip Torr ( University of Oxford ), Ivan Laptev , Fabio Pizzati ( MBZUAI ), \nBaptiste Bellot-Gurlet \n(Kinetix)",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811224"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2605.06667"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2605.06667"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://elkhomar.github.io/actcam/"
+    }
+  ]
+}

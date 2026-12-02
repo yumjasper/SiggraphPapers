@@ -1,0 +1,26 @@
+{
+  "id": "0060",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "IsoGami: Rigid-Deployable Kirigami Materials From Isohedral Tilings",
+  "authors": "Guo Han, \nJuan Sebastian Montes Maestre, \nLogan Numerow, \nRonan Hinchet, Stelian Coros , Bernhard Thomaszewski ( ETH Zurich )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811127"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://thomaszewski.com/projects/isogami/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://thomaszewski.com/projects/isogami/index.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://thomaszewski.com/projects/isogami/index.html"
+    }
+  ]
+}

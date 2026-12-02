@@ -1,0 +1,30 @@
+{
+  "id": "0043",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "A Closest Point Method for PDEs on Manifolds with Interior Boundary Conditions for Geometry Processing",
+  "authors": "Nathan King ( University of Waterloo ), Haozhe Su ( LightSpeed Studios ), Mridul Aanjaneya ( Rutgers University ), Steven Ruuth ( Simon Fraser University ), Christopher Batty ( University of Waterloo )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://dl.acm.org/doi/10.1145/3673652"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://nathandking.github.io/projects/CPM_IBC_GP/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://nathandking.github.io/projects/CPM_IBC_GP/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://nathandking.github.io/projects/CPM_IBC_GP/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/nathandking/cpm-ibc"
+    }
+  ]
+}

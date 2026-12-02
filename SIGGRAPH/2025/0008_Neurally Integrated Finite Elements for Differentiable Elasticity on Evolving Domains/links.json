@@ -1,0 +1,26 @@
+{
+  "id": "0008",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Neurally Integrated Finite Elements for Differentiable Elasticity on Evolving Domains",
+  "authors": "Gilles Daviet ( NVIDIA ), Tianchang Shen ( NVIDIA / University of Toronto / Vector Institute ), Nicholas Sharp ( NVIDIA ), David Levin ( NVIDIA / University of Toronto )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3727874"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://research.nvidia.com/labs/toronto-ai/flexisim/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://research.nvidia.com/labs/toronto-ai/flexisim/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://research.nvidia.com/labs/toronto-ai/flexisim/"
+    }
+  ]
+}

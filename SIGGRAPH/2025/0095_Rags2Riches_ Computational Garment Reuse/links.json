@@ -1,0 +1,26 @@
+{
+  "id": "0095",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Rags2Riches: Computational Garment Reuse",
+  "authors": "Anran Qi ( Centre Inria d鈥橴niversite Cote d鈥橝zur ), Nico Pietroni ( University of Technology Sydney ), Maria Korosteleva ( ETH Zurich and Meshcapade ), Olga Sorkine-Hornung ( ETH Zurich ), Adrien Bousseau ( Centre Inria d鈥橴niversite Cote d鈥橝zur )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://anranqi.github.io/Rags2riches.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://anranqi.github.io/Rags2riches.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://anranqi.github.io/Rags2riches.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/AnranQi/Rags2riches"
+    }
+  ]
+}

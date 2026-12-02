@@ -1,0 +1,38 @@
+{
+  "id": "0103",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Graphical X Splatting (GraphiXS): A Graphical Model for 4D Gaussian Splatting under Uncertainty",
+  "authors": "Doga YÄ±lmaz ( University College London ), \nJialin Zhu \n( Baidu Inc. ), \nDeshan Gong \n( The University of Hong Kong ), He Wang ( University College London )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811085"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://graphixs.yilmazdoga.net/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://graphixs.yilmazdoga.net/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://graphixs.yilmazdoga.net/"
+    },
+    {
+      "kind": "Paper Presentation",
+      "url": "https://graphixs.yilmazdoga.net/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://graphixs.yilmazdoga.net/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/realcrane/Graphical-X-Splatting"
+    }
+  ]
+}

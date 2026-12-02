@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>TSMC: Time-varying 4D Scene Mesh Compression</title>
+  <meta name="description"
+        content="TSMC is a time-varying 4D scene mesh compression method for large, unbounded volumetric video scenes, enabling efficient delivery and real-time VR decoding.">
+  <meta name="keywords" content="Volumetric video, Volumetric video compression, Mesh compression, Real-time dynamic mesh compression, TSMC, 4D scene compression, VR, SIGGRAPH 2026">
+  <meta name="author" content="Guodong Chen, Libor Váša, Amrita Mazumdar, Mallesham Dasari">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="citation_title" content="TSMC: Time-varying 4D Scene Mesh Compression">
+  <meta name="citation_author" content="Chen, Guodong">
+  <meta name="citation_author" content="Váša, Libor">
+  <meta name="citation_author" content="Mazumdar, Amrita">
+  <meta name="citation_author" content="Dasari, Mallesham">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="SIGGRAPH 2026">
+  <meta name="citation_pdf_url" content="./static/files/SIGGRAPH_2026_TSMC_main.pdf">
+  <meta property="og:title" content="TSMC: Time-varying 4D Scene Mesh Compression">
+  <meta property="og:description"
+        content="A SIGGRAPH 2026 method for compressing large, unbounded time-varying 4D scene meshes for efficient delivery and real-time VR decoding.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./static/images/TSMC_teaser.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TSMC: Time-varying 4D Scene Mesh Compression">
+  <meta name="twitter:description"
+        content="A SIGGRAPH 2026 method for compressing large, unbounded time-varying 4D scene meshes for efficient delivery and real-time VR decoding.">
+  <meta name="twitter:image" content="./static/images/TSMC_teaser.jpg">
+
+  <link href="https://fonts.googleapis.com/css?family=Jost|Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+      <a class="navbar-item" href="https://sinrg.org/">
+      <span class="icon">
+          <i class="fas fa-home"></i>
+      </span>
+      </a>
+
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More Research
+        </a>
+        <div class="navbar-dropdown">
+          <a class="navbar-item" href="https://sinrg.org/publications/publications.html">
+            SINRG Publications
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">TSMC: Time-varying 4D Scene Mesh Compression</h1>
+          <div class="is-size-4 publication-authors">
+            SIGGRAPH 2026
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://frozzzen3.github.io/">Guodong Chen</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="http://meshcompression.org/">Libor Váša</a><sup>2</sup>,</span>
+            <span class="author-block">
+              <a href="https://amritamaz.net/">Amrita Mazumdar</a><sup>3</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://mallesham.com/">Mallesham Dasari</a><sup>1</sup>,
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Northeastern University,</span>
+            <span class="author-block"><sup>2</sup>University of West Bohemia,</span>
+            <span class="author-block"><sup>3</sup>NVIDIA</span>
+          </div>
+
+          <div class="columns is-centered is-vcentered" style="margin-top: 1.5rem;">
+            <div class="column is-narrow has-text-centered">
+              <sup>1</sup>
+              <img src="static/images/neu_logo.png" style="height: 50px;">
+            </div>
+            <div class="column is-narrow has-text-centered">
+              <sup>2</sup>
+              <img src="static/images/uwb_logo.png" style="height: 50px;">
+            </div>
+            <div class="column is-narrow has-text-centered">
+              <sup>3</sup>
+              <img src="static/images/nvidia_logo.png" style="height: 50px;">
+            </div>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <span class="link-block">
+                <a href="./static/files/SIGGRAPH_2026_TSMC_main.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+
+              <!-- Video Link. -->
+              <span class="link-block">
+                <a href="https://www.youtube.com/watch?v=SAZxm2mBPGE"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span>
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/SINRG-Lab/TSMC"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              <!-- Dataset Link. -->
+              <span class="link-block">
+                <a href="./static/files/SIGGRAPH_2026_TSMC_supplemental.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Supplement</span>
+                  </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="subtitle has-text-centered">
+        <span class="dnerf">TSMC</span> is a novel time-varying mesh compression method designed for 4D unbounded scene meshes,
+        can be implemented on VR headsets such as Meta Quest 3 and achieve real-time decoding at 24 FPS.
+      </h2>
+      <figure class="image">
+        <img id="teaser" src="./static/images/TSMC_teaser.jpg" alt="TSMC teaser">
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="section fast-forward-section">
+  <div class="container is-max-desktop">
+    <div class="content has-text-centered">
+      <h2 class="title is-3">Fast-forward Video</h2>
+      <figure class="fast-forward-video">
+        <video controls preload="metadata" playsinline poster="./static/images/SIGGRAPH_fast_forward_poster.jpg">
+          <source src="./static/videos/SIGGRAPH_fast_forward.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>
+          Thanks <a href="https://www.linkedin.com/in/jasonbalayev/">Jason Balayev</a> for helping make this video.
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="subtitle has-text-centered">
+        Real-time decoding results on a Meta Quest 3 VR headset.
+      </h2>
+      <div id="results-carousel" class="carousel results-carousel">
+        <div class="item item-answering">
+          <video poster="" id="answering" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/vr_answering.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-synthetic">
+          <video poster="" id="synthetic" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/vr_synthetic.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-drinking">
+          <video poster="" id="drinking" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/vr_drinking.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+
+
+
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Time-varying scene meshes are widely used for volumetric video, enabling immersive six degrees of freedom (6DoF) interaction. However, their large data size compared to 2D video poses significant challenges for efficient delivery and real-time streaming, and existing mesh compression methods are not well-suited for dynamic, full-scene content.
+          </p>
+
+          <p>
+            To the best of our knowledge, TSMC is the first method to exploit temporal redundancy for inter-frame coding of <b>large, unbounded scene meshes</b>. Unlike prior approaches limited to static or object-level meshes, TSMC supports full-scene compression with complex spatial and temporal variations, and can also benefit hybrid 3DGS frameworks that combine meshes with Gaussian splats.
+          </p>
+
+          <p>
+            TSMC first identifies dynamic regions using a SAM3-based segmentation approach. For these regions, it constructs a volume-tracked reference mesh to handle self-contact and computes displacement fields by tracking vertex motion across frames. Static backgrounds are encoded once per group of frames, while dynamic regions are represented using a reference mesh and compressed displacement fields via Karhunen-Loéve Transform and Laplacian coordinates, achieving substantial size reduction with high visual fidelity.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+
+    <!-- Paper video. -->
+    <div class="content has-text-centered">
+      <iframe width="75%"
+              height="500"
+              src="https://www.youtube.com/embed/SAZxm2mBPGE"
+              title="TSMC SIGGRAPH 2026 Video"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+    </div>
+    <!--/ Paper video. -->
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+
+    <div class="columns is-centered">
+
+      <!-- Visual Effects. -->
+      <div class="column">
+        <div class="content">
+          <h2 class="title is-3">Self-contact Problem</h2>
+          <p>
+            Methods rely solely on geometric information can lead to significant distortions when self-contact
+            regions are present in the reference mesh, such as when arms
+            rest on a desk or when drinking from a bottle. In these scenarios, the areas
+            of self-contact may remain unnaturally stuck together after deformation.
+          </p>
+          <figure class="image">
+            <img src="./static/images/self-contact-distortion.jpg" alt="Self-contact distortion">
+          </figure>
+        </div>
+      </div>
+      <!--/ Visual Effects. -->
+
+      <!-- Matting. -->
+      <div class="column">
+        <h2 class="title is-3">Winding Number Issue</h2>
+        <div class="columns is-centered">
+          <div class="column content">
+            <p>
+              Directly applying volume tracking to the scene mesh fails, as the reference centers cannot correctly represent the region
+              enclosed by the mesh surface due to limitations in the in-out test based on winding number, which is unreliable for
+              complex or open geometries often found in large scenes.
+            </p>
+            <figure class="image">
+              <img src="./static/images/vt_scene.png" alt="Winding number issue">
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!--/ Matting. -->
+
+    <!-- Animation. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Evaluation</h2>
+
+        <!-- Interpolating. -->
+        <h3 class="title is-4">Objective Visual Comparisons</h3>
+        <div class="content has-text-justified">
+          <p>
+            Overall compression efficiency of TSMC compared to several baselines across multiple scenes and operating bitrates,
+            demonstrating consistently higher visual quality at equal or lower data rates. Colors correspond to normalized vertex
+            normals mapped to [0,1], making geometric distortions and self-contact artifacts clearly visible on non-textured meshes.
+            Compared to TVMC*, Draco, KLT, and NeCGS, TSMC preserves fine motion and surface details with fewer artifacts,
+            especially in self-contact regions, while achieving comparable or lower bitrates.
+          </p>
+        </div>
+        <figure class="image">
+          <img src="./static/images/visual_results.png" alt="Objective visual comparisons">
+        </figure>
+        <br/>
+        <!--/ Interpolating. -->
+
+        <!-- Re-rendering. -->
+        <h3 class="title is-4">Rate-distortion (RD) Performance </h3>
+        <div class="content has-text-justified">
+          <p>
+            Rate-distortion (RD) performance evaluation on <i>Answering</i>, <i>Drinking</i>, <i>Arena</i>, and <i>Sitting</i> scene sequences.
+            We vary the number of basis vectors used for TSMC, $qp$ level during encoding for TVMC* and Draco,
+            and TSDF resolution and block size for KLT and NeCGS to reach a similar range of bitrates. Note that below 0.7 SSIM, the quality is not perceivable.
+          </p>
+        </div>
+        <figure class="image">
+          <img src="./static/images/rd_performance.png" alt="Rate-distortion performance">
+        </figure>
+        <!--/ Re-rendering. -->
+
+      </div>
+    </div>
+    <!--/ Animation. -->
+
+
+
+  </div>
+</section>
+
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@inproceedings{chen2026tsmc,
+  title={TSMC: Time-varying 4D Scene Mesh Compression},
+  author={Chen, Guodong and Váša, Libor and Mazumdar, Amrita and Dasari, Mallesham},
+  booktitle={Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+  pages={1--12},
+  year={2026}
+}</code></pre>
+  </div>
+</section>
+
+
+
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link"
+         href="./static/files/SIGGRAPH_2026_TSMC_main.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/frozzzen3" class="external-link" disabled>
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            We thank the authors of <a
+              href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> that kindly open sourced the template of this website.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

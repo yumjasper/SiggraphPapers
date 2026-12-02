@@ -1,0 +1,30 @@
+{
+  "id": "0038",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "SpotLessSplats: Ignoring Distractors in 3D Gaussian Splatting",
+  "authors": "Sara Sabour , Lily Goli ( Google DeepMind / University of Toronto ), George Kopanas , Mark Matthews , Dmitry Lagun ( Google DeepMind ), Leonidas Guibas ( Google DeepMind / Stanford University ), Alec Jacobson ( University of Toronto ), David Fleet ( Google DeepMind / University of Toronto ), Andrea Tagliasacchi ( Google DeepMind / University of Toronto / Simon Fraser University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3727143"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://spotlesssplats.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://spotlesssplats.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://spotlesssplats.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/lilygoli/SpotLessSplats"
+    }
+  ]
+}

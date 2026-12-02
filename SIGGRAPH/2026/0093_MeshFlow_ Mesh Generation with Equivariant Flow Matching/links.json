@@ -1,0 +1,30 @@
+{
+  "id": "0093",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "MeshFlow: Mesh Generation with Equivariant Flow Matching",
+  "authors": "Qi Sun ( City University of Hong Kong ), Kiyohiro Nakayama ( Stanford University ), Jing Nathan Yan ( Cornell Tech ), Qixing Huang ( The University of Texas at Austin ), Alexander Rush ( Cornell Tech ), Leonidas Guibas , Gordon Wetzstein ( Stanford University ), Jing Liao ( City University of Hong Kong ), Guandao Yang ( The University of Texas at Austin )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811195"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://qiisun.github.io/MeshFlow/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://qiisun.github.io/MeshFlow/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://qiisun.github.io/MeshFlow/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/qiisun/MeshFlow"
+    }
+  ]
+}

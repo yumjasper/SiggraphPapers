@@ -1,0 +1,18 @@
+{
+  "id": "0078",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Modeling and Rendering Glow Discharge",
+  "authors": "Venkataram Edavamadathil Sivaram , Ravi Ramamoorthi , Tzu-Mao Li ( University of California, San Diego )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cseweb.ucsd.edu/~ravir/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cseweb.ucsd.edu/~ravir/"
+    }
+  ]
+}

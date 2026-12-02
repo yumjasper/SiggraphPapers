@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="InfiniteDiffusion: Bridging Learned Fidelity and Procedural Utility for Open-World Terrain Generation">
+  <meta name="keywords" content="Terrain Generation, InfiniteDiffusion, Infinity, Infinity Diffusion, Infinite Diffusion, Diffusion Models, Procedural Generation, Perlin Noise">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InfiniteDiffusion</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <img src="./static/world_combined.jpeg" alt="Terrain Diffusion world visualization" style="width: 100%; max-width: 900px; margin-bottom: 1.5rem; border-radius: 12px;">
+          <h1 class="title is-1 publication-title">InfiniteDiffusion: Bridging Learned Fidelity and Procedural Utility for Open-World Terrain Generation</h1>
+          <div style="margin-bottom: 1rem;">
+            <span class="venue-badge" style="display: inline-block; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: #e8c84a; font-weight: 700; font-size: 1.1rem; letter-spacing: 0.08em; padding: 0.45em 1.2em; border-radius: 2em; border: 2px solid #e8c84a; text-transform: uppercase;">
+              SIGGRAPH 2026
+            </span>
+          </div>
+          <div style="margin-top: 0.75rem; margin-bottom: 0.75rem; line-height: 1.5;">
+            <p class="author-name" style="font-size: 1.75rem; font-weight: 600; margin-bottom: 0.2rem;">Alexander Goslin</p>
+            <p class="author-affiliation" style="font-size: 1.25rem; color: #666; margin-bottom: 0.2rem;">Independent Researcher</p>
+            <p style="font-size: 1.1rem;"><a href="mailto:alexander.goslin@gmail.com" style="color: hsl(204, 86%, 53%);">alexander.goslin@gmail.com</a></p>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- arXiv Link. -->
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2512.08309"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/xandergos/terrain-diffusion"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                </a>
+              </span>
+              <!-- Blog Post Link. -->
+              <span class="link-block">
+                <a href="http://alexandergoslin.me/"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-globe"></i>
+                  </span>
+                  <span>My Website</span>
+                </a>
+              </span>
+              <!-- X / Twitter Link. -->
+              <span class="link-block">
+                <a href="https://x.com/xandurglar"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                  </span>
+                  <span>Follow Me</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div style="max-width: 48rem; margin: 0 auto;">
+      <h2 class="title is-3 has-text-centered">Abstract</h2>
+      <div class="content has-text-justified">
+        <p>
+          For decades, procedural worlds have been built on procedural noise functions such as Perlin noise, which are fast and infinite, 
+          yet fundamentally limited in realism and large-scale coherence. Conversely, diffusion models offer unprecedented fidelity but 
+          remain generally confined to bounded canvases. We introduce InfiniteDiffusion, a training-free algorithm that reformulates diffusion 
+          sampling for lazy and unbounded generation, bridging the fidelity of diffusion models with the properties that made procedural noise indispensable: 
+          seamless infinite extent, seed-consistency, and constant-time random access. To demonstrate the utility of this approach, we present Terrain Diffusion, 
+          a framework for learned procedural terrain generation with a procedural noise-like interface. Our framework outpaces orbital velocity by 
+          9 times on a consumer GPU, enabling realistic terrain generation at interactive rates. 
+          We integrate a hierarchical stack of diffusion models to couple planetary context with local detail, a compact Laplacian encoding to 
+          stabilize outputs across Earth-scale dynamic ranges, and an open-source infinite-tensor framework for constant-memory manipulation of 
+          unbounded tensors. Together, these components position diffusion models as a practical foundation for the next generation of infinite 
+          virtual worlds.
+        </p>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+  </div>
+</section>
+
+<!-- InfiniteDiffusion Section -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">InfiniteDiffusion</h2>
+      <div class="container is-max-desktop">
+        <div class="content has-text-justified" style="margin-bottom: 2rem;">
+          <p>
+            Until now, content generation has faced a fundamental trilemma: <strong>infinite extent, stateless generation, and learned realism</strong> - pick any two. 
+            Diffusion models achieve realism but are bounded. 
+            Classical procedural noise is infinite and stateless, but cannot learn.
+            Auto-regressive outpainting allows learned unbounded generation, but requires a shared global state that precludes determinism and random access.
+          </p>
+          <p>
+            <strong>InfiniteDiffusion breaks this trilemma</strong>, transforming any diffusion model into an 
+            infinite, logically stateless array, indexed only by seed and coordinates, supporting O(1) random access, 
+            full determinism, and embarrassing parallelism. It internally uses only a bounded LRU cache as a performance optimization. No persistent or external state.
+          </p>
+          <p>
+            InfiniteDiffusion achieves this by generalizing MultiDiffusion for infinite or larger-than-memory domains, 
+            acting as a drop-in replacement that reformulates the diffusion process as a lazy computation that 
+            generates only the region you request, when you request it.
+          </p>
+          <p>
+            Each image below compares <strong>MultiDiffusion</strong> (top), which operates over a pre-defined, eagerly-generated, and bounded canvas, with <strong>InfiniteDiffusion</strong> (bottom), which imposes no such bounds.
+            InfiniteDiffusion introduces little to no quality degradation compared to MultiDiffusion, while providing the benefits of infinite, stateless, and lazy generation.
+          </p>
+        </div>
+      </div>
+      <div id="infinitediffusion-carousel" class="single-carousel results-carousel">
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_00_run_2_comparison.jpg" alt="InfiniteDiffusion comparison 1">
+        </div>
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_01_run_2_comparison.jpg" alt="InfiniteDiffusion comparison 2">
+        </div>
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_02_run_2_comparison.jpg" alt="InfiniteDiffusion comparison 3">
+        </div>
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_03_run_1_comparison.jpg" alt="InfiniteDiffusion comparison 4">
+        </div>
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_04_run_2_comparison.jpg" alt="InfiniteDiffusion comparison 5">
+        </div>
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_06_run_2_comparison.jpg" alt="InfiniteDiffusion comparison 6">
+        </div>
+        <div class="item">
+          <img src="./static/infinite_diffusion/prompt_07_run_2_comparison.jpg" alt="InfiniteDiffusion comparison 7">
+        </div>
+      </div>
+      <div class="container is-max-desktop" style="margin-top: 2.5rem;">
+        <div class="content has-text-justified">
+          <h3 class="title is-5" style="margin-bottom: 0.75rem;">Vs. Auto-Regression</h3>
+          <p>
+            The only competing paradigm for unbounded or lazy generation is auto-regression, which carries fundamental limitations that InfiniteDiffusion avoids entirely:
+          </p>
+          <div style="overflow-x: auto; margin: 1.25rem 0 0.5rem;">
+            <table class="comparison-table" style="width: 100%; border-collapse: collapse; font-size: 0.97rem; text-align: center;">
+              <thead>
+                <tr style="border-bottom: 2px solid #dbdbdb;">
+                  <th style="padding: 0.6rem 1rem; text-align: left; font-weight: 700; color: #363636;"></th>
+                  <th style="padding: 0.6rem 1rem; font-weight: 700; color: #363636;">Auto-Regression</th>
+                  <th style="padding: 0.6rem 1rem; font-weight: 700; color: hsl(204, 86%, 40%);">InfiniteDiffusion</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom: 1px solid #ededed;">
+                  <td style="padding: 0.55rem 1rem; text-align: left; font-weight: 600; color: #4a4a4a;">Random Access</td>
+                  <td style="padding: 0.55rem 1rem; color: #888;">O(n)</td>
+                  <td style="padding: 0.55rem 1rem; color: hsl(204, 86%, 40%); font-weight: 600;">O(1)</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #ededed; background: #fafafa;">
+                  <td style="padding: 0.55rem 1rem; text-align: left; font-weight: 600; color: #4a4a4a;">Determinism</td>
+                  <td style="padding: 0.55rem 1rem; color: #888;">No; Order-dependent</td>
+                  <td style="padding: 0.55rem 1rem; color: hsl(204, 86%, 40%); font-weight: 600;">Yes; Order-invariant</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #ededed;">
+                  <td style="padding: 0.55rem 1rem; text-align: left; font-weight: 600; color: #4a4a4a;">Errors</td>
+                  <td style="padding: 0.55rem 1rem; color: #888;">Compound</td>
+                  <td style="padding: 0.55rem 1rem; color: hsl(204, 86%, 40%); font-weight: 600;">No compounding</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #ededed; background: #fafafa;">
+                  <td style="padding: 0.55rem 1rem; text-align: left; font-weight: 600; color: #4a4a4a;">Parallelization</td>
+                  <td style="padding: 0.55rem 1rem; color: #888;">Sequential</td>
+                  <td style="padding: 0.55rem 1rem; color: hsl(204, 86%, 40%); font-weight: 600;">Embarrassingly parallel</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #ededed;">
+                  <td style="padding: 0.55rem 1rem; text-align: left; font-weight: 600; color: #4a4a4a;">State</td>
+                  <td style="padding: 0.55rem 1rem; color: #888;">Global</td>
+                  <td style="padding: 0.55rem 1rem; color: hsl(204, 86%, 40%); font-weight: 600;">Functionally Stateless</td>
+                </tr>
+                <tr style="background: #fafafa;">
+                  <td style="padding: 0.55rem 1rem; text-align: left; font-weight: 600; color: #4a4a4a;">Training-free</td>
+                  <td style="padding: 0.55rem 1rem; color: #888;">No</td>
+                  <td style="padding: 0.55rem 1rem; color: hsl(204, 86%, 40%); font-weight: 600;">Yes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Terrain Results Carousel -->
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">Terrain Diffusion</h2>
+      <div class="container is-max-desktop">
+        <div class="content has-text-justified" style="margin-bottom: 2rem;">
+          <p>
+            <strong>Terrain Diffusion is the first learned procedural terrain generator.</strong> I introduced a technique
+            that enables diffusion models to generate outputs spanning massive dynamic ranges, from -10000m in the Mariana 
+            trench to nearly 9000m at Mt Everest, all in one world. But vertical scale alone is not enough. By utilizing a cascade of diffusion models, 
+            Terrain Diffusion <strong>generates features spanning hundreds of real-world kilometers</strong>, with continents spanning millions of square kilometers. 
+            Each 1024x1024 relief map of terrain below spans 100km in width. And it <strong>runs locally on consumer hardware</strong>.
+          </p>
+          <p>
+            <strong>Built on InfiniteDiffusion, Terrain Diffusion inherits all of its properties:</strong> It's functionally stateless, 
+            trivially integrates into any game engine, and has almost no practical limitations. 
+            To demonstrate this, it was shipped as an open-source
+            <a href="https://github.com/xandergos/terrain-diffusion-mc" style="color: hsl(204, 86%, 53%);"><u>Minecraft mod</u></a> 
+            with no external dependencies. Worlds can be 
+            shared by seed, players can teleport millions of miles instantly, and it runs in multiplayer.
+            It is also demonstrated in Unity, where the player is able to comfortably fly around the world at 3 times orbital velocity on consumer hardware.
+          </p>
+        </div>
+      </div>
+      <div id="terrain-carousel" class="carousel results-carousel">
+        <div class="item">
+          <img src="./static/terrain/1.jpg" alt="Terrain sample 1">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/2.jpg" alt="Terrain sample 2">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/3.jpg" alt="Terrain sample 3">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/4.jpg" alt="Terrain sample 4">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/5.jpg" alt="Terrain sample 5">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/6.jpg" alt="Terrain sample 6">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/7.jpg" alt="Terrain sample 7">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/8.jpg" alt="Terrain sample 8">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/9.jpg" alt="Terrain sample 9">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/10.jpg" alt="Terrain sample 10">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/11.jpg" alt="Terrain sample 11">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/12.jpg" alt="Terrain sample 12">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/13.jpg" alt="Terrain sample 13">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/14.jpg" alt="Terrain sample 14">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/15.jpg" alt="Terrain sample 15">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/16.jpg" alt="Terrain sample 16">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/17.jpg" alt="Terrain sample 17">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/18.jpg" alt="Terrain sample 18">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/19.jpg" alt="Terrain sample 19">
+        </div>
+        <div class="item">
+          <img src="./static/terrain/20.jpg" alt="Terrain sample 20">
+        </div>
+      </div>
+      <div id="minecraft-carousel" class="carousel results-carousel" style="margin-top: 2rem;">
+        <div class="item">
+          <img src="./static/minecraft_pics/1.jpg" alt="Minecraft sample 11">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/2.jpg" alt="Minecraft sample 13">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/3.jpg" alt="Minecraft sample 1">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/4.jpg" alt="Minecraft sample 3">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/5.jpg" alt="Minecraft sample 5">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/6.jpg" alt="Minecraft sample 4">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/7.jpg" alt="Minecraft sample 0">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/9.jpg" alt="Minecraft sample 6">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/10.jpg" alt="Minecraft sample 18">
+        </div>
+        <div class="item">
+          <img src="./static/minecraft_pics/11.jpg" alt="Minecraft sample 7">
+        </div>
+      </div>
+      <div class="columns is-centered" style="margin-top: 2rem;">
+        <div class="column is-6">
+          <p class="has-text-centered" style="font-weight: 600; margin-bottom: 0.75rem;">Technical Demo (Unity + Minecraft)</p>
+          <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/EwvN6MklrWw?si=Ma-c4T6CQ1585WuE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+          </div>
+        </div>
+        <div class="column is-6">
+          <p class="has-text-centered" style="font-weight: 600; margin-bottom: 0.75rem;">(Cinematic) Mod Showcase by <a href="https://www.youtube.com/@AsianHalfSquat" style="color: hsl(204, 86%, 53%);">AsianHalfSquat</a></p>
+          <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/irE4tcDtUIg?si=IlEuDdJ02LzeIYHl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+          </div>
+        </div>
+      </div>
+      <div class="columns is-centered" style="margin-top: 2rem;">
+        <div class="column is-6">
+          <p class="has-text-centered" style="font-weight: 600; margin-bottom: 0.75rem;">Two Minute Papers Showcase!</p>
+          <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/Ae9q7KsRbuI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>
+      @inproceedings{goslin2026infinitediffusion,
+        author    = {Goslin, Alexander},
+        title     = {InfiniteDiffusion: Bridging Learned Fidelity and Procedural Utility for Open-World Terrain Generation},
+        booktitle = {Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+        year      = {2026},
+        pages     = {10 pages},
+        publisher = {ACM},
+        address   = {New York, NY, USA},
+        doi       = {10.1145/3799902.3811080},
+        url       = {https://doi.org/10.1145/3799902.3811080},
+        series    = {SIGGRAPH Conference Papers '26}
+      }</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            Website template borrowed from <a href="https://nerfies.github.io">Nerfies</a>.
+          </p>
+          <p>
+            This website is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <img id="lightbox-img" src="" alt="Enlarged image">
+</div>
+
+</body>
+</html>

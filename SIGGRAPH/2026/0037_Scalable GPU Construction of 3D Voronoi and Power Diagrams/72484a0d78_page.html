@@ -1,0 +1,505 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Scalable GPU Construction of 3D Voronoi and Power Diagrams - Zenseact Research</title><meta name="description" content="Voronoi diagrams, and their more general weighted counterpart, power diagrams, are fundamental geometric constructs with wide-ranging applications in biology, physics simulation, and computer graphics. Recently, they…"><link rel="canonical" href="https://research.zenseact.com/publications/paragram/"><link rel="sitemap" href="/sitemap-index.xml"><meta property="og:type" content="article"><meta property="og:site_name" content="Zenseact Research"><meta property="og:title" content="Scalable GPU Construction of 3D Voronoi and Power Diagrams"><meta property="og:description" content="Voronoi diagrams, and their more general weighted counterpart, power diagrams, are fundamental geometric constructs with wide-ranging applications in biology, physics simulation, and computer graphics. Recently, they…"><meta property="og:url" content="https://research.zenseact.com/publications/paragram/"><meta property="og:image" content="https://research.zenseact.com/publications/paragram/thumbnail.gif"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Scalable GPU Construction of 3D Voronoi and Power Diagrams"><meta name="twitter:description" content="Voronoi diagrams, and their more general weighted counterpart, power diagrams, are fundamental geometric constructs with wide-ranging applications in biology, physics simulation, and computer graphics. Recently, they…"><meta name="twitter:image" content="https://research.zenseact.com/publications/paragram/thumbnail.gif"><link rel="icon" href="/assets/favicon/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"><meta name="theme-color" content="#f7f6f3"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-W2588ES8XP"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-W2588ES8XP');
+    </script><meta property="article:published_time" content="2026-05-07"><meta name="citation_title" content="Scalable GPU Construction of 3D Voronoi and Power Diagrams"><meta name="citation_author" content="Bernardo Taveira"><meta name="citation_author" content="Carl Lindström"><meta name="citation_author" content="Maryam Fatemi"><meta name="citation_author" content="Lars Hammarstrand"><meta name="citation_author" content="Fredrik Kahl"><meta name="citation_publication_date" content="2026/05/07"><meta name="citation_abstract_html_url" content="https://research.zenseact.com/publications/paragram/"><meta name="citation_arxiv_id" content="2605.06408"><meta name="citation_pdf_url" content="https://arxiv.org/pdf/2605.06408"><script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Scalable GPU Construction of 3D Voronoi and Power Diagrams","description":"Voronoi diagrams, and their more general weighted counterpart, power diagrams, are fundamental geometric constructs with wide-ranging applications in biology, physics simulation, and computer graphics. Recently, they…","url":"https://research.zenseact.com/publications/paragram/","datePublished":"2026-05-07","author":[{"@type":"Person","name":"Bernardo Taveira","url":"https://bertaveira.github.io/"},{"@type":"Person","name":"Carl Lindström","url":"https://carlinds.github.io/"},{"@type":"Person","name":"Maryam Fatemi","url":"https://scholar.google.com/citations?user=GpcBXmoAAAAJ"},{"@type":"Person","name":"Lars Hammarstrand","url":"https://scholar.google.com/citations?user=8fZalZUAAAAJ"},{"@type":"Person","name":"Fredrik Kahl","url":"https://scholar.google.com/citations?user=P_w6UgMAAAAJ"}],"publisher":{"@type":"Organization","name":"Zenseact","url":"https://zenseact.com"},"image":"https://research.zenseact.com/publications/paragram/thumbnail.gif"}</script><link rel="stylesheet" href="/_astro/Base.CAIzWN01.css"></head><body><header class="site-header"><div class="container site-header__inner"><a class="site-header__logo" href="/" aria-label="Zenseact Research home"><img src="/assets/images/horizontal_logo.png" alt="Zenseact" width="3334" height="834"></a><nav class="site-nav" aria-label="Main"><a href="/research/">Topics</a><a href="/publications/" aria-current="page">Publications</a><a href="https://zod.zenseact.com" target="_blank" rel="noopener noreferrer">Dataset<i class="fas fa-external-link-alt" aria-hidden="true"></i></a></nav></div></header><main><article data-publication><header class="pub-header pub-header--side"><div class="pub-header__bg" style="background-image: url(&quot;/publications/paragram/thumbnail.gif&quot;)" aria-hidden="true"></div><div class="container pub-header__inner"><div class="pub-header__text"><div class="pub-header__badges"><a class="venue-badge" href="https://s2026.siggraph.org/" target="_blank" rel="noopener noreferrer">ACM SIGGRAPH 2026 Conference Papers</a></div><h1>Scalable GPU Construction of 3D Voronoi and Power Diagrams</h1><ul class="pub-authors-list"><li><a href="https://bertaveira.github.io/" target="_blank" rel="noopener noreferrer">Bernardo Taveira</a><sup>1,2,*</sup></li><li><a href="https://carlinds.github.io/" target="_blank" rel="noopener noreferrer">Carl Lindström</a><sup>1,2,*</sup></li><li><a href="https://scholar.google.com/citations?user=GpcBXmoAAAAJ" target="_blank" rel="noopener noreferrer">Maryam Fatemi</a><sup>1</sup></li><li><a href="https://scholar.google.com/citations?user=8fZalZUAAAAJ" target="_blank" rel="noopener noreferrer">Lars Hammarstrand</a><sup>2</sup></li><li><a href="https://scholar.google.com/citations?user=P_w6UgMAAAAJ" target="_blank" rel="noopener noreferrer">Fredrik Kahl</a><sup>2</sup></li></ul><p class="pub-affiliations"><span><sup>1</sup>Zenseact</span><span><sup>2</sup>Chalmers University of Technology</span></p><p class="pub-header__note"><sup>*</sup>Equal contribution</p><div class="btn-row"><a class="btn" href="https://arxiv.org/abs/2605.06408" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a><a class="btn btn--ghost" href="https://github.com/zenseact/paragram" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>Code</a><button class="btn btn--ghost" type="button" data-cite><i class="fas fa-quote-right" aria-hidden="true"></i>Cite</button></div></div><div class="pub-header__media"><img src="/publications/paragram/thumbnail.gif" alt=""></div></div></header><div class="container"><div class="prose-frame"><section class="prose"><div style="text-align: center; margin-bottom: 1em;">
+<h1 id="tldr">TL;DR</h1>
+<p style="font-weight: 500; width: 70%; margin: 0 auto; min-width: min(400px, 100%);">
+A GPU algorithm that constructs 3D Voronoi and power diagrams for tens of millions of points under arbitrary spatial distributions.
+As a drop-in replacement in mesh-based neural rendering, it scales explicit volumetric representations to over 20 million sites, directly translating to improved reconstruction quality.
+</p>
+</div>
+<div class="prose__wide"><div style="display: flex; justify-content: space-around; margin-bottom: 1em; margin-top: 0.5em; width: 100%">
+<figure class="figure__background">
+  <img style="width: 100%; margin: 0 auto;" src="frontfig.jpg">
+  <figcaption><b>Fig 1.:</b> Scalability and perceptual quality. Our efficient construction of 3D Voronoi diagrams enables mesh-based neural rendering to scale to 20 million cells, and reveals a strong correlation between model capacity and perceptual quality. Applied to Radiant Foam on the "Garden" scene from mip-NeRF 360, total training time scales approximately linearly with the point-count limit, and higher point capacities yield better visual convergence during training.</figcaption>
+</figure>
+</div></div>
+<hr>
+<h1 id="abstract">Abstract</h1>
+<p>Voronoi diagrams, and their more general weighted counterpart, power diagrams, are fundamental geometric constructs with wide-ranging applications in biology, physics simulation, and computer graphics. Recently, they have gained renewed attention in mesh-based neural rendering. Despite being extensively studied, the construction of 3D Voronoi diagrams for large-scale point sets remains computationally expensive, limiting their adoption in large-scale applications. Existing CPU-based approaches typically rely on computing its dual, the Delaunay tetrahedralization, but are prohibitively slow for large diagrams, while GPU-based methods either struggle to scale efficiently to large point sets or assume homogeneous point distributions. The weighted case, power diagrams, is even less explored in this context. Existing approaches are typically tailored to the application at hand, assuming homogeneous point distributions and small weight variations, making them unsuitable for general use in more complex heterogeneous data.</p>
+<p>In this paper, we present a highly parallelizable GPU algorithm for the fast construction of large-scale 3D Voronoi and power diagrams. Our approach constructs each convex cell from a weighted 3D point by progressively clipping an initial cell volume against bisecting planes induced by candidate neighboring points. To efficiently identify candidate neighbors under arbitrary spatial distributions, we introduce a culling criterion based on directional geometric bounds of the evolving cell, combined with a hierarchical best-first traversal of bounding volumes.</p>
+<p>We achieve performance on par with state-of-the-art Delaunay tetrahedralization methods on small and moderate problem sizes, while exhibiting robust scalability to large point sets and diverse spatial distributions. Moreover, our method naturally generalizes to power diagrams without additional assumptions.</p>
+<hr>
+<h1 id="method">Method</h1>
+<p>Our GPU-native algorithm for computing 3D power diagrams combines three key components:</p>
+<ol>
+<li><strong>Convex cell clipping</strong> — each cell is constructed independently by progressively clipping an initial convex volume against bisecting half-spaces induced by neighboring sites.</li>
+<li><strong>Directional culling criterion</strong> — a tighter geometric bound that uses the axis-aligned bounding box of the evolving cell to discard neighbors whose bisecting plane cannot intersect the cell, sharply reducing the candidate set compared to isotropic radius bounds.</li>
+<li><strong>Hierarchical spatial data structure</strong> — a power-augmented BVH and best-first traversal that quickly locate the relevant neighbors under arbitrary spatial distributions and weight variations.</li>
+</ol>
+<p>Together, these components enable cell-oriented construction that scales to tens of millions of sites under any spatial distribution.</p>
+<h2 id="interactive-demo-convex-cell-clipping">Interactive demo: convex cell clipping</h2>
+<p>The core construction is per-cell and embarrassingly parallel: each cell starts as a bounded convex volume (here a cube) and gets clipped by the bisecting plane of every neighbor that can reach it. Press <strong>play</strong> or scrub the step slider to walk through the clips in nearest-first order; drag inside the canvas to orbit the camera.</p>
+<div class="paragram-3d" id="paragram-3d">
+  <style>
+    .paragram-3d {
+      width: 100%;
+      max-width: 760px;
+      margin: 1.5em auto;
+      font-size: 0.95em;
+    }
+    .paragram-3d__canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(180deg, #fafbfc 0%, #eef0f2 100%);
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      overflow: hidden;
+      touch-action: none;
+    }
+    .paragram-3d__canvas-wrap canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+    .paragram-3d__overlay {
+      position: absolute;
+      top: 8px; left: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+      color: #444;
+      background: rgba(255,255,255,0.7);
+      padding: 0.2em 0.6em;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+    .paragram-3d__warn {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(220,70,70,0.92);
+      color: #fff;
+      padding: 0.5em 1em;
+      border-radius: 6px;
+      font-size: 0.95em;
+      pointer-events: none;
+      display: none;
+    }
+    .paragram-3d__controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5em 0.9em;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.75em;
+    }
+    .paragram-3d__btn {
+      padding: 0.3em 0.9em;
+      border: 1px solid #c0c0c0;
+      border-radius: 999px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.9em;
+    }
+    .paragram-3d__btn:hover { background: #f0f0f0; }
+    .paragram-3d__btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .paragram-3d__btn--primary { background: #d57000; color: #fff; border-color: #d57000; }
+    .paragram-3d__btn--primary:hover { background: #b85f00; }
+    .paragram-3d__controls label {
+      display: inline-flex; align-items: center; gap: 0.35em;
+      cursor: pointer; user-select: none;
+    }
+    .paragram-3d__playback {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6em;
+      margin-top: 0.75em;
+      padding-top: 0.75em;
+      border-top: 1px dashed #e0e0e0;
+    }
+    .paragram-3d__playback input[type="range"] {
+      flex: 1; min-width: 140px;
+    }
+    .paragram-3d__playback-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+      color: #555;
+      min-width: 90px;
+      text-align: right;
+    }
+    .paragram-3d__hint {
+      text-align: center; font-size: 0.85em; color: #777;
+      margin-top: 0.4em; font-style: italic;
+    }
+  </style>
+
+  <div class="paragram-3d__canvas-wrap" id="paragram-3d-wrap">
+    <div class="paragram-3d__overlay" id="paragram-3d-status">step 0 / 0</div>
+    <div class="paragram-3d__warn" id="paragram-3d-warn">cell vanished</div>
+  </div>
+
+  <div class="paragram-3d__playback">
+    <button class="paragram-3d__btn paragram-3d__btn--primary" id="paragram-3d-play">▶ play</button>
+    <input type="range" id="paragram-3d-step" min="0" max="0" step="1" value="0">
+    <span class="paragram-3d__playback-label" id="paragram-3d-step-val">step 0 / 0</span>
+    <button class="paragram-3d__btn" id="paragram-3d-camera">center camera</button>
+  </div>
+
+  <p class="paragram-3d__hint">Drag to orbit · scroll/pinch to zoom · step through neighbors in nearest-first order. <span style="color:#00bcd4;font-weight:600">cyan</span> = current clip, <span style="color:#4caf50;font-weight:600">green</span> = past binding clip (contributes a face), gray = past non-binding, <span style="color:#ab47bc;font-weight:600">purple</span> = pending.</p>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.161.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.161.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="cell-clipping-3d.js"></script>
+
+<h2 id="interactive-demo-directional-vs-isotropic-culling">Interactive demo: directional vs. isotropic culling</h2>
+<p>Three live panels comparing three search strategies for the same site: KNN with a fixed K-nearest budget, the isotropic radius bound, and our directional bound. Pick a tab to load a different point distribution, drag any point to reposition (all panels stay in sync), set K with the slider, then press <strong>play</strong> or scrub the step slider to walk through the clip order.</p>
+<div class="prose__wide"><div class="paragram-2d" id="paragram-2d">
+  <style>
+    .paragram-2d {
+      width: 100%;
+      max-width: 960px;
+      margin: 1.5em auto;
+      font-size: 0.95em;
+    }
+    .paragram-2d__panels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6em;
+    }
+    @media (max-width: 720px) {
+      .paragram-2d__panels { grid-template-columns: 1fr; }
+    }
+    .paragram-2d__panel {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .paragram-2d__title {
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.95em;
+      margin-bottom: 0.25em;
+      color: #333;
+    }
+    .paragram-2d__canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #fafafa;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      overflow: hidden;
+      touch-action: none;
+    }
+    .paragram-2d__canvas-wrap canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+    .paragram-2d__canvas-wrap canvas:active { cursor: grabbing; }
+    .paragram-2d__badge {
+      position: absolute;
+      top: 6px; left: 50%;
+      transform: translateX(-50%);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75em;
+      font-weight: 600;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .paragram-2d__badge--bad { background: rgba(220, 70, 70, 0.92); color: #fff; }
+    .paragram-2d__badge--ok { background: rgba(60, 140, 70, 0.85); color: #fff; }
+    .paragram-2d__caption {
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8em;
+      color: #555;
+      margin-top: 0.35em;
+      min-height: 1.4em;
+    }
+    .paragram-2d__controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6em 1em;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.9em;
+      padding-top: 0.7em;
+      border-top: 1px dashed #e0e0e0;
+    }
+    .paragram-2d__controls label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35em;
+      cursor: pointer;
+      user-select: none;
+    }
+    .paragram-2d__k-row {
+      display: inline-flex; align-items: center; gap: 0.4em;
+      font-size: 0.9em;
+    }
+    .paragram-2d__k-row input[type="range"] { width: 140px; }
+    .paragram-2d__btn {
+      padding: 0.3em 0.9em;
+      border: 1px solid #c0c0c0;
+      border-radius: 999px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.9em;
+    }
+    .paragram-2d__btn:hover { background: #f0f0f0; }
+    .paragram-2d__hint {
+      text-align: center;
+      font-size: 0.85em;
+      color: #777;
+      margin-top: 0.4em;
+      font-style: italic;
+    }
+    .paragram-2d__legend {
+      display: flex; flex-wrap: wrap; gap: 0.7em 1.2em;
+      justify-content: center; margin-top: 0.5em;
+      font-size: 0.78em; color: #555;
+    }
+    .paragram-2d__legend span::before {
+      content: ''; display: inline-block; width: 9px; height: 9px;
+      border-radius: 50%; margin-right: 0.35em; vertical-align: middle;
+    }
+    .paragram-2d__legend .lg-binding::before { background: #2e7036; }
+    .paragram-2d__legend .lg-admitted::before { background: #c87030; }
+    .paragram-2d__legend .lg-missed::before   { background: #cc3030; }
+    .paragram-2d__legend .lg-other::before    { background: #b8b8b8; }
+
+    .paragram-2d__tabs {
+      display: flex; flex-wrap: wrap; gap: 0.4em;
+      justify-content: center;
+      margin: 0 0 0.7em;
+    }
+    .paragram-2d__tab {
+      padding: 0.3em 0.85em;
+      border: 1px solid #c5c5c5;
+      border-radius: 999px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.85em;
+      color: #444;
+      transition: background 0.12s, border-color 0.12s, color 0.12s;
+    }
+    .paragram-2d__tab:hover { background: #f3f3f3; }
+    .paragram-2d__tab.is-active {
+      background: #d57000; border-color: #d57000; color: #fff;
+    }
+
+    .paragram-2d__playback {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6em;
+      margin-top: 0.7em;
+      padding-top: 0.7em;
+      border-top: 1px dashed #e0e0e0;
+    }
+    .paragram-2d__playback input[type="range"] {
+      flex: 1; min-width: 140px;
+    }
+    .paragram-2d__playback-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+      color: #555;
+      min-width: 90px;
+      text-align: right;
+    }
+  </style>
+
+  <div class="paragram-2d__tabs" role="tablist" aria-label="point distribution">
+    <button class="paragram-2d__tab is-active" data-dist="anisotropic" type="button">anisotropic</button>
+    <button class="paragram-2d__tab" data-dist="elongated" type="button">elongated cell</button>
+    <button class="paragram-2d__tab" data-dist="surface" type="button">surface</button>
+  </div>
+
+  <div class="paragram-2d__panels">
+    <div class="paragram-2d__panel">
+      <div class="paragram-2d__title">k-nearest neighbors</div>
+      <div class="paragram-2d__canvas-wrap">
+        <canvas id="paragram-2d-canvas-knn"></canvas>
+        <div class="paragram-2d__badge" id="paragram-2d-knn-badge"></div>
+      </div>
+      <div class="paragram-2d__caption" id="paragram-2d-knn-cap"></div>
+    </div>
+
+    <div class="paragram-2d__panel">
+      <div class="paragram-2d__title">isotropic bound</div>
+      <div class="paragram-2d__canvas-wrap">
+        <canvas id="paragram-2d-canvas-iso"></canvas>
+        <div class="paragram-2d__badge" id="paragram-2d-iso-badge"></div>
+      </div>
+      <div class="paragram-2d__caption" id="paragram-2d-iso-cap"></div>
+    </div>
+
+    <div class="paragram-2d__panel">
+      <div class="paragram-2d__title">directional bound <span style="color:#d57000">(ours)</span></div>
+      <div class="paragram-2d__canvas-wrap">
+        <canvas id="paragram-2d-canvas-dir"></canvas>
+        <div class="paragram-2d__badge" id="paragram-2d-dir-badge"></div>
+      </div>
+      <div class="paragram-2d__caption" id="paragram-2d-dir-cap"></div>
+    </div>
+  </div>
+
+  <div class="paragram-2d__legend">
+    <span class="lg-binding">true neighbor (binding)</span>
+    <span class="lg-admitted">admitted but not binding</span>
+    <span class="lg-missed">true neighbor missed</span>
+    <span class="lg-other">discarded</span>
+  </div>
+
+  <div class="paragram-2d__playback">
+    <button class="paragram-2d__btn" id="paragram-2d-play">▶ play</button>
+    <input type="range" id="paragram-2d-step" min="0" max="0" step="1" value="0">
+    <span class="paragram-2d__playback-label" id="paragram-2d-step-val">step 0 / 0</span>
+  </div>
+
+  <div class="paragram-2d__controls">
+    <span class="paragram-2d__k-row">
+      k =
+      <input type="range" id="paragram-2d-k" min="1" max="32" step="1" value="6">
+      <span id="paragram-2d-k-val">6</span>
+    </span>
+    <label><input type="checkbox" id="paragram-2d-show-bisectors"> bisecting lines</label>
+    <button class="paragram-2d__btn" id="paragram-2d-reset">reset positions</button>
+  </div>
+
+  <p class="paragram-2d__hint">Drag any point — panels stay in sync. Press <em>play</em> or scrub the slider to step through each strategy.</p>
+</div></div>
+
+<script src="culling-demo-2d.js"></script>
+
+<hr>
+<h1 id="results">Results</h1>
+<p>We evaluate our method on synthetic point distributions (white noise, density gradient, and clustered) and on real-world point sets extracted from neural rendering scenes (mip-NeRF 360 and others). Our approach matches or exceeds state-of-the-art Delaunay-based methods at small and moderate scales, and consistently outperforms them as the number of sites grows and as point distributions become more heterogeneous.</p>
+<div class="prose__wide"><div style="display: flex; justify-content: space-around; margin-bottom: 1em; margin-top: 0.5em; width: 100%">
+<figure class="figure__background">
+  <img style="width: 70%; margin: 0 auto;" src="runtime.jpg">
+  <figcaption><b>Fig 2.:</b> Runtime comparison on synthetic and real-world point sets. The outer ring corresponds to the fastest method on each dataset. Our method consistently approaches the outer ring across distributions, while competitors degrade at higher point counts and non-uniform distributions.</figcaption>
+</figure>
+</div></div>
+<h2 id="application-to-neural-rendering">Application to neural rendering</h2>
+<p>As a drop-in replacement for the Voronoi generation step in Radiant Foam, our method removes the computational bottleneck of explicit volumetric mesh construction during training. This allows the explicit representation to scale from a few million sites to over 20 million, with the increased capacity directly translating into improved reconstruction quality.</p>
+<hr>
+<h1 id="bibtex">BibTeX</h1>
+<pre class="astro-code github-light" style="background-color:#fff;color:#24292e; overflow-x: auto;" tabindex="0" data-language="bibtex"><code><span class="line"><span style="color:#D73A49">@inproceedings</span><span style="color:#24292E">{</span><span style="color:#6F42C1">taveira2026paragram</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  author</span><span style="color:#24292E">    = </span><span style="color:#032F62">{</span><span style="color:#24292E">Taveira, Bernardo and Lindstr{\"o}m, Carl and Fatemi, Maryam and Hammarstrand, Lars and Kahl, Fredrik</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  title</span><span style="color:#24292E">     = </span><span style="color:#032F62">{</span><span style="color:#24292E">Scalable GPU Construction of 3D Voronoi and Power Diagrams</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  year</span><span style="color:#24292E">      = </span><span style="color:#032F62">{</span><span style="color:#24292E">2026</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  publisher</span><span style="color:#24292E"> = </span><span style="color:#032F62">{</span><span style="color:#24292E">Association for Computing Machinery</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  address</span><span style="color:#24292E">   = </span><span style="color:#032F62">{</span><span style="color:#24292E">New York, NY, USA</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  url</span><span style="color:#24292E">       = </span><span style="color:#032F62">{</span><span style="color:#24292E">https://doi.org/10.1145/3799902.3811229</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  doi</span><span style="color:#24292E">       = </span><span style="color:#032F62">{</span><span style="color:#24292E">10.1145/3799902.3811229</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  booktitle</span><span style="color:#24292E"> = </span><span style="color:#032F62">{</span><span style="color:#24292E">ACM SIGGRAPH 2026 Conference Papers</span><span style="color:#032F62">}</span><span style="color:#24292E">,</span></span>
+<span class="line"><span style="color:#005CC5">  series</span><span style="color:#24292E">    = </span><span style="color:#032F62">{</span><span style="color:#24292E">SIGGRAPH '26</span><span style="color:#032F62">}</span></span>
+<span class="line"><span style="color:#24292E">}</span></span></code></pre></section></div><footer class="pub-footer"><a href="/publications/">&larr; All publications</a></footer></div></article></main><footer class="site-footer"><div class="container site-footer__inner"><span>&copy; 2026 Zenseact</span><nav aria-label="Footer"><a href="https://zenseact.com" target="_blank" rel="noopener noreferrer">zenseact.com</a><a href="https://zod.zenseact.com" target="_blank" rel="noopener noreferrer">Zenseact Open Dataset</a><a href="https://github.com/zenseact" target="_blank" rel="noopener noreferrer">GitHub</a></nav></div></footer></body></html><script>(function(){const usesInteractiveImage = false;
+
+  (function () {
+    var flash = function (button, text) {
+      var label = button.querySelector('span') || button;
+      var original = label.textContent;
+      label.textContent = text;
+      setTimeout(function () {
+        label.textContent = original;
+      }, 1600);
+    };
+    var copy = function (text, button) {
+      navigator.clipboard.writeText(text).then(
+        function () {
+          flash(button, 'Copied');
+        },
+        function () {
+          flash(button, 'Copy failed');
+        },
+      );
+    };
+
+    // Video thumbnail: keep the blurred background copy in step with it.
+    var backdrop = document.querySelector('video.pub-header__bg');
+    var foreground = document.querySelector('.pub-header__media video');
+    if (backdrop && foreground) {
+      foreground.addEventListener('timeupdate', function () {
+        if (Math.abs(backdrop.currentTime - foreground.currentTime) > 0.3) backdrop.currentTime = foreground.currentTime;
+      });
+    }
+
+    // Every BibTeX block gets a copy button; "Cite" scrolls to the first one.
+    var bibtexBlocks = document.querySelectorAll('.prose pre[data-language="bibtex"]');
+    bibtexBlocks.forEach(function (pre) {
+      var wrapper = document.createElement('div');
+      wrapper.className = 'code-block';
+      pre.parentNode.insertBefore(wrapper, pre);
+      wrapper.appendChild(pre);
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'code-block__copy';
+      button.innerHTML = '<span>Copy</span>';
+      button.addEventListener('click', function () {
+        copy(pre.textContent.trim(), button);
+      });
+      wrapper.appendChild(button);
+    });
+    var citeButton = document.querySelector('[data-cite]');
+    if (citeButton) {
+      if (bibtexBlocks.length === 0) citeButton.hidden = true;
+      citeButton.addEventListener('click', function () {
+        var target = bibtexBlocks[0].parentNode;
+        var heading = target.previousElementSibling;
+        (heading && /^H[1-6]$/.test(heading.tagName) ? heading : target).scrollIntoView();
+      });
+    }
+
+    if (!usesInteractiveImage) return;
+    // Hover / press behaviour for <interactive-image>.
+    document.querySelectorAll('.interactive-image-container').forEach(function (container) {
+      var hoverImg = container.querySelector('.image-hover');
+      var clickImg = container.querySelector('.image-click');
+      var show = function (hover, click) {
+        if (hoverImg) hoverImg.style.opacity = hover ? '1' : '0';
+        if (clickImg) clickImg.style.opacity = click ? '1' : '0';
+      };
+      var pressed = false;
+      container.addEventListener('mouseenter', function () {
+        if (!pressed) show(true, false);
+      });
+      container.addEventListener('mouseleave', function () {
+        pressed = false;
+        show(false, false);
+      });
+      container.addEventListener('mousedown', function (event) {
+        event.preventDefault();
+        pressed = true;
+        show(false, true);
+      });
+      container.addEventListener('mouseup', function () {
+        pressed = false;
+        show(container.matches(':hover'), false);
+      });
+      container.addEventListener(
+        'touchstart',
+        function (event) {
+          event.preventDefault();
+          pressed = true;
+          show(true, false);
+        },
+        { passive: false },
+      );
+      ['touchend', 'touchcancel'].forEach(function (type) {
+        container.addEventListener(type, function () {
+          pressed = false;
+          show(false, false);
+        });
+      });
+    });
+  })();
+})();</script>

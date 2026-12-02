@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bulma css template -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding-top: 30px;
+            /* 上面留出 30px 空白 */
+            padding-bottom: 30px;
+            /* 下面留出 30px 空白 */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+#modelContainer {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    background: #f0f0f0;
+    margin: 30px auto 0 auto; /* 上方适当间距 + 居中 */
+}
+.main-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+        #imageButtons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        #imageButtons img {
+            width: 180px;
+            height: 150px;
+            margin: 0 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        #imageButtons img:hover {
+            transform: scale(1.1);
+        }
+
+        #imageButtonsGS {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        #imageButtonsGS img {
+            width: 200px;
+            height: 150px;
+            margin: 0 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        #imageButtonsGS img:hover {
+            transform: scale(1.1);
+        }
+
+        /* 使用 flexbox 将 iframe 和文字横向排列 */
+        .iframe-container {
+            display: flex;
+            justify-content: center;
+            /* 居中显示 */
+            gap: 20px;
+            /* iframe 之间的间距 */
+            margin-top: 20px;
+            /* 上间距 */
+        }
+
+        /* 每个 iframe 和文字的容器 */
+        .iframe-item {
+            text-align: center;
+            /* 让文字居中 */
+        }
+
+        /* 每个 iframe 设置固定宽度和高度 */
+        iframe {
+            width: 800px;
+            height: 600px;
+            border: none;
+        }
+
+        /* 提示文本样式 */
+        .hint-text {
+            font-size: 24px;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        .title {
+        margin-top: 2rem !important; /* 主标题和副标题间距 */
+      }
+
+      .title.is-3 {
+          margin-top: 3rem !important; /* 各个 section 的标题上方间距 */
+      }
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+    </style>
+    <!-- Use importmap to define the module paths (must be before module scripts) -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.138.0/build/three.module.js",
+                "OrbitControls": "https://unpkg.com/three@0.138.0/examples/jsm/controls/OrbitControls.js",
+                "OBJLoader": "https://unpkg.com/three@0.138.0/examples/jsm/loaders/OBJLoader.js",
+                "MTLLoader": "https://unpkg.com/three@0.138.0/examples/jsm/loaders/MTLLoader.js"
+            }
+        }
+    </script>
+    <!-- ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- model viewer -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.1.1/model-viewer.min.js"></script>
+
+    <title>VR-doh</title>
+      <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/bulma.min.css">
+  <link rel="stylesheet" href="./css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="./css/app.css">
+    <link rel="icon" href="icon.ico">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./js/fontawesome.all.min.js"></script>
+  <script src="./js/bulma-carousel.min.js"></script>
+  <script src="./js/bulma-slider.min.js"></script>
+  <script src="./js/index.js"></script>
+  <script src="./js/video_comparison.js"></script>
+  <script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML"></script>
+</head>
+
+<body>
+
+    <div class="container has-text-centered">
+        <!-- paper title -->
+        <p class="title is-1"> VR-Doh: Hands-on 3D Modeling in Virtual Reality </p>
+        <!-- publication -->
+        <p class="subtitle is-4"> ACM Transactions on Graphics (SIGGRAPH), 2025</p>
+        <!-- authors -->
+        <p class="title is-5 mt-2">
+            <a href="https://roushelfy.github.io/" target="_blank">Zhaofeng Luo*</a><sup>1 2</sup>,
+            <a href="https://scholar.google.com/citations?user=4BOa6U4AAAAJ&hl=en" target="_blank">Zhitong
+                Cui*</a><sup>1 3</sup>,
+            <a href="https://person.zju.edu.cn/en/0099094" target="_blank"> Shijian Luo</a><sup>3</sup>,
+            <a href="https://rachelcmy.github.io/" target="_blank">Mengyu Chu</a><sup>2 4</sup>,
+            <a href="https://www.cs.cmu.edu/~minchenl/" target="_blank">Minchen Li</a><sup>1</sup>
+        </p>
+        <!-- affiliations -->
+        <p class="subtitle is-5">
+            <sup>1</sup> Carnegie Mellon University &nbsp;
+            <sup>2</sup> Peking University &nbsp;
+            <sup>3</sup> Zhejiang University &nbsp;
+            <sup>4</sup> State Key Lab of General AI &nbsp;
+        </p> 
+        <p class="has-text-centered mt-2">* Equal Contribution</p>
+        <!-- other links -->
+        <div class="is-flex is-justify-content-center">
+            <span class="icon-text mx-1">
+                <a class="button is-dark" href="https://arxiv.org/abs/2412.00814" role="button" target="_blank">
+                    <span class="icon"> <ion-icon name="document-text-outline"></ion-icon> </span> <span> Preprint </span>
+                </a>
+            </span>
+            <span class="icon-text mx-1">
+                <a class="button is-dark" href="https://github.com/Simulation-Intelligence/VR-Doh"
+                    role="button" target="_blank"> <span class="icon"> <ion-icon name="logo-github"></ion-icon>
+                    </span> <span>
+                        Code </span> </a>
+            </span>
+            <span class="icon-text mx-1">
+                <a class="button is-dark" href="./userstudy.html" role="button" target="_blank"> <span class="icon">
+                        <ion-icon name="document-outline"></ion-icon>
+                    </span> <span>
+                        User Study </span> </a>
+            </span>
+        </div>
+    </div>
+
+    <!-- main container -->
+    <div class="container is-max-desktop has-text-centered">
+
+  <!-- abstract -->
+        <!-- <!-- <p class="title is-3 mt-5 has-text-centered"> Abstract </p> -->
+        <img src="images/VR-Doh-Teaser.jpg" alt="Teaser" style="width: 100%; max-width: 1000px; height: auto; margin-top: 2rem;">
+
+
+        
+  <section class="hero is-light is-small">
+    <div class="hero-body">
+      <div class="container">
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-ketchup">
+            <video poster="" id="ketchup" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/pig_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="item item-plane">
+            <video poster="" id="plane" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/roll_compressed.mp4" type="video/mp4">  
+            </video>
+          </div>
+          <div class="item item-fox">
+            <video poster="" id="fox" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/mushRoom_compressed.mp4" type="video/mp4">
+            </video>    
+          </div>
+          <div class="item item-toast">
+            <video poster="" id="toast" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/garden_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+        
+  <section class="hero is-light is-small">
+    <div class="hero-body">
+      <div class="container">
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-ketchup">
+            <video poster="" id="ketchup" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/contact1_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="item item-plane">
+            <video poster="" id="plane" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/contact2_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="item item-fox">
+            <video poster="" id="fox" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/contact3_compressed.mp4" type="video/mp4">
+            </video>    
+          </div>
+          <div class="item item-toast">
+            <video poster="" id="toast" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/contact4_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+    <section class="hero is-light is-small">
+    <div class="hero-body">
+      <div class="container">
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item item-ketchup">
+            <video poster="" id="ketchup" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/gesture1_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="item item-plane">
+            <video poster="" id="plane" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/gesture2_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="item item-fox">
+            <video poster="" id="fox" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/gesture3_compressed.mp4" type="video/mp4">
+            </video>    
+          </div>
+          <div class="item item-toast">
+            <video poster="" id="toast" autoplay controls muted loop playsinline height="100%">
+              <source src="./videos/gesture4_compressed.mp4" type="video/mp4">
+            </video>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+        <p class="title is-3 mt-5 has-text-centered"> Abstract</p>
+        <p class="content is-size-6 has-text-left">
+            We introduce <b>VR-Doh</b>, a hands-on 3D modeling system that enables intuitive creation and manipulation
+            of elastoplastic objects in Virtual Reality (VR). By customizing the Material Point Method (MPM) for
+            real-time simulation of hand-induced large deformations and enhancing 3D Gaussian Splatting for seamless
+            rendering, VR-Doh provides an interactive and immersive 3D modeling experience. Users can naturally sculpt,
+            deform, and edit objects through both contact- and gesture-based hand-object interactions. To achieve
+            real-time performance, our system incorporates localized simulation techniques, particle-level collision
+            handling, and the decoupling of physical and appearance representations, ensuring smooth and responsive
+            interactions. VR-Doh supports both object creation and editing, enabling diverse modeling tasks such as
+            designing food items, characters, and interlocking structures, all resulting in simulation-ready assets. A
+            user study with both novice and experienced participants highlights the system's intuitive design, immersive
+            feedback, and creative potential. Compared to existing geometric modeling tools, VR-Doh offers enhanced
+            accessibility and natural interaction, making it a powerful tool for creative exploration in VR.
+        </p>
+
+        <!-- results (videos) -->
+
+        <video muted autoplay controls loop>
+            <source src="videos\final_compressed.mp4" type="video/mp4">
+        </video>
+
+<div class="main-container">
+        <p class="title is-3 mt-5 has-text-centered"> Modeling from scratch </p>
+
+        <!-- 3D 模型展示区域 -->
+        <!-- 提示文本 -->
+        <p id="hintText" class="has-text-centered" style="font-size: 24px; color: #555; margin-top: 10px;">Click on an
+            image to explore the 3D model in the viewer</p>
+        <div id="modelContainer"></div>
+
+        <!-- 按钮区域，包含四个图片按钮 -->
+        <div class="container" style="max-width:1000px; margin:0 auto; padding:0;">
+            <div id="imageButtons">
+                <!-- 所有图片放在同一行 -->
+                <img src="images/baozi.png" alt="Model 1" data-model="baozi_cage_full.obj" data-material="baozi_cage_full.mtl">
+                <img src="images/pig_baozi.png" alt="Model 2" data-model="pig_cage_full.obj" data-material="pig_cage_full.mtl">
+                <img src="images/cake.png" alt="Model 3" data-model="cake1_3.obj" data-material="cake1_3.mtl">
+                <img src="images/panda.png" alt="Model 4" data-model="panda.obj" data-material="panda.mtl">
+                <img src="images/snowman.png" alt="Model 5" data-model="snowman_full2.obj" data-material="snowman_full2.mtl">
+                <img src="images/burger.png" alt="Model 6" data-model="burger_new.obj" data-material="burger_new.mtl">
+                <img src="images/grape.png" alt="Model 7" data-model="full_grape.obj" data-material="full_grape.mtl">
+                <img src="images/frog.png" alt="Model 8" data-model="frog.obj" data-material="frog.mtl">
+                <img src="images/cup.png" alt="Model 9" data-model="cup3.obj" data-material="cup3.mtl">
+            </div>
+        </div>
+        <!-- 引入 modelViewer.js 文件 -->
+        <script type="module">
+            import { initModelViewer } from './js/modelViewer.js';
+
+            // 初始化 3D 模型查看器
+            let currentModel = null;  // 当前加载的模型
+            const modelContainer = document.getElementById('modelContainer');
+            const imageButtons = document.querySelectorAll('#imageButtons img');
+            const hintText = document.getElementById('hintText');
+
+            // 初始化并加载第一个模型
+            initModelViewer('modelContainer', './models/panda.obj', './models/panda.mtl');
+
+            // 处理点击图片事件
+            imageButtons.forEach(img => {
+                img.addEventListener('click', () => {
+                    const modelPath = img.getAttribute('data-model');
+                    const materialPath = img.getAttribute('data-material');
+
+                    // 清空当前容器内容
+                    modelContainer.innerHTML = '';
+
+                    // 加载新模型
+                    initModelViewer('modelContainer', `./models/${modelPath}`, `./models/${materialPath}`);
+
+                    // 移除其他图片的框
+                    imageButtons.forEach(button => {
+                        button.classList.remove('selected');
+                    });
+
+                    // 给当前选中的图片添加框
+                    img.classList.add('selected');
+
+                    // 更新提示文本
+                    hintText.innerText = "Click on an image to explore the 3D model in the viewer";
+                });
+            });
+
+            // 页面加载时自动点击第一个图片
+            window.addEventListener('load', () => {
+                const firstImage = imageButtons[0];
+                firstImage.click();  // 模拟点击第一个图片
+            });
+        </script>
+
+        <style>
+            /* 添加选中图片时显示边框的样式 */
+            #imageButtons img.selected {
+                border: 3px solid #00A7E1;
+                box-shadow: 0 0 10px rgba(0, 167, 225, 0.7);
+            }
+
+            #imageButtonsGS img.selected {
+                border: 3px solid #00A7E1;
+                box-shadow: 0 0 10px rgba(0, 167, 225, 0.7);
+            }
+
+            #imageButtons {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: 20px;
+                max-width: 1000px;
+                margin-left: auto;
+                margin-right: auto;
+                flex-wrap: unwrap; /* 不自动换行 */
+            }
+            #imageButtons img {
+                width: 100px;
+                height: 100px;
+                margin: 0 6px;
+                cursor: pointer;
+                transition: transform 0.3s;
+            }
+
+            #imageButtonsGS {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: 20px;
+                max-width: 1000px;
+                margin-left: auto;
+                margin-right: auto;
+                flex-wrap: unwrap; /* 不自动换行 */
+            }
+
+            #imageButtonsGS img {
+                width: 120px;
+                height: 90px;
+                margin: 0 10px;
+                cursor: pointer;
+                transition: transform 0.3s;
+            }
+
+            #imageButtonsGS img:hover {
+                transform: scale(1.1);
+            }
+
+            /* 使用 flexbox 将 iframe 和文字横向排列 */
+            .iframe-container {
+                display: flex;
+                justify-content: center;
+                /* 居中显示 */
+                gap: 20px;
+                /* iframe 之间的间距 */
+                margin-top: 20px;
+                /* 上间距 */
+            }
+
+            /* 每个 iframe 和文字的容器 */
+            .iframe-item {
+                text-align: center;
+                /* 让文字居中 */
+            }
+
+            /* 每个 iframe 设置固定宽度和高度 */
+            iframe {
+                width: 500px;
+                height: 500px;
+                border: none;
+            }
+
+            /* 提示文本样式 */
+            .hint-text {
+                font-size: 24px;
+                color: #555;
+                margin-top: 10px;
+            }
+
+            .title {
+            margin-top: 2rem !important; /* 主标题和副标题间距 */
+          }
+
+          .title.is-3 {
+              margin-top: 3rem !important; /* 各个 section 的标题上方间距 */
+          }
+        </style>
+        <!-- <img src="images/mc_examples_compressed.png" alt="Modeling from scratch example" width="60%" height="600px"> -->
+
+        <p class="title is-3 mt-5 has-text-centered"> 3D GS Object Editing Examples </p>
+        <!-- <img src="images/Gaussian_Examples.png" alt="Editing 3D GS" width="100%" height="600px"> -->
+        <!-- 提示文本 -->
+        <p id="hintText" class="has-text-centered" style="font-size: 24px; color: #555; margin-top: 10px;">Click on an
+            image to explore the 3D GS in the viewer</p>
+        <!-- 3D GS 展示区域 -->
+
+            <div class="iframe-container">
+                <!-- 第一个 iframe 和提示文本 -->
+                <div class="iframe-item">
+                    <iframe id="splatIframe1" src="splat/?url=2_red_pig.splat"></iframe>
+                    <p id="hintText" class="hint-text">Input 3D GS</p>
+                </div>
+                <!-- 第二个 iframe 和提示文本 -->
+                <div class="iframe-item">
+                    <iframe id="splatIframe2" src="splat/?url=3_taoyong.splat"></iframe>
+                    <p id="hintText" class="hint-text">Edited 3D GS</p>
+                </div>
+            </div>
+        
+
+
+
+
+          <!-- 3D GS 按钮区域 -->
+          <div id="imageButtonsGS">
+              <img src="images/1.png" alt="Model 1" data-splat1="1_unedited_translate.splat"
+                  data-splat2="1_translate.splat">
+              <img src="images/2.png" alt="Model 2" data-splat1="2_unedited_translate.splat"
+                  data-splat2="2_translate.splat">
+              <img src="images/3.png" alt="Model 3" data-splat1="3_unedited_translate.splat"
+                  data-splat2="3_translate.splat">
+              <img src="images/4.png" alt="Model 4" data-splat1="4_unedited_translate.splat"
+                  data-splat2="4_translate.splat">
+              <img src="images/5.png" alt="Model 5" data-splat1="5_unedited_translate.splat"
+                  data-splat2="5_translate.splat">
+              <img src="images/6.png" alt="Model 6" data-splat1="6_unedited_translate.splat"
+                  data-splat2="6_translate.splat">
+              <img src="images/7.png" alt="Model 7" data-splat1="7_unedited_translate.splat"
+                  data-splat2="7_translate.splat">
+              <img src="images/8.png" alt="Model 8" data-splat1="8_unedited_translate.splat"
+                  data-splat2="8_translate.splat">
+          </div>
+        <script type="module">
+
+            // 3D GS 展示部分
+            const splatIframe1 = document.getElementById('splatIframe1');
+            const splatIframe2 = document.getElementById('splatIframe2');
+            const imageButtonsGS = document.querySelectorAll('#imageButtonsGS img');
+
+            imageButtonsGS.forEach(img => {
+                img.addEventListener('click', () => {
+                    const splatPath1 = img.getAttribute('data-splat1');
+                    const splatPath2 = img.getAttribute('data-splat2');
+                    splatIframe1.src = `splat/?url=${splatPath1}`;
+                    splatIframe2.src = `splat/?url=${splatPath2}`;
+
+                    // 移除其他图片的框
+                    imageButtonsGS.forEach(button => {
+                        button.classList.remove('selected');
+                    });
+
+                    // 给当前选中的图片添加框
+                    img.classList.add('selected');
+                });
+            });
+
+            // 页面加载时自动点击第一个图片
+            window.addEventListener('load', () => {
+                const firstImage = imageButtonsGS[1];
+                firstImage.click();  // 模拟点击第一个图片
+            });
+        </script>
+      </div>
+        <p class="title is-3 mt-5 has-text-centered"> UI Walkthrough </p>
+        <video muted autoplay controls loop>
+            <source src="videos\UI_walkthrough_compressed.mp4" type="video/mp4">
+        </video>
+    </div>
+    
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>@article{luo2025vrdoh,
+author = {Zhaofeng Luo and Zhitong Cui and Shijian Luo and Mengyu Chu and Minchen Li},
+title = {VR-Doh: Hands-on 3D Modeling in Virtual Reality},
+year = {2025},
+issue_date = {July 2025},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {44},
+number = {4},
+issn = {0730-0301},
+url = {https://doi.org/10.1145/3731154},
+doi = {10.1145/3731154},
+journal = {ACM Trans. Graph.},
+month = july,
+numpages = {12},
+keywords = {Virtual Reality, 3D Modeling, Elastoplasticity Simulation, Material Point Method, Human-Computer Interaction}
+}
+</code></pre>
+    </div>
+  </section>
+
+    </section>
+</body>
+
+</html>

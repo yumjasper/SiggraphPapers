@@ -1,0 +1,22 @@
+{
+  "id": "0098",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Single View Garment Reconstruction Using Diffusion Mapping Via Pattern Coordinates",
+  "authors": "Ren Li ( CvLab, EPFL ), \nCong Cao \n( MBZUAI ), Corentin Dumery , Yingxuan You ( CvLab, EPFL ), Hao Li ( MBZUAI and Pinscreen ), Pascal Fua ( CvLab, EPFL )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://liren2515.github.io/page/dmap/dmap.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://liren2515.github.io/page/dmap/dmap.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://liren2515.github.io/page/dmap/dmap.html"
+    }
+  ]
+}

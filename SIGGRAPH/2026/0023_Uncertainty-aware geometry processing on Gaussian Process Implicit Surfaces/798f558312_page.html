@@ -1,0 +1,1366 @@
+<!DOCTYPE html><html lang="en-us" >
+
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.5.0 for Hugo" />
+  
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+  
+
+  
+  
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="David Coeurjolly" />
+
+  
+  
+  
+    
+  
+  <meta name="description" content="We present a framework for uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces (GPIS), enabling computations directly on such probabilistic representations of shapes. In contrast to classical geometry processing pipelines that assume deterministic surface meshes or point clouds, our approach considers uncertainty in the input data and defines analogs of fundamental differential operators–gradient, divergence, and Laplacian– that account for the distribution of plausible geometries encoded by the GPIS. Leveraging the Kac-Rice formula, we embed computations from random surfaces into a volumetric Cartesian domain, enabling efficient evaluation of expected integrals and differential operators. The proposed approach bridges classical surface PDE-based geometry processing and volumetric representations, enabling a principled handling of noise and ambiguity for various geometry processing tasks." />
+
+  
+  <link rel="alternate" hreflang="en-us" href="https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/" />
+
+  
+  
+  
+    <meta name="theme-color" content="#4caf50" />
+  
+
+  
+  
+
+  
+
+  <link rel="stylesheet" href="/david.coeurjolly/css/vendor-bundle.min.c7b8d9abd591ba2253ea42747e3ac3f5.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css" integrity="sha512-W0xM4mr6dEP9nREo7Z9z+9X70wytKvMGeDsj7ps2+xg5QPrEBXC8tAW1IFnzjR6eoJ90JmCnFzerQJTLzIEHjA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+        
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/david.coeurjolly/css/wowchemy.a92dea4e328d39711b8979ddeadb4219.css" />
+
+  
+
+
+
+  
+
+
+  
+
+
+  
+
+
+
+
+  
+  
+  
+
+  
+
+  
+    <link rel="manifest" href="/david.coeurjolly/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/david.coeurjolly/media/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/david.coeurjolly/media/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+
+  
+  
+    
+    
+  
+  <meta property="twitter:card" content="summary_large_image" />
+  
+  <meta property="og:site_name" content="David Coeurjolly" />
+  <meta property="og:url" content="https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/" />
+  <meta property="og:title" content="Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces | David Coeurjolly" />
+  <meta property="og:description" content="We present a framework for uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces (GPIS), enabling computations directly on such probabilistic representations of shapes. In contrast to classical geometry processing pipelines that assume deterministic surface meshes or point clouds, our approach considers uncertainty in the input data and defines analogs of fundamental differential operators–gradient, divergence, and Laplacian– that account for the distribution of plausible geometries encoded by the GPIS. Leveraging the Kac-Rice formula, we embed computations from random surfaces into a volumetric Cartesian domain, enabling efficient evaluation of expected integrals and differential operators. The proposed approach bridges classical surface PDE-based geometry processing and volumetric representations, enabling a principled handling of noise and ambiguity for various geometry processing tasks." /><meta property="og:image" content="https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/featured.png" />
+    <meta property="twitter:image" content="https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/featured.png" /><meta property="og:locale" content="en-us" />
+  
+    
+      <meta
+        property="article:published_time"
+        content="2026-04-20T07:13:07&#43;00:00"
+      />
+    
+    <meta property="article:modified_time" content="2026-07-17T00:00:00&#43;00:00">
+  
+
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/"
+  },
+  "headline": "Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces",
+  
+  "image": [
+    "https://perso.liris.cnrs.fr/david.coeurjolly/publication/gpgp-26/featured.png"
+  ],
+  
+  "datePublished": "2026-04-20T07:13:07Z",
+  "dateModified": "2026-07-17T00:00:00Z",
+  
+  "author": {
+    "@type": "Person",
+    "name": "Baptiste Genest"
+  },
+  
+  "publisher": {
+    "@type": "Organization",
+    "name": "David Coeurjolly",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://perso.liris.cnrs.fr/david.coeurjolly/media/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_192x192_fill_lanczos_center_3.png"
+    }
+  },
+  "description": "We present a framework for uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces (GPIS), enabling computations directly on such probabilistic representations of shapes. In contrast to classical geometry processing pipelines that assume deterministic surface meshes or point clouds, our approach considers uncertainty in the input data and defines analogs of fundamental differential operators–gradient, divergence, and Laplacian– that account for the distribution of plausible geometries encoded by the GPIS. Leveraging the Kac-Rice formula, we embed computations from random surfaces into a volumetric Cartesian domain, enabling efficient evaluation of expected integrals and differential operators. The proposed approach bridges classical surface PDE-based geometry processing and volumetric representations, enabling a principled handling of noise and ambiguity for various geometry processing tasks."
+}
+</script>
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+  <title>Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces | David Coeurjolly</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="057d5518d62c1fb31db8336a758b4910" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/david.coeurjolly/js/wowchemy-init.min.14a0ed61c6dbd594b9c75193b25be179.js"></script>
+
+  
+
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="header--fixed">
+  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+    <div class="container-xl">
+
+      
+      <div class="d-none d-lg-inline-flex">
+        <a class="navbar-brand" href="https://perso.liris.cnrs.fr/david.coeurjolly/">David Coeurjolly</a>
+      </div>
+      
+
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+      <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+      
+      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+        <a class="navbar-brand" href="https://perso.liris.cnrs.fr/david.coeurjolly/">David Coeurjolly</a>
+      </div>
+      
+
+      
+      
+      <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+        
+        <ul class="navbar-nav d-md-inline-flex">
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/#about"><span>Home</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link  active" href="/david.coeurjolly/publication"><span>Publications</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/#code"><span>Code</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/#talks"><span>Talks</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/#projects"><span>Projects</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/phd-hdr"><span>Ph.D. / HDR</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/courses/"><span>Courses</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/#contact"><span>Contact</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/misc"><span>Misc.</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/david.coeurjolly/axisplotter"><span>{Axis Plotter}</span></a>
+          </li>
+
+          
+          
+
+        
+
+          
+        </ul>
+      </div>
+
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+        
+        
+          
+        
+
+        
+        
+
+        
+        
+        
+
+        
+        
+
+      </ul>
+
+    </div>
+  </nav>
+</header>
+
+
+  </div>
+
+  <div class="page-body">
+    
+    
+    
+
+    
+
+
+
+
+
+
+
+
+<div class="pub">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+<div class="article-container pt-3">
+  <h1>Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces</h1>
+  
+
+  
+    
+
+
+<div class="article-metadata">
+
+  
+  
+  
+  
+  <div>
+    
+
+  <span >
+      <a href="/david.coeurjolly/author/baptiste-genest/">Baptiste Genest</a></span>, <span >
+      <a href="/david.coeurjolly/author/david-coeurjolly/">David Coeurjolly</a></span>
+  </div>
+  
+  
+
+  
+  <strong>ACM Transactions on Graphics (Proceedings of SIGGRAPH)</strong>
+  <span class="article-date">
+    
+    
+      
+    
+    July 2026
+  </span>
+  
+
+
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+  
+  
+
+</div>
+
+    
+
+
+
+
+<div class="btn-links mb-3">
+  
+  
+
+
+
+
+
+
+
+
+  
+
+
+
+<a class="btn btn-outline-primary btn-page-header" href="/david.coeurjolly/publication/gpgp-26/gpgp-26.pdf" target="_blank" rel="noopener">
+  PDF
+</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="btn btn-outline-primary btn-page-header" href="https://doi.org/10.1145/3811280" target="_blank" rel="noopener">
+  DOI
+</a>
+
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+    
+      
+    
+  
+  <a class="btn btn-outline-primary btn-page-header" href="/david.coeurjolly/publication/gpgp-26/gpgp-26-lowres.pdf" >
+    PDF (lowres)</a>
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+    
+      
+    
+  
+  <a class="btn btn-outline-primary btn-page-header" href="/david.coeurjolly/publication/gpgp-26/supplementary.pdf" >
+    Supplementary</a>
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+  
+  <a class="btn btn-outline-primary btn-page-header" href="https://github.com/baptiste-genest/GPGP" target="_blank" rel="noopener">
+    Code</a>
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+  
+  <a class="btn btn-outline-primary btn-page-header" href="https://hal.science/hal-05603615" target="_blank" rel="noopener">
+    HAL</a>
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+    
+      
+    
+  
+  <a class="btn btn-outline-primary btn-page-header" href="/david.coeurjolly/publication/gpgp-26/award.jpeg" >
+    🎫  Best Paper Award (Honorable Mention) 🎫</a>
+
+  
+  
+  
+    
+  
+  
+  
+  
+  
+    
+    
+      
+    
+  
+  <a class="btn btn-outline-primary btn-page-header" href="/david.coeurjolly/publication/gpgp-26/fastforward-sig26.mov" >
+    fast-forward</a>
+
+
+</div>
+
+
+  
+</div>
+
+
+  <div class="article-container">
+    
+    <h3>Abstract</h3>
+    <p class="pub-abstract">We present a framework for uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces (GPIS), enabling computations directly on such probabilistic representations of shapes. In contrast to classical geometry processing pipelines that assume deterministic surface meshes or point clouds, our approach considers uncertainty in the input data and defines analogs of fundamental differential operators–gradient, divergence, and Laplacian– that account for the distribution of plausible geometries encoded by the GPIS. Leveraging the Kac-Rice formula, we embed computations from random surfaces into a volumetric Cartesian domain, enabling efficient evaluation of expected integrals and differential operators. The proposed approach bridges classical surface PDE-based geometry processing and volumetric representations, enabling a principled handling of noise and ambiguity for various geometry processing tasks.</p>
+    
+
+    
+    
+    <div class="row">
+      <div class="col-md-1"></div>
+      <div class="col-md-10">
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">Type</div>
+          <div class="col-12 col-md-9">
+            <a href="/david.coeurjolly/publication/#2">
+              Journal article
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-1"></div>
+    </div>
+    <div class="d-md-none space-below"></div>
+    
+
+    
+    <div class="row">
+      <div class="col-md-1"></div>
+      <div class="col-md-10">
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">Publication</div>
+          <div class="col-12 col-md-9"><strong>ACM Transactions on Graphics (Proceedings of SIGGRAPH)</strong></div>
+        </div>
+      </div>
+      <div class="col-md-1"></div>
+    </div>
+    <div class="d-md-none space-below"></div>
+    
+
+    <div class="space-below"></div>
+
+    <div class="article-style"><p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /david.coeurjolly/publication/gpgp-26/teaser_hucf1e1ed4370eb202508a009d8313eaa6_1077430_fde889fca12dd46a60f2c5430218f213.webp 400w,
+               /david.coeurjolly/publication/gpgp-26/teaser_hucf1e1ed4370eb202508a009d8313eaa6_1077430_e0765baff1bf4536d9b51c8a27df82ff.webp 760w,
+               /david.coeurjolly/publication/gpgp-26/teaser_hucf1e1ed4370eb202508a009d8313eaa6_1077430_1200x1200_fit_q90_h2_lanczos_3.webp 1200w"
+               src="/david.coeurjolly/publication/gpgp-26/teaser_hucf1e1ed4370eb202508a009d8313eaa6_1077430_fde889fca12dd46a60f2c5430218f213.webp"
+               width="760"
+               height="278"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+
+<em>Starting from a LiDAR simulation producing samples with uncertainty values (left, RIEGL-VZ400 TLS model from helios++ \cite{heliosPlusPlus}), instead of performing downstream geometry processing tasks (<em>e.g.,</em> geodesic computation) on a (Poisson) reconstructed surface and projecting back the results to the point cloud (top row), we first express uncertainty through a simple Gaussian Process Implicit Surface (GPIS) model, which can be efficiently evaluated pointwise. From this GPIS model, we consider its surface density $\mu$  and define uncertainty-aware differential operators (bottom row). Where the confidence is high (e.g., on the car doors), our operators (illustrated here with the geodesic distance) behave as in the standard calculus on the mean surface (which coincides with the PSR output). Where confidence is low, e.g., where data is missing, the distribution of plausible geometries is more diffuse, which results in a transition toward a volumetric representation of the shape (PDE solutions are volumetric but plotted on the mean surface and the input for the sake of clarity).</em></p>
+<p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /david.coeurjolly/publication/gpgp-26/spot_hua8ee2a413ff02fe61b15fe345e07c8fc_1833255_97d3f0dc5cbd8abd1375997ecf9af8da.webp 400w,
+               /david.coeurjolly/publication/gpgp-26/spot_hua8ee2a413ff02fe61b15fe345e07c8fc_1833255_311e1dcb3fb11853434ae1e4c90a6062.webp 760w,
+               /david.coeurjolly/publication/gpgp-26/spot_hua8ee2a413ff02fe61b15fe345e07c8fc_1833255_1200x1200_fit_q90_h2_lanczos_3.webp 1200w"
+               src="/david.coeurjolly/publication/gpgp-26/spot_hua8ee2a413ff02fe61b15fe345e07c8fc_1833255_97d3f0dc5cbd8abd1375997ecf9af8da.webp"
+               width="760"
+               height="452"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+
+<em>The differential operators we propose depend continuously on the level of uncertainty of the shape. As the 𝜎parameter on the input increases (left, see
+App. B), the region without data, on the side of the input, is more and more uncertain (density 𝜇top row vanishing in this region). While we recover results
+performed on the mean surface directly (first column) at low noise level, at high uncertainty the results evolve where data is missing: the Green’s function
+(second row) decreases faster in it (log scale colormap), a nodal domain of the 9-nth eigenfunction of 𝑀−1_𝜑 𝐿_𝜑 (Sec. 10.1), drifts away from it (third row), and
+the geodesic distance (Sec. 10.2) progressively considers it as a hole (fourth row). The geodesic from a fixed point is also shown. Remarkably, we observe that
+the shortest path changes abruptly above a certain uncertainty level, i.e., when the geodesic front that gets around the hole is faster than the one that goes
+through it.</em></p>
+<p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /david.coeurjolly/publication/gpgp-26/nefertiti_hu72dcdcbaab89eb8c4a6cd704d6b8a53f_2547037_48a44495d9ffeb5e7fcac3661e4de85f.webp 400w,
+               /david.coeurjolly/publication/gpgp-26/nefertiti_hu72dcdcbaab89eb8c4a6cd704d6b8a53f_2547037_5d491c42c9f2ffcef402edb6e0971086.webp 760w,
+               /david.coeurjolly/publication/gpgp-26/nefertiti_hu72dcdcbaab89eb8c4a6cd704d6b8a53f_2547037_1200x1200_fit_q90_h2_lanczos_3.webp 1200w"
+               src="/david.coeurjolly/publication/gpgp-26/nefertiti_hu72dcdcbaab89eb8c4a6cd704d6b8a53f_2547037_48a44495d9ffeb5e7fcac3661e4de85f.webp"
+               width="760"
+               height="550"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+
+<em>We analyze how the quality of the input data used in our GPIS model (Sec. 4, App. B) affects the rest of the framework, illustrated here through
+geodesic distance computation. We vary geometric resolution (first two columns), subsampling levels (next two), and the presence of large missing regions
+and voxelized output (last four), each shown for two confidence values 𝜎. Even when the mean surface is heavily degraded—and may break into multiple
+connected components (e.g., stripped 3)—the resulting geodesic distance field remains stable.</em></p>
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+
+
+
+
+  
+    
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+</div>
+  </div>
+
+  <div class="page-footer">
+    
+    
+    <div class="container">
+      <footer class="site-footer">
+
+  
+
+
+
+  
+
+  
+
+  
+
+  
+  
+
+
+
+
+
+
+  
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+      
+      
+      
+      
+      
+      
+      Published with <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Wowchemy</a> — the free, <a href="https://github.com/wowchemy/wowchemy-hugo-themes" target="_blank" rel="noopener">open source</a> website builder that empowers creators.
+    
+  </p>
+</footer>
+
+    </div>
+    
+  </div>
+
+      
+
+    
+    <script src="/david.coeurjolly/js/vendor-bundle.min.b4708d4364577c16ab7001b265a063a4.js"></script>
+
+    
+    
+    
+      
+
+      
+      
+
+      
+
+      
+
+    
+
+    
+    
+    
+
+    
+    
+
+    
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+
+    
+
+    
+    
+    
+    <script id="page-data" type="application/json">{"use_headroom":true}</script>
+
+    
+    
+      <script src="/david.coeurjolly/js/wowchemy-headroom.c251366b4128fd5e6b046d4c97a62a51.js" type="module"></script>
+    
+    
+    
+    
+    
+    
+    
+    
+    <script src="/david.coeurjolly/en/js/wowchemy.min.46fb3f5cd715bd2c3159c0131db253e6.js"></script>
+
+    
+    
+    
+    
+    
+    
+      
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <script src="/david.coeurjolly/js/wowchemy-publication.af9327db0521d4a01354bfc8b77a4324.js" type="module"></script>
+
+
+
+
+
+
+</body>
+</html>

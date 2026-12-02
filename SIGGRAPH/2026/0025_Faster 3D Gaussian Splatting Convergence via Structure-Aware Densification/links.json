@@ -1,0 +1,30 @@
+{
+  "id": "0025",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification",
+  "authors": "Linjie Lyu ( Max Planck Institute for Informatics ), Ayush Tewari ( Cambridge University ), Jianchun Chen , Thomas Leimkuhler , Christian Theobalt ( Max Planck Institute for Informatics )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811212"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://vcai.mpi-inf.mpg.de/projects/SAD-GS/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://vcai.mpi-inf.mpg.de/projects/SAD-GS/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://vcai.mpi-inf.mpg.de/projects/SAD-GS/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/LinjieLyu/SADGS"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0086",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Shape Space Spectra",
+  "authors": "Yue Chang , Otman Benchekroun , \n( University of Toronto ), \nMaurizio M. Chiaramonte \n( Meta Reality Labs Research ), Peter Yichen Chen ( MIT CSAIL ), Eitan Grinspun ( University of Toronto )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731148"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.dgp.toronto.edu/projects/sss/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.dgp.toronto.edu/projects/sss/"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nested Attention</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KBKFF5WPJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-KBKFF5WPJF');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪹</text></svg>">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Nested Attention: Semantic-aware Attention Values for Concept Personalization</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://orpatashnik.github.io/">Or Patashnik</a><sup>1,2</sup>&nbsp</span>
+            <span class="author-block">
+              <a href="https://rinongal.github.io/">Rinon Gal</a><sup>1</sup>&nbsp</span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=uD79u6oAAAAJ&hl=en">Daniil Ostashev</a><sup>2</sup>&nbsp
+            </span>
+            <span class="author-block">
+              <a href="https://stulyakov.com/">Sergey Tulyakov</a><sup>2</sup>&nbsp
+            </span>
+            <span class="author-block">
+              <a href="https://kfiraberman.github.io/">Kfir Aberman</a><sup>2</sup>&nbsp
+            </span>
+            <span class="author-block">
+              <a href="https://danielcohenor.com/">Daniel Cohen-Or</a><sup>1,2</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Tel-Aviv University</span> &nbsp
+            <span class="author-block"><sup>2</sup>Snap Research</span>
+          </div>
+
+          <br>
+          <div>
+            <h1 class="title">SIGGRAPH 2025</h1>
+          </div>
+            <br>
+
+          <!-- <br> -->
+          <!-- <div>
+            <h1 class="title"></h1>
+          </div> -->
+            <!-- <br> -->
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2501.01407"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/snap-research/NestedAttention"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              <span class="link-block">
+                <a href="https://huggingface.co/spaces/orpatashnik/NestedAttentionEncoder"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-laptop"></i>
+                  </span>
+                  <span>HF Demo</span>
+                  </a>
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+        <img src="static/images/teaser_site.jpg">
+      <h2 class="subtitle">
+        TL;DR: We introduce Nested Attention, a new attention mechanism that produces localized attention values for concept personalization.
+        Our encoder-based method achieves an effective balance between identity preservation and prompt alignment.
+      </h2>
+    </div>
+  </div>
+</section>
+
+
+<!-- <section class="hero is-light is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div id="results-carousel" class="carousel results-carousel" data-slides-to-show="1">
+          <img src="static/images/cactus.png">
+          <img src="static/images/sponge.png">
+          <img src="static/images/watermelon.png">
+          <img src="static/images/bottle.png">
+          <img src="static/images/vase.png">
+          <img src="static/images/rice.png">
+      </div>
+    </div>
+  </div>
+</section> -->
+
+
+<section class="hero section is-light">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3 has-text-centered">Abstract</h2>
+        <div class="content">
+          <p>
+            Personalizing text-to-image models to generate images of specific subjects across diverse scenes and styles is a rapidly advancing field.
+            Current approaches often face challenges in maintaining a balance between identity preservation and alignment with the input text prompt.
+            Some methods rely on a single textual token to represent a subject, which limits expressiveness, 
+             while others employ richer representations but disrupt the model’s prior, diminishing prompt alignment. 
+            In this work, we introduce Nested Attention, a novel mechanism that injects a rich and expressive image representation
+             into the model’s existing cross-attention layers.
+            Our key idea is to generate query-dependent subject values, 
+            derived from nested attention layers that learn to select relevant subject features for each region in the generated image.
+            We integrate these nested layers into an encoder-based personalization method, and show that they enable high identity
+             preservation while adhering to input text prompts.
+            Our approach is general and can be trained on various domains. 
+            Additionally, its prior preservation allows us to combine multiple personalized subjects from different domains in a single image.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+
+    <!-- Paper video. -->
+
+    <!--/ Paper video. -->
+  </div>
+</section>
+
+
+<section class="section">
+  <!-- <div class="hero-body"> -->
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column is-four-fifths">
+      <h2 class="title is-3 has-text-centered">How does it work?</h2>
+        <img src="static/images/nested_attention_mechanism.jpg">
+          <div class="content">
+            <p>
+              We replace the value of the personalized token s<sup>*</sup> with the result of an attention operation between the query of 
+              the existing cross-attention layer and the 
+              nested keys and values produced by the encoder, resulting in a query-dependent value. </p>
+            <p>* Note the nest notation above the nested keys and values.</p>
+        </div>
+        </div>
+      </div>
+    </div>
+</section>
+
+<section class="hero section">
+  <!-- <div class="hero-body"> -->
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column is-four-fifths">
+      <!-- <h2 class="title is-3">How does it work?</h2> -->
+        <img src="static/images/encoder.jpg">
+          <div class="content">
+            <p>
+              Our personalization method is encoder-based. The input image is passed through an encoder that produces multiple tokens to represent it.
+               These tokens are  projected to form the keys and values of the nested attention layers.
+                The result of each nested attention layer is a new set of per-query values, V<sub>q</sub>[s<sup>*</sup>],
+                which then replace the cross-attention values of the token s<sup>*</sup> representing the subject. 
+                One nested attention layer is added to each of the cross-attention layers of the model. 
+            </p>
+        </div>
+        </div>
+      </div>
+    </div>
+</section>
+
+<section class="hero section is-light">
+  <!-- <div class="hero-body"> -->
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column is-four-fifths">
+      <h2 class="title is-3 has-text-centered">What do nested attention layers learn?</h2>
+        <img src="static/images/attention_maps.jpg">
+          <div class="content">
+            <p>
+              Analyzing the query-dependent values (V<sub>q</sub>[s<sup>*</sup>]) from a nested attention layer.
+               For three queries of the generated image (purple, orange, blue points),
+                we first show their attention maps in a nested attention layer (graph).
+                 There, each point  corresponds to a token produced by the encoder.
+                  In each graph, 1-2 tokens dominate the attention.
+                   To analyze the information encoded in the most dominant token, we show the Q-Former attention map of its corresponding learned query.
+                    These show the semantic alignment between the probed query, and the source of values assigned to it.
+            </p>
+        </div>
+        </div>
+      </div>
+    </div>
+</section>
+
+
+<section class="hero section">
+  <!-- <div class="hero-body"> -->
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+      <h2 class="title is-3">Results</h2>
+        <img src="static/images/results1.jpg">
+        <img src="static/images/results2.jpg">
+          <div class="content has-text-justified">
+        </div>
+        </div>
+      </div>
+    </div>
+</section>
+
+<section class="hero section is-light" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>
+      @inproceedings{patashnik2025nested,
+        author = {Patashnik, Or and Gal, Rinon and Ostashev, Daniil and Tulyakov, Sergey and Aberman, Kfir and Cohen-Or, Daniel},
+        title = {Nested Attention: Semantic-aware Attention Values for Concept Personalization},
+        year = {2025},
+        publisher = {Association for Computing Machinery},
+        url = {https://doi.org/10.1145/3721238.3730634},
+        booktitle = {Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+        articleno = {6},
+        numpages = {12},
+        series = {SIGGRAPH Conference Papers '25}
+      }
+</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+          <p>
+            Website source code based on the <a href="https://nerfies.github.io/">Nerfies</a> project page. If you want to reuse their <a href="https://github.com/nerfies/nerfies.github.io">source code</a>, please credit them appropriately.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

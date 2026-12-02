@@ -1,0 +1,26 @@
+{
+  "id": "0068",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "MASH: Masked Anchored SpHerical Distances for 3D Shape Representation and Generation",
+  "authors": "Changhao Li , \nYu Xin \n( University of Science and Technology of China ), Xiaowei Zhou ( State Key Lab of CAD & CG, Zhejiang University ), Ariel Shamir ( Reichman University ), Hao Zhang ( Simon Fraser University ), Ligang Liu ( University of Science and Technology of China ), Ruizhen Hu ( Shenzhen University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://565353780.github.io/MASH/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://565353780.github.io/MASH/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://565353780.github.io/MASH/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://565353780.github.io/MASH/"
+    }
+  ]
+}

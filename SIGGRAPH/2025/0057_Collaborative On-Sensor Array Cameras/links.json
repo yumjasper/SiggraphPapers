@@ -1,0 +1,26 @@
+{
+  "id": "0057",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Collaborative On-Sensor Array Cameras",
+  "authors": "Jipeng Sun ( Princeton University ), Kaixuan Wei ( King Abdullah University of Science and Technology ), Thomas Eboli ( Universite Paris-Saclay ), Congli Wang , Cheng Zheng , Zhihao Zhou , Arka Majumdar ( University of Washington ), Wolfgang Heidrich ( King Abdullah University of Science and Technology ), Felix Heide ( Princeton University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731200"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://light.princeton.edu/publication/collab_array/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://light.princeton.edu/publication/collab_array/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/princeton-computational-imaging/CollaborativeNanoArray"
+    }
+  ]
+}

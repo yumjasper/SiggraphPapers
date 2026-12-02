@@ -1,0 +1,22 @@
+{
+  "id": "0149",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "PDT: Point Distribution Transformation with Diffusion Models",
+  "authors": "Jionghao Wang * \n( Texas A&M University ), Cheng Lin * \n( The University of Hong Kong ), Yuan Liu ( Hong Kong University of Science and Technology ), Rui Xu , Zhiyang Dou ( The University of Hong Kong ), Xiaoxiao Long ( Nanjing University ), Haoxiang Guo ( Skywork AI ), Taku Komura ( The University of Hong Kong ), Wenping Wang , Xin Li ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730717"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://shanemankiw.github.io/PDT/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://shanemankiw.github.io/PDT/"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0142",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "ANIME-Rod: Adjustable Nonlinear Isotropic Materials for Elastic Rods",
+  "authors": "Huanyu Chen , Jiahao Wen , Jernej Barbic ( University of Southern California )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://viterbi-web.usc.edu/~jbarbic/fcurves/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://viterbi-web.usc.edu/~jbarbic/fcurves/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://viterbi-web.usc.edu/~jbarbic/fcurves/"
+    }
+  ]
+}

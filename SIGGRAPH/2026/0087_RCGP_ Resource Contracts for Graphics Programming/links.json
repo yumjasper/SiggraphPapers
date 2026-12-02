@@ -1,0 +1,30 @@
+{
+  "id": "0087",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "RCGP: Resource Contracts for Graphics Programming",
+  "authors": "Venkataram Sivaram ( MIT CSAIL ), Sai Praveen Bangaru ( NVIDIA ), Ravi Ramamoorthi , Tzu-Mao Li ( University of California San Diego ), Jonathan Ragan-Kelley , Fredo Durand ( MIT CSAIL )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811317"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://iveevi.github.io/#/rcgp"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://iveevi.github.io/#/rcgp"
+    },
+    {
+      "kind": "Paper Presentation",
+      "url": "https://iveevi.github.io/#/rcgp"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/iveevi/rcgp/tree/main"
+    }
+  ]
+}

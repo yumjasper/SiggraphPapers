@@ -1,0 +1,30 @@
+{
+  "id": "0132",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "ReStyle3D: Scene-Level Appearance Transfer with Semantic Correspondences",
+  "authors": "Liyuan Zhu , Shengqu Cai * \n( Stanford University ), Shengyu Huang * \n( NVIDIA Research ), Gordon Wetzstein ( Stanford University ), Naji Khosravan ( Zillow Group ), Iro Armeni ( Stanford University )\n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://restyle3d.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://restyle3d.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://restyle3d.github.io/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://restyle3d.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/GradientSpaces/ReStyle3D"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0084",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction",
+  "authors": "Hao Phung , Hadar Averbuch-Elor ( Cornell University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811124"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cornell-vailab.github.io/Raster2Seq/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cornell-vailab.github.io/Raster2Seq/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Cornell-VAILab/Raster2Seq"
+    }
+  ]
+}

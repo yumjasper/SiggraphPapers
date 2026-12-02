@@ -1,0 +1,22 @@
+{
+  "id": "0016",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "TokenVerse: Versatile Multi-concept Personalization in Token Modulation Space",
+  "authors": "Daniel Garibi * \n( Google DeepMind and Tel-Aviv University ), Shahar Yadin * \n( Google DeepMind and Technion ), Roni Paiss , Omer Tov , Shiran Zada , Ariel Ephrat ( Google DeepMind ), Tomer Michaeli ( Google DeepMind and Technion ), Inbar Mosseri ( Google DeepMind ), Tali Dekel ( Google DeepMind and Weizmann Institute ) \n* Equal first co-authors",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730843"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://token-verse.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://token-verse.github.io/"
+    }
+  ]
+}

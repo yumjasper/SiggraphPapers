@@ -1,0 +1,22 @@
+{
+  "id": "0108",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Lifting Lines and Tone: Image-space Stylization in Path-space",
+  "authors": "Rex West ( Aoyama Gakuin University ), Sayan Mukherjee ( The University of Tokyo ), Yonghao Yue ( Aoyama Gakuin University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811359"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "http://www.cg.it.aoyama.ac.jp/yonghao/sig26/abstsig26.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "http://www.cg.it.aoyama.ac.jp/yonghao/sig26/abstsig26.html"
+    }
+  ]
+}

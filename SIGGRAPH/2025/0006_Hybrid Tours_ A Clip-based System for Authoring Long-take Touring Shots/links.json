@@ -1,0 +1,26 @@
+{
+  "id": "0006",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Hybrid Tours: A Clip-based System for Authoring Long-take Touring Shots",
+  "authors": "Xinrui Liu , \nLongxiulin Deng, Abe Davis ( Cornell University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://www.cs.cornell.edu/abe/projects/hybridtours/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.cs.cornell.edu/abe/projects/hybridtours/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.cs.cornell.edu/abe/projects/hybridtours/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/liuxr0831/Hybrid-Tours"
+    }
+  ]
+}

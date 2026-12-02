@@ -1,0 +1,14 @@
+{
+  "id": "0127",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Moment Bounds are Differentiable: Efficiently Approximating Measures in Inverse Rendering",
+  "authors": "Markus Worchel , Marc Alexa ( TU Berlin )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Author Preprint",
+      "url": "https://www.cg.tu-berlin.de/people/markus-worchel"
+    }
+  ]
+}

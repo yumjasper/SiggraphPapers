@@ -1,0 +1,26 @@
+{
+  "id": "0119",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Diffusion as Shader: 3D-aware Video Diffusion for Versatile Video Generation Control",
+  "authors": "Zekai Gu \n( The Hong Kong University of Science and Technology ), \nRui Yan \n( Zhejiang University ), Jiahao Lu , \nPeng Li \n( The Hong Kong University of Science and Technology ), Zhiyang Dou ( The University of Hong Kong ), \nChenyang Si \n( Nanyang Technological University ), Zhen Dong ( Wuhan University ), \nQifeng Liu \n( The Hong Kong University of Science and Technology ), Cheng Lin ( The University of Hong Kong ), Ziwei Liu ( Nanyang Technological University ), Wenping Wang ( Texas A&M University ), https://liuyuan-pal.github.io/ ( The Hong Kong University of Science and Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://igl-hkust.github.io/das/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://igl-hkust.github.io/das/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://igl-hkust.github.io/das/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/IGL-HKUST/DiffusionAsShader"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0054",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "AtomSlicer: Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF",
+  "authors": "Giovanni Cocco , \nVincent Belle, \nEric Garner, Sylvain Lefebvre , Xavier Chermain (Universite de Lorraine, CNRS, Inria, LORIA)",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811363"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://xavierchermain.github.io/publications/atom-slicer"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://xavierchermain.github.io/publications/atom-slicer"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://xavierchermain.github.io/publications/atom-slicer"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/iota97/AtomSlicer"
+    }
+  ]
+}

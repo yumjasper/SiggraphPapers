@@ -1,0 +1,26 @@
+{
+  "id": "0027",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "AnyTop: Character Animation Diffusion with Any Topology",
+  "authors": "Inbar Gat *, Sigal Raab *, Guy Tevet , Yuval Reshef , Amit Haim Bermano , Daniel Cohen-Or ( Tel-Aviv University ) \n* Indicates Equal Contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://anytop2025.github.io/Anytop-page/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://anytop2025.github.io/Anytop-page/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://anytop2025.github.io/Anytop-page/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Anytop2025/Anytop"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0091",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "PEGAsus: 3D Personalization of Geometry and Appearance",
+  "authors": "Jingyu Hu \n( The Chinese University of Hong Kong ), \nBin Hu \n( The University of Hong Kong ), Ka-Hei Hui ( Autodesk Research ), Haipeng Li ( The Hong Kong University of Science and Technology ), Zhengzhe Liu ( Lingnan University ), Daniel Cohen-Or ( Tel Aviv University ), Chi-Wing Fu ( The Chinese University of Hong Kong )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811045"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2602.08198"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2602.08198"
+    }
+  ]
+}

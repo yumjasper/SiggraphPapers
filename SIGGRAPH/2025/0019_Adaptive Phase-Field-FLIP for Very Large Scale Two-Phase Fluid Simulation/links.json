@@ -1,0 +1,26 @@
+{
+  "id": "0019",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Adaptive Phase-Field-FLIP for Very Large Scale Two-Phase Fluid Simulation",
+  "authors": "Bernhard Braun ( Technical University of Munich ), Jan Bender ( RWTH Aachen University ), Nils Thuerey ( Technical University of Munich )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://ge.in.tum.de/publications/very-large-scale-two-phase-flip/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://ge.in.tum.de/publications/very-large-scale-two-phase-flip/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://ge.in.tum.de/publications/very-large-scale-two-phase-flip/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/tum-pbs/MSBG"
+    }
+  ]
+}

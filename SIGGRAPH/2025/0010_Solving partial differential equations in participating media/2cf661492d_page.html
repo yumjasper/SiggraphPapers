@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="description" content="Monte Carlo algorithms that solve partial differential equations in participating media, modeling microparticle geometry stochastically instead of homogenizing it.">
+	<meta property="og:title" content="Solving partial differential equations in participating media">
+	<meta property="og:description" content="Monte Carlo algorithms that solve partial differential equations in participating media, modeling microparticle geometry stochastically instead of homogenizing it.">
+	<meta property="og:image" content="https://imaging.cs.cmu.edu/volumetric_walk_on_spheres/index_files/teaser.png">
+	<meta property="og:image:width" content="3776">
+	<meta property="og:image:height" content="992">
+	<meta property="og:url" content="https://imaging.cs.cmu.edu/volumetric_walk_on_spheres/">
+	<meta property="og:type" content="article">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="canonical" href="https://imaging.cs.cmu.edu/volumetric_walk_on_spheres/">
+	<meta name="citation_title" content="Solving partial differential equations in participating media">
+	<meta name="citation_author" content="Miller, Bailey">
+	<meta name="citation_author" content="Sawhney, Rohan">
+	<meta name="citation_author" content="Crane, Keenan">
+	<meta name="citation_author" content="Gkioulekas, Ioannis">
+	<meta name="citation_publication_date" content="2025/07">
+	<meta name="citation_journal_title" content="ACM Transactions on Graphics">
+	<meta name="citation_volume" content="44">
+	<meta name="citation_issue" content="4">
+	<meta name="citation_doi" content="10.1145/3731152">
+	<meta name="citation_pdf_url" content="https://imaging.cs.cmu.edu/volumetric_walk_on_spheres/index_files/paper.pdf">
+	<meta name="citation_arxiv_id" content="2506.08237">
+	<link rel="icon" href="/shared/favicon.png" type="image/png">
+	<link rel="icon" href="/shared/imaging.svg" type="image/svg+xml">
+	<!--Preload only the font faces used above the fold. Font Awesome sets font-display: block, so without the preload the icons below render as blank space until the font arrives.-->
+	<link rel="preload" href="/shared/fonts/AvenirNext/avenirnext-regular.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/shared/fonts/AvenirNext/avenirnext-demi.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/shared/fontawesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/shared/fontawesome/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+	<!--Font Awesome Free: the icon-name map, then the styles used. Drop brands.min.css (and its preload above) if you remove every fa-brands icon.-->
+	<link rel="stylesheet" href="/shared/fontawesome/css/fontawesome.min.css">
+	<link rel="stylesheet" href="/shared/fontawesome/css/solid.min.css">
+	<link rel="stylesheet" href="/shared/fontawesome/css/brands.min.css">
+	<link rel="stylesheet" href="/shared/style.css">
+	<title>Solving partial differential equations in participating media</title>
+
+	<script>
+		function setup() {
+			const copyButton = document.querySelector(".copy");
+			if (copyButton)
+				copyButton.addEventListener("click", copyText);
+		}
+
+		function copyText() {
+			const button = document.querySelector(".copy");
+			const content = document.getElementById("citation-content");
+			if (!button || !content || !navigator.clipboard)
+				return;
+			const icon = button.querySelector("i");
+			const defaultLabel = button.getAttribute("aria-label");
+			navigator.clipboard.writeText(content.innerText).then(() => {
+				if (icon) icon.className = "fa-solid fa-check";
+				button.setAttribute("aria-label", "Citation copied");
+				setTimeout(() => {
+					if (icon) icon.className = "fa-solid fa-clipboard";
+					button.setAttribute("aria-label", defaultLabel);
+				}, 1500);
+			}).catch(() => {
+				button.setAttribute("aria-label", "Copy failed");
+				setTimeout(() => button.setAttribute("aria-label", defaultLabel), 1500);
+			});
+		}
+
+		document.addEventListener("DOMContentLoaded", setup);
+	</script>
+</head>
+
+<body>
+	<a class="skip-link visually-hidden" href="#main">Skip to main content</a>
+
+	<header>
+		<a href="https://imaging.cs.cmu.edu/"><img id="logo" width="64" height="64" src="/shared/imaging.svg" alt="Carnegie Mellon Computational Imaging"></a>
+		<a href="index.html"><h1>Solving partial differential equations in participating media</h1></a>
+
+		<p class="authors"><a href="https://www.bailey-miller.com/">Bailey Miller</a>, <a href="http://rohansawhney.io/">Rohan Sawhney</a>, <a href="https://www.cs.cmu.edu/~kmcrane">Keenan Crane</a>, <a href="https://www.cs.cmu.edu/~igkioule/">Ioannis Gkioulekas</a></p>
+
+		<p class="venue">ACM Transactions on Graphics (SIGGRAPH) 2025</p>
+
+		<nav aria-label="Page sections">
+			<ul>
+				<li><a href="#paper"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;paper</a></li>
+				<li><a href="#code"><i class="fa-brands fa-github fa-fw" aria-hidden="true"></i>&nbsp;code</a></li>
+				<li><a href="#citation"><i class="fa-solid fa-quote-left fa-fw" aria-hidden="true"></i>&nbsp;citation</a></li>
+			</ul>
+		</nav>
+
+		<figure id="teaser">
+			<img src="index_files/teaser.png" alt="A biomembrane with proteins and ions, and the electric potential around it computed with and without explicit particles" width="944" height="248" fetchpriority="high">
+			<figcaption>Real physical systems, such as biomembranes, have extraordinarily complex geometry, often managed by <em>homogenizing</em> particulate substances that mediate physical interactions. For example, in the setup we show, a homogenized PDE is commonly used to model <em>electrostatic screening</em> due to ions in solution. In reality, however, homogenization can be highly inaccurate, as particles often exhibit a scale similar to geometric features. We develop Monte Carlo methods that directly account for both particle and boundary geometry, maintaining efficiency without any limiting assumptions or geometric simplification.</figcaption>
+		</figure>
+	</header>
+
+	<main id="main" tabindex="-1">
+
+	<section id="abstract">
+		<h2>Abstract</h2>
+		<p>We consider the problem of solving partial differential equations (PDEs) in domains with complex microparticle geometry that is impractical, or intractable, to model explicitly. Drawing inspiration from volume rendering, we propose tackling this problem by treating the domain as a participating medium that models microparticle geometry stochastically, through aggregate statistical properties (e.g., particle density). We first introduce the problem setting of PDE simulation in participating media. We then specialize to exponential media and describe the properties that make them an attractive model of microparticle geometry for PDE simulation problems. We use these properties to develop two new algorithms, volumetric walk on spheres and volumetric walk on stars, that generalize previous Monte Carlo algorithms to enable efficient and discretization-free simulation of linear elliptic PDEs (e.g., Laplace) in participating media. We demonstrate experimentally that our algorithms can solve Laplace boundary value problems with complex microparticle geometry more accurately and more efficiently than previous approaches, such as ensemble averaging and homogenization.</p>
+	</section>
+
+	<section id="resources">
+		<h2>Resources</h2>
+
+		<p id="paper"><strong><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>&nbsp;Paper:</strong> Our paper is available on the <a href="https://dl.acm.org/doi/10.1145/3731152">ACM Digital Library</a>, on <a href="https://arxiv.org/abs/2506.08237">arXiv</a>, and <a href="index_files/paper.pdf">locally</a>.</p>
+
+		<p id="presentation"><strong><i class="fa-solid fa-display" aria-hidden="true"></i>&nbsp;Presentation:</strong> Our presentation slides are available <a href="index_files/presentation.pdf">here</a>.</p>
+
+		<p id="code"><strong><i class="fa-brands fa-github" aria-hidden="true"></i>&nbsp;Code:</strong> Our code is available on <a href="https://github.com/baileymiller/volumetric_wos">Github</a>.</p>
+	</section>
+
+	<section id="citation">
+		<h2>Citation</h2>
+		<pre><button class="copy" type="button" aria-label="Copy citation"><i class="fa-solid fa-clipboard" aria-hidden="true"></i></button><span id="citation-content">@article{Miller:VWoS:2025,
+	author = {Miller, Bailey and Sawhney, Rohan and Crane, Keenan and Gkioulekas, Ioannis},
+	title = {Solving partial differential equations in participating media},
+	year = {2025},
+	issue_date = {July 2025},
+	publisher = {Association for Computing Machinery},
+	address = {New York, NY, USA},
+	volume = {44},
+	number = {4},
+	issn = {0730-0301},
+	url = {https://doi.org/10.1145/3731152},
+	doi = {10.1145/3731152},
+	journal = {ACM Trans. Graph.},
+	month = jul,
+	articleno = {39},
+	numpages = {21},
+}</span></pre>
+	</section>
+
+	<section id="acknowledgments">
+		<h2>Acknowledgments</h2>
+		<p>This work was supported by National Science Foundation (NSF) award 2212290; National Institute of Food and Agriculture award 2023-67021-39073; a gift from nTopology; NSF Graduate Research Fellowship DGE2140739 and an NVIDIA graduate fellowship for Bailey Miller; a Packard Foundation Fellowship for Keenan Crane; and Alfred P. Sloan Research Fellowship FG202013153 for Ioannis Gkioulekas. Rohan Sawhney thanks Ken Museth for supporting this work. The protein model (Figure 1) is from user <em>QuadroFlow</em> on TurboSquid. The ginseng root model (Figures 9(d&ndash;f), 12(b)) is from user <em>3dror</em> on TurboSquid. The mushroom model (Figures 9(a&ndash;c), 12(a)) and the connector model (Figures 10, 12(c)) are from the Thingi10k dataset [Zhou and Jacobson 2016]. The cloud model (Figure 13) is from the pbrt-v3 scene repository [Pharr et al. 2018].</p>
+	</section>
+	</main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "id": "0078",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "SimArt: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
+  "authors": "Chuanrui Zhang ( ByteDance Seed and Nanyang Technological University ), Minghan Qin , Yuang Wang , \nBaifeng Xie, Hang Li ( ByteDance Seed ), Ziwei Wang ( Nanyang Technological University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811173"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://simart-mllm.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://simart-mllm.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://simart-mllm.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/ByteDance-Seed/SimArt"
+    }
+  ]
+}

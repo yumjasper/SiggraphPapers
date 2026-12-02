@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="title" content="AMOR: Airborne Motion Reconstruction via Homotopy-Aware Trajectory Optimization">
+  <meta name="description" content="AMOR refines noisy human mesh recovery into physically plausible 3D airborne motion via homotopy-aware trajectory optimization. ACM SIGGRAPH 2026.">
+  <meta name="keywords" content="human mesh recovery, motion reconstruction, trajectory optimization, physics-based motion, SIGGRAPH 2026, computer graphics">
+  <meta name="author" content="Chanha Kim, Jungdam Won">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Seoul National University - Intelligent Motion Lab">
+  <meta property="og:title" content="AMOR: Airborne Motion Reconstruction via Homotopy-Aware Trajectory Optimization">
+  <meta property="og:description" content="Reconstructing physically plausible 3D human motion in highly dynamic airborne movements.">
+  <meta property="og:url" content="https://chkim1011.github.io/AMOR/">
+  <meta property="og:image" content="https://chkim1011.github.io/AMOR/static/images/teaser.png">
+
+  <!-- Academic / citation -->
+  <meta name="citation_title" content="AMOR: Airborne Motion Reconstruction via Homotopy-Aware Trajectory Optimization">
+  <meta name="citation_author" content="Kim, Chanha">
+  <meta name="citation_author" content="Won, Jungdam">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="ACM SIGGRAPH 2026 Conference Proceedings">
+
+  <title>AMOR: Airborne Motion Reconstruction | SIGGRAPH 2026</title>
+
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/favicon.ico">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Font Awesome + Academicons via CDN (avoids missing local webfonts) -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Plain title-first hero (no video background) ===== */
+    section.hero.publication-header .publication-title {
+      font-weight: 800 !important;
+      font-size: 4rem !important;
+      line-height: 1.05 !important;
+      margin-bottom: 0.5rem !important;
+    }
+    section.hero.publication-header .publication-subtitle {
+      font-weight: 500;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+    @media (max-width: 768px) {
+      section.hero.publication-header .publication-title { font-size: 2.5rem !important; }
+      section.hero.publication-header .publication-subtitle { font-size: 1.25rem; }
+    }
+    /* ===== Method placeholder ===== */
+    .method-figure-placeholder {
+      width: 100%;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: repeating-linear-gradient(45deg, #f3f3f5, #f3f3f5 12px, #ebebef 12px, #ebebef 24px);
+      border: 1px dashed #c5c5cf;
+      border-radius: 10px;
+      color: #9a9aa5;
+      font-size: 1rem;
+    }
+    /* ===== Results tabs ===== */
+    .rt-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .rt-tab {
+      border: 1px solid #cfcfd6;
+      background: #fff;
+      color: #555;
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .rt-tab:hover { border-color: #888; }
+    .rt-tab.is-active {
+      background: #363636;
+      color: #fff;
+      border-color: #363636;
+    }
+    .rt-carousel { position: relative; width: 100%; }
+    .rt-slide { display: none; margin: 0; }
+    .rt-slide.is-active { display: block; }
+    .cmp {
+      display: flex;
+      flex-direction: row;   /* HMR | Ours side by side on desktop */
+      gap: 0.75rem;
+    }
+    .cmp figure { flex: 1 1 0; margin: 0; min-width: 0; }
+    .cmp video {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    }
+    .cmp figcaption { display: none; }
+    .cmp video { cursor: zoom-in; }
+    @media (max-width: 768px) {
+      .cmp { flex-direction: column; gap: 1rem; }   /* stack on mobile */
+    }
+    /* Lightbox for result videos */
+    .rt-modal {
+      display: none;
+      position: fixed; inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 9999;
+      align-items: center; justify-content: center;
+      padding: 2rem;
+    }
+    .rt-modal.is-open { display: flex; }
+    .rt-modal-video {
+      max-width: 95vw; max-height: 90vh;
+      border-radius: 8px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+      background: #000;
+    }
+    .rt-modal-close {
+      position: absolute; top: 1rem; right: 1.5rem;
+      background: transparent; border: none;
+      color: #fff; font-size: 2.5rem; line-height: 1;
+      cursor: pointer; padding: 0.25rem 0.75rem;
+      transition: opacity 0.2s;
+    }
+    .rt-modal-close:hover { opacity: 0.7; }
+    .rc-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px; height: 44px;
+      border: none; border-radius: 50%;
+      background: rgba(0,0,0,0.5); color: #fff;
+      font-size: 1.5rem; line-height: 1;
+      cursor: pointer; z-index: 5;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+    }
+    .rc-btn:hover { background: rgba(0,0,0,0.8); }
+    .rc-prev { left: 0.75rem; }
+    .rc-next { right: 0.75rem; }
+    .rc-caption {
+      text-align: center;
+      margin-top: 0.9rem;
+      font-weight: 600;
+      color: #555;
+    }
+    /* Keep buttons in a horizontal row on mobile (override template's vertical stacking) */
+    @media (max-width: 480px) {
+      section.hero.publication-header .link-block {
+        display: inline-block !important;
+        margin-bottom: 0 !important;
+      }
+    }
+  </style>
+
+<!-- JS removed: template's index.js targets carousel/popup elements we don't have, causing console errors -->
+</head>
+<body>
+
+<main id="main-content">
+
+  <!-- ============================= HEADER ============================= -->
+  <section class="hero publication-header">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+
+            <h1 class="title publication-title"><strong>AMOR</strong></h1>
+
+            <p class="publication-subtitle">
+              Airborne Motion Reconstruction via<br>Homotopy-Aware Trajectory Optimization
+            </p>
+
+            <div class="publication-authors" style="font-size: 1.7rem; margin-bottom: 0.35rem;">
+              <span class="author-block">
+                <a href="/" target="_blank">Chanha Kim</a>,
+              </span>
+              <span class="author-block">
+                <a href="https://sites.google.com/view/jungdam/home" target="_blank">Jungdam Won</a>
+              </span>
+            </div>
+
+            <div class="publication-authors" style="font-size: 1.35rem; margin-bottom: 0.35rem;">
+              Seoul National University
+            </div>
+
+            <div class="publication-authors" style="font-size: 1.8rem; font-weight: 700; margin-bottom: 2rem;">
+              SIGGRAPH 2026
+            </div>
+
+            <div class="publication-links">
+              <span class="link-block">
+                <a class="external-link button is-medium is-rounded is-dark" href="https://dl.acm.org/doi/10.1145/3799902.3811070" target="_blank" rel="noopener">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a class="external-link button is-medium is-rounded is-dark" aria-disabled="true" tabindex="-1" title="Coming soon" style="opacity:0.55; cursor:not-allowed; pointer-events:none;">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a class="external-link button is-medium is-rounded is-dark" aria-disabled="true" tabindex="-1" title="Coming soon" style="opacity:0.55; cursor:not-allowed; pointer-events:none;">
+                  <span class="icon"><i class="fab fa-youtube"></i></span>
+                  <span>Video</span>
+                </a>
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TEASER ============================= -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <img src="static/images/teaser.png" alt="AMOR teaser figure showing recovered airborne motion" style="width:100%; display:block; border-radius:6px;">
+        <h2 class="subtitle has-text-centered" style="margin-top:1.2rem;">
+          Given a monocular in-the-wild video of a tumbling motion (top), our method refines
+          <span style="color:#7a7a7a; font-weight:700;">noisy HMR estimates</span> (bottom right)
+          into <span style="color:#2ca02c; font-weight:700;">physically plausible 3D airborne motion</span>
+          (bottom left). <span style="color:#d62728; font-weight:700;">Red arrows</span> indicate angular momentum,
+          demonstrating improved physical plausibility in our result.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= ABSTRACT ============================= -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Monocular video-based human mesh recovery (HMR) has made significant progress in
+              recent years, yet existing methods often fail to reconstruct physically plausible
+              motion during highly dynamic airborne movements such as jumping or acrobatics.
+              These failure cases arise from motion blur, rapid orientation changes, and the
+              lack of suitable training data, leading to temporally inconsistent and physically
+              implausible results. We propose a novel method for reconstructing 3D airborne
+              motion by refining inaccurate estimates produced by state-of-the-art HMR systems.
+              Our approach extracts key physical quantities, identifies reliable motion segments
+              based on physical consistency, and connects them using a homotopy-aware trajectory
+              optimization. A global angular momentum constraint is then enforced over the
+              entire motion, and global motion and local poses are jointly optimized under
+              physical and temporal smoothness constraints. Experiments on challenging
+              in-the-wild videos demonstrate that our method produces more physically consistent
+              and temporally coherent airborne motions than existing refinement approaches.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= METHOD ============================= -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <h2 class="title is-3">Homotopy Classes of Rotational Trajectory</h2>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:2rem;">
+            <div style="flex: 1 1 380px; min-width: 280px;">
+              <img src="static/images/homotopy.png" alt="Three rotational paths between the same start and end orientations, illustrating different homotopy classes" style="width:100%; display:block; border-radius:6px;">
+            </div>
+            <div style="flex: 1 1 340px; min-width: 260px; color:#555; font-size:0.9rem; line-height:1.55; text-align:left;">
+              An example of homotopically distinct rotation trajectories with identical start and end configurations.
+              <strong>Top:</strong> Single full rotation (2π) resulting in quaternion sign change (<em>q</em>→<em>−q</em>).
+              <strong>Middle:</strong> Identity path with minimal rotation.
+              <strong>Bottom:</strong> Double full rotation (4π) returning to original quaternion (<em>q</em>→<em>q</em>).
+              The rightmost column shows the corresponding trajectories on the unit quaternion space where antipodal points <em>q</em> (blue) and <em>−q</em> (red) represent the same <em>SO(3)</em> rotation.
+              The trajectories belong to different homotopy classes and cannot be continuously deformed into one another.
+              The top trajectory lies in a non-trivial class (e.g., 2π, 6π, ...) that involves a sign change, while the middle and bottom trajectories belong to the trivial class (e.g., 0, 4π, 8π, ...) with different rotation magnitudes.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= RESULTS (tabs by category) ============================= -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Results</h2>
+
+      <div class="rt-tabs">
+        <button class="rt-tab is-active" data-cat="tumbling">Tumbling</button>
+        <button class="rt-tab" data-cat="trampoline">Trampoline</button>
+        <button class="rt-tab" data-cat="taekwondo">Taekwondo</button>
+        <button class="rt-tab" data-cat="floor">Floor</button>
+        <button class="rt-tab" data-cat="vault">Vault</button>
+        <button class="rt-tab" data-cat="parkour">Parkour</button>
+      </div>
+
+      <div class="rt-carousel">
+        <div class="rt-slide" data-cat="tumbling"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/tumbling_1_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/tumbling_1_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="tumbling"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/tumbling_2_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/tumbling_2_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="tumbling"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/tumbling_3_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/tumbling_3_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="trampoline"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_1_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_1_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="trampoline"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_2_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_2_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="trampoline"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_3_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_3_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="trampoline"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_4_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/trampoline_4_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="taekwondo"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/taekwondo_1_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/taekwondo_1_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="taekwondo"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/taekwondo_2_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/taekwondo_2_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="taekwondo"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/taekwondo_3_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/taekwondo_3_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="floor"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_1_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_1_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="floor"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_2_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_2_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="floor"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_3_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_3_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="floor"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_4_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/floor_4_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="vault"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_1_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_1_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="vault"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_2_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_2_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="vault"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_3_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_3_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="vault"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_4_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/vault_4_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="parkour"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/parkour_1_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/parkour_1_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="parkour"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/parkour_2_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/parkour_2_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+        <div class="rt-slide" data-cat="parkour"><div class="cmp"><figure><video muted loop playsinline preload="none"><source src="static/videos/results/parkour_3_hmr.mp4" type="video/mp4"></video><figcaption>HMR</figcaption></figure><figure><video muted loop playsinline preload="none"><source src="static/videos/results/parkour_3_ours.mp4" type="video/mp4"></video><figcaption>AMOR</figcaption></figure></div></div>
+
+        <button class="rc-btn rc-prev" aria-label="Previous">&#8249;</button>
+        <button class="rc-btn rc-next" aria-label="Next">&#8250;</button>
+      </div>
+      <div class="rc-caption"><span class="rc-count">1 / 3</span></div>
+    </div>
+
+    <script>
+      (function () {
+        const tabs = Array.from(document.querySelectorAll('.rt-tab'));
+        const slides = Array.from(document.querySelectorAll('.rt-slide'));
+        const countEl = document.querySelector('.rc-count');
+        let cat = 'tumbling', idx = 0;
+
+        function current() { return slides.filter(s => s.dataset.cat === cat); }
+        function render() {
+          slides.forEach(s => {
+            s.classList.remove('is-active');
+            s.querySelectorAll('video').forEach(v => v.pause());
+          });
+          const list = current();
+          if (idx >= list.length) idx = 0;
+          if (idx < 0) idx = list.length - 1;
+          const active = list[idx];
+          active.classList.add('is-active');
+          active.querySelectorAll('video').forEach(v => { v.currentTime = 0; v.play().catch(()=>{}); });
+          countEl.textContent = (idx + 1) + ' / ' + list.length;
+        }
+        tabs.forEach(tab => tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.toggle('is-active', t === tab));
+          cat = tab.dataset.cat; idx = 0; render();
+        }));
+        document.querySelector('.rc-prev').addEventListener('click', () => { idx--; render(); });
+        document.querySelector('.rc-next').addEventListener('click', () => { idx++; render(); });
+        render();
+      })();
+    </script>
+
+    <script>
+      // Click-to-enlarge lightbox for result videos
+      (function () {
+        const modal = document.createElement('div');
+        modal.className = 'rt-modal';
+        modal.innerHTML =
+          '<button class="rt-modal-close" aria-label="Close">&times;</button>' +
+          '<video class="rt-modal-video" controls autoplay loop muted playsinline></video>';
+        document.body.appendChild(modal);
+        const modalVideo = modal.querySelector('.rt-modal-video');
+        const closeBtn = modal.querySelector('.rt-modal-close');
+
+        function open(src) {
+          modalVideo.src = src;
+          modal.classList.add('is-open');
+          modalVideo.play().catch(() => {});
+        }
+        function close() {
+          modal.classList.remove('is-open');
+          modalVideo.pause();
+          modalVideo.removeAttribute('src');
+          modalVideo.load();
+        }
+        document.querySelectorAll('.cmp video').forEach(v => {
+          v.addEventListener('click', () => {
+            const src = v.querySelector('source') ? v.querySelector('source').src : v.src;
+            open(src);
+          });
+        });
+        modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+        closeBtn.addEventListener('click', close);
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && modal.classList.contains('is-open')) close();
+        });
+      })();
+    </script>
+  </section>
+
+  <!-- ============================= BIBTEX ============================= -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre style="background:#f5f5f7; padding:1.2rem 1.4rem; border-radius:8px; font-size:0.85rem; line-height:1.5; overflow-x:auto;"><code>@inproceedings{10.1145/3799902.3811070,
+    author    = {Kim, Chanha and Won, Jungdam},
+    title     = {AMOR: Airborne Motion Reconstruction via Homotopy-Aware Trajectory Optimization},
+    year      = {2026},
+    doi       = {10.1145/3799902.3811070},
+    booktitle = {SIGGRAPH Conference Papers '26},
+}</code></pre>
+    </div>
+  </section>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using the
+              <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>,
+              adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              Page source available on
+              <a href="https://github.com/chkim1011/chkim1011.github.io" target="_blank">GitHub</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+</body>
+</html>

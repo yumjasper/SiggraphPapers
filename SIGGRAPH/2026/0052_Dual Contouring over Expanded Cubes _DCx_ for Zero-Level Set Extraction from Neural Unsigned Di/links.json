@@ -1,0 +1,18 @@
+{
+  "id": "0052",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Dual Contouring over Expanded Cubes (DCx) for Zero-Level Set Extraction from Neural Unsigned Distance Functions",
+  "authors": "Qingchao Bao, Xuhui Chen ( Institute of Software, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), \nJingpeng Yin \n( Dalian University of Technology ), Fei Hou , Wencheng Wang ( Institute of Software, Chinese Academy of Sciences and University of Chinese Academy of Sciences ), Hong Qin ( Stony Brook University ), Ying He ( Nanyang Technological University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811388"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/jjjkkyz/DCx"
+    }
+  ]
+}

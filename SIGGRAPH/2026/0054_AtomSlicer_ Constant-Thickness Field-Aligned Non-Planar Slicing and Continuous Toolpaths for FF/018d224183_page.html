@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1"><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>AtomSlicer - Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF | Xavier Chermain’s Page</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="AtomSlicer - Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Abstract" />
+<meta property="og:description" content="Abstract" />
+<link rel="canonical" href="https://xavierchermain.github.io/publications/atom-slicer" />
+<meta property="og:url" content="https://xavierchermain.github.io/publications/atom-slicer" />
+<meta property="og:site_name" content="Xavier Chermain’s Page" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-10-30T14:53:27+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="AtomSlicer - Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-10-30T14:53:27+00:00","datePublished":"2026-10-30T14:53:27+00:00","description":"Abstract","headline":"AtomSlicer - Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF","mainEntityOfPage":{"@type":"WebPage","@id":"https://xavierchermain.github.io/publications/atom-slicer"},"url":"https://xavierchermain.github.io/publications/atom-slicer"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" /><link type="application/atom+xml" rel="alternate" href="https://xavierchermain.github.io/feed.xml" title="Xavier Chermain&apos;s Page" /></head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/">Xavier Chermain&#39;s Page</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/cv/">CV</a><a class="page-link" href="/publications.html">Publications</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <div class="page">
+    <h1 class="mt-4 publication-title">AtomSlicer - Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF</h1>
+    <div class="publication-authors"><a href="https://github.com/iota97">Giovanni Cocco</a>, Vincent Belle, Eric Garner, <a href="https://www.antexel.com">Sylvain Lefebvre</a>, <b>Xavier Chermain</b></div>
+    <div class="publication-info">ACM Transactions on Graphics (Proceedings of SIGGRAPH), 2026</div>
+    
+    <div class="publication-teaser">
+        <img src="/data/img/Cocco2026AtomSlicer_big.png" alt="project teaser" />
+    </div>
+    <h2 id="abstract">Abstract</h2>
+
+<p>Multi-axis fused filament fabrication (FFF) reduces staircase artifacts and support material by adapting nozzle orientation. However, reliable and highly customizable printing requires layers and toolpaths combining a number of challenging properties: following prescribed fields, preserving constant bead geometry, avoiding stops, retractions, and collisions.</p>
+
+<p>We present AtomSlicer, which takes a 3D tool-orientation field and per-layer 2-RoSy tangent direction fields, to generate field-aligned non-planar layers of near-constant thickness, and compute collision-free deposition toolpaths that are continuous within each layer, and as continuous as possible across layers.</p>
+
+<p>AtomSlicer encodes geometry with three orthogonal phase fields sampled into oriented atoms, partitions them into fabricable layers, reconstructs layer meshes, and synthesizes 2-RoSy-aligned toolpaths. Unlike prior methods it treats user- or optimizer-defined fields as constraints, producing a feasible toolpath or reporting non-fabricability rather than modifying the specification. We validate on varied shapes, including a large Thingi10k study, and 13 printed models using constant extrusion per unit path length under a fixed bead profile. AtomSlicer reduces non-extruding travel to a few percent, cuts travel moves by one to two orders of magnitude versus planar and Atomizer baselines, and is 9x-60x faster than Atomizer.</p>
+
+    <h2 id="downloads">Resources</h2>
+    <p>
+        
+        
+        <a href="https://drive.google.com/file/d/1pyoNb_oZMt0jiCMNW1M6_K9OF46vOif2/view?usp=sharing"><i class="far fa-file-pdf"></i> Article</a>&nbsp;&nbsp;
+        
+        
+        <a href="https://drive.google.com/file/d/1QtaMKUJvQeGQpCDTNnC9gETSy4kmSVgX/view?usp=sharing"><i class="far fa-file-pdf"></i> Supp. doc. 1</a>&nbsp;&nbsp;
+        
+        
+        
+        
+        
+        <a href="https://youtu.be/jU7nQ7Nd51A"><i class="far fa-file-video"></i> Supp. video</a>&nbsp;&nbsp;
+        
+        
+        
+        <a href="https://github.com/iota97/AtomSlicer"><i class="far fa-file-code"></i> Code</a>&nbsp;&nbsp;
+        
+        
+        <a href="https://slicer.iota97.workers.dev/"><i class="fa-regular fa-window-maximize"></i> Web demo</a>&nbsp;&nbsp;
+        
+        
+        
+        
+        
+        
+        <a href="https://www.replicabilitystamp.org/index.html#https-github-com-iota97-atomslicer"><i class="fas fa-external-link-alt"></i> Replicability stamp</a>&nbsp;&nbsp;
+        
+        <a href="/data/bibtex/Cocco2026AtomSlicer.txt"><i class="far fa-file-alt"></i> BibTex</a>&nbsp;&nbsp;
+        
+        <a href="https://doi.org/10.1145/3811363"><i class="fas fa-external-link-alt"></i> DOI</a>&nbsp;&nbsp;
+        
+    </p>
+</div>
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">Xavier Chermain&#39;s Page</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">Xavier Chermain&#39;s Page</li><li><a class="u-email" href="mailto:xavier.chermain@inria.fr">xavier.chermain@inria.fr</a></li></ul>
+      </div>
+
+      <div class="footer-col footer-col-2"><ul class="social-media-list social-media-list-inline"><li>
+    <a href="https://github.com/xavierchermain"
+       aria-label="GitHub"
+       title="GitHub">
+      <svg class="svg-icon" aria-hidden="true">
+        <use xlink:href="/assets/minima-social-icons.svg#github"></use>
+      </svg>
+    </a>
+  </li><li>
+    <a rel="me"
+       href="https://graphics.social/@xavierchermain"
+       aria-label="Mastodon"
+       title="Mastodon">
+      <svg class="svg-icon" aria-hidden="true" viewBox="0 0 448 512">
+        <path d="M433 179.1c0-97.2-63.7-125.7-63.7-125.7C337.2 38.7 281.5 32.5 224.6 32h-1.4c-56.9.5-112.6 6.7-144.7 21.4 0 0-63.7 28.5-63.7 125.7 0 22.2-.4 48.8.3 77 2.3 95 17.4 188.6 105.2 211.9 40.5 10.7 75.3 13 103.3 11.4 50.8-2.8 79.3-18.1 79.3-18.1l-1.7-36.9s-36.3 11.4-77 10.1c-40.4-1.4-83-4.4-89.6-54.3-.6-4.6-.9-9.5-.9-14.6 0 0 39.6 9.7 89.9 12 30.8 1.4 59.7-1.8 89.1-5.3 56.4-6.7 105.5-41.3 111.7-72.9 9.8-49.8 9-121.3 9-121.3zM357.8 304h-47.1V188.8c0-24.3-10.2-36.6-30.7-36.6-22.6 0-33.9 14.6-33.9 43.5v63h-46.8v-63c0-28.9-11.3-43.5-33.9-43.5-20.5 0-30.7 12.3-30.7 36.6V304H87.6V185.4c0-24.3 6.2-43.5 18.5-57.8 12.7-14.2 29.3-21.5 49.9-21.5 23.8 0 41.8 9.1 53.7 27.4L224 157.3l14.3-23.8c11.9-18.3 29.9-27.4 53.7-27.4 20.6 0 37.2 7.3 49.9 21.5 12.3 14.3 18.5 33.5 18.5 57.8V304z"/>
+      </svg>
+    </a>
+  </li><li>
+    <a href="https://www.linkedin.com/in/xavier-chermain-454450109"
+       aria-label="LinkedIn"
+       title="LinkedIn">
+      <svg class="svg-icon" aria-hidden="true">
+        <use xlink:href="/assets/minima-social-icons.svg#linkedin"></use>
+      </svg>
+    </a>
+  </li></ul></div>
+
+      <div class="footer-col footer-col-3">
+        <p>I am a researcher at INRIA Nancy, in the MFX team since  December 2022.</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>

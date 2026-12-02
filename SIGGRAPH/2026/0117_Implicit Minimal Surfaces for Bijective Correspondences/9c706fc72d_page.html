@@ -1,0 +1,194 @@
+<!--
+    =============================================
+             https://yousufsoliman.com
+         Copyright (c) 2026 Yousuf Soliman
+    =============================================
+-->
+
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-KTKRRJFB');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Implicit Minimal Surfaces for Bijective Correspondences</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/normalize.min.css">
+    <link rel="stylesheet" href="../css/swiper.min.css">
+    <meta name="description"
+          content="We introduce an implicit representation of continuous, bijective, orientation-preserving maps between genus zero surfaces with or without boundary. The distortion of these maps can easily be minimized by optimizing the Ginzburg-Landau functional...">
+
+    <meta property="og:title" content="Yousuf Soliman">
+    <meta property="og:type" content="">
+    <meta property="og:url" content="https://yousufsoliman.com">
+    <meta property="og:image" content="">
+    <meta property="og:image:alt" content="">
+
+    <link rel="icon" href="/icon.png" sizes="any">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.png">
+
+    <meta name="theme-color" content="#FFFFFF">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTKRRJFB"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="main-container">
+    <div class="navigation closed">
+        <div class="header">
+            <h1 class="title">
+                <a class="title-link" href="../index.html" itemprop="url">
+                    <span class="title-text">YOUSUF SOLIMAN</span>
+                </a>
+            </h1>
+
+            <div class="menu-btn">
+                <a class="btn">
+                    <span class="open">menu</span>
+                    <span class="close">close</span>
+                </a>
+            </div>
+        </div>
+
+        <nav id="menu">
+            <ul id="main-menu" class="menu-section clearfix">
+                <li><a href="../publications.html"> <span>publications</span> </a></li>
+                <li><a href="../surfaces.html"> <span>surfaces</span> </a></li>
+                <li><a href="http://www.notes.yousufsoliman.com"> <span>notes</span> </a></li>
+                <li><a href="../about.html"> <span>about</span> </a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="footer">
+        <h1 class="title">
+            <a class="title-link" href="../index.html" itemprop="url">
+                <span class="title-text">&copy; 2026 Yousuf Soliman</span>
+            </a>
+        </h1>
+
+        <h1 class="socials">
+            <a class="title-link" href="https://www.youtube.com/@YousufSolimanX" itemprop="url">
+                <span class="title-text">YouTube</span>
+            </a>
+        </h1>
+    </div>
+
+    <div class="gallery" style="padding: 2em;">
+        <div class="container">
+            <div class="table">
+
+                <div class="about-data clearfix">
+                    <div class="about-image">
+                        <div class="project-title">
+                            Implicit Minimal Surfaces for Bijective Correspondences
+                        </div>
+                        <br/>
+                        <div class="project-authors"><a href="https://members.loria.fr/ECorman/">Etienne Corman</a>,
+                            Yousuf Soliman, <a href="http://robinmagnet.github.io">Robin Magnet</a>, <a
+                                    href="http://markjgillespie.com">Mark Gillespie</a></div>
+                        <div class="project-publisher">
+                            <a href="">ACM Transactions on Graphics · Volume 45 (4) · SIGGRAPH 2026</a>
+                            <a style="font-size: 75%;"
+                               href="constant-mean-curvature-from-discrete-harmonic-maps.html"><span
+                                    class="right-triangle">&nbsp;</span></a>
+                            <a href="https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html"
+                               class="award">Best Paper / Honorable Mention</a>
+                            <!--                                <i style="font-size:75%; color:darkslategray;">top 1% of submissions</i>-->
+                        </div>
+                        <br/>
+                        <br/>
+
+                        <div>
+                            <!-- <div class="img-wrapper" style="border: none;"> -->
+                            <img style="width:80%;" src="img/implicit-minimal-correspondence.jpg" alt="about-pic"
+                                 autoplay loop muted/>
+                            <!-- </div> -->
+                        </div>
+                        <div class="caption clearfix">
+                            <div class="left">We introduce a new implicit representation of maps \(\varphi : A \to B\)
+                                between triangle meshes \(A\) and \(B\), encoding the maps as the zero sets of complex
+                                functions \(z\) on the product space \(A \times B\). In this representation we can
+                                compute high-quality orientation-preserving bijections between \(A\) and \(B\) by
+                                minimizing a simple Ginzburg-Landau energy, without requiring any combinatorial mesh
+                                modifications, barrier functions, or a bijective initialization. Once an implicit map
+                                has been computed, it encodes not only the vertex map, but also the entire overlay mesh
+                                under the correspondence.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-description">
+                        <div class="description">
+                            We introduce an implicit representation of continuous, bijective, orientation-preserving
+                            maps between genus zero surfaces with or without boundary. The distortion of these maps can
+                            easily be minimized by optimizing the Ginzburg-Landau functional---a ubiquitous model in
+                            physics and differential geometry---leading to a simple algorithm for computing bijective
+                            correspondences using only standard tools of the tangent vector field toolbox. The method
+                            avoids combinatorial mesh modifications and does not require barrier functions to enforce
+                            bijectivity making it more robust to noise and simpler to implement. Moreover, the algorithm
+                            does not assume a bijective initialization and can untangle non-bijective correspondences
+                            generated by computationally cheaper methods such as functional maps. It supports the use of
+                            both landmark points and landmark curves to guide the correspondence. The key idea is that a
+                            bijection between surfaces defines a two-dimensional mapping surface sitting inside the
+                            four-dimensional product space of the two inputs, and this mapping surface can be stored
+                            implicitly as the zero set of a complex section---essentially a complex function defined on
+                            the product space. Now the distortion of the map can be optimized by minimizing the area of
+                            this mapping surface, which amounts to minimizing the Ginzburg-Landau functional of the
+                            complex section. We demonstrate the practical benefits of our method by comparing to
+                            state-of-the-art correspondence algorithms and show that our implicit representation offers
+                            improved stability and naturally supports constraints that are difficult to enforce with
+                            explicit map representations.
+                            <br/><br/>
+                            <div class="project-resources">Resources
+                                <br/><br/>
+                                <div style="font-size: 75%; font-family: LeagueGothic; font-weight: 100;">
+                                    <a href="download/ImplicitMinimalSurfaces.pdf">PDF (19 MB)</a> <br/>
+                                    <a href="https://arxiv.org/abs/2605.02770">arXiv</a> <br/> <br/>
+                                    <div class="code-link" style="font-family: LeagueGothic; font-weight: 100;">
+                                        <a href="https://github.com/etcorman/implicit-minimal-surfaces">Code (MATLAB)</a>
+                                    </div>
+                                    <div class="code-link" style="font-family: LeagueGothic; font-weight: 100;">
+                                        <a href="https://github.com/yousufmsoliman/implicit-minimal-surfaces">Code (C++)</a>
+                                    </div>
+                                    <div class="code-link" style="font-family: LeagueGothic; font-weight: 100;">
+                                        <a href="https://github.com/RobinMagnet/implicit-minimal-surfaces">Code (Python)</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <br/>
+            </div>
+        </div>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+                integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+        <script src="../js/vendor/modernizr-3.6.0.js"></script>
+        <script src="../js/vendor/blazy.min.js"></script>
+        <script src="../js/vendor/intersection-observer.polyfill.js"></script>
+        <script src="../js/vendor/app.js"></script>
+</body>
+
+</html>

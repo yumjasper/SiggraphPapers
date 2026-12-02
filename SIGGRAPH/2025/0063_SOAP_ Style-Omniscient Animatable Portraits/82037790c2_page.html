@@ -1,0 +1,906 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="./src/img/favicon.ico">
+
+<!-- Title -->
+<title>SOAP: Style-Omniscient Animatable Portraits</title>
+<link href="./src/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="./src/css/bulma.min.css">
+<link rel="stylesheet" href="./src/css/bulma-carousel.min.css">
+<link rel="stylesheet" href="./src/css/index.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./src/js/bulma-carousel.min.js"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script src="./src/js/index.js"></script>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.1.1/model-viewer.min.js"></script>
+</head>
+
+<!-- Author -->
+<body>
+<div class="header-content">
+  <!-- Decorative elements -->
+  <div class="header-decoration top-left"></div>
+  <div class="header-decoration bottom-right"></div>
+  
+  <!-- Modern gradient title with letter animation -->
+  <h1 class="modern-title">
+    <span class="title-letter" data-letter="S" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">S</span><span class="title-letter" data-letter="O" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">O</span><span class="title-letter" data-letter="A" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">A</span><span class="title-letter" data-letter="P" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">P</span>
+  </h1>
+
+  <!-- Professional subtitle -->
+  <p class="modern-subtitle">
+    <span style="color: #4A5568;">S</span>tyle-<span style="color: #2D3748;">O</span>mniscient 
+    <span style="color: #1A365D;">A</span>nimatable <span style="color: #22543D;">P</span>ortraits
+  </p>
+
+  <!-- Conference -->
+  <div class="conference-top">SIGGRAPH 2025</div>
+
+  <!-- Modern authors section with better spacing -->
+  <div class="authors-modern-container">
+    <div class="authors-modern-row">
+      <a href="https://tingtingliao.github.io/" class="author-modern-link">
+        <span class="author-name-modern">Tingting Liao</span><sup class="affiliation-sup">1</sup>
+      </a>
+      <a href="https://paulyzheng.github.io/about/" class="author-modern-link">
+        <span class="author-name-modern">Yujian Zheng</span><sup class="affiliation-sup">1</sup>
+      </a>
+      <a href="https://www.linkedin.com/in/adilbek-karmanov?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="author-modern-link">
+        <span class="author-name-modern">Adilbek Karmanov</span><sup class="affiliation-sup">1</sup>
+      </a>
+      <a href="#" class="author-modern-link">
+        <span class="author-name-modern">Liwen Hu</span><sup class="affiliation-sup">3</sup>
+      </a>
+      <a href="#" class="author-modern-link">
+        <span class="author-name-modern">Leyang Jin</span><sup class="affiliation-sup">1</sup>
+      </a>
+      <a href="https://xiuyuliang.cn/" class="author-modern-link">
+        <span class="author-name-modern">Yuliang Xiu</span><sup class="affiliation-sup">2#</sup>
+      </a>
+      <a href="https://www.hao-li.com/" class="author-modern-link">
+        <span class="author-name-modern">Hao Li</span><sup class="affiliation-sup">1,3#</sup>
+      </a>
+    </div>
+  </div>
+
+  <!-- Modern institutions display -->
+  <div class="institutions-modern">
+    <div class="institution-item-modern">
+      <span class="institution-number-modern"><sup>1</sup></span>
+      <span class="institution-name-modern">MBZUAI</span>
+    </div>
+    <div class="institution-item-modern">
+      <span class="institution-number-modern"><sup>2</sup></span>
+      <span class="institution-name-modern">Westlake University</span>
+    </div>
+    <div class="institution-item-modern">
+      <span class="institution-number-modern"><sup>3</sup></span>
+      <span class="institution-name-modern">Pinscreen</span>
+    </div>
+  </div>
+
+  <!-- Modern buttons section -->
+  <div class="buttons-modern">
+    <a target="_blank" href="https://arxiv.org/abs/2505.05022" class="button-modern button-paper">
+      <img src="./src/img/th.png" alt="arXiv" class="button-icon arxiv-icon" style="width: 20px; height: 20px;">
+      <span>arXiv Paper</span>
+    </a>
+    <a target="_blank" href="https://github.com/TingtingLiao/soap" class="button-modern button-code">
+      <img src="./src/img/github.png" alt="GitHub" class="button-icon" style="width: 20px; height: 20px;">
+      <span>Source Code</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=mLlMfODZnTw" target="_blank" class="button-modern button-video">
+      <img src="./src/img/youtube.png" alt="YouTube" class="button-icon" style="width: 20px; height: 20px;">
+      <span>Watch Video</span>
+    </a>
+  </div>
+  
+</div>
+
+<!------------- Abstract ------------------>
+
+<div class="content">
+  <h2 style="text-align:center"><strong>Abstract</strong></h2>
+  SOAP awakens the 3D princess from 2D stylized photos. Unlike other works that directly drive the 2D photos, SOAP reconstructs well-rigged 3D avatars, with detailed geometry and all-around texture, from just a single stylized picture. The main challenges lie in 1) How to accurately deform and correctly rig one head template, to adapt to a diverse range of styles, shapes, and haircuts. 2) How to maintain the cross-view consistency, both in color and shape. To tackle these challenges, we created a large-scale 3D head dataset with 24K avatars and trained a multi-view diffuser. This model generalizes across realistic humans and cartoon characters, significantly outperforming those generic ones. Additionally, we introduce an adaptive fit-and-rig pipeline that deforms, rigs, and paints parametric head models, i.e., FLAME, to produce high-resolution (20K+ faces) mesh-based avatars with consistent texture, teeth and eyes, fine-grained skinning weights and head parsing labels. This enables the stylized 3D avatar to be freely animated with extreme expressions, natural eye movements, and lifelike lip motions.
+</div>
+
+
+<!------------- Method Overview ------------------>
+<div class="content">
+  <h2 style="text-align:center"><strong>Method</strong></h2> 
+  <img src="./src/img/pipeline.png" alt="" style="display: block; margin: 0 auto; width: 100%;">
+</div> 
+  <!-- Geometry Reconstruction -->
+ <!-- TODO: add description on right side -->
+  <!------------- Geometry Optimization ------------------>
+ <!-- <div class="content">
+  <h2 style="text-align:center"><strong>Geometry Optimization</strong></h2> 
+ <div class="column">  
+    <h4 style="text-align:center; font-size: larger;">Geometry Optimization Visualization</h4>
+    <div class="columns is-vcentered interpolation-panel-eyes">  
+      <img src="./src/img/geo_optim.png"  alt="" style="width: 25%;" />
+      <div class="column interpolation-video-column">
+        <div id="interpolation-image-wrapper-lip">
+          Loading...
+        </div>
+        <br>
+        <input class="slider is-fullwidth is-large is-info" id="interpolation-slider-lip" step="1" min="0" max="100"
+          value="0" type="range">
+      </div>
+    </div>
+  </div>
+</div>  -->
+
+<!------------- Results ------------------>
+<div class="content">
+  <h2 style="text-align:center"><strong>Reconstructions</strong></h2>
+  <!-- <p style="text-align:center; font-size: medium;">All source videos are generated from a single image by <a href="https://kling.kuaishou.com/en"><strong>Kling</strong></a></p> -->
+
+  <style>
+    #tree {
+      border: none;
+      margin: 0;
+      padding: 0;
+      display: block;
+      clip-path: inset(0px);  /* 裁剪视频的边缘1个像素 */
+    }
+  </style>
+
+  <div id="carousel" class="carousel" style="overflow: hidden; margin-top: 0px; font-weight: bold; font-size: 1.2em">
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1728079738272.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1728079749210.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1728080041500.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1728080222998.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1728080146481.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/c13.mp4" type="video/mp4">
+      </video>
+    </div>
+    
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/9d7ee8f6f8eb8ef7b4661b8f8bbece02_high.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/9fa55e11cf48788847a4e3fa9e0ecb57cd1076bb_high.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/boy.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/50.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/025.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/001.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/reconstruction/1728081352471.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/reconstruction/1728074098951.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/reconstruction/001.mp4" type="video/mp4">
+      </video>
+    </div> -->
+
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1a26a6360fbc3081e1468c9a30df4efa.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/06fa3e9cfe16c0096a69983a43fc6dca.mp4" type="video/mp4"> 
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/43b1da5a73f9b5725408516126de9904.mp4" type="video/mp4"> 
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/1aa80ae4514db47f0cafb4761377495b.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/80b3ee6eb23b1f3bdf7617e71d090924.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/85f08eddd7aa298e86da0f7e617a01c3.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/02b2c2aa5e46359c310132799e0aa716.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/89e55777c126f17086d69cd91c458fd4.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/9945d84c39a29ce4cb3efcaa6a9ed659.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/4d2248c89f18509849b662e2697e3fd1.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/12953bd03431b60ae7a095a39d4a7ed2.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/86385d04a2780c6a5f9511459a901a49.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/4e41d510d649246ad992f6930daba5fb.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/175265dc92f3880b1ed2fc850443e50d.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/a2ab3758f20a988271118136f1cb99b4.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/249566dc08ab3f5d504f04a2e946ec52.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/a31bc406402b2ec9a710e82e9c2a5b60.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/b2fc16b77a91dfb209c2fd832a8f76d9.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/b10162243d8f53fb159192dc9ea90256.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/c5889f67167b340401a7a209017ae793.mp4" type="video/mp4">
+      </video>
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/reconstruction/cb94c06ce39bd84629ea3058a7d6bd7d.mp4" type="video/mp4">
+      </video>
+    </div>
+  
+  </div>
+</div>
+  <!-- <h4 style="text-align:center"><strong>Reconstruction   Skinning Parsing</strong></h4> -->
+<!-- </div> -->
+
+<!-- <div class="content"> -->
+  <!-- <p style="text-align:center; font-size: medium;">All source videos are generated from a single image by <a href="https://kling.kuaishou.com/en"><strong>Kling</strong></a></p> -->
+
+
+
+  <!-- <div id="carousel" class="carousel" style="overflow: hidden; margin-top: 0px; font-weight: bold; font-size: 1.2em">
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/animation/animation-d0.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/animation/animation-d11.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/animation/animation-d12.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/animation/animation-d18.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/animation/animation-d19.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%">
+        <source src="./src/video/animation/animation-d6.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+  <h4 style="text-align:center"><strong>Animation</strong></h3> -->
+
+<!-- </div>  -->
+
+
+
+<div class="content">
+  <h2 style="text-align:center"><strong>Animation</strong></h2>
+   <div id="carousel" class="carousel" style="overflow: hidden; margin-top: 0px; font-weight: bold; font-size: 1.2em">
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d9/001.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d9/025.mp4" type="video/mp4"> 
+      </video>  
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d9/9945d84c39a29ce4cb3efcaa6a9ed659.mp4" type="video/mp4"> 
+      </video>  
+    </div>
+
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d11/85f08eddd7aa298e86da0f7e617a01c3.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d11/51.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy"> 
+        <source src="./src/video/animation/d11/175265dc92f3880b1ed2fc850443e50d.mp4" type="video/mp4"> 
+      </video> 
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d12/c12.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d12/0da737728ea5f2861c0f844c077c6d2a.mp4" type="video/mp4"> 
+      </video>  
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d12/43b1da5a73f9b5725408516126de9904.mp4" type="video/mp4"> 
+      </video>  
+    </div>
+    
+ 
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d9/Meisje_met_de_parel.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d9/boy.mp4" type="video/mp4"> 
+      </video>  
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d9/d1f688dad0c57721d97da2e8059e5166682425f9_high.mp4" type="video/mp4"> 
+      </video>  
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d11/1728080013303.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d11/1728079738272.mp4" type="video/mp4"> 
+      </video>  
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d11/1728079749210.mp4" type="video/mp4"> 
+      </video>  
+    </div>
+
+    <div class="card"> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d12/a31bc406402b2ec9a710e82e9c2a5b60.mp4" type="video/mp4"> 
+      </video>  
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d12/c9188051e2b7363839e9e9f9475fb107.mp4" type="video/mp4"> 
+      </video> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/animation/d12/9b9cb1520d130cadd5588c89b3c7551558816c03_low.mp4" type="video/mp4"> 
+      </video>   
+    </div> 
+
+  </div>
+</div>
+ 
+
+<!------------- Applications ------------------>
+<div class="content">
+  <h2 style="text-align:center"><strong> Applications </strong></h2> 
+   
+  <div id="carousel" class="carousel" style="overflow: hidden; margin-top: 0px; font-weight: bold; font-size: 1.2em">
+    
+    <!-- ---------------- Chinese Style ------------------- -->  
+    <div class="card">  
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/application/chinese-00-d20.mp4" type="video/mp4"> 
+      </video>
+    </div>
+
+    <!-- ---------------- Painting Style ------------------- -->
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy"> 
+        <source src="./src/video/application/painting-02-d20.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/application/painting-01-d0.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/application/painting-00-d18.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- ---------------- celebrity Style ------------------- --> 
+    <div class="card">
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/application/celebrity-00-d0.mp4" type="video/mp4">
+      </video> 
+    </div>
+
+    <div class="card"> 
+      <video poster="" id="card-image" autoplay controls muted  width="100%" preload="none" loading="lazy">
+        <source src="./src/video/application/celebrity-01-d20.mp4" type="video/mp4">
+      </video>
+    </div>  
+  </div>  
+</div>
+
+<!------------- Meshes ------------------>
+<div class="content">
+  <h2 style="text-align:center"><strong> Mesh Gallery </strong></h2>
+  <div id="carousel" class="carousel"  style="overflow: hidden; margin-top: 0px; font-weight: bold; font-size: 1.2em">
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/001.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1a26a6360fbc3081e1468c9a30df4efa.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/0da737728ea5f2861c0f844c077c6d2a.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/025.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/boy.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/Meisje_met_de_parel.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/51.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/50.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/Pocahontas.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/1728074098951.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728081112417.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728081352471.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div>  
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/c13.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/c12.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/c11.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div>  
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/4a404e22c558bdb9b820a49b2283cdac_high.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728081416483.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/4e41d510d649246ad992f6930daba5fb.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/06fa3e9cfe16c0096a69983a43fc6dca.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/175265dc92f3880b1ed2fc850443e50d.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/43b1da5a73f9b5725408516126de9904.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/46c4eadcc4b649abeb1016a17019063e.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/80b3ee6eb23b1f3bdf7617e71d090924.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/85f08eddd7aa298e86da0f7e617a01c3.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/89e55777c126f17086d69cd91c458fd4.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/9945d84c39a29ce4cb3efcaa6a9ed659.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/86385d04a2780c6a5f9511459a901a49.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/249566dc08ab3f5d504f04a2e946ec52.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/a31bc406402b2ec9a710e82e9c2a5b60.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/b2fc16b77a91dfb209c2fd832a8f76d9.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/c9188051e2b7363839e9e9f9475fb107.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/ba86df4e7de1fddf8f157160f1bccb29.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/c5889f67167b340401a7a209017ae793.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/cb94c06ce39bd84629ea3058a7d6bd7d.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/ef577098ad034f6a2190e07c00263af0.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/f2efb28d06649178b86a373c6078bfeb.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/1728079749210.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728079738272.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728079650960.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/1728080041500.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728079917345.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728080013303.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+
+    <div class="card">
+      <div class="columns">
+        <model-viewer src="./src/mesh/1728080146481.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728080179790.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+        <model-viewer src="./src/mesh/1728080222998.glb" style="width: 100%; height: 400px;"  shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+    </div> 
+  </div>
+</div>
+ 
+
+<div class="content"> 
+  <h2 style="text-align:center"><strong>Video</strong></h2>
+  <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+    <iframe 
+      src="https://www.youtube.com/embed/mLlMfODZnTw" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+    </iframe>
+  </div>
+</div>
+
+<style>
+  pre {
+    font-size: 13px; /* 设置字体大小为 14px */
+  }
+</style>
+
+<div class="content">
+  <h3 style="text-align:center; margin: 0 auto;"><strong>BibTeX</strong></h3> <br>
+  <pre><code>@article{liao2025soap, 
+    title={SOAP: Style-Omniscient Animatable Portraits },
+    author={Liao, Tingting and Zheng, Yujian and Karmanov, Adilbek and Hu, Liwen and Jin, Leyang and Xiu, Yuliang and Hao Li},
+    year={2025}, 
+    eprint={2505.05022},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV},
+    url={https://arxiv.org/abs/2505.05022}, 
+}</code></pre>
+</div>
+  <script>
+    var gifImage = document.getElementById('gif-image');
+
+    gifImage.addEventListener('click', function() {
+      if (gifImage.classList.contains('playing')) {
+        gifImage.classList.remove('playing');
+        gifImage.src = gifImage.src;
+      } else {
+        gifImage.classList.add('playing');
+        gifImage.src = gifImage.src;
+      }
+    });
+
+    // Aggressive performance optimization for videos and 3D models
+    document.addEventListener('DOMContentLoaded', function() {
+      // Remove autoplay from all videos initially
+      const videos = document.querySelectorAll('video');
+      videos.forEach(video => {
+        video.removeAttribute('autoplay');
+        video.removeAttribute('controls');
+        // Add poster frame
+        const poster = video.querySelector('source').src.replace('.mp4', '_poster.jpg');
+        video.setAttribute('poster', poster);
+      });
+
+      // Video lazy loading with larger margin
+      const videoOptions = {
+        root: null,
+        rootMargin: '500px', // Load when 500px away from viewport
+        threshold: 0.01
+      };
+
+      const videoObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const video = entry.target;
+            if (video.readyState === 0) {
+              video.setAttribute('controls', 'true');
+              video.load();
+              // Add autoplay back when loaded
+              video.addEventListener('loadeddata', () => {
+                video.setAttribute('autoplay', 'true');
+              }, { once: true });
+            }
+            observer.unobserve(video);
+          }
+        });
+      }, videoOptions);
+
+      videos.forEach(video => {
+        videoObserver.observe(video);
+      });
+
+      // 3D Model lazy loading
+      const models = document.querySelectorAll('model-viewer');
+      
+      // Set all models to not load initially
+      models.forEach(model => {
+        model.setAttribute('loading', 'lazy');
+        model.setAttribute('reveal', 'manual');
+      });
+
+      const modelOptions = {
+        root: null,
+        rootMargin: '800px', // Load when 800px away
+        threshold: 0.01
+      };
+
+      const modelObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const model = entry.target;
+            model.setAttribute('loading', 'eager');
+            model.removeAttribute('reveal');
+            observer.unobserve(model);
+          }
+        });
+      }, modelOptions);
+
+      models.forEach(model => {
+        modelObserver.observe(model);
+      });
+
+      // Stagger loading of visible content
+      let loadDelay = 0;
+      const visibleVideos = Array.from(videos).slice(0, 6);
+      visibleVideos.forEach((video, index) => {
+        setTimeout(() => {
+          if (video.readyState === 0) {
+            video.load();
+          }
+        }, loadDelay);
+        loadDelay += 200; // 200ms delay between each
+      });
+    });
+  </script>
+  <script>
+    // Animate title letters on page load
+    document.addEventListener('DOMContentLoaded', function() {
+      const letters = document.querySelectorAll('.title-letter');
+      letters.forEach((letter, index) => {
+        letter.style.opacity = '0';
+        letter.style.transform = 'translateY(-30px) scale(0.5)';
+        setTimeout(() => {
+          letter.style.transition = 'all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+          letter.style.opacity = '1';
+          letter.style.transform = 'translateY(0) scale(1)';
+        }, index * 150);
+      });
+    });
+
+    // Removed parallax scrolling effect to maintain consistent margins
+
+    // Add intersection observer for fade-in effect
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    // Apply to all content sections
+    document.querySelectorAll('.content').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transition = 'opacity 0.6s ease';
+      observer.observe(el);
+    });
+
+    // Removed parallax tilt effect as requested
+
+    // Confetti effect on page load
+    function createConfetti() {
+      const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#dda0dd', '#feca57'];
+      
+      for (let i = 0; i < 50; i++) {
+        setTimeout(() => {
+          const confetti = document.createElement('div');
+          confetti.className = 'confetti';
+          confetti.style.left = Math.random() * 100 + '%';
+          confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+          confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+          confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+          document.body.appendChild(confetti);
+          
+          setTimeout(() => confetti.remove(), 5000);
+        }, i * 30);
+      }
+    }
+    
+    // Trigger confetti on page load
+    window.addEventListener('load', () => {
+      setTimeout(createConfetti, 500);
+    });
+
+    // Add sparkle to conference text
+    document.querySelector('.conference-top').classList.add('sparkle');
+
+    // Add interactive bounce to title letters
+    document.querySelectorAll('.title-letter').forEach(letter => {
+      letter.addEventListener('click', function() {
+        this.classList.add('bounce');
+        setTimeout(() => {
+          this.classList.remove('bounce');
+        }, 500);
+      });
+    });
+
+    // Typewriter effect for abstract
+    window.addEventListener('DOMContentLoaded', () => {
+      const contentSections = document.querySelectorAll('.content');
+      let abstractSection = null;
+      let abstractText = null;
+      
+      // Find the abstract section by looking for the one with "Abstract" heading
+      contentSections.forEach(section => {
+        const heading = section.querySelector('h2');
+        if (heading && heading.textContent.trim().toLowerCase().includes('abstract')) {
+          abstractSection = section;
+          abstractText = section.querySelector('p');
+          console.log('Found abstract section:', abstractText); // Debug
+        }
+      });
+      
+      if (abstractText && abstractText.textContent.trim().length > 0) {
+        const originalText = abstractText.textContent.trim();
+        abstractText.setAttribute('data-text', originalText);
+        abstractText.textContent = '';
+        abstractText.style.minHeight = '100px'; // Prevent layout shift
+        abstractText.classList.add('typewriter-text');
+        
+        let index = 0;
+        let isTyping = false;
+        
+        const typeWriter = () => {
+          if (isTyping) return;
+          isTyping = true;
+          
+          const typeInterval = setInterval(() => {
+            if (index < originalText.length) {
+              abstractText.textContent += originalText.charAt(index);
+              index++;
+            } else {
+              clearInterval(typeInterval);
+              isTyping = false;
+            }
+          }, 15); // Typing speed
+        };
+        
+        // Start typewriter when abstract is visible
+        const abstractObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting && !isTyping && index === 0) {
+              console.log('Starting typewriter effect'); // Debug
+              setTimeout(typeWriter, 300); // Small delay before starting
+              abstractObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        
+        abstractObserver.observe(abstractText);
+      } else {
+        console.log('Abstract text not found or empty'); // Debug
+      }
+    });
+
+    // Add wobble animation to buttons on click
+    document.querySelectorAll('.button-modern').forEach(button => {
+      button.addEventListener('click', function() {
+        this.style.animation = 'wobble 0.5s ease';
+        setTimeout(() => {
+          this.style.animation = '';
+        }, 500);
+      });
+    });
+
+    // Rainbow border for video container on hover
+    document.querySelector('.video-container').style.border = '3px solid transparent';
+    document.querySelector('.video-container').style.borderRadius = '10px';
+    document.querySelector('.video-container').addEventListener('mouseenter', function() {
+      this.style.animation = 'rainbow-border 2s linear infinite';
+      this.style.border = '3px solid #ff6b6b';
+    });
+    document.querySelector('.video-container').addEventListener('mouseleave', function() {
+      this.style.animation = '';
+      this.style.border = '3px solid transparent';
+    });
+
+    // Add emoji reactions on button clicks
+    const emojis = ['🎉', '🚀', '⭐', '💫', '🎨', '🔥', '✨', '🌟'];
+    document.querySelectorAll('.button-modern').forEach(button => {
+      button.addEventListener('click', function(e) {
+        const emoji = document.createElement('span');
+        emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        emoji.style.position = 'fixed';
+        emoji.style.left = e.clientX + 'px';
+        emoji.style.top = e.clientY + 'px';
+        emoji.style.fontSize = '30px';
+        emoji.style.pointerEvents = 'none';
+        emoji.style.animation = 'confetti-fall 1s ease-out';
+        emoji.style.zIndex = '9999';
+        document.body.appendChild(emoji);
+        
+        setTimeout(() => emoji.remove(), 1000);
+      });
+    });
+  </script>
+</body></html>

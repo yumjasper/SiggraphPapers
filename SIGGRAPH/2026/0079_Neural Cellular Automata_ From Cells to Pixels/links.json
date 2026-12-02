@@ -1,0 +1,30 @@
+{
+  "id": "0079",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Neural Cellular Automata: From Cells to Pixels",
+  "authors": "Ehsan Pajouheshgar , Yitao Xu , Ali Abbasi ( EPFL ), Alexander Mordvintsev ( Google Research ), Wenzel Jakob , Sabine SÃ¼sstrunk ( EPFL )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811053"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cells2pixels.github.io/#growing"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cells2pixels.github.io/#growing"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://cells2pixels.github.io/#growing"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/riiswa/neural-cellular-automata"
+    }
+  ]
+}

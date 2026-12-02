@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Zhimin Fan's Research Works - Academic Portfolio">
+    <meta name="author" content="Zhimin Fan">
+    <title>Zhimin Fan's Research Works</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        
+        img {
+            max-height: 120px;
+        }
+        
+        .header {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .profile-info {
+            flex: 1;
+        }
+        
+        .publication {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .pub-content {
+            flex: 1;
+        }
+        
+        .pub-title {
+            font-weight: bold;
+        }
+        
+        .pub-venue {
+            font-style: italic;
+        }
+        
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column;
+            }
+            
+            .publication {
+                flex-direction: column;
+            }
+
+
+
+
+
+
+
+
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="profile-info">
+            <h1>Zhimin Fan</h1>
+            <div style="color: gray; font-size: 14px;">(pronounced as Chih-Min Fan; 范之闽 in Chinese)</div>
+            <p>
+                I'm a first-year Ph.D. student at EPFL, working with Prof. <a href="https://rgl.epfl.ch/people/wjakob">Wenzel Jakob</a>. I received my master's degree from Nanjing University, where I worked with Prof. <a href="https://guojienju.github.io/">Jie Guo</a>. I also work remotely with Prof. <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a> on various research projects. Prior to that, I received my bachelor's degree in Computer Science & Technology from Southeast University in 2023.
+            </p>
+            <p>
+The ultimate goal of my research is to generate realistic images.
+My work centers on modeling and solving various constraints in rendering, with an emphasis on controllability, physical consistency, and interpretability.
+            <p>
+                <a href="cv_zhimin.pdf">CV (PDF)</a> | 
+                <a href="mailto:zhiminfan2002@gmail.com">Email</a> | 
+                <a href="https://github.com/mollnn">Github</a> |
+                <a href="https://www.youtube.com/@zhimin-fan">Youtube</a>
+            </p>
+        </div>
+        <img src="imgs/portrait.jpg" alt="Zhimin Fan">
+    </div>
+
+    A summary talk of my work on light transport with specular constraints:
+                <a href="talk/talk_zhimin_0821_novideo.pdf">PDF (2.3MB, no animation)</a>,
+                <a href="talk/talk_zhimin_0821_novideo.pptx">PPTX (95MB, recommend)</a>.
+
+    <h2>Publications</h2>
+
+
+
+    <div class="publication">
+        <img src="imgs/bound-sbi-480p.jpg" alt="Bounding Stratified Bernoulli Impulses for Ray Marching Gaussian Process Implicit Surfaces">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="https://cchen-77.github.io/projects/bounded-gpis/">Bounding Stratified Bernoulli Impulses for Ray Marching Gaussian Process Implicit Surfaces</a>
+            </div>
+            <div>
+                <a href="https://cchen-77.github.io/">Junjie Chen</a>, <strong>Zhimin Fan</strong>, <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a>, <a href="https://junqiuzhu.github.io/">Junqiu Zhu</a>, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, <a href="http://kunzhou.net/">Kun Zhou</a>, <a href="https://guojienju.github.io/">Jie Guo</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH 2026)</div>
+            <div>
+                <a href="paper/bound_sbi.pdf">Paper</a>
+                <a href="https://github.com/Cchen-77/bounded-gpis">Code</a>
+            </div>
+            <p>
+                Reducing the number of marching points using stratified Bernoulli impulses, which enables fast bound lookup before evaluating the full noise, with a sparse voxel tree to reduce bound evaluations.
+            </p>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/double_shrinkage_480p.jpg" alt="DSCombiner: Double Shrinkage for Combining Biased and Unbiased Monte Carlo Renderings">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="https://njucg.github.io/DSCombiner-Page/">DSCombiner: Double Shrinkage for Combining Biased and Unbiased Monte Carlo Renderings</a>
+            </div>
+            <div>
+                Chenxi Zhou, Keheng Xu, Mufan Guo, Xianhao Yu, <strong>Zhimin Fan</strong>, Guihuan Feng, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, <a href="https://guojienju.github.io/">Jie Guo</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH Asia 2025)</div>
+            <div>
+                <a href="paper/double_shrinkage.pdf">Paper</a>
+                <a href="https://github.com/NJUCG/DSCombiner-Page/tree/main">Viewer</a>
+            </div>
+            <p>
+                A two-step shrinkage estimator that flexibly combines biased, unbiased Monte Carlo renderings, and a denoised radiance prior under a hierarchical Bayesian framework.
+            </p>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/bound_caustics_480p.jpg" alt="Bernstein Bounds for Caustics">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="bound_caustics.html">Bernstein Bounds for Caustics</a>
+            </div>
+            <div>
+                <strong>Zhimin Fan</strong>, Chen Wang, Yiming Wang, Boxuan Li, Yuxuan Guo, <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a>, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, <a href="https://guojienju.github.io/">Jie Guo</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH 2025)</div>
+            <div>
+                <a href="paper/bound_caustics_preprint.pdf">Paper</a>
+                <a href="paper/bound_caustics_preprint_supp.pdf">Supplementary</a>
+                <a href="video/bound_caustics_compressed.mp4">Video</a>
+                <a href="https://github.com/mollnn/bound-caustics">Code</a>
+                <a href="paper/bound_caustics.pptx">Slides</a>
+                <a href="https://www.youtube.com/watch?v=3Yj_kk4J1XA">Presentation</a>
+                <a href="https://www.youtube.com/watch?v=FiLjYe26BeM">Fast-Forward</a>
+            </div>
+            <p>
+                Deriving vertex position and irradiance bounds for each triangle tuple based on specular polynomials and Bernstein bounds for rational functions, reducing the search domain for specular light transport.
+            </p>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/mi_reweight_480p.jpg" alt="Multiple Importance Reweighting for Path Guiding">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="mi_reweight.html">Multiple Importance Reweighting for Path Guiding</a>
+            </div>
+            <div>
+                <strong>Zhimin Fan</strong>, Yiming Wang, Chenxi Zhou, <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a>, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, <a href="https://guojienju.github.io/">Jie Guo</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH 2025)</div>
+            <div>
+                <a href="paper/mi_reweight_preprint.pdf">Paper</a>
+                <a href="paper/mi_reweight_preprint_supp.pdf">Supplementary</a>
+                <a href="https://github.com/mollnn/multiple-importance-reweight">Code</a>
+                <a href="paper/mi_reweight.pptx">Slides</a>
+                <a href="https://www.youtube.com/watch?v=6TX5jxZcqtw">Presentation</a>
+                <a href="https://www.youtube.com/watch?v=jjWP1mNKBY8">Fast-Forward</a>
+            </div>
+            <p>
+                Combining the estimates generated in each guiding iteration by leveraging the importance distributions from multiple guiding iterations.
+            </p>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/SPoly_teaser_480p.jpg" alt="Specular Polynomials">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="specPoly.html">Specular Polynomials</a>
+            </div>
+            <div>
+                <strong>Zhimin Fan</strong>, <a href="https://guojienju.github.io/">Jie Guo</a>, Yiming Wang, Tianyu Xiao, Hao Zhang, Chenxi Zhou, Zhenyu Chen, <a href="https://www.pommpy.net/">Pengpei Hong</a>, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH 2024)</div>
+            <div>
+                <a href="paper/spoly_preprint.pdf">Paper</a>
+                <a href="paper/spoly_preprint_supp.pdf">Supplementary</a>
+                <a href="paper/spoly_slides.pdf">Slides</a>
+                <a href="https://github.com/mollnn/spoly">Code</a>
+            </div>
+            <p>
+                A polynomial formulation of specular constraints (multivariate & bivariate), converted into univariate polynomials using resultants, then efficiently solved.
+            </p>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/conditional_mixture_480p.jpg" alt="Conditional Mixture Path Guiding">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="condimixPG.html">Conditional Mixture Path Guiding for Differentiable Rendering</a>
+            </div>
+            <div>
+                <strong>Zhimin Fan</strong>, Pengcheng Shi, Mufan Guo, Ruoyu Fu, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, <a href="https://guojienju.github.io/">Jie Guo</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH 2024)</div>
+            <div>
+                <a href="paper/conditional_mixture_preprint.pdf">Paper</a>
+                <a href="paper/conditional_mixture_slides.pdf">Slides</a>
+                <a href="https://github.com/mollnn/conditional-mixture">Code</a>
+            </div>
+            <p>
+                Importance sampling light path derivatives using a deterministic mixture of primal and differential distributions, with the optimal mixture weight conditioned on the BSDF of each vertex in the path prefix.
+            </p>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/material_survey_480p.jpg" alt="Current Status and Prospect of Research on Modeling and Rendering Techniques for Realistic Materials">
+        <div class="pub-content">
+            <div class="pub-title">
+                Current Status and Prospect of Research on Modeling and Rendering Techniques for Realistic Materials
+            </div>
+            <div>
+                Chengzhi Tao, Qi Sun, <a href="https://guojienju.github.io/">Jie Guo</a>, Junping Yuan, Chengxi Zhou, Xueyan He, <strong>Zhimin Fan</strong>, Pengcheng Shi, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>
+            </div>
+            <div class="pub-venue">Journal of Computer-Aided Design &amp; Computer Graphics, Vol. 36, No. 8, August 2024</div>
+            <div>
+                <a href="https://guojienju.github.io/files/survey_appearance.pdf">Paper (Chinese)</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="publication">
+        <img src="imgs/ManifoldPG_teaser_480p.jpg" alt="Manifold Path Guiding">
+        <div class="pub-content">
+            <div class="pub-title">
+                <a href="manifoldPG.html">Manifold Path Guiding for Importance Sampling Specular Chains</a>
+            </div>
+            <div>
+                <strong>Zhimin Fan</strong>*, <a href="https://www.pommpy.net/">Pengpei Hong</a>*, <a href="https://guojienju.github.io/">Jie Guo</a>, Changqing Zou, <a href="https://cs.nju.edu.cn/ywguo/index.htm">Yanwen Guo</a>, and <a href="https://sites.cs.ucsb.edu/~lingqi/">Ling-Qi Yan</a>
+            </div>
+            <div class="pub-venue">ACM Transactions on Graphics (Proceedings of SIGGRAPH Asia 2023)</div>
+            <div>
+                <a href="paper/ManifoldPG_Sept28.pdf">Paper</a>
+                <a href="https://sites.cs.ucsb.edu/~lingqi/publications/supplementary_siga23mpg.zip">Supplementary</a>
+                <a href="paper/manifoldpg_slides.pdf">Slides</a>
+                <a href="https://github.com/mollnn/manifold-path-guiding">Code</a>
+            </div>
+            <p>
+                Importance sampling specular chains with seed placement using continuous probability distributions reconstructed from historical samples.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

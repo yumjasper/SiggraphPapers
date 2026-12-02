@@ -1,0 +1,18 @@
+{
+  "id": "0015",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Nested Attention: Semantic-aware Attention Values for Concept Personalization",
+  "authors": "Or Patashnik ( Tel-Aviv University and Snap Research ), Rinon Gal ( Tel-Aviv University ), Daniil Ostashev , Sergey Tulyakov , Kfir Aberman ( Snap Research ), Daniel Cohen-Or ( Tel-Aviv University and Snap Research )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://snap-research.github.io/NestedAttention/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://snap-research.github.io/NestedAttention/"
+    }
+  ]
+}

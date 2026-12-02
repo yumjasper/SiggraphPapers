@@ -1,0 +1,26 @@
+{
+  "id": "0014",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Complex-Valued Holographic Radiance Fields",
+  "authors": "Yicheng Zhan ( University College London ), Dong-Ha Shin , Seung-Hwan Baek ( POSTECH ), Kaan Aksit ( University College London )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3804450"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://complightlab.com/publications/complex_valued_holographic_radiance_fields/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://complightlab.com/publications/complex_valued_holographic_radiance_fields/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/complight/Complex_Valued_Holographic_Radiance_Fields"
+    }
+  ]
+}

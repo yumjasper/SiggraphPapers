@@ -1,0 +1,14 @@
+{
+  "id": "0042",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Revisiting Tradition and Beyond: A Customized Bilateral Filtering Framework for Point Cloud Denoising",
+  "authors": "Peng Li, \nZeyong Wei, \nHonghua Chen, \nXuefeng Yan, \nMingqiang Wei \n( Nanjing University of Aeronautics and Astronautics )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730891"
+    }
+  ]
+}

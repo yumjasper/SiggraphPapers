@@ -1,0 +1,34 @@
+{
+  "id": "0031",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Transformer IMU Calibrator: Dynamic On-body IMU Calibration for Inertial Motion Capture",
+  "authors": "Chengxu Zuo, \nJiawei Huang, \nXiao Jiang, \nYuan Yao \n( Xiamen University ), \nXiangren Shi \n( Bournemouth University ), \nRui Cao \n( Xiamen University ), \nXinyu Yi, \nFeng Xu \n( Tsinghua University ), \nShihui Guo \n( Xiamen University ), Yipeng Qin ( Cardiff University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3730937"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://github.com/ZuoCX1996/TIC"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://github.com/ZuoCX1996/TIC"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://github.com/ZuoCX1996/TIC"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://github.com/ZuoCX1996/TIC"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/ZuoCX1996/TIC"
+    }
+  ]
+}

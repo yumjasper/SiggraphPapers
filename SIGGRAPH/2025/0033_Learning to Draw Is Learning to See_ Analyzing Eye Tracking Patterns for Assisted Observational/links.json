@@ -1,0 +1,22 @@
+{
+  "id": "0033",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Learning to Draw Is Learning to See: Analyzing Eye Tracking Patterns for Assisted Observational Drawing",
+  "authors": "Fengqi Liu , Longji Huang , Zhengyu Huang ( The Hong Kong University of Science and Technology (Guangzhou) ), Zeyu Wang ( The Hong Kong University of Science and Technology (Guangzhou) and The Hong Kong University of Science and Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730734"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://cislab.hkust-gz.edu.cn/publications/learning-to-draw-is-learning-to-see-analyzing-eye-tracking-patterns-for-assisted-observational-drawing/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://cislab.hkust-gz.edu.cn/publications/learning-to-draw-is-learning-to-see-analyzing-eye-tracking-patterns-for-assisted-observational-drawing/"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0096",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "GarmentImage: Raster Encoding of Garment Sewing Patterns with Diverse Topologies",
+  "authors": "Yuki Tatsukawa ( The University of Tokyo ), Anran Qi ( The University of Tokyo and Centre Inria d鈥橴niversite Cote d鈥橝zur ), I-Chao Shen , Takeo Igarashi ( The University of Tokyo )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yukistavailable.github.io/garmentimage.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yukistavailable.github.io/garmentimage.github.io/"
+    }
+  ]
+}

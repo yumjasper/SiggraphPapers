@@ -1,0 +1,30 @@
+{
+  "id": "0089",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Matern Noise for Triangulation-Agnostic Flow Matching on Meshes",
+  "authors": "Tianshu Kuai ( University of Montreal & Mila ), Arman Maesumi , Daniel Ritchie ( Brown University ), Noam Aigerman ( University of Montreal & Mila )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811309"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://matern-fm.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://matern-fm.github.io/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://github.com/kts707/matern-fm-data"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/kts707/matern-fm"
+    }
+  ]
+}

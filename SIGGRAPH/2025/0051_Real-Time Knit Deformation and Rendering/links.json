@@ -1,0 +1,22 @@
+{
+  "id": "0051",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Real-Time Knit Deformation and Rendering",
+  "authors": "Tao Huang * \n( LightSpeed Studios ), Haoyang Shi * \n( University of Utah ), Mengdi Wang *, Yuxing Qiu ( LightSpeed Studios ), Yin Yang ( University of Utah ), Kui Wu ( LightSpeed Studios ) \n* equal contributors",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://kuiwuchn.github.io/rtstitch.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://kuiwuchn.github.io/rtstitch.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://kuiwuchn.github.io/rtstitch.html"
+    }
+  ]
+}

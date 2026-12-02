@@ -1,0 +1,30 @@
+{
+  "id": "0092",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "AniGen: Unified S³ Fields for Animatable 3D Asset Generation",
+  "authors": "Yi-Hua Huang ( The University of Hong Kong ), \nZi-Xin Zou \n(VAST), \nYuting He \n( The Chinese University of Hong Kong ), \nChirui Chang \n( The University of Hong Kong ), \nCheng-Feng Pu \n( Tsinghua University ), \nZiyi Yang \n( The University of Hong Kong ), \nYuan-Chen Guo, Yan-Pei Cao (VAST), Xiaojuan Qi ( The University of Hong Kong )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811297"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://yihua7.github.io/AniGen_web/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://yihua7.github.io/AniGen_web/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://yihua7.github.io/AniGen_web/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/VAST-AI-Research/AniGen"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0058",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "DeepMill++: Neural Guidance Meets Rasterization for Efficient Accessibility Analysis",
+  "authors": "Fanchao Zhong , \nYao Zhang, \nGuanze Xin \n( Shandong University ), Peng-shuai Wang ( Peking University ), Lin Lu , Changhe Tu , Haisen Zhao ( Shandong University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811091"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://fanchao98.github.io/DeepMill++/deepmill++.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://fanchao98.github.io/DeepMill++/deepmill++.html"
+    }
+  ]
+}

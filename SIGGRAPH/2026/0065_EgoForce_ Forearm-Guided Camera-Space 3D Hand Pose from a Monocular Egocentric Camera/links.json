@@ -1,0 +1,30 @@
+{
+  "id": "0065",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "EgoForce: Forearm-Guided Camera-Space 3D Hand Pose from a Monocular Egocentric Camera",
+  "authors": "Christen Millerdurai ( German Research Center for Artificial Intelligence (DFKI) ), Shaoxiang Wang ( German Research Center for Artificial Intelligence (DFKI) and Rhineland-Palatinate Technical University of Kaiserslautern-Landau ), \n Yaxu Xie \n( German Research Center for Artificial Intelligence (DFKI) ), Vladislav Golyanik ( Max Planck Institute for Informatics ), Didier Stricker ( German Research Center for Artificial Intelligence (DFKI) and Rhineland-Palatinate Technical University of Kaiserslautern-Landau ), Alain Pagani ( German Research Center for Artificial Intelligence (DFKI) )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811047"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://dfki-av.github.io/EgoForce/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://dfki-av.github.io/EgoForce/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://dfki-av.github.io/EgoForce/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/dfki-av/EgoForce/tree/main"
+    }
+  ]
+}

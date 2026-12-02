@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" href="icon.png">
+    <!-- Basic styling -->
+    <link rel="stylesheet" href="resources/embellish.min.css" />
+
+    <!-- syntax highlighter -->
+    <link rel="stylesheet" href="resources/agate.min.css">
+    <script src="resources/highlight.min.js"></script>
+    <script src="resources/highlightjs-line-numbers.min.js"></script>
+
+    <!-- markdown renderer -->
+    <script src="resources/marked.min.js"></script>
+
+    <!-- pdf renderer -->
+    <script src="resources/pdf.mjs" type="module"></script>
+
+    <!-- latex renderer -->
+    <link rel="stylesheet" href="resources/katex/katex.min.css">
+    <script defer src="resources/katex/katex.min.js"></script>
+    <script defer src="resources/katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            renderMathInElement(document.body, {
+              // customised options
+              // • auto-render specific keys, e.g.:
+              delimiters: [
+                  {left: '$$', right: '$$', display: true},
+                  {left: '$', right: '$', display: false},
+                  {left: '\\(', right: '\\)', display: false},
+                  {left: '\\[', right: '\\]', display: true}
+              ],
+              // • rendering keys, e.g.:
+              throwOnError : false
+            });
+        });
+    </script>
+
+    <script src="resources/vue.global.prod.js"></script>
+    <script src="resources/vue3-sfc-loader.js"></script>
+
+    <!-- custom style -->
+    <link rel="stylesheet" href="utils/style.css" />
+    <title>Differentiable Geometric Acoustic Path Tracing using Time-Resolved Path Replay Backpropagation</title>
+  </head>
+  <body>
+    <header>
+      <h1>Differentiable Geometric Acoustic Path Tracing using <br>Time-Resolved Path Replay Backpropagation</h1>
+      <h2>
+        <ul>
+          <li>Ugo Finnendahl$^\dagger$<a href="https://orcid.org/0000-0002-7098-1524"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>,</li>
+          <li>Markus Worchel$^\dagger$<a href="https://orcid.org/0000-0002-3469-6750"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>,</li>
+          <li>Tobias Jüterbock<a href="https://orcid.org/0000-0002-4633-8598"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>,</li>
+          <li>Daniel Wujecki<a href="https://orcid.org/0009-0007-4542-3049"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>,</li>
+          <li>Fabian Brinkmann<a href="https://orcid.org/0000-0003-1905-1361"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>,</li>
+          <li>Stefan Weinzierl<a href="https://orcid.org/0000-0002-9427-9932"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>,</li>
+          <li>Marc Alexa<a href="https://orcid.org/0000-0002-9854-8466"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a></li>
+        </ul>
+      </h2>
+      <h2>TU Berlin</h2>
+      $^\dagger$ Equal contribution
+      <figure>
+        <img src="media/teaser.png" alt="teaser">
+      </figure>
+    </header>
+    <section class="abstract">
+      <h3>Abstract</h3>
+      <p>Differentiable rendering has become a key ingredient in solving challenging inverse problems in computer graphics and vision. Existing systems can simulate and differentiate the spatial propagation of light.
+We exploit the duality of light transport simulations and geometric acoustics to apply differential rendering techniques to established acoustic simulation methods.
+The resulting system is capable of simulating sound according to the geometrical acoustics model and computing derivatives of the output energy spectrograms with respect to arbitrary parameters of the scene, including materials, emitters, microphones, and scene geometry. Contrary to current differentiable transient rendering, we can handle arbitrary simulation depths and achieve constant memory and linear execution times by presenting a temporal extension of Path Replay Backpropagation. We verify our model against established simulation software, and demonstrate the capabilities of optimization with gradients at examples of inverse acoustics and optimizing room parameters. This opens up a new field of research for acoustic optimization that could be as impactful for the acoustic community as differentiable rendering was for the graphics community.
+      </p>
+      <ul class="keywords">
+        <li>differentiable rendering,</li>
+        <li>geometrical acoustics,</li>
+        <li>physically-based simulation,</li>
+        <li>acoustic optimization</li>
+      </ul>
+      <ul class="ccs_concepts">
+        <li><strong>Computing methodologies</strong>
+          <ul>
+            <li><strong>Ray tracing;</strong></li>
+            <li><strong>Modeling and simulation;</strong></li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section class="resources" id="app">
+      <h3>Resources</h3>
+      <ul class="flex view">
+        <li>
+          <h4><a href="media/paper.pdf"><img class="icon" src="resources/icons/icons/vivid/pdf.svg"> Paper</a></h4>
+          <a href="media/paper.pdf"><pdf-preview link="media/paper.pdf"></pdf-preview></a>
+        </li>
+        <li>
+          <h4><a href=""><img class="icon" src="resources/icons/icons/vivid/mp4.svg"> Video</a></h4>
+          <a href="presentation/recording.mp4"><video-preview link="presentation/recording.mp4"></video-preview></a>
+        </li>
+        <li>
+          <h4><a href="presentation/"><img class="icon" src="resources/icons/icons/vivid/browser.svg"> Presentation</a></h4>
+          <a href="presentation/"><img class="preview" src="media/title.png"></img></a>
+        </li>
+
+        <li>
+          <h4><a href="https://github.com/tjueterb/misuka"><img class="icon" src="resources/icons/icons/vivid/cpp.svg"> Code</a></h4>
+          <a href="https://github.com/tjueterb/misuka"><code-preview link="https://raw.githubusercontent.com/tjueterb/misuka/refs/heads/master/src/sensors/microphone.cpp"></code-preview></a>
+        </li>
+      </ul>
+    </section>
+    <section class="bibtex">
+      <h3>$\mathrm{B{\footnotesize IB}}{ \TeX}$</h3>
+      <pre><code>@article{finnendahl:2025:diff-acoustic-pt,
+author = {Finnendahl, Ugo and Worchel, Markus and Jüterbock, Tobias and Wujecki, Daniel and Brinkmann, Fabian and Weinzierl, Stefan and Alexa, Marc},
+title = {Differentiable Geometric Acoustic Path Tracing using Time-Resolved Path Replay Backpropagation},
+year = {2025},
+issue_date = {August 2025},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {44},
+number = {4},
+issn = {},
+url = {https://doi.org/10.1145/3730900},
+doi = {10.1145/3730900},
+abstract = {},
+journal = {ACM Trans. Graph.},
+month = {aug},
+articleno = {},
+numpages = {},
+keywords = {differentiable rendering, geometrical acoustics, physically-based simulation, acoustic optimization}
+}</code></pre>
+    </section>
+    <script src="utils/script.js"></script>
+  </body>
+</html>

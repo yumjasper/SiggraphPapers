@@ -1,0 +1,22 @@
+{
+  "id": "0137",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Spline Deformation Field",
+  "authors": "Mingyang Song \n( DisneyResearch|Studios and ETH Zurich ), \nYang Zhang \n( DisneyResearch|Studios ), \nMarko Mihajlovic, \nSiyu Tang \n( ETH Zurich ), Markus Gross ( DisneyResearch|Studios and ETH Zurich ), \nTunc Ozan Aydin\n( DisneyResearch|Studios )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730676"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2507.07521"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2507.07521"
+    }
+  ]
+}

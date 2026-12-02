@@ -1,0 +1,30 @@
+{
+  "id": "0042",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
+  "authors": "Ziyang Song ( The Hong Kong Polytechnic University ), Xinyu Gong ( The University of Texas at Austin ), Bangya Liu ( University of Wisconsin-Madison ), Zelin Zhao ( Georgia Institute of Technology )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811131"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://szy-young.github.io/mv-s2v/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://szy-young.github.io/mv-s2v/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://szy-young.github.io/mv-s2v/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Szy-Young/MV-S2V"
+    }
+  ]
+}

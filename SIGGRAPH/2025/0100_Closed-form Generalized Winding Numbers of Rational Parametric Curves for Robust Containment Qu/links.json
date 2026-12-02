@@ -1,0 +1,14 @@
+{
+  "id": "0100",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Closed-form Generalized Winding Numbers of Rational Parametric Curves for Robust Containment Queries",
+  "authors": "Shibo Liu , Ligang Liu , Xiao-Ming Fu ( University of Science and Technology of China )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Author Preprint",
+      "url": "https://liu43.github.io/"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "0095",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "MTPano: Multi-Task Panoramic Scene Understanding via Label-Free Integration of Dense Prediction Priors",
+  "authors": "Jingdong Zhang ( Texas A&M University ), Xiaohang Zhan , Lingzhi Zhang , \nYizhou Wang \n( Adobe ), Zhengming Yu , Jionghao Wang , Wenping Wang , Xin Li ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811193"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://evergreen0929.github.io/projects/mtpano.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://evergreen0929.github.io/projects/mtpano.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://evergreen0929.github.io/projects/mtpano.html"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://evergreen0929.github.io/projects/mtpano.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Evergreen0929/MTPano"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0110",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models",
+  "authors": "Rui Xu , Jiepeng Wang ( The University of Hong Kong ), Hao Pan ( Microsoft Research Asia and Tsinghua University ), Yang Liu , Xin Tong ( Microsoft Research Asia ), Shiqing Xin , Changhe Tu ( Shandong University ), Taku Komura ( The University of Hong Kong ), Wenping Wang ( Texas A&M University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811285"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://ruixu.me/html/ComboStoc/index.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://ruixu.me/html/ComboStoc/index.html"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://ruixu.me/html/ComboStoc/index.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/Xrvitd/ComboStoc"
+    }
+  ]
+}

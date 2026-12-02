@@ -1,0 +1,26 @@
+{
+  "id": "0037",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Scalable GPU Construction of 3D Voronoi and Power Diagrams",
+  "authors": "Bernardo Taveira *, Carl Lindstrom * \n( Chalmers University of Technology and Zenseact ), Maryam Fatemi ( Zenseact ), Lars Hammarstrand , Fredrik Kahl ( Chalmers University of Technology ) \n* Denotes equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811229"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2605.06408"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2605.06408"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://research.zenseact.com/publications/paragram/"
+    }
+  ]
+}

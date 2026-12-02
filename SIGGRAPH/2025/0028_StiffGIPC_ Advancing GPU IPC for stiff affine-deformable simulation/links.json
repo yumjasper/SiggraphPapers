@@ -1,0 +1,22 @@
+{
+  "id": "0028",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "StiffGIPC: Advancing GPU IPC for stiff affine-deformable simulation",
+  "authors": "Kemeng Huang \n( Carnegie Mellon University / The University of Hong Kong / TransGP), \nXinyu Lu \n(TransGP), \nHuancheng Lin \n( Carnegie Mellon University / The University of Hong Kong / TransGP), Taku Komura ( The University of Hong Kong and TransGP ), Minchen Li ( Carnegie Mellon University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2411.06224"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2411.06224"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://www.youtube.com/watch?v=3TBoTX2vag4"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "0059",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Gaussian Wave Splatting for Computer Generated Holography",
+  "authors": "Suyeon Choi *, Brian Chao *, \nJackie Yang, Manu Gopakumar , Gordon Wetzstein ( Stanford University ) \n* equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://bchao1.github.io/gaussian-wave-splatting/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://bchao1.github.io/gaussian-wave-splatting/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://bchao1.github.io/gaussian-wave-splatting/"
+    }
+  ]
+}

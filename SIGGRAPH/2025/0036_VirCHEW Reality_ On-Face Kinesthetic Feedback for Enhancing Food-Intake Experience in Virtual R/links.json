@@ -1,0 +1,22 @@
+{
+  "id": "0036",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "VirCHEW Reality: On-Face Kinesthetic Feedback for Enhancing Food-Intake Experience in Virtual Reality",
+  "authors": "Qingqin Liu, \nZiqi Fang, \nJiayi Wu \n( City University of Hong Kong ), \nShaoyu Cai \n( National University of Singapore ), \nJianhui Yan \n( City University of Hong Kong ), \nTiande Mo, \nShuk Ching Chan \n( Hong Kong Productivity Council ), Kening Zhu ( City University of Hong Kong )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730694"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://neoluxqq.github.io/publications/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://neoluxqq.github.io/publications/"
+    }
+  ]
+}

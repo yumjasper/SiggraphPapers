@@ -1,0 +1,34 @@
+{
+  "id": "0058",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "A Monte Carlo Rendering Framework for Simulating Optical Heterodyne Detection",
+  "authors": "Juhyeon Kim ( Dartmouth College ), Craig Benko , Magnus Wrenninge , Ryusuke Villemin , Zeb Barber ( Aurora Innovation ), Wojciech Jarosz , Adithya Pediredla ( Dartmouth College )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://dl.acm.org/doi/10.1145/3731150"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://juhyeonkim95.github.io/project-pages/ohd_rendering/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://juhyeonkim95.github.io/project-pages/ohd_rendering/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://juhyeonkim95.github.io/project-pages/ohd_rendering/"
+    },
+    {
+      "kind": "Paper Presentation",
+      "url": "https://juhyeonkim95.github.io/project-pages/ohd_rendering/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://juhyeonkim95.github.io/project-pages/ohd_rendering/"
+    }
+  ]
+}

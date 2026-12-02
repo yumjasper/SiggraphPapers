@@ -1,0 +1,22 @@
+{
+  "id": "0065",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Facial Microscopic Structures Synthesis from a Single Unconstrained Image",
+  "authors": "Youyang Du , Lu Wang ( Shandong University ), Beibei Wang ( Nanjing University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730760"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://icewired-yy.github.io/papers/face_micro_detail_synthesis/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://icewired-yy.github.io/papers/face_micro_detail_synthesis/"
+    }
+  ]
+}

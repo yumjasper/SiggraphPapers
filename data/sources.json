@@ -1,0 +1,44 @@
+[
+  {
+    "conference": "SIGGRAPH",
+    "year": 2026,
+    "url": "https://kesen.realtimerendering.com/sig2026.html",
+    "indexed_papers": 125,
+    "complete_official_inventory": false
+  },
+  {
+    "conference": "SIGGRAPH",
+    "year": 2025,
+    "url": "https://kesen.realtimerendering.com/sig2025.html",
+    "indexed_papers": 330,
+    "complete_official_inventory": false
+  },
+  {
+    "conference": "SIGGRAPH",
+    "year": 2024,
+    "url": "https://kesen.realtimerendering.com/sig2024.html",
+    "indexed_papers": 92,
+    "complete_official_inventory": false
+  },
+  {
+    "conference": "SIGGRAPH_Asia",
+    "year": 2026,
+    "url": "https://kesen.realtimerendering.com/siga2026Papers.htm",
+    "indexed_papers": 5,
+    "complete_official_inventory": false
+  },
+  {
+    "conference": "SIGGRAPH_Asia",
+    "year": 2025,
+    "url": "https://kesen.realtimerendering.com/siga2025Papers.htm",
+    "indexed_papers": 319,
+    "complete_official_inventory": false
+  },
+  {
+    "conference": "SIGGRAPH_Asia",
+    "year": 2024,
+    "url": "https://kesen.realtimerendering.com/siga2024Papers.htm",
+    "indexed_papers": 277,
+    "complete_official_inventory": false
+  }
+]

@@ -1,0 +1,165 @@
+Registration is now open! Book your tickets to SIGGRAPH Asia 2026 now!
+
+1 – 4 December 2026
+
+KLCC, Kuala Lumpur, Malaysia
+
+ 
+
+#SIGGRAPHAsia
+
+#SIGGRAPHAsia2026
+
+About The Event
+Full Program
+Submit Your Work
+Exhibit Or Sponsor
+For The Press
+Plan to Attend
+QUICK LINKS
+REGISTER NOW
+HOMESUBMIT YOUR WORKTECHNICAL PAPERS
+TECHNICAL PAPERS
+Share this page
+ 
+ 
+
+Click here to view the list of Paper IDs that has been conditionally accepted to SIGGRAPH Asia 2026.
+
+Important Deadlines:
+
+Stage 1, Submission Form
+– Abstract Deadline: 5 May 2026 (Closed) 
+
+Stage 2, Full Submission
+– Paper Deadline: 12 May 2026 (Closed)
+– Upload Deadline: 13 May 2026 (Closed)
+
+Submit To the Technical Papers program!
+Technical Papers is the premier venue for disseminating and discussing scholarly work in computer graphics and interactive techniques. This core conference program features researchers who unveil the most exciting breakthroughs that contribute to shaping and improving our collective future.
+The SIGGRAPH Asia 2026 Technical Papers program spans areas including but not limited to animation, simulation, imaging, geometry, modeling, rendering, human-computer interaction, VR/AR/MR, haptics, fabrication, robotics, visualization, audio, optics, programming languages, immersive experiences, generative AI, and machine learning for graphics and visual computing.
+Building a desirable future through computer graphics and interactive techniques starts with you and your contributions to and participation in SIGGRAPH Asia 2026. We are excited that you are submitting your paper for consideration.
+
+At SIGGRAPH Asia 2026, the Technical Papers program will have two integrated paper tracks: Journal (ACM Transactions on Graphics) and Conference.
+
+Journal Papers are expected to satisfy the ACM TOG criteria of excellence established over the years, and present novel, well-validated, and comprehensively described research advancing computer graphics and interactive techniques. Papers accepted to the Journal track will be published in the SIGGRAPH Asia 2026 issue of ACM Transactions on Graphics (TOG).
+Conference Papers are expected to present novel research advancing computer graphics and interactive techniques. However, the evidence supporting these advances might not be as comprehensive as expected for Journal Papers. The length of papers accepted to this track is capped as outlined in the “Journal vs. Conference” table below. Papers accepted to the conference track will be published in the SIGGRAPH Asia 2026 Conference Proceedings.
+At submission time, authors can indicate if their submission should be considered for the Journal track only or whether they want the submission to be considered for both tracks, i.e., as a “dual-track” submission.
+The review process, deadline, and papers committee are the same for both tracks. Papers considered for both tracks are first evaluated to determine if the contribution is of sufficient quality for SIGGRAPH Asia. If judged to be of sufficient quality, they are then assessed based on the criteria above to determine the track to be accepted into.
+The differences in the submission process for the two options are outlined below.
+
+ 
+
+JOURNAL-ONLY SUBMISSIONS	DUAL-TRACK SUBMISSIONS
+The submitted work is expected to be novel and advance the state of the art.
+Ideas are extensively tried and tested, and the paper is complete and comprehensive.	The work can be less complete (e.g., have shorter validation and fewer comparisons).
+When submitting, use the “acmtog” article style, double column. The file size of supplementary materials is limited to 500MB.
+No maximum (or minimum) page length.	Submissions are required to adhere to the following length constraints: Papers must be no longer than 7 pages excluding references and figures-only pages. There is no limit on the length of the reference section. Each paper can have at most two figures-only pages, placed at the end of the submission, after references. Figures-only pages can contain only figures and their captions (i.e., no tables). Authors can also include as many figures as they wish within the core 7 pages. Appendices are to be provided as supplemental material, and not as part of the paper itself.
+
+
+ACM OPEN ACCESS – new for 2026!
+
+Starting January 1, 2026, ACM will fully transition to Open Access.
+See “ACMs New Open Access Publishing Model” below.
+
+
+Published in ACM Transactions on Graphics (TOG)	
+
+If accepted as a Conference Paper: Published in SIGGRAPH Asia Conference Proceedings
+
+If accepted as a Journal Paper: Published in ACM Transactions on Graphics (TOG)
+
+
+
+
+Both tracks have an Abstract Submission Deadline of 5 May 2026,
+and Full Submission Deadline of 12 May 2026.
+
+Technical Papers Chair
+Ravi Ramamoorthi
+University of California, San Diego, NVIDIA
+United States of America
+Technical Papers Assistant Chair
+Huamin Wang
+Style3D Research
+China
+SUBMIT HERE
+TECHNICAL PAPERS COMMITTEE
+ETHICS OF REVIEW & REVIEW INSTRUCTIONS
+CONFLICT OF INTEREST RULES FOR AUTHORS
+ANONYMITY POLICY
+Program Sponsor:
+EXPAND ALL
+How To Submit
+Review Process
+Submission Policy
+Submission Requirements
+Evaluation
+Upon Acceptance
+Publication
+Deferrals
+ACM’s New Open Access Publishing Model
+FAQs
+Timeline
+Art Gallery
+Art Papers
+Author Manuscript Guidelines
+Birds Of A Feather
+Computer Animation Festival
+Courses
+Educator’s Forum
+Emerging Technologies
+Games
+Posters
+Real-Time Live!
+Terms of Reference and Code of Conduct
+Committee and Jury
+Code of Ethics and Professional Conduct Reference Links
+Student Volunteers
+Technical Communications
+Technical Papers
+Ethics of Review and Review Instructions
+Conflict of Interest Rules for Authors
+Anonymity Policy
+Workshops
+AI Film Frontiers Workshop
+Volumetric Video Challenge Workshop
+XR
+Submit Here
+Submission Information
+Recognition Benefits
+ 
+ 
+ 
+ 
+ 
+News
+Get In Touch
+CONTACT US
+JOIN MAILING LIST
+Submissions
+Programs
+Key Info
+Benefits
+Sponsor Or Exhibit
+Why Participate?
+Download Brochure
+Resources
+Facts & Figures
+For Speakers
+For Press
+Key Spokespeople
+For Participants
+Overall Venue Map
+Exhibition Floorplan
+Directories
+Sitemap
+2026 Committee
+Event Policies
+Anti-Harassment
+ACM Privacy Policy
+Registration Policy
+Sustainability
+SPONSORED BY ACM SIGGRAPH
+© SIGGRAPH ASIA 2026
+ORGANIZED BY

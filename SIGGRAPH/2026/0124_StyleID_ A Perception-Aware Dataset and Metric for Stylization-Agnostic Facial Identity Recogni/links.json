@@ -1,0 +1,30 @@
+{
+  "id": "0124",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "StyleID: A Perception-Aware Dataset and Metric for Stylization-Agnostic Facial Identity Recognition",
+  "authors": "Kwan Yun , \nChangmin Lee, \nAyeong Jeong, \nYoungseo Kim, \nSeungmi Lee, Junyong Noh ( Visual Media Lab, KAIST )",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811360"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://vml.kaist.ac.kr/assets/Contents/Publications/International/2026KwanYun_SIGGRAPH/2026KwanYun_SIGGRAPH.html"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://vml.kaist.ac.kr/assets/Contents/Publications/International/2026KwanYun_SIGGRAPH/2026KwanYun_SIGGRAPH.html"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://vml.kaist.ac.kr/assets/Contents/Publications/International/2026KwanYun_SIGGRAPH/2026KwanYun_SIGGRAPH.html"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/kwanyun/StyleID"
+    }
+  ]
+}

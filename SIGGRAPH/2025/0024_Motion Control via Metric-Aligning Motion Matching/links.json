@@ -1,0 +1,26 @@
+{
+  "id": "0024",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Motion Control via Metric-Aligning Motion Matching",
+  "authors": "Naoki Agata, Takeo Igarashi ( The University of Tokyo )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "Paper Abstract",
+      "url": "https://ataga101.github.io/mamm-project-page/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://ataga101.github.io/mamm-project-page/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://ataga101.github.io/mamm-project-page/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/ataga101/any-to-motion-mamm"
+    }
+  ]
+}

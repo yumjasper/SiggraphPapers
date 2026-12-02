@@ -1,0 +1,22 @@
+{
+  "id": "0104",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Surface Power Diagrams for Knit Singularity Placement",
+  "authors": "Rahul Mitra *, Matteo Couplet *, Ruichen Liu ( Boston University ), \nJonathan Ng, \nRuza Markov, \nWill Samosir \n( VARIANT3D ), Megan Hofmann ( Northeastern University ), Edward Chien ( Boston University ) \n* Both authors contributed equally to this research",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811401"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://rahulmitra.xyz/projects/surface_power/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://rahulmitra.xyz/projects/surface_power/"
+    }
+  ]
+}

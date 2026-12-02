@@ -1,0 +1,34 @@
+{
+  "id": "0014",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "GaVS: 3D-Grounded Video Stabilization via Temporally-Consistent Local Reconstruction and Rendering",
+  "authors": "Zinuo You ( ETH Zurich ), Stamatios Georgoulis ( Huawei Research Center ), Anpei Chen ( ETH Zurich and University of Tubingen ), Siyu Tang ( ETH Zurich ), Dengxin Dai ( Huawei Research Center )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730757"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://sinoyou.github.io/gavs/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://sinoyou.github.io/gavs/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://sinoyou.github.io/gavs/"
+    },
+    {
+      "kind": "Paper Data",
+      "url": "https://sinoyou.github.io/gavs/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/sinoyou/GaVS"
+    }
+  ]
+}

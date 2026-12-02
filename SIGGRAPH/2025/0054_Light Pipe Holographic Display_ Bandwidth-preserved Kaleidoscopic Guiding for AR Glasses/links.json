@@ -1,0 +1,22 @@
+{
+  "id": "0054",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Light Pipe Holographic Display: Bandwidth-preserved Kaleidoscopic Guiding for AR Glasses",
+  "authors": "Minseok Chae, \nChun Chen, \nSeung-Woo Nam, Yoonchan Jeong ( Seoul National University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3731429"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://arxiv.org/abs/2507.04374"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://arxiv.org/abs/2507.04374"
+    }
+  ]
+}

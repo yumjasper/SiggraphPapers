@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Splat and Replace: 3D Reconstruction with Repetitive Elements">
+  <link rel="shortcut icon" type="image/svg" href="favicon.svg">
+  <meta name="keywords" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="GNu68NbqJUZfuiEzwKsL3XQUvm4ld16m3Hz1ixNFbJ0" />
+
+  <title>Splat and Replace: 3D Reconstruction with Repetitive Elements</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+  <script src="./static/js/video_comparison.js"></script>
+
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Splat and Replace: <br>3D Reconstruction with Repetitive Elements</h1>
+          <h1 style="font-size:1.5rem"> SIGGRAPH Conference Papers 2025</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://nviolante25.github.io/">Nicolás Violante</a><sup> 1,2</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="https://ameuleman.github.io/">Andreas Meuleman</a><sup> 1,2</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="https://albangauthier.github.io/">Alban Gauthier</a><sup> 1,2</sup></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="https://people.csail.mit.edu/fredo/">Frédo Durand</a><sup>3</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="https://imagine.enpc.fr/~groueixt/">Thibault Groueix</a><sup> 4</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="http://www-sop.inria.fr/members/George.Drettakis/">George Drettakis</a><sup> 1,2</sup>
+            </span>
+          </div>
+          
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Inria</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <span class="author-block"><sup>2</sup>Université Côte d'Azur</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <span class="author-block"><sup>3</sup>MIT</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <span class="author-block"><sup>4</sup>Adobe</span>
+          </div>
+
+          <div class="is-size-5 publication-authors" style="padding-top: 10px;">
+            <sup>1</sup> <a href="https://www.inria.fr/"><img style="width:15%; padding-right: 15px;" src="content/images/inria_logo.svg"> </a>
+            <sup>2</sup> <a href="https://univ-cotedazur.eu/"><img style="width:19%; padding-right: 15px;" src="content/images/uca_logo.svg"> </a>
+            <sup>3</sup> <a href="https://web.mit.edu/"><img style="width:19%; padding-right: 15px;" src="content/images/MIT_logo.png"> </a>
+            <sup>4</sup> <a href="https://research.adobe.com/"><img style="width:17%; padding-right: 15px;" src="content/images/adobe_logo.svg"> </a>
+          </div>
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="splat_and_replace.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="supplemental.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Supplemental</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://gitlab.inria.fr/nviolant/splat-and-replace"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              <span class="link-block">
+                <a href="data.zip" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-database"></i>
+                  </span>
+                  <span>Data (5GB)</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="splat_and_replace_siggraph2025.pptx" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-file-powerpoint"></i>
+                  </span>
+                  <span>Slides</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://www-sop.inria.fr/reves/publis/gdindex.php"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                        <i class="fas fa-align-justify"></i>
+                    </span>
+                    <span>Group Publ. Page</span>
+                </a>
+              </span> 
+              
+            </div>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <a href="https://team.inria.fr/graphdeco/"> <img style="width:30%; padding-right: 15px;" src="content/images/graphdeco_logo.svg"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <div class="columns is-centered">
+          <div class="column content">
+            <video class="video" id="dl3dv1" loop="" playsinline="" autoplay="" muted="" height="100%" onplay="resizeAndPlay(this)">
+              <source src="./content/videos/dl3dv1.mp4" type="video/mp4">
+            </video>
+            <canvas height="0" class="videoMerge" id="dl3dv1Merge"></canvas>
+            <video class="video" id="office" loop="" playsinline="" autoplay="" muted="" height="100%" onplay="resizeAndPlay(this)">
+              <source src="./content/videos/office.mp4" type="video/mp4">
+            </video>
+            <canvas height="0" class="videoMerge" id="officeMerge"></canvas>
+          </div>
+          <div class="column content">
+            <video class="video" id="masena" loop="" playsinline="" autoplay="" muted="" height="100%" onplay="resizeAndPlay(this)">
+              <source src="./content/videos/masena.mp4" type="video/mp4">
+            </video>
+            <canvas height="0" class="videoMerge" id="masenaMerge"></canvas>
+            <video class="video" id="chess" loop="" playsinline="" autoplay="" muted="" height="100%" onplay="resizeAndPlay(this)">
+              <source src="./content/videos/chess.mp4" type="video/mp4">
+            </video>
+            <canvas height="0" class="videoMerge" id="chessMerge"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            We leverage repetitive elements in 3D scenes to improve novel view synthesis. Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) have greatly improved novel view synthesis but renderings of unseen and occluded parts remain low-quality if the training views are not exhaustive enough.
+            Our key observation is that our environment is often full of repetitive elements. 
+            We propose to leverage those repetitions to improve the reconstruction of low-quality parts of the scene due to poor coverage and occlusions. 
+            We propose a method that segments each repeated instance in a 3DGS reconstruction, registers them together, and allows information to be shared among instances. Our method improves the geometry while also accounting for appearance variations across instances.
+            We demonstrate our method on a variety of synthetic and real scenes with typical repetitive elements, leading to a substantial improvement in the quality of novel view synthesis.
+          </p>
+        </div>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Video</h2>
+            <div class="publication-video">
+              <iframe src="https://www.youtube.com/embed/vE0ygHSDBAA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{violante2025splatandreplace,
+  title={Splat and Replace: 3D Reconstruction with Repetitive Elements},
+  author={Violante, Nicolás and Meuleman, Andreas and Gauthier, Alban and Durand, Fredo and Groueix, Thibault and Drettakis, George},
+  journal={SIGGRAPH Conference Papers},
+  year={2025}
+}
+</code></pre>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+      <h2 class="title is-3">Acknowledgments and Funding</h2>
+      <img src="content/images/erc_logo.svg">
+      <p>
+        This work was funded by the European Research Council (ERC) Advanced Grant NERPHYS, number 101141721 <a href="https://project.inria.fr/nerphys/">https://project.inria.fr/nerphys</a>. The authors are grateful to the OPAL infrastructure of the Université Côte d'Azur for providing resources and support, as well as Adobe and NVIDIA for software and hardware donations. 
+        The authors thank the anonymous reviewers for their valuable feedback.
+       </p>
+  </div>
+</section>
+
+
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link"
+         href="splat_and_replace.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://gitlab.inria.fr/nviolant/splat-and-replace" class="external-link" disabled>
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            We thank the authors of <a href="https://nerfies.github.io/">Nerfies</a> that kindly open sourced the template of this website.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="static/js/script.js"></script>
+
+<script>
+    new BeforeAfter({
+        id: '#example1'
+    });
+    new BeforeAfter({
+        id: '#example2'
+    });
+    new BeforeAfter({
+        id: '#example4'
+    });
+    new BeforeAfter({
+        id: '#example5'
+    });
+
+</script>
+
+</body>
+</html>

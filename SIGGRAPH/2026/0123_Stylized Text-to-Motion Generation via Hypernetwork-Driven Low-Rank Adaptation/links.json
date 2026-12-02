@@ -1,0 +1,30 @@
+{
+  "id": "0123",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "Stylized Text-to-Motion Generation via Hypernetwork-Driven Low-Rank Adaptation",
+  "authors": "Junhyuk Jeon *, Seokhyeon Hong *, Junyong Noh ( Visual Media Lab, KAIST ) \n* Equal contribution",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3799902.3811205"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://junhyukjeon.github.io/projects/style-salad/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://junhyukjeon.github.io/projects/style-salad/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://junhyukjeon.github.io/projects/style-salad/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/junhyukjeon/style-salad"
+    }
+  ]
+}

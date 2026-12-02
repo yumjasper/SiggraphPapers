@@ -1,0 +1,14 @@
+{
+  "id": "0069",
+  "conference": "SIGGRAPH",
+  "year": 2025,
+  "title": "Unsupervised Decomposition of 3D Shapes into Expressive and Editable Extruded Profile Primitives",
+  "authors": "Chunyi Sun ( Australian National University ), Junlin Han , Runjia Li ( University of Oxford ), Weijian Deng , \nDylan Campbell, Stephen Gould ( Australian National University )",
+  "index_url": "https://kesen.realtimerendering.com/sig2025.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3721238.3730704"
+    }
+  ]
+}

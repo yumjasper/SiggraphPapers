@@ -1,0 +1,30 @@
+{
+  "id": "0046",
+  "conference": "SIGGRAPH",
+  "year": 2026,
+  "title": "UniVidX: A Unified Multimodal Framework for Versatile Video Generation via Diffusion Priors",
+  "authors": "Houyuan Chen ( MMLab, HKUST ), Hong Li (BUAA), Xianghao Kong ( MMLab, HKUST ), Tianrui Zhu (NJU), Yuwei Guo ( CUHK ), \nWeiqing Xiao \n(NJU), Shaocong Xu (BAAI), Chongjie Ye (FNii, CUHKSZ), Lvmin Zhang ( Stanford University ), Hao Zhao (AIR,THU), Anyi Rao (MMLab, HKUST)",
+  "index_url": "https://kesen.realtimerendering.com/sig2026.html",
+  "links": [
+    {
+      "kind": "ACM DOI",
+      "url": "https://doi.org/10.1145/3811304"
+    },
+    {
+      "kind": "Paper Abstract",
+      "url": "https://houyuanchen111.github.io/UniVidX.github.io/"
+    },
+    {
+      "kind": "Author Preprint",
+      "url": "https://houyuanchen111.github.io/UniVidX.github.io/"
+    },
+    {
+      "kind": "Paper Video",
+      "url": "https://houyuanchen111.github.io/UniVidX.github.io/"
+    },
+    {
+      "kind": "Demo Program or Source Code",
+      "url": "https://github.com/houyuanchen111/UniVidX"
+    }
+  ]
+}

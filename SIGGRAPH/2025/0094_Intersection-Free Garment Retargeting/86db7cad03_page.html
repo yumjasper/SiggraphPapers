@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intersection-free Garment Retargeting</title>
+  <meta name="author" content="Zizhou Huang">
+  <meta name="description"
+    content="Intersection-free Garment Retargeting — SIGGRAPH 2025. A training-free optimization that retargets artist-designed garments onto avatars with extreme body proportions, with a guarantee of no intersections.">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Intersection-free Garment Retargeting">
+  <meta property="og:description"
+    content="A training-free optimization that retargets artist-designed garments onto avatars with extreme body proportions, with a guarantee of no intersections. SIGGRAPH 2025.">
+
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <main id="main" class="wrap">
+    <article class="paper">
+      <a class="backlink" href="../index.html#research">&larr; All research</a>
+
+      <header class="paper__header">
+        <h1 class="paper__title">Intersection-free Garment Retargeting</h1>
+
+        <p class="paper__authors">
+          <a href="https://huangzizhou.github.io/">Zizhou Huang</a><sup>1,2</sup>,
+          <a href="https://www.chrystianoaraujo.com/">Chrystiano Ara&uacute;jo</a><sup>2</sup>,
+          Andrew Kunz<sup>2</sup>,
+          <a href="https://cims.nyu.edu/gcl/denis.html">Denis Zorin</a><sup>1</sup>,
+          <a href="https://cims.nyu.edu/gcl/daniele.html">Daniele Panozzo</a><sup>1</sup>,
+          <a href="https://people.computing.clemson.edu/~vbz/">Victor Zordan</a><sup>2</sup>
+        </p>
+
+        <p class="paper__affiliation">
+          <sup>1</sup>New York University &nbsp;&middot;&nbsp; <sup>2</sup>Roblox
+        </p>
+
+        <p class="paper__venue">SIGGRAPH Conference Papers &rsquo;25</p>
+
+        <div class="chips">
+          <a class="chip" href="../assets/img/research/cloth/paper.pdf">Paper</a>
+          <a class="chip" href="../assets/img/research/cloth/supp.pdf">Supplement</a>
+          <a class="chip" href="../assets/img/research/cloth/video.mp4">Video</a>
+          <a class="chip" href="https://github.com/Huangzizhou/cloth-fit">Code</a>
+          <a class="chip" href="https://doi.org/10.1145/3721238.3730590">ACM DL</a>
+        </div>
+      </header>
+
+      <section>
+        <figure>
+          <img src="../assets/web/research/cloth-teaser.webp" width="1600" height="657"
+            alt="A puffer coat designed on a mannequin, retargeted onto SMPL humans on the left and non-human game avatars on the right">
+          <figcaption>
+            An artist-designed puffer coat, dressed on a human-shaped mannequin, transferred to SMPL
+            humans (left) and non-human characters (right).
+          </figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <figure>
+          <video controls playsinline preload="none"
+            poster="../assets/web/research/cloth-video-poster.webp">
+            <source src="../assets/web/research/cloth-video.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+            <a href="../assets/img/research/cloth/video.mp4">Download the video</a> instead.
+          </video>
+          <figcaption>Paper video (2 minutes).</figcaption>
+        </figure>
+      </section>
+
+      <section class="prose">
+        <h2>Abstract</h2>
+        <p>
+          Retargeting methods deform an existing garment design from one avatar to another, saving
+          the manual effort of redesigning it. Previous work is limited to human bodies with small
+          shape variation, while games and animation are full of characters with proportions that
+          defy human norms. We propose a training-free method that optimizes directly on the garment
+          mesh, combining loss functions that preserve the geometric features of the original design,
+          guarantee intersection-free results, and fit the garment adaptively to the target. The
+          output is a simulation-ready garment model.
+        </p>
+      </section>
+
+      <section>
+        <h2>Results</h2>
+
+        <figure>
+          <div class="carousel" tabindex="0" role="group" aria-label="Results gallery, seven panels">
+            <div class="carousel__item" id="g1">
+              <img src="../assets/web/research/cloth-row-6.webp" width="1800" height="729"
+                alt="Panel showing garment 1 on the mannequin followed by all nine avatars">
+            </div>
+            <div class="carousel__item" id="g2">
+              <img src="../assets/web/research/cloth-row-1.webp" width="1800" height="729"
+                loading="lazy"
+                alt="Panel showing garment 2 on the mannequin followed by all nine avatars">
+            </div>
+            <div class="carousel__item" id="g3">
+              <img src="../assets/web/research/cloth-row-2.webp" width="1800" height="729"
+                loading="lazy"
+                alt="Panel showing garment 3 on the mannequin followed by all nine avatars">
+            </div>
+            <div class="carousel__item" id="g4">
+              <img src="../assets/web/research/cloth-row-3.webp" width="1800" height="729"
+                loading="lazy"
+                alt="Panel showing garment 4 on the mannequin followed by all nine avatars">
+            </div>
+            <div class="carousel__item" id="g5">
+              <img src="../assets/web/research/cloth-row-4.webp" width="1800" height="729"
+                loading="lazy"
+                alt="Panel showing garment 5 on the mannequin followed by all nine avatars">
+            </div>
+            <div class="carousel__item" id="g6">
+              <img src="../assets/web/research/cloth-row-5.webp" width="1800" height="729"
+                loading="lazy"
+                alt="Panel showing garment 6 on the mannequin followed by all nine avatars">
+            </div>
+            <div class="carousel__item" id="gbare">
+              <img src="../assets/web/research/cloth-row-0.webp" width="1800" height="729"
+                loading="lazy"
+                alt="Panel showing the avatars undressed">
+            </div>
+          </div>
+          <div class="carousel__nav">
+            <a href="#g1">1</a>
+            <a href="#g2">2</a>
+            <a href="#g3">3</a>
+            <a href="#g4">4</a>
+            <a href="#g5">5</a>
+            <a href="#g6">6</a>
+            <a href="#gbare">Bare</a>
+            <span class="carousel__hint">Each panel: one garment on all nine avatars</span>
+          </div>
+          <figcaption>
+            Every garment designed on the mannequin (first cell of each panel) dressed onto nine
+            avatars. The last panel shows the avatars undressed.
+          </figcaption>
+        </figure>
+
+        <p class="subhead">SMPL human models</p>
+        <figure>
+          <div class="carousel carousel--auto" tabindex="0" role="group" aria-label="SMPL results, five panels">
+            <div class="carousel__item" id="s0">
+              <img src="../assets/web/research/cloth-human-0.webp" width="800" height="1285"
+                loading="lazy" alt="Four garments as designed on the source mannequin">
+            </div>
+            <div class="carousel__item" id="s1">
+              <img src="../assets/web/research/cloth-human-1.webp" width="800" height="891"
+                loading="lazy" alt="The four garments retargeted onto a muscular SMPL body">
+            </div>
+            <div class="carousel__item" id="s2">
+              <img src="../assets/web/research/cloth-human-2.webp" width="800" height="933"
+                loading="lazy" alt="The four garments retargeted onto a slim SMPL body">
+            </div>
+            <div class="carousel__item" id="s3">
+              <img src="../assets/web/research/cloth-human-3.webp" width="800" height="968"
+                loading="lazy" alt="The four garments retargeted onto a heavier SMPL body">
+            </div>
+            <div class="carousel__item" id="s4">
+              <img src="../assets/web/research/cloth-human-4.webp" width="800" height="1068"
+                loading="lazy" alt="The four garments retargeted onto a fourth SMPL body">
+            </div>
+          </div>
+          <div class="carousel__nav">
+            <a href="#s0">Source</a>
+            <a href="#s1">1</a>
+            <a href="#s2">2</a>
+            <a href="#s3">3</a>
+            <a href="#s4">4</a>
+            <span class="carousel__hint">Swipe or scroll sideways for the other bodies</span>
+          </div>
+          <figcaption>
+            The same garments retargeted onto SMPL human models [Loper et al. 2015]. Each panel
+            shows the undressed body alongside the four fitted garments.
+          </figcaption>
+        </figure>
+
+      </section>
+
+      <section>
+        <h2>Method</h2>
+
+        <figure>
+          <img src="../assets/web/research/cloth-pipeline.webp" width="1600" height="368"
+            loading="lazy"
+            alt="Pipeline: project the target avatar to its skeleton, inflate it inside the garment, then shrink the garment to fit">
+        </figure>
+
+        <div class="prose">
+          <p>
+            Both avatars are triangular meshes with an animation skeleton. We assume no surface
+            correspondence between them, which is what lets the method handle proportions and
+            topology far from the mannequin's.
+          </p>
+          <p>
+            <strong>1. Initialize.</strong> Rather than deform the garment onto the avatar, we shrink
+            the avatar onto its own skeleton and map that skeleton to the source, so every limb
+            starts inside the correct sleeve.
+          </p>
+          <p>
+            <strong>2. Inflate.</strong> An augmented-Lagrangian term drives the avatar back to its
+            true shape while the garment deforms around it, never intersecting.
+          </p>
+          <p>
+            <strong>3. Fit.</strong> With the avatar fixed and converted to a signed distance field,
+            the garment alone is pulled onto the body until convergence.
+          </p>
+          <p>
+            Four objectives run throughout: a contact barrier from
+            <a href="https://ipc-sim.github.io/">IPC</a> that keeps every primitive pair at positive
+            distance, a surface term that preserves local shape, a positional term defined relative
+            to the skeleton bones, and a boundary-curve term that holds the curvature and torsion of
+            each hem and cuff.
+          </p>
+        </div>
+
+      </section>
+
+      <section class="prose">
+        <h2>Citation</h2>
+        <pre class="citation">@inproceedings{10.1145/3721238.3730590,
+  author    = {Huang, Zizhou and Ara\'{u}jo, Chrystiano and Kunz, Andrew
+               and Zorin, Denis and Panozzo, Daniele and Zordan, Victor},
+  title     = {Intersection-Free Garment Retargeting},
+  booktitle = {Special Interest Group on Computer Graphics and Interactive
+               Techniques Conference Conference Papers (SIGGRAPH Conference
+               Papers '25)},
+  year      = {2025},
+  isbn      = {979-8-4007-1540-2},
+  numpages  = {11},
+  location  = {Vancouver, BC, Canada},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3721238.3730590},
+  url       = {https://doi.org/10.1145/3721238.3730590}
+}</pre>
+      </section>
+
+    </article>
+  </main>
+</body>
+
+</html>
