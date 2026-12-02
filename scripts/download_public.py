@@ -174,7 +174,7 @@ def main():
             except Exception as e:
                 record({'url': u, 'status': 'official_page_failed', 'reason': str(e)[:250]})
         browser.close()
-(DATA / 'papers.json').write_text(json.dumps(papers, ensure_ascii=False, indent=2), encoding='utf-8')
+    (DATA / 'papers.json').write_text(json.dumps(papers, ensure_ascii=False, indent=2), encoding='utf-8')
     (DATA / 'sources.json').write_text(json.dumps(sources, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'DOWNLOADING {len(papers)} indexed papers', flush=True)
     total = 0
@@ -184,7 +184,7 @@ def main():
             if n % 20 == 0:
                 print(f'PROGRESS {n}/{len(papers)}, files={total}', flush=True)
     summary = {'indexed_papers': len(papers), 'successful_file_links': total, 'status': 'finished_public_index_pass', 'all_conference_materials_downloaded': False, 'limitations': ['Third-party index is not an official exhaustive inventory', 'SIGGRAPH Asia 2026 index may be incomplete', 'Code hosting and streaming videos are links only', 'Files over 1 GiB and downloads over 180 seconds skipped', 'Courses, Art Papers, Posters and other programs not exhaustively crawled', 'No authentication, payment or access-control bypass']}
-(DATA / 'summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding='utf-8')
+    (DATA / 'summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps(summary, ensure_ascii=False), flush=True)
 
 if __name__ == '__main__':

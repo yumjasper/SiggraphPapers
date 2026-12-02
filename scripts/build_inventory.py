@@ -19,7 +19,7 @@ def get_edition(args):
     try:
         r = requests.get(url, timeout=40)
         r.raise_for_status()
-(DATA / 'indexes' / f'{conf}_{year}_sessions.html').write_bytes(r.content)
+        (DATA / 'indexes' / f'{conf}_{year}_sessions.html').write_bytes(r.content)
         s = BeautifulSoup(r.content, 'html.parser')
         for a in s.select('a.conference-paper-title'):
             title = ''.join(str(x) for x in a.contents if isinstance(x, str)).strip()
@@ -33,7 +33,7 @@ def get_edition(args):
     return result
 
 def main():
-downloaded_index = json.loads((DATA / 'papers.json').read_text(encoding='utf-8'))
+    downloaded_index = json.loads((DATA / 'papers.json').read_text(encoding='utf-8'))
     editions = [('SIGGRAPH', y) for y in (2024, 2025, 2026)] + [('SIGGRAPH_Asia', y) for y in (2024, 2025, 2026)]
     with ThreadPoolExecutor(max_workers=6) as pool:
         inventory = list(pool.map(get_edition, editions))
@@ -56,7 +56,7 @@ downloaded_index = json.loads((DATA / 'papers.json').read_text(encoding='utf-8')
         for paper in edition['papers']:
             rows.append(f"- [{paper['title']}]({paper['doi_url']})，会话：{paper['session']}，公开索引匹配：{paper['public_index_match'] or '待补齐'}")
         rows.append('')
-(DATA / 'inventory.json').write_text(json.dumps(inventory, ensure_ascii=False, indent=2), encoding='utf-8')
+    (DATA / 'inventory.json').write_text(json.dumps(inventory, ensure_ascii=False, indent=2), encoding='utf-8')
     (DATA / 'ARCHIVE_STATUS.md').write_text('\n'.join(rows), encoding='utf-8')
     print('\n'.join(rows[:15]))
 

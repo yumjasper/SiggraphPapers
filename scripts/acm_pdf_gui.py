@@ -142,7 +142,7 @@ class App:
         opt.columnconfigure(1, weight=1)
 
         ttk.Label(opt, text="保存到").grid(row=0, column=0, sticky="w", padx=(0, 6))
-self.outdir = tk.StringVar(value=str(OUTPUT))
+        self.outdir = tk.StringVar(value=str(OUTPUT))
         ttk.Entry(opt, textvariable=self.outdir).grid(row=0, column=1, sticky="ew")
         ttk.Button(opt, text="浏览…", width=8, command=self._pick_dir).grid(row=0, column=2, padx=(6, 0))
 
@@ -217,12 +217,12 @@ self.outdir = tk.StringVar(value=str(OUTPUT))
         self.log.configure(state="disabled")
 
     def _pick_dir(self) -> None:
-d = filedialog.askdirectory(initialdir=self.outdir.get() or str(OUTPUT))
+        d = filedialog.askdirectory(initialdir=self.outdir.get() or str(OUTPUT))
         if d:
             self.outdir.set(d)
 
     def _open_dir(self) -> None:
-d = Path(self.outdir.get() or str(OUTPUT))
+        d = Path(self.outdir.get() or str(OUTPUT))
         if not d.exists():
             messagebox.showwarning("提示", f"目录不存在：\n{d}")
             return
@@ -250,7 +250,7 @@ d = Path(self.outdir.get() or str(OUTPUT))
         if not targets:
             messagebox.showwarning("缺少输入", "请先粘贴论文链接或 DOI。")
             return
-outdir = Path(self.outdir.get().strip() or str(OUTPUT))
+        outdir = Path(self.outdir.get().strip() or str(OUTPUT))
         try:
             outdir.mkdir(parents=True, exist_ok=True)
         except Exception as e:
@@ -397,7 +397,7 @@ def main() -> int:
     if "--selftest" in sys.argv:
         i = sys.argv.index("--selftest")
         url = sys.argv[i + 1] if len(sys.argv) > i + 1 else "10.1145/3799902.3811105"
-tmp = ROOT / "_tmp_gui_selftest"
+        tmp = ROOT / "_tmp_gui_selftest"
         root.withdraw()
         app.urls.insert("1.0", url)
         app.outdir.set(str(tmp))
