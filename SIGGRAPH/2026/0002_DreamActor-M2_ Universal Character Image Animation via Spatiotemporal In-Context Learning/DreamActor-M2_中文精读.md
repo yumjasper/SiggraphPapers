@@ -4,7 +4,9 @@
 > 作者：Mingshuang Luo（字节跳动智能创作 / 中科院计算所）、Shuang Liang、Zhengkun Rong、Yuxuan Luo（Project Lead）、Tianshu Hu（字节跳动，通讯）、Ruibing Hou（中科院计算所，通讯）、Hong Chang（中科院计算所 / 国科大）、Yong Li（东南大学）、Yuan Zhang、Mingyuan Gao（字节跳动）
 > arXiv: 2601.21716（2026-01-29）　DOI: 10.1145/3799902.3811114
 > 项目页: https://grisoon.github.io/DreamActor-M2/
-> 本地材料：[原文 PDF](C:/Users/jasperyin/Documents/SiggraphPapers/SIGGRAPH/2026/0002_DreamActor-M2_%20Universal%20Character%20Image%20Animation%20via%20Spatiotemporal%20In-Context%20Learning/bcb18ae0a5_2601.21716.pdf)、[links.json](C:/Users/jasperyin/Documents/SiggraphPapers/SIGGRAPH/2026/0002_DreamActor-M2_%20Universal%20Character%20Image%20Animation%20via%20Spatiotemporal%20In-Context%20Learning/links.json)
+> 中文全文翻译：[DreamActor-M2_中文翻译.md](DreamActor-M2_中文翻译.md)
+> 原文链接：[arXiv:2601.21716](https://arxiv.org/abs/2601.21716)、[ACM DOI](https://doi.org/10.1145/3799902.3811114)
+> 本地材料：[links.json](links.json)、论文配图见 `assets/` 目录
 
 ---
 
@@ -49,24 +51,29 @@ pose estimator（如 SMPL 拟合、全身姿态估计）在以人为中心的复
 
 ### 3.1 基座与预备
 
-基于 LDM 框架，VAE 编码 z = ξ(I)，标准去噪目标：
+基于 LDM 框架，VAE 编码 $\mathbf{z}=\xi(I)$，标准去噪目标（Eq. 1）：
 
-```
-L = E_{z_t, c, ϵ, t} [ ‖ ϵ − ϵ_θ(z_t, c, t) ‖² ]
-```
+$$
+\mathcal{L}=\mathbb{E}_{\mathbf{z}_t,c,\epsilon,t}\left[\left\|\epsilon-\epsilon_{\theta}(\mathbf{z}_t,c,t)\right\|_{2}^{2}\right]
+$$
 
 backbone 选 Seedance 1.0（MMDiT 架构，原生支持多模态、多任务视频生成）。这是关键选择：基座的多模态条件能力被直接复用，而不是外挂控制模块。
 
 ### 3.2 核心：时空 in-context 注入
 
-构造统一输入序列 C ∈ R^{T×H×2W×3}：
+构造统一输入序列 $\mathbf{C}\in\mathbb{R}^{T\times H\times 2W\times 3}$（Eq. 2）：
 
-```
-C[t] = I_ref ⊕ D[t],   t = 0
-C[t] = 0     ⊕ D[t],   t > 0
-```
+$$
+\mathbf{C}[t]=
+\begin{cases}
+I_{\mathrm{ref}}\oplus\mathbf{D}[t], & t=0,\\
+\mathbf{0}\oplus\mathbf{D}[t], & t>0.
+\end{cases}
+$$
 
-⊕ 表示沿宽度轴的空间拼接，0 是与 I_ref 同尺寸的零图像。
+其中 $\oplus$ 表示沿宽度轴的空间拼接，$\mathbf{0}$ 是与 $I_{\mathrm{ref}}$ 同尺寸的零图像。
+
+![方法总览：时空上下文注入与两条训练路径](assets/fig2-overview.png)
 
 - 第一帧做成"混合锚点"：左半是参考身份，右半是第一帧运动信号。这同时提供了身份锚定与运动起点。
 - 后续帧左半是空白，只保留运动信号，避免身份信息在时序上反复强化导致 copy 现象。
@@ -101,11 +108,12 @@ LoRA 微调：
 
 数据合成：
 
-```
-V_o = M_pose(P_src, I_o)
-```
+$$
+\mathbf{V}_o=\mathcal{M}_{\mathrm{pose}}\left(\mathbf{P}_{\mathrm{src}},I_o\right)
+\tag{3}
+$$
 
-以驱动视频 V_src 的 pose 序列 P_src 与一张参考图 I_o 输入已训好的 pose-based 模型，得到保持 V_src 运动动态但换上 I_o 身份的合成视频 V_o，构成伪配对样本 (V_src, V_o)。
+以驱动视频 $\mathbf{V}_{\mathrm{src}}$ 的姿态序列 $\mathbf{P}_{\mathrm{src}}$ 与参考图 $I_o$ 输入已训好的 pose-based 模型，得到保持 $\mathbf{V}_{\mathrm{src}}$ 运动动态但换上 $I_o$ 身份的合成视频 $\mathbf{V}_o$，构成伪配对样本 $(\mathbf{V}_{\mathrm{src}},\mathbf{V}_o)$。
 
 质量过滤双阶段：
 
