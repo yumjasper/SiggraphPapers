@@ -18,3 +18,6 @@ desktop.ini
 .DS_Store
 .idea/
 .vscode/
+# 超大安装包（>100MB，超过 GitHub 单文件上限）与提取临时文本
+*.exe
+*_supp_text.txt

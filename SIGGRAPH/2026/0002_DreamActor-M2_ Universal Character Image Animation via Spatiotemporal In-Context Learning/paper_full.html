@@ -1,0 +1,919 @@
+﻿<!DOCTYPE html><html lang="en">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning</title>
+<!--Generated on Tue Jul 28 12:09:23 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<!--Document created on July 28, 2026.-->
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="stylesheet" href="/static/browse/0.3.4/css/arxiv-html-papers-20260131.css" type="text/css">
+<script src="/static/browse/0.3.4/js/arxiv-html-papers-20260131.js"></script>
+<script>
+  // Restore the saved color scheme preference, or
+  // enact the browser preference if "automatic", 
+  // without expecting DOM load to have completed.
+  //
+  // Also restore any saved readingmode and ToC display preferences.
+  function initializeReadingPreferences() {
+    let saved_theme = localStorage.getItem("ar5iv_theme") || "automatic";
+    if (saved_theme === "automatic") {
+      if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        saved_theme = "dark";
+      }
+    }
+    if (saved_theme == "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    } else {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+
+    const tocDisplay = localStorage.getItem('arxiv_html_paper_toc_display');
+    if (tocDisplay) {
+      document.documentElement.setAttribute("data-toc-display", tocDisplay);
+    }
+    const readingMode = localStorage.getItem('arxiv_html_paper_reading_mode');
+    if (readingMode) {
+      document.documentElement.setAttribute("data-reading-mode", readingMode);
+    }
+  }
+  // Run as soon as JS starts, to minimize repainting
+  initializeReadingPreferences();
+</script>
+<link rel="apple-touch-icon" sizes="180x180"
+  href="/static/browse/0.3.4/images/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32"
+  href="/static/browse/0.3.4/images/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16"
+  href="/static/browse/0.3.4/images/icons/favicon-16x16.png">
+<link rel="manifest" href="/static/browse/0.3.4/images/icons/site.webmanifest">
+<link rel="mask-icon" href="/static/browse/0.3.4/images/icons/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="stylesheet" type="text/css" media="screen" href="https://use.typekit.net/utz6mli.css"><link rel="stylesheet" href="https://static.arxiv.org/static/design-system/latest/design-system-components.css">
+<link rel="stylesheet" href="https://static.arxiv.org/static/design-system/latest/fonts.css"><style>
+  /* Reading mode hides the chrome and the empty .arxiv-html-header marker: the pinned JS reads
+     the marker's display to know which way to toggle. The marker draws no box. */
+  .arxiv-html-header { display: contents; }
+  html[data-reading-mode="enabled"] :is(.arxiv-html-site-chrome, .arxiv-html-header, .ds-site-footer) { display: none; }
+  /* The paper controls' icons are blocks, so they sit centred (the pinned JS shows the theme
+     icon by making its span a block). */
+  .arxiv-html-site-chrome .ds-site-header-tools svg { display: block; width: 18px; height: 18px; flex-shrink: 0; fill: currentColor; }
+  /* ar5iv dims every image in dark mode and puts it on a white wash, for paper figures;
+     arXiv's own render as they are (the logo on the bar, the funder logos on their white
+     chips). Important: ar5iv's dark rules are unlayered, as specific as
+     :root:not([data-theme]) img:not(.ltx_no_dark_filter). */
+  :is(.ds-site-header, .ds-site-footer) img { filter: none !important; }
+  .ds-site-header img { background-color: transparent !important; }
+
+  /* Wide (the theme's 1280px): the theme lays the body out as a grid whose full-width top rows
+     were the band's and its sticky reader bar's. The band takes the first and scrolls away; the
+     header, the paper's bar (no site navigation, the paper's controls), takes the second and
+     stays in view, the one sticky bar, with the anchor clearance that requires (DESIGN-POLICIES).
+     The controls show their names. */
+  @media (min-width: 1280px) {
+    html { scroll-padding-top: 80px; }
+    .arxiv-html-site-chrome { display: contents; }
+    .arxiv-html-site-chrome > #ds-announcement { grid-area: announce; }
+    .arxiv-html-site-chrome > .ds-site-header { grid-area: header; position: sticky; top: 0; z-index: 3; }
+    .arxiv-html-site-chrome .tool-icon { display: none; }
+  }
+  /* Narrow: the header scrolls away, and the controls show icons (names kept for screen
+     readers; Why HTML? goes). The theme's contents panel is fixed below where its old sticky
+     bar was, and hidden only once the reader has closed it, so until then it is an invisible box
+     over the header and the paper: it shows only while open, under the chrome, in its place in
+     the page. The paper's footer (build logs, reporting instructions) keeps the text's side
+     inset; the theme gives it none, so it met the screen edges. */
+  @media (max-width: 1279px) {
+    .arxiv-html-site-chrome .tool-wide { display: none; }
+    .arxiv-html-site-chrome .tool-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    html:not([data-toc-display="block"]) .ltx_page_navbar { display: none; }
+    .ltx_page_navbar { position: absolute; top: auto; }
+    .arxiv-html-footer { padding-inline: 1rem; }
+  }
+</style></head>
+<body>
+<a href="#infobox" class="ds-skip-link">Skip to main content</a>
+<dialog id="modal-form" aria-labelledby="modal-title" closedby="any">
+  <form id="modal-form-content" method="dialog" enctype="multipart/form-data">
+    <header class="modal-header">
+      <h5 id="modal-title" class="modal-title">Report GitHub Issue</h5>
+      <button type="submit" formnovalidate class="modal-close" aria-label="Close">×</button>
+    </header>
+
+    <div class="modal-body">
+      <label for="form_title">Title:</label>
+      <input class="form-control" id="form_title" name="form_title" required placeholder="Enter title">
+
+      <p id="selectedTextModalDescription" hidden>Content selection saved. Describe the issue below:</p>
+
+      <label for="description">Description:</label>
+      <textarea class="form-control" id="description" name="description" required maxlength="500"
+        placeholder="500 characters maximum"></textarea>
+    </div>
+
+    <footer class="modal-footer">
+      <button type="submit" value="internal-report" class="sr-only modal-submit">Submit without GitHub</button>
+      <button type="submit" value="github-report" class="modal-submit">Submit in GitHub</button>
+    </footer>
+  </form>
+</dialog><div class="arxiv-html-site-chrome">
+<div id="ds-announcement"></div>
+<script src="https://static.arxiv.org/static/design-system/latest/chrome/banner.js" defer></script>
+<script src="https://static.arxiv.org/static/design-system/latest/chrome/header.js" defer></script>
+<header class="ds-site-header ">
+  <a aria-hidden="true" tabindex="-1" href="https://arxiv.org/IgnoreMe" class="is-sr-only"></a>
+  <a href="https://arxiv.org/" class="ds-site-header-logo" aria-label="archive home">
+    <img src="https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg" alt="archive">
+  </a>
+  <button type="button" id="ds-nav-toggle" class="ds-site-header-nav-toggle"
+    aria-label="Open menu" aria-controls="ds-site-header-nav" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+<div class="ds-site-header-tools">    <a class="tool-wide" href="https://info.arxiv.org/about/accessible_HTML.html" target="_blank" rel="noopener">Why HTML?</a>
+    <button type="button" onclick="showModalForm();" title="Report an issue">
+      <svg class="tool-icon" aria-hidden="true" focusable="false" viewBox="0 0 640 640"><path d="M224 160C224 107 267 64 320 64C373 64 416 107 416 160L416 163.6C416 179.3 403.3 192 387.6 192L252.5 192C236.8 192 224.1 179.3 224.1 163.6L224.1 160zM569.6 172.8C580.2 186.9 577.3 207 563.2 217.6L465.4 290.9C470.7 299.8 474.7 309.6 477.2 320L576 320C593.7 320 608 334.3 608 352C608 369.7 593.7 384 576 384L480 384L480 416C480 418.6 479.9 421.3 479.8 423.9L563.2 486.4C577.3 497 580.2 517.1 569.6 531.2C559 545.3 538.9 548.2 524.8 537.6L461.7 490.3C438.5 534.5 395.2 566.5 344 574.2L344 344C344 330.7 333.3 320 320 320C306.7 320 296 330.7 296 344L296 574.2C244.8 566.5 201.5 534.5 178.3 490.3L115.2 537.6C101.1 548.2 81 545.3 70.4 531.2C59.8 517.1 62.7 497 76.8 486.4L160.2 423.9C160.1 421.3 160 418.7 160 416L160 384L64 384C46.3 384 32 369.7 32 352C32 334.3 46.3 320 64 320L162.8 320C165.3 309.6 169.3 299.8 174.6 290.9L76.8 217.6C62.7 207 59.8 186.9 70.4 172.8C81 158.7 101.1 155.8 115.2 166.4L224 248C236.3 242.9 249.8 240 264 240L376 240C390.2 240 403.7 242.8 416 248L524.8 166.4C538.9 155.8 559 158.7 569.6 172.8z" /></svg><span class="tool-label">Report Issue</span>
+    </button>    <a href="/abs/2601.21716v1" title="Back to abstract page">
+      <svg class="tool-icon" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-128-128c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 192 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l210.7 0-73.4 73.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l128-128zM160 96c17.7 0 32-14.3 32-32s-14.3-32-32-32L96 32C43 32 0 75 0 128L0 384c0 53 43 96 96 96l64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0c-17.7 0-32-14.3-32-32l0-256c0-17.7 14.3-32 32-32l64 0z"></path></svg><span class="tool-label">Back to Abstract</span>
+    </a>
+    <a href="/pdf/2601.21716v1" target="_blank" title="Download PDF">
+      <svg class="tool-icon" aria-hidden="true" focusable="false" viewBox="0 0 576 542"><path d="M208 48L96 48c-8.8 0-16 7.2-16 16l0 384c0 8.8 7.2 16 16 16l80 0 0 48-80 0c-35.3 0-64-28.7-64-64L32 64C32 28.7 60.7 0 96 0L229.5 0c17 0 33.3 6.7 45.3 18.7L397.3 141.3c12 12 18.7 28.3 18.7 45.3l0 149.5-48 0 0-128-88 0c-39.8 0-72-32.2-72-72l0-88zM348.1 160L256 67.9 256 136c0 13.3 10.7 24 24 24l68.1 0zM240 380l32 0c33.1 0 60 26.9 60 60s-26.9 60-60 60l-12 0 0 28c0 11-9 20-20 20s-20-9-20-20l0-128c0-11 9-20 20-20zm32 80c11 0 20-9 20-20s-9-20-20-20l-12 0 0 40 12 0zm96-80l32 0c28.7 0 52 23.3 52 52l0 64c0 28.7-23.3 52-52 52l-32 0c-11 0-20-9-20-20l0-128c0-11 9-20 20-20zm32 128c6.6 0 12-5.4 12-12l0-64c0-6.6-5.4-12-12-12l-12 0 0 88 12 0zm76-108c0-11 9-20 20-20l48 0c11 0 20 9 20 20s-9 20-20 20l-28 0 0 24 28 0c11 0 20 9 20 20s-9 20-20 20l-28 0 0 44c0 11-9 20-20 20s-20-9-20-20l0-128z" /></svg><span class="tool-label">Download PDF</span>
+    </a>    <button type="button" onclick="toggleNavTOC();" title="Toggle navigation">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 512 512"><path d="M40 48C26.7 48 16 58.7 16 72v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V72c0-13.3-10.7-24-24-24H40zM192 64c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zM16 232v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V232c0-13.3-10.7-24-24-24H40c-13.3 0-24 10.7-24 24zM40 368c-13.3 0-24 10.7-24 24v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V392c0-13.3-10.7-24-24-24H40z"></path></svg><span class="is-sr-only">Contents</span>
+    </button>
+    <button type="button" onclick="toggleReadingMode();" title="Hide the header and footer">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 448 512"><path d="M32 32C14.3 32 0 46.3 0 64l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 32zM64 352c0-17.7-14.3-32-32-32S0 334.3 0 352l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 32c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM448 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c17.7 0 32-14.3 32-32l0-96z" /></svg><span class="is-sr-only">Reading mode</span>
+    </button>
+    <button type="button" class="color-tog" onclick="toggleColorScheme();" title="Toggle dark/light mode">
+      <span class="automatic-tog"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9h-1.9M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69m-9.15 3.96h2.3L12 9l-1.15 3.65Z"></path></svg></span><span class="light-tog"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69Z"></path></svg></span><span class="dark-tog"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12c0-2.42-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69Z"></path></svg></span><span class="is-sr-only">Colour theme</span>
+    </button></div></header>
+<span class="arxiv-html-header"></span>
+</div><nav class="ltx_page_navbar">
+<nav class="ltx_TOC">
+<ol class="ltx_toclist">
+<li class="ltx_tocentry ltx_tocentry_abstract"><a href="#abstract1" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title">Abstract</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S1" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">1 </span>Introduction</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S2" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">2 </span>Related Work</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section">
+<a href="#S3" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3 </span>Approach</span></a>
+<ol class="ltx_toclist ltx_toclist_section">
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S3.SS1" title="In 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3.1 </span>Preliminary</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S3.SS2" title="In 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3.2 </span>Motion Injection via In-Context Learning</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S3.SS3" title="In 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3.3 </span>Pose-Based DreamActor-M2</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S3.SS4" title="In 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3.4 </span>End-to-End Training Paradigm</span></a></li>
+</ol>
+</li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S4" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4 </span><span class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span class="ltx_text ltx_font_upright">Bench</span></span></span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section">
+<a href="#S5" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5 </span>Experiments</span></a>
+<ol class="ltx_toclist ltx_toclist_section">
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S5.SS1" title="In 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5.1 </span>Implementations</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S5.SS2" title="In 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5.2 </span>Quantitative Comparison</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S5.SS3" title="In 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5.3 </span>Qualitative Results</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsection"><a href="#S5.SS4" title="In 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5.4 </span>Ablation Study</span></a></li>
+</ol>
+</li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S6" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">6 </span>Conclusion</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S7" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">7 </span>Limitations and Future Works</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S8" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">8 </span>Ethics considerations</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_bibliography"><a href="#bib" title="In DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_title">References</span></a></li>
+</ol></nav>
+</nav>
+<div class="ltx_page_main">
+<div id="infobox" class="infobox">
+  <a id="license-tr" href="https://info.arxiv.org/help/license/index.html#licenses-available">
+    License: CC BY-NC-SA 4.0
+  </a>
+  <div id="watermark-tr">
+arXiv:2601.21716v1 [cs.CV] 29 Jan 2026</div>
+</div><div class="ltx_page_content">
+<article class="ltx_document ltx_authors_1line">
+<div id="p1" class="ltx_para">
+<p id="p1.1" class="ltx_p">1]ByteDance Intelligent Creation 
+<br class="ltx_break">
+2]Key Lab of Intell. Info. Process., ICT, CAS 
+<br class="ltx_break">
+3]University of Chinese Academy of Sciences 
+<br class="ltx_break">
+4]Southeast University
+<span id="p1.1.1" class="ltx_ERROR undefined">\contribution</span>[*]Equal Contribution
+<span id="p1.1.2" class="ltx_ERROR undefined">\contribution</span>[†]Project Lead
+<span id="p1.1.3" class="ltx_ERROR undefined">\contribution</span>[§]Corresponding Authors</p>
+</div>
+<h1 class="ltx_title ltx_title_document" lang="en">DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning</h1>
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Mingshuang Luo
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Shuang Liang
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Zhengkun Rong
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Yuxuan Luo
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Tianshu Hu
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Ruibing Hou
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Hong Chang
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Yong Li
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Yuan Zhang
+</span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname" lang="en">Mingyuan Gao
+</span><span class="ltx_author_notes">
+<span class="ltx_contact ltx_role_affiliation" lang="en">[
+</span>
+<span class="ltx_contact ltx_role_affiliation" lang="en">[
+</span>
+<span class="ltx_contact ltx_role_affiliation" lang="en">[
+</span>
+<span class="ltx_contact ltx_role_affiliation" lang="en">[
+</span>
+<span class="ltx_contact ltx_role_email" lang="en"><a href="2601.21716v1/mailto:tianshu.hu@bytedance.com">tianshu.hu@bytedance.com</a>
+</span>
+<span class="ltx_contact ltx_role_email" lang="en"><a href="2601.21716v1/mailto:houruibing@ict.ac.cn">houruibing@ict.ac.cn</a>
+</span></span></span>
+</div>
+<div class="ltx_dates">(<span id="id1.id1" class="ltx_text" lang="en">July 28, 2026</span>)</div>
+
+<div id="abstract1" class="ltx_abstract">
+<h6 class="ltx_title ltx_title_abstract">Abstract</h6>
+<p class="ltx_p">Character image animation aims to synthesize high-fidelity videos by transferring motion from a driving sequence to a static reference image.
+Despite recent advancements, existing methods suffer from two fundamental challenges:
+(1) suboptimal motion injection strategies that lead to a trade-off between identity preservation and motion consistency, manifesting as a "see-saw", and
+(2) an over-reliance on explicit pose priors (e.g., skeletons), which inadequately capture intricate dynamics and hinder generalization to arbitrary, non-humanoid characters.
+To address these challenges, we present <span class="ltx_text ltx_font_bold">DreamActor-M2</span>, a universal animation framework that reimagines motion conditioning as an <span class="ltx_text ltx_font_italic">in-context</span> learning problem.
+Our approach follows a two-stage paradigm. First, we bridge the input modality gap by fusing reference appearance and motion cues into a unified latent space, enabling the model to jointly reason about spatial identity and temporal dynamics by leveraging the generative prior of foundational models.
+Second, we introduce a self-bootstrapped data synthesis pipeline that curates pseudo cross-identity training pairs, facilitating a seamless transition from pose-dependent control to direct, end-to-end RGB-driven animation.
+This strategy significantly enhances generalization across diverse characters and motion scenarios.
+To facilitate comprehensive evaluation, we further introduce <span class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span class="ltx_text ltx_font_upright">Bench</span></span>, a versatile benchmark encompassing a wide spectrum of characters types and motion scenarios.
+Extensive experiments demonstrate that DreamActor-M2 achieves state-of-the-art performance, delivering superior visual fidelity and robust cross-domain generalization.</p>
+</div>
+<div id="p2" class="ltx_para">
+<span id="p2.1" class="ltx_ERROR undefined">\correspondence</span>
+<p id="p2.2" class="ltx_p">, <span id="p2.2.1" class="ltx_ERROR undefined">\checkdata</span>[Project Page]<a href="https://grisoon.github.io/DreamActor-M2/" title="" class="ltx_ref ltx_url ltx_font_typewriter">https://grisoon.github.io/DreamActor-M2/</a></p>
+</div>
+<figure id="S0.F1" class="ltx_figure" lang="en"><img src="2601.21716v1/images/fig1-teaser.png" id="S0.F1.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="598" height="480" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S0.F1.5.2.1" class="ltx_text" style="font-size:90%;">Figure 1</span>: </span><span id="S0.F1.2.1" class="ltx_text" style="font-size:90%;">The proposed <span id="S0.F1.2.1.1" class="ltx_text ltx_font_bold">DreamActor-M2</span> exhibits strong generalization capability, producing diverse animations while preserving consistent character appearance. The arrow <math id="S0.F1.2.1.m1" class="ltx_Math" alttext="\xrightarrow{}" display="inline" intent=":literal"><semantics><mover accent="true"><mo>→</mo><mi></mi></mover><annotation encoding="application/x-tex">\xrightarrow{}</annotation></semantics></math> denotes the transfer of character motion from the driving video to the character depicted in the reference image.</span></figcaption>
+</figure>
+<section id="S1" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">1 </span>Introduction</h2>
+
+<div id="S1.p1" class="ltx_para">
+<p id="S1.p1.1" class="ltx_p">Character image animation <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">hu2023animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wang2025unianimate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2024animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2025animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">luo2025dreamactor</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">gan2025humandit</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2024mimicmotion</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">cheng2025wan</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">chang2023magicpose</span>]</cite> aims to synthesize high-fidelity videos by transferring motion from a driving sequence to a static reference image, a task with vast potential in digital entertainment.
+While recent foundational video diffusion models <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">blattmann2023stable</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">yang2024cogvideox</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wan2025wan</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">seawead2025seaweed</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">gao2025seedance</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">seedance2025seedance15pronative</span>]</cite> provide powerful generative priors, effectively adapting them for animation without compromising their intrinsic generative capabilities remains a challenge.
+Moreover, concurrently achieving robust identity preservation,accurate motion fidelity, and strong cross-domain generalization still pose a major challenge for existing frameworks.</p>
+</div>
+<div id="S1.p2" class="ltx_para">
+<p id="S1.p2.1" class="ltx_p">These limitations primarily stem from two fundamental drawbacks. First, prevailing motion injection strategies exhibit an inherent trade-off between identity preservation and motion consistency. Specifically, pose-aligned channel-wise injection methods <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">hu2023animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wang2025unianimate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2024mimicmotion</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">lidispose</span>]</cite> frequently suffer from "shape leakage", whereby the structural priors embedded in the driving signal distort the reference identity. Conversely, cross-attention based methods <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">ding2025mtvcrafter</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2024animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2025animate</span>]</cite> often overly compress motion representations, resulting in the loss of fine-grained temporal dynamics and degraded motion coherence. This "see-saw" effect prevents existing frameworks from simultaneously achieving high-fidelity animation and stable identity preservation.
+Second, the heavy reliance on explicit pose priors (e.g., skeletons) imposes a representation bottleneck that restricts model flexibility and generalization <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">luo2025dreamactor</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zhu2024champ</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">cheng2025wan</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">yan2025scail</span>]</cite>. Such pose estimators <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">yang2023dwpose</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">SMPL:2015</span>]</cite> are inherently error-prone in complex human-centric dynamics and, more critically, are intrinsically incapable of generalizing to arbitrary non-humanoid characters, including cartoons and animals. Although implicit motion representations have been explored to mitigate this dependency <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2025flexiact</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">song2025x</span>]</cite>, these methods either remain tethered to pose-derived supervision during training or necessitate costly per-video fine-tuning to capture motion-specific details. Consequently, such constraints substantially impede their scalability and applicability in diverse real-world scenarios.</p>
+</div>
+<div id="S1.p3" class="ltx_para">
+<p id="S1.p3.1" class="ltx_p">To address these challenges, we propose <span id="S1.p3.1.1" class="ltx_text ltx_font_bold">DreamActor-M2</span>, a universal character animation framework that reframes motion conditioning as an <span id="S1.p3.1.2" class="ltx_text ltx_font_italic">in-context learning</span> problem. Departing from traditional approaches that rely on complex motion injection modules, our method adopts a simple yet effective design: motion control signals are spatiotemporally concatenated with the reference image to construct a unified input representation. Through this design, the pre-trained video backbone can naturally interpret motion cues as visual context, thereby effectively bridging the modality gap between appearance and motion. This formulation preserves the original model architecture while fully exploiting the inherent generative priors of foundation video models, enabling high-fidelity animation without compromising their intrinsic capabilities.</p>
+</div>
+<div id="S1.p4" class="ltx_para">
+<p id="S1.p4.1" class="ltx_p">Our framework evolves through a strategic two-stage paradigm. In the first stage, we develop <span id="S1.p4.1.1" class="ltx_text ltx_font_italic">Pose-based DreamActor-M2</span>, which leverages augmented 2D skeletons as an initial form of motion context. To alleviate the semantic insufficiency of pose-based conditioning, we incorporate a target-oriented motion-semantic guidance module powered by Multimodal Large Language Models (MLLMs). This module aligns visual cues with fine-grained semantic descriptions, enabling the model to simultaneously preserve identity fidelity and motion consistency.
+In the second stage, we advance to <span id="S1.p4.1.2" class="ltx_text ltx_font_italic">End-to-End DreamActor-M2</span>, with the goal of removing the reliance on external pose estimators. To this end, we propose a self-bootstrapped data synthesis pipeline that exploits the pose-based variant to curate a high-quality pseudo-paired dataset. Training on these synthesized cross-identity pairs allows the end-to-end model to derive motion directly from raw RGB sequences, without any explicit pose supervision. This progressive transition not only circumvents the inherent limitations of pose estimation but also substantially extrapolates the model’s generalization capability to arbitrary characters and complex motion scenarios.</p>
+</div>
+<div id="S1.p5" class="ltx_para">
+<p id="S1.p5.1" class="ltx_p">To facilitate a rigorous evaluation, we introduce <span id="S1.p5.1.1" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S1.p5.1.1.1" class="ltx_text ltx_font_upright">Bench</span></span>, a comprehensive benchmark encompassing a wide spectrum of character categories and motion types. Extensive experimental results demonstrate that DreamActor-M2 achieves state-of-the-art performance in term of visual fidelity and cross-domain generalization.</p>
+</div>
+<div id="S1.p6" class="ltx_para">
+<p id="S1.p6.1" class="ltx_p">Our key contributions are summarized as follows:</p>
+<ul id="S1.I1" class="ltx_itemize">
+<li id="S1.I1.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S1.I1.i1.p1" class="ltx_para">
+<p id="S1.I1.i1.p1.1" class="ltx_p">We propose a spatiotemporal in-context motion conditioning strategy that bridges modality gaps and effectively balances identity preservation with motion consistency for character image animation.</p>
+</div>
+</li>
+<li id="S1.I1.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S1.I1.i2.p1" class="ltx_para">
+<p id="S1.I1.i2.p1.1" class="ltx_p">We propose a self-bootstrapped synthesis-and-training pipeline that enables a seamless transition to end-to-end, pose-free animation, substantially improving generalization across diverse character domains.</p>
+</div>
+</li>
+<li id="S1.I1.i3" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S1.I1.i3.p1" class="ltx_para">
+<p id="S1.I1.i3.p1.1" class="ltx_p">We construct a comprehensive benchmark encompassing diverse motion patterns and character categories, offering the community a more challenging and rigorous evaluation platform for character image animation.</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<section id="S2" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">2 </span>Related Work</h2>
+
+<div id="S2.p1" class="ltx_para">
+<p id="S2.p1.1" class="ltx_p"><span id="S2.p1.1.1" class="ltx_text ltx_font_bold">Latent Video Diffusion Models.</span> Diffusion-based generative models <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">blattmann2023stable</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">yang2024cogvideox</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wan2025wan</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">kong2024hunyuanvideo</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">seawead2025seaweed</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">gao2025seedance</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2025waver</span>]</cite> have recently achieved remarkable success in video generation. Notably, Wan2.1 <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">wan2025wan</span>]</cite> and Seedance 1.0 <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">gao2025seedance</span>]</cite> have emerged as high-performance video foundation models, supporting both text-to-video and image-to-video generation. Since character image animation inherently aligns with the image-to-video setting, we adopt Seedance 1.0 as the pre-trained backbone for our DreamActor-M2 framework.</p>
+</div>
+<div id="S2.p2" class="ltx_para ltx_noindent">
+<p id="S2.p2.1" class="ltx_p"><span id="S2.p2.1.1" class="ltx_text ltx_font_bold">Pose Guidance in Character Image Animation.</span> Pose-guided approaches have emerged as the dominant paradigm for character image animation.
+A line of works <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">hu2023animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zhu2024champ</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">xu2024magicanimate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2024mimicmotion</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wang2025unianimate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">gan2025humandit</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">chang2025x</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">he2025posegen</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">tu2025motionfollower</span>]</cite> inject 2D skeleton or SMPL signals as motion conditions via <span id="S2.p2.1.2" class="ltx_text ltx_font_italic">channel-wise</span> concatenation or additive fusion. While ensuring spatial alignment and motion consistency, training on same-identity data often induces <span id="S2.p2.1.3" class="ltx_text ltx_font_italic">identity leakage</span>, where identity-specific appearance cues become entangled with motion features, substantially degrading cross-identity generalization.
+To address this issue, alternative methods  <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">ding2025mtvcrafter</span>]</cite> adopt cross-attention injection mechanisms. In these approaches, an auxiliary pose encoder compresses motion signals into latent representations, which are then injected into the generation backbone through cross-attention. This strategy often decouples pose from identity by employing skeleton scaling <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">AnimateX2025</span>]</cite> or SMPL normalization. Additionally, <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">kim2025temporal</span>]</cite> concatenates conditioning and target frames along the temporal dimension, leveraging the backbone’s temporal modeling capacity for capturing global motion patterns. However, such designs inevitably distort fine-grained motion semantics, ultimately compromising motion fidelity.</p>
+</div>
+<div id="S2.p3" class="ltx_para">
+<p id="S2.p3.1" class="ltx_p">Another line of research <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2025flexiact</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wei2024dreamvideo</span>]</cite> avoids explicit motion representations altogether, instead directly exploiting raw RGB frames for motion guidance. DreamVideo <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">wei2024dreamvideo</span>]</cite> adopts a "one-model-per-identity" paradigm, which severely limits generalization and necessitates retraining for each novel character.
+FlexiAct <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">zhang2025flexiact</span>]</cite> requires a dedicated frequency-aware embedding for each driving video, introducing substantial computational overhead.
+X-Unimotion <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">song2025x</span>]</cite> leverages implicit motion representations during generation, yet still relies on 2D pose signals as supervision during training, and thus remains constrained by inherent limitations of pose-based methods.</p>
+</div>
+<figure id="S2.F2" class="ltx_figure"><img src="2601.21716v1/images/fig2-overview.png" id="S2.F2.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="598" height="426" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S2.F2.2.1.1" class="ltx_text" style="font-size:90%;">Figure 2</span>: </span><span id="S2.F2.3.2" class="ltx_text" style="font-size:90%;">The schematic overview of proposed DreamActor-M2.</span></figcaption>
+</figure>
+<div id="S2.p4" class="ltx_para ltx_noindent">
+<p id="S2.p4.1" class="ltx_p"><span id="S2.p4.1.1" class="ltx_text ltx_font_bold">In-Context Learning.</span>
+Despite its success in large language models (LLMs) <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">brown2020language</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">dong2022survey</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">rubin2021learning</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">highmore2024context</span>]</cite>, vision-language models (VLMs)  <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">doveh2024towards</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">alayrac2022flamingo</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">nulli2024context</span>]</cite>, and image generation <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">huang2024group</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">huang2024context</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">sun2024x</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">li2025visualcloze</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">labs2025flux</span>]</cite>, in-context learning (ICL) remains relatively underexplored in video generation. TIC-FT <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">kim2025temporal</span>]</cite> temporally concatenates condition and target frames to boost fidelity and training/generation efficiency, it does not address the unique challenges of character animation.
+A concurrent work, SCAIL <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">yan2025scail</span>]</cite>,leverages full 3D pose sequences as contextual inputs to achieve studio-grade animation quality. However, its performance is highly contingent on accurate 3D motion representations, which limits its applicability in practical settings where such structural signals are noisy, incomplete, or unavailable.
+In contrast, our end-to-end DreamActor-M2 eliminates explicit pose dependencies by directly interpreting raw motion signals as contextual inputs.
+This design significantly enhances generalization across diverse character types and unconstrained motion patterns.</p>
+</div>
+</section>
+<section id="S3" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">3 </span>Approach</h2>
+
+<div id="S3.p1" class="ltx_para">
+<p id="S3.p1.1" class="ltx_p">This section presents DreamActor-M2, a universal character animation framework conditioned on a reference image and driving signals (e.g., pose sequences or video clips). The methodology is organized as follows: Sec. <a href="#S3.SS1" title="3.1 Preliminary ‣ 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3.1</span></a> briefly reviews the Diffusion Transformer (DiT) backbone that serves as the foundation of our approach. Sec. <a href="#S3.SS2" title="3.2 Motion Injection via In-Context Learning ‣ 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3.2</span></a> introduces our core in-context motion injection strategy. Building upon this mechanism, Sec. <a href="#S3.SS3" title="3.3 Pose-Based DreamActor-M2 ‣ 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3.3</span></a> elaborates on the Pose-based DreamActor-M2 framework. Finally, Sec. <a href="#S3.SS4" title="3.4 End-to-End Training Paradigm ‣ 3 Approach ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3.4</span></a> details the evolution toward an End-to-End DreamActor-M2 pipeline that eliminates the reliance on explicit pose priors. A schematic overview of the proposed framework is provided in Fig. <a href="#S2.F2" title="Figure 2 ‣ 2 Related Work ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>.</p>
+</div>
+<section id="S3.SS1" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">3.1 </span>Preliminary</h3>
+
+<div id="S3.SS1.p1" class="ltx_para">
+<p id="S3.SS1.p1.4" class="ltx_p"><span id="S3.SS1.p1.4.1" class="ltx_text ltx_font_bold">Latent Diffusion Model.</span>
+Our framework is built on the Latent Diffusion Model (LDM), where a Variational Autoencoder (VAE) encodes input images <math id="S3.SS1.p1.1.m1" class="ltx_Math" alttext="I" display="inline" intent=":literal"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math> into latent representations <math id="S3.SS1.p1.2.m2" class="ltx_Math" alttext="\mathbf{z}=\xi(I)" display="inline" intent=":literal"><semantics><mrow><mi>𝐳</mi><mo>=</mo><mrow><mi>ξ</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>I</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\mathbf{z}=\xi(I)</annotation></semantics></math>. Gaussian noise <math id="S3.SS1.p1.3.m3" class="ltx_Math" alttext="\epsilon" display="inline" intent=":literal"><semantics><mi>ϵ</mi><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math> is progressively injected into latents <math id="S3.SS1.p1.4.m4" class="ltx_Math" alttext="\mathbf{z}_{t}" display="inline" intent=":literal"><semantics><msub><mi>𝐳</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathbf{z}_{t}</annotation></semantics></math> at different timesteps, with the optimization objective:</p>
+<table id="S3.E1" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S3.E1.m1" class="ltx_Math" alttext="\mathcal{L}=\mathbb{E}_{\mathbf{z}_{t},c,\epsilon,t}\left(\left\|\epsilon-\epsilon_{\theta}\left(\mathbf{z}_{t},c,t\right)\right\|_{2}^{2}\right)" display="block" intent=":literal"><semantics><mrow><mi class="ltx_font_mathcaligraphic">ℒ</mi><mo>=</mo><mrow><msub><mi>𝔼</mi><mrow><msub><mi>𝐳</mi><mi>t</mi></msub><mo>,</mo><mi>c</mi><mo>,</mo><mi>ϵ</mi><mo>,</mo><mi>t</mi></mrow></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo>(</mo><msubsup><mrow><mo>‖</mo><mrow><mi>ϵ</mi><mo>−</mo><mrow><msub><mi>ϵ</mi><mi>θ</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo>(</mo><msub><mi>𝐳</mi><mi>t</mi></msub><mo>,</mo><mi>c</mi><mo>,</mo><mi>t</mi><mo>)</mo></mrow></mrow></mrow><mo>‖</mo></mrow><mn>2</mn><mn>2</mn></msubsup><mo>)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\mathcal{L}=\mathbb{E}_{\mathbf{z}_{t},c,\epsilon,t}\left(\left\|\epsilon-\epsilon_{\theta}\left(\mathbf{z}_{t},c,t\right)\right\|_{2}^{2}\right)</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td rowspan="1" class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right"><span class="ltx_tag ltx_tag_equation ltx_align_right">(1)</span></td>
+</tr></tbody>
+</table>
+<p id="S3.SS1.p1.6" class="ltx_p">where <math id="S3.SS1.p1.5.m1" class="ltx_Math" alttext="\epsilon_{\theta}" display="inline" intent=":literal"><semantics><msub><mi>ϵ</mi><mi>θ</mi></msub><annotation encoding="application/x-tex">\epsilon_{\theta}</annotation></semantics></math> denotes the denoising network and <math id="S3.SS1.p1.6.m2" class="ltx_Math" alttext="c" display="inline" intent=":literal"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> is the conditional input. At inference, noise latents are iteratively denoised and reconstructed into images via VAE decoder.
+We adopt Seedance 1.0 <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">gao2025seedance</span>]</cite> as our backbone, which employs the MMDiT architecture <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">esser2024scaling</span>]</cite> to support multi-modal and multi-task video generation.</p>
+</div>
+</section>
+<section id="S3.SS2" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">3.2 </span>Motion Injection via In-Context Learning</h3>
+
+<div id="S3.SS2.p1" class="ltx_para">
+<p id="S3.SS2.p1.1" class="ltx_p">Existing motion injection methods suffer from an inherent trade-off between identity preservation and motion consistency. To contextualize our approach, we first review representative alternatives before introducing our spatiotemporal in-context injection strategy.</p>
+</div>
+<div id="S3.SS2.p2" class="ltx_para">
+<p id="S3.SS2.p2.1" class="ltx_p"><span id="S3.SS2.p2.1.1" class="ltx_text ltx_font_italic">Alternative 1: Pose Alignment Injection.</span>
+Several works <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">hu2023animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">wang2025unianimate</span>]</cite> encode 2D pose signals into latent representations and inject them into noise latents via channel-wise concatenation or additive fusion. Such designs enforce motion consistency through strict spatial alignment, however, pose encoding inevitably carry pose shape and structural cues, leading to dentity leakage and noticeable identity distortion during animation.</p>
+</div>
+<div id="S3.SS2.p3" class="ltx_para">
+<p id="S3.SS2.p3.1" class="ltx_p"><span id="S3.SS2.p3.1.1" class="ltx_text ltx_font_italic">Alternative 2: Cross-Attention Injection.</span>
+Other methods <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">ding2025mtvcrafter</span>]</cite> compress motion signals into latents via an auxiliary pose encoder and inject them into the generation backbone via cross-attention. By decoupling motion control from explicit spatial alignment, these methods partially alleviate identity leakage. Nevertheless, the required latent compression often discards fine-grained motion details, frequently resulting in temporally or anatomically unnatural animations.</p>
+</div>
+<div id="S3.SS2.p4" class="ltx_para">
+<p id="S3.SS2.p4.1" class="ltx_p"><span id="S3.SS2.p4.1.1" class="ltx_text ltx_font_italic">Alternative 3: Temporal-Level In-Context Injection.</span>
+As explored in <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">kim2025temporal</span>]</cite>, conditioning and target frames can be concatenated along the temporal dimension, allowing the backbone’s temporal modeling capacity to learn global motion patterns effectively. However, the absence of frame-wise spatial correspondence tends to degrade fine-grained motion details and leads to suboptimal reconstruction quality.</p>
+</div>
+<div id="S3.SS2.p5" class="ltx_para">
+<p id="S3.SS2.p5.1" class="ltx_p"><span id="S3.SS2.p5.1.1" class="ltx_text ltx_font_italic">Our Method: Spatiotemporal In-Context Injection.</span> Inspired by in-context learning (ICL) in LLMs <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">brown2020language</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">highmore2024context</span>]</cite> and VLMs <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">alayrac2022flamingo</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">doveh2024towards</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">nulli2024context</span>]</cite>, which achieves seamless task adaptation via direct input integration, we propose a spatiotemporal ICL strategy to resolve the aforementioned trade-off.
+To model the video’s spatiotemporal structure, we create a unified sequence by: (1) spatially concatenating the reference image and the first motion frame as a hybrid anchor, (2) aligning the subsequent motion frames with a reference-sized blank mask, and (3) temporally stacking all frames. This approach avoids lossy compression, bridges modality gaps, and unleashes the pre-trained model’s potential for superior identity and motion fidelity.</p>
+</div>
+<div id="S3.SS2.p6" class="ltx_para">
+<p id="S3.SS2.p6.3" class="ltx_p"><span id="S3.SS2.p6.3.1" class="ltx_text ltx_font_bold">In-Context Operation.</span>
+Our objective is to generate a video where the subject identity of <math id="S3.SS2.p6.1.m1" class="ltx_Math" alttext="I_{\mathrm{ref}}\in\mathbb{R}^{H\times W\times 3}" display="inline" intent=":literal"><semantics><mrow><msub><mi>I</mi><mi>ref</mi></msub><mo>∈</mo><msup><mi>ℝ</mi><mrow><mi>H</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mi>W</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">I_{\mathrm{ref}}\in\mathbb{R}^{H\times W\times 3}</annotation></semantics></math> follows driving motion signals <math id="S3.SS2.p6.2.m2" class="ltx_Math" alttext="\mathbf{D}\in\mathbb{R}^{T\times H\times W\times 3}" display="inline" intent=":literal"><semantics><mrow><mi>𝐃</mi><mo>∈</mo><msup><mi>ℝ</mi><mrow><mi>T</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mi>H</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mi>W</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{D}\in\mathbb{R}^{T\times H\times W\times 3}</annotation></semantics></math>. We construct a composite input sequence <math id="S3.SS2.p6.3.m3" class="ltx_Math" alttext="\mathbf{C}\in\mathbb{R}^{T\times H\times 2W\times 3}" display="inline" intent=":literal"><semantics><mrow><mi>𝐂</mi><mo>∈</mo><msup><mi>ℝ</mi><mrow><mrow><mrow><mi>T</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mi>H</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mn>2</mn></mrow><mo lspace="0em" rspace="0em">​</mo><mi>W</mi></mrow><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{C}\in\mathbb{R}^{T\times H\times 2W\times 3}</annotation></semantics></math> as follows:</p>
+<table id="S3.E2" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S3.E2.m1" class="ltx_Math" alttext="\mathbf{C}\left[t\right]=\begin{cases}I_{\mathrm{ref}}\oplus\mathbf{D}\left[t\right],&amp;t=0,\\
+\mathbf{0}\oplus\mathbf{D}\left[t\right],&amp;t&gt;0.\end{cases}" display="block" intent=":literal"><semantics><mrow><mrow><mi>𝐂</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo>[</mo><mi>t</mi><mo>]</mo></mrow></mrow><mo>=</mo><mrow><mo>{</mo><mtable columnspacing="5pt" displaystyle="true" rowspacing="0pt"><mtr><mtd class="ltx_align_left" columnalign="left"><mrow><mrow><msub><mi>I</mi><mi>ref</mi></msub><mo>⊕</mo><mrow><mi>𝐃</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo>[</mo><mi>t</mi><mo>]</mo></mrow></mrow></mrow><mo>,</mo></mrow></mtd><mtd class="ltx_align_left" columnalign="left"><mrow><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><mo>,</mo></mrow></mtd></mtr><mtr><mtd class="ltx_align_left" columnalign="left"><mrow><mrow><mn>𝟎</mn><mo>⊕</mo><mrow><mi>𝐃</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo>[</mo><mi>t</mi><mo>]</mo></mrow></mrow></mrow><mo>,</mo></mrow></mtd><mtd class="ltx_align_left" columnalign="left"><mrow><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><mo lspace="0em">.</mo></mrow></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">\mathbf{C}\left[t\right]=\begin{cases}I_{\mathrm{ref}}\oplus\mathbf{D}\left[t\right],&amp;t=0,\\
+\mathbf{0}\oplus\mathbf{D}\left[t\right],&amp;t&gt;0.\end{cases}</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td rowspan="1" class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right"><span class="ltx_tag ltx_tag_equation ltx_align_right">(2)</span></td>
+</tr></tbody>
+</table>
+<p id="S3.SS2.p6.14" class="ltx_p">where <math id="S3.SS2.p6.4.m1" class="ltx_Math" alttext="\oplus" display="inline" intent=":literal"><semantics><mo>⊕</mo><annotation encoding="application/x-tex">\oplus</annotation></semantics></math> denotes spatial concatenation along the width axis, and <math id="S3.SS2.p6.5.m2" class="ltx_Math" alttext="\mathbf{0}" display="inline" intent=":literal"><semantics><mn>𝟎</mn><annotation encoding="application/x-tex">\mathbf{0}</annotation></semantics></math> is a zero image matching <math id="S3.SS2.p6.6.m3" class="ltx_Math" alttext="I_{\mathrm{ref}}" display="inline" intent=":literal"><semantics><msub><mi>I</mi><mi>ref</mi></msub><annotation encoding="application/x-tex">I_{\mathrm{ref}}</annotation></semantics></math> dimensions. To guide the model, we construct a motion mask <math id="S3.SS2.p6.7.m4" class="ltx_Math" alttext="\mathbf{M}_{m}" display="inline" intent=":literal"><semantics><msub><mi>𝐌</mi><mi>m</mi></msub><annotation encoding="application/x-tex">\mathbf{M}_{m}</annotation></semantics></math> (all elements set to 1) for motion region highlighting, and a reference mask <math id="S3.SS2.p6.8.m5" class="ltx_Math" alttext="\mathbf{M}_{r}" display="inline" intent=":literal"><semantics><msub><mi>𝐌</mi><mi>r</mi></msub><annotation encoding="application/x-tex">\mathbf{M}_{r}</annotation></semantics></math> (1 for the first frame, 0 otherwise) to distinguish the identity source. Their spatial concatenation yields <math id="S3.SS2.p6.9.m6" class="ltx_Math" alttext="\mathbf{M}=\mathbf{M}_{r}\oplus\mathbf{M}_{m}" display="inline" intent=":literal"><semantics><mrow><mi>𝐌</mi><mo>=</mo><mrow><msub><mi>𝐌</mi><mi>r</mi></msub><mo>⊕</mo><msub><mi>𝐌</mi><mi>m</mi></msub></mrow></mrow><annotation encoding="application/x-tex">\mathbf{M}=\mathbf{M}_{r}\oplus\mathbf{M}_{m}</annotation></semantics></math>. The composite video <math id="S3.SS2.p6.10.m7" class="ltx_Math" alttext="\mathbf{C}" display="inline" intent=":literal"><semantics><mi>𝐂</mi><annotation encoding="application/x-tex">\mathbf{C}</annotation></semantics></math> is projected into the latent sequence <math id="S3.SS2.p6.11.m8" class="ltx_Math" alttext="\mathbf{Z}" display="inline" intent=":literal"><semantics><mi>𝐙</mi><annotation encoding="application/x-tex">\mathbf{Z}</annotation></semantics></math> via a 3D VAE. Finally, <math id="S3.SS2.p6.12.m9" class="ltx_Math" alttext="\mathbf{Z}" display="inline" intent=":literal"><semantics><mi>𝐙</mi><annotation encoding="application/x-tex">\mathbf{Z}</annotation></semantics></math>, noise latent <math id="S3.SS2.p6.13.m10" class="ltx_Math" alttext="\mathbf{Z}_{\mathrm{noise}}" display="inline" intent=":literal"><semantics><msub><mi>𝐙</mi><mi>noise</mi></msub><annotation encoding="application/x-tex">\mathbf{Z}_{\mathrm{noise}}</annotation></semantics></math>, and mask <math id="S3.SS2.p6.14.m11" class="ltx_Math" alttext="\mathbf{M}" display="inline" intent=":literal"><semantics><mi>𝐌</mi><annotation encoding="application/x-tex">\mathbf{M}</annotation></semantics></math> are channel-concatenated to serve as the comprehensive input for the diffusion transformer.</p>
+</div>
+</section>
+<section id="S3.SS3" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">3.3 </span>Pose-Based DreamActor-M2</h3>
+
+<div id="S3.SS3.p1" class="ltx_para">
+<p id="S3.SS3.p1.4" class="ltx_p">Pose-Based DreamActor-M2 utilizes 2D pose skeletons as motion signals under a self-supervised training paradigm. Given a video <math id="S3.SS3.p1.1.m1" class="ltx_Math" alttext="\mathbf{V}" display="inline" intent=":literal"><semantics><mi>𝐕</mi><annotation encoding="application/x-tex">\mathbf{V}</annotation></semantics></math>, we extract a pose sequence <math id="S3.SS3.p1.2.m2" class="ltx_Math" alttext="\mathbf{P}" display="inline" intent=":literal"><semantics><mi>𝐏</mi><annotation encoding="application/x-tex">\mathbf{P}</annotation></semantics></math> as the driving signal and designate the first frame <math id="S3.SS3.p1.3.m3" class="ltx_Math" alttext="I_{\mathrm{ref}}=\mathbf{V}\left[0\right]" display="inline" intent=":literal"><semantics><mrow><msub><mi>I</mi><mi>ref</mi></msub><mo>=</mo><mrow><mi>𝐕</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo>[</mo><mn>0</mn><mo>]</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">I_{\mathrm{ref}}=\mathbf{V}\left[0\right]</annotation></semantics></math> as the reference image. The model is then trained to reconstruct the original video <math id="S3.SS3.p1.4.m4" class="ltx_Math" alttext="\mathbf{V}" display="inline" intent=":literal"><semantics><mi>𝐕</mi><annotation encoding="application/x-tex">\mathbf{V}</annotation></semantics></math>.</p>
+</div>
+<div id="S3.SS3.p2" class="ltx_para">
+<p id="S3.SS3.p2.1" class="ltx_p"><span id="S3.SS3.p2.1.1" class="ltx_text ltx_font_bold">Pose Augmentation.</span>
+2D skeletons inherently encode "body shape" cues (e.g., limb length and body proportion), which can induce identity leakage and degrade cross-identity generalization.
+To mitigate this issue while preserving the underlying motion dynamics, we apply two complementary pose augmentation strategies:
+(1) <span id="S3.SS3.p2.1.2" class="ltx_text ltx_font_italic">Random Bone Length Scaling:</span> Skeleton bones are grouped into anatomical segments and subjected to random scaling. This operation perturbs limb proportions while maintaining joint connectivity and temporal motion patterns, thereby decoupling structural priors from motion dynamics.
+(2) <span id="S3.SS3.p2.1.3" class="ltx_text ltx_font_italic">Bounding-Box-Based Normalization:</span> Joint coordinates are normalized with respect to the bounding box enclosing all joints in a clip. This normalization removes absolute spatial dependencies and produces a scale-invariant pose representation.</p>
+</div>
+<div id="S3.SS3.p3" class="ltx_para">
+<p id="S3.SS3.p3.5" class="ltx_p"><span id="S3.SS3.p3.5.1" class="ltx_text ltx_font_bold">Text Guidance.</span>
+While pose augmentation alleviates identity leakage, it may inadvertently weaken fine-grained motion semantics. For example, perturbations can obscure subtle pose configurations such as clasped hands in a “prayer” gesture. To compensate for this loss, we introduce a target-oriented text guidance mechanism that explicitly integrates motion semantics with appearance descriptions.
+Specifically, a multimodal large language model (MLLM) is first employed to parse the driving video <math id="S3.SS3.p3.1.m1" class="ltx_Math" alttext="\mathbf{V}" display="inline" intent=":literal"><semantics><mi>𝐕</mi><annotation encoding="application/x-tex">\mathbf{V}</annotation></semantics></math> into motion semantics <math id="S3.SS3.p3.2.m2" class="ltx_Math" alttext="T_{\text{m}}" display="inline" intent=":literal"><semantics><msub><mi>T</mi><mtext>m</mtext></msub><annotation encoding="application/x-tex">T_{\text{m}}</annotation></semantics></math> (e.g., "a person is waving both hands") and to analyze the reference image <math id="S3.SS3.p3.3.m3" class="ltx_Math" alttext="I_{\mathrm{ref}}" display="inline" intent=":literal"><semantics><msub><mi>I</mi><mi>ref</mi></msub><annotation encoding="application/x-tex">I_{\mathrm{ref}}</annotation></semantics></math> to obtain appearance semantics <math id="S3.SS3.p3.4.m4" class="ltx_Math" alttext="T_{\text{a}}" display="inline" intent=":literal"><semantics><msub><mi>T</mi><mtext>a</mtext></msub><annotation encoding="application/x-tex">T_{\text{a}}</annotation></semantics></math> (e.g., "a gray bird with colorful feathers").
+An LLM subsequently fuses these descriptions into a target-oriented prompt <math id="S3.SS3.p3.5.m5" class="ltx_Math" alttext="T_{\text{fusion}}" display="inline" intent=":literal"><semantics><msub><mi>T</mi><mtext>fusion</mtext></msub><annotation encoding="application/x-tex">T_{\text{fusion}}</annotation></semantics></math> (e.g., "a gray bird with colorful feathers, is waving its wings").
+This fused prompt serves as a high-level semantic prior that complements low-level pose signals, improving motion controllability and enhancing the expressiveness of the synthesized animation.</p>
+</div>
+<div id="S3.SS3.p4" class="ltx_para">
+<p id="S3.SS3.p4.1" class="ltx_p"><span id="S3.SS3.p4.1.1" class="ltx_text ltx_font_bold">LoRA Fine-tuning.</span>
+The pre-trained diffusion backbone inherently encodes strong generative priors for structural coherence and temporal consistency. By treating in-context images and textural descriptions as native input modalities, our framework enables seamless integration without architectural modifications, thereby preserving the model’s intrinsic generative capacity.
+For efficient adaptation, we adopt lightweight LoRA fine-tuning, freezing the backbone parameters and inserting LoRA modules exclusively into feed-forward layers. Notably, the text branch is excluded from adaptation to maintain robust semantic alignment. This design achieves plug-and-play customization with minimal computational overhead.</p>
+</div>
+</section>
+<section id="S3.SS4" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">3.4 </span>End-to-End Training Paradigm</h3>
+
+<div id="S3.SS4.p1" class="ltx_para">
+<p id="S3.SS4.p1.1" class="ltx_p">Pose-based DreamActor-M2 relies on explicit pose estimation, which constrains its applicability in complex or non-human animation scenarios.
+To overcome this, we introduce an end-to-end variant capable of processing raw RGB frames as motion signals, denoted as <span id="S3.SS4.p1.1.1" class="ltx_text ltx_font_bold">End-to-End DreamActor-M2</span>.
+The training procedure involves two stages: (i) data synthesis and quality filtering; (ii) model optimization.</p>
+</div>
+<div id="S3.SS4.p2" class="ltx_para">
+<p id="S3.SS4.p2.6" class="ltx_p"><span id="S3.SS4.p2.6.1" class="ltx_text ltx_font_bold">Data Synthesis and Quality Filtering.</span>
+A key obstacle in end-to-end training lies in the absence of large-scale paired data that simultaneously exhibit motion consistency and cross-identity diversity. To overcome this, we propose a <span id="S3.SS4.p2.6.2" class="ltx_text ltx_font_italic">self-bootstrapped data synthesis pipeline</span> that leverages the pre-trained Pose-based DreamActor-M2 to generate high-fidelity pseudo-paired supervision.
+Formally, given a driving video <math id="S3.SS4.p2.1.m1" class="ltx_Math" alttext="\mathbf{V}_{\mathrm{src}}" display="inline" intent=":literal"><semantics><msub><mi>𝐕</mi><mi>src</mi></msub><annotation encoding="application/x-tex">\mathbf{V}_{\mathrm{src}}</annotation></semantics></math>, we extract its pose sequence <math id="S3.SS4.p2.2.m2" class="ltx_Math" alttext="\mathbf{P}_{\mathrm{src}}" display="inline" intent=":literal"><semantics><msub><mi>𝐏</mi><mi>src</mi></msub><annotation encoding="application/x-tex">\mathbf{P}_{\mathrm{src}}</annotation></semantics></math> as motion signals. Combined with a reference image <math id="S3.SS4.p2.3.m3" class="ltx_Math" alttext="I_{o}" display="inline" intent=":literal"><semantics><msub><mi>I</mi><mi>o</mi></msub><annotation encoding="application/x-tex">I_{o}</annotation></semantics></math>, <math id="S3.SS4.p2.4.m4" class="ltx_Math" alttext="\mathbf{P}_{\mathrm{src}}" display="inline" intent=":literal"><semantics><msub><mi>𝐏</mi><mi>src</mi></msub><annotation encoding="application/x-tex">\mathbf{P}_{\mathrm{src}}</annotation></semantics></math> is fed to the pose-based DreamActor-M2 <math id="S3.SS4.p2.5.m5" class="ltx_Math" alttext="\mathcal{M}_{\mathrm{pose}}" display="inline" intent=":literal"><semantics><msub><mi class="ltx_font_mathcaligraphic">ℳ</mi><mi>pose</mi></msub><annotation encoding="application/x-tex">\mathcal{M}_{\mathrm{pose}}</annotation></semantics></math> to synthesize a new video <math id="S3.SS4.p2.6.m6" class="ltx_Math" alttext="\mathbf{V}_{o}" display="inline" intent=":literal"><semantics><msub><mi>𝐕</mi><mi>o</mi></msub><annotation encoding="application/x-tex">\mathbf{V}_{o}</annotation></semantics></math>:</p>
+<table id="S3.E3" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S3.E3.m1" class="ltx_Math" alttext="\mathbf{V}_{o}=\mathcal{M}_{\mathrm{pose}}\left(\mathbf{P}_{\mathrm{src}},I_{o}\right)." display="block" intent=":literal"><semantics><mrow><mrow><msub><mi>𝐕</mi><mi>o</mi></msub><mo>=</mo><mrow><msub><mi class="ltx_font_mathcaligraphic">ℳ</mi><mi>pose</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo>(</mo><msub><mi>𝐏</mi><mi>src</mi></msub><mo>,</mo><msub><mi>I</mi><mi>o</mi></msub><mo>)</mo></mrow></mrow></mrow><mo lspace="0em">.</mo></mrow><annotation encoding="application/x-tex">\mathbf{V}_{o}=\mathcal{M}_{\mathrm{pose}}\left(\mathbf{P}_{\mathrm{src}},I_{o}\right).</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td rowspan="1" class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right"><span class="ltx_tag ltx_tag_equation ltx_align_right">(3)</span></td>
+</tr></tbody>
+</table>
+<p id="S3.SS4.p2.9" class="ltx_p">The synthesized video <math id="S3.SS4.p2.7.m1" class="ltx_Math" alttext="\mathbf{V}_{o}" display="inline" intent=":literal"><semantics><msub><mi>𝐕</mi><mi>o</mi></msub><annotation encoding="application/x-tex">\mathbf{V}_{o}</annotation></semantics></math> preserves the motion dynamics of <math id="S3.SS4.p2.8.m2" class="ltx_Math" alttext="\mathbf{V}_{\mathrm{src}}" display="inline" intent=":literal"><semantics><msub><mi>𝐕</mi><mi>src</mi></msub><annotation encoding="application/x-tex">\mathbf{V}_{\mathrm{src}}</annotation></semantics></math> while adopting a novel subject identity, thereby forming a pseudo-pair sample <math id="S3.SS4.p2.9.m3" class="ltx_Math" alttext="\left(\mathbf{V}_{\mathrm{src}},\mathbf{V}_{o}\right)" display="inline" intent=":literal"><semantics><mrow><mo>(</mo><msub><mi>𝐕</mi><mi>src</mi></msub><mo>,</mo><msub><mi>𝐕</mi><mi>o</mi></msub><mo>)</mo></mrow><annotation encoding="application/x-tex">\left(\mathbf{V}_{\mathrm{src}},\mathbf{V}_{o}\right)</annotation></semantics></math>.</p>
+</div>
+<div id="S3.SS4.p3" class="ltx_para">
+<p id="S3.SS4.p3.1" class="ltx_p">To ensure the reliability of the generated supervision, we employ a dual-stage quality filtering strategy. Specifically, we first perform automatic scoring using Video-Bench <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">han2025video</span>]</cite>, followed by manual verification focusing on identity fidelity and motion coherence. Only high-quality, semantically consistent pairs are retained for subsequent end-to-end training.</p>
+</div>
+<div id="S3.SS4.p4" class="ltx_para">
+<p id="S3.SS4.p4.2" class="ltx_p"><span id="S3.SS4.p4.2.1" class="ltx_text ltx_font_bold">Model Optimization.</span>
+For end-to-end training, we treat <math id="S3.SS4.p4.1.m1" class="ltx_Math" alttext="\mathbf{V}_{o}" display="inline" intent=":literal"><semantics><msub><mi>𝐕</mi><mi>o</mi></msub><annotation encoding="application/x-tex">\mathbf{V}_{o}</annotation></semantics></math> as driving video and <math id="S3.SS4.p4.2.m2" class="ltx_Math" alttext="I_{\mathrm{ref}}=\mathbf{V}_{\mathrm{src}}\left[0\right]" display="inline" intent=":literal"><semantics><mrow><msub><mi>I</mi><mi>ref</mi></msub><mo>=</mo><mrow><msub><mi>𝐕</mi><mi>src</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo>[</mo><mn>0</mn><mo>]</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">I_{\mathrm{ref}}=\mathbf{V}_{\mathrm{src}}\left[0\right]</annotation></semantics></math> as reference image, yields a dataset:</p>
+<table id="S3.E4" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S3.E4.m1" class="ltx_Math" alttext="\mathcal{D}=\left\{\left(\mathbf{V}_{o},I_{\mathrm{ref}},\mathbf{V}_{\mathrm{src}}\right)\right\}." display="block" intent=":literal"><semantics><mrow><mrow><mi class="ltx_font_mathcaligraphic">𝒟</mi><mo>=</mo><mrow><mo>{</mo><mrow><mo>(</mo><msub><mi>𝐕</mi><mi>o</mi></msub><mo>,</mo><msub><mi>I</mi><mi>ref</mi></msub><mo>,</mo><msub><mi>𝐕</mi><mi>src</mi></msub><mo>)</mo></mrow><mo>}</mo></mrow></mrow><mo lspace="0em">.</mo></mrow><annotation encoding="application/x-tex">\mathcal{D}=\left\{\left(\mathbf{V}_{o},I_{\mathrm{ref}},\mathbf{V}_{\mathrm{src}}\right)\right\}.</annotation></semantics></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+<td rowspan="1" class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right"><span class="ltx_tag ltx_tag_equation ltx_align_right">(4)</span></td>
+</tr></tbody>
+</table>
+<p id="S3.SS4.p4.4" class="ltx_p">Each triplet supervises the model to reconstruct <math id="S3.SS4.p4.3.m1" class="ltx_Math" alttext="\mathbf{V}_{\mathrm{src}}" display="inline" intent=":literal"><semantics><msub><mi>𝐕</mi><mi>src</mi></msub><annotation encoding="application/x-tex">\mathbf{V}_{\mathrm{src}}</annotation></semantics></math> from <math id="S3.SS4.p4.4.m2" class="ltx_Math" alttext="(\mathbf{V}_{o},I_{\mathrm{ref}})" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>𝐕</mi><mi>o</mi></msub><mo>,</mo><msub><mi>I</mi><mi>ref</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\mathbf{V}_{o},I_{\mathrm{ref}})</annotation></semantics></math>, thereby learning to transfer motion patterns directly from raw RGB sequences.
+To facilitate stable and efficient optimization, we warm-start with pre-trained Pose-based DreamActor-M2 model.
+This initialization accelerates convergence and allows the model to inherit robust motion priors learned from explicit pose supervision, substantially improving training efficiency.</p>
+</div>
+<div id="S3.SS4.p5" class="ltx_para">
+<p id="S3.SS4.p5.1" class="ltx_p">By learning motion transfer directly from raw RGB inputs, this paradigm bypasses the need for intermediate pose representations. Together, the Pose-based and End-to-End variants form a unified and versatile framework for character animation. To the best of our knowledge, this work presents the first fully end-to-end solution in this domain, making a significant step toward scalable and practical character animation systems.</p>
+</div>
+</section>
+</section>
+<section id="S4" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">4 </span><span id="S4.1.1" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S4.1.1.1" class="ltx_text ltx_font_upright">Bench</span></span>
+</h2>
+
+<div id="S4.p1" class="ltx_para">
+<p id="S4.p1.1" class="ltx_p">The core objective of DreamActor-M2 is to enable universal character image animation: it takes a driving videos of any subject (which can be human or non-human) as input, and generates a animated video based on a reference image of any subject (also human or non-human).
+However, existing evaluation datasets or their setups fail to meet the requirements for evaluating our framework. For instance, some datasets <cite class="ltx_cite ltx_citemacro_citep">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">jafarian2021learning</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">zablotskaia2019dwnet</span>]</cite> are only applicable to human animation tasks and cannot support broader subject scopes. While other datasets <cite class="ltx_cite ltx_citemacro_citep">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2024animate</span>, <span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2025animate</span>]</cite> have expanded the subjects of reference images from humans to anthropomorphic characters, their coverage remains insufficient and lacks universality. In practical scenarios, our goal is to use driving videos containing one or more arbitrary subject types (e.g., humans, animals, cartoon characters, etc.) to animate reference images that feature one or more arbitrary subjects (e.g., humans, animals, cartoon characters, etc.).</p>
+</div>
+<div id="S4.p2" class="ltx_para">
+<p id="S4.p2.1" class="ltx_p">To comprehensively evaluate the efficacy and generalizability of our DreamActor-M2, we propose the <span id="S4.p2.1.1" class="ltx_text ltx_font_italic">"<span id="S4.p2.1.1.1" class="ltx_text ltx_font_bold">A</span>nimate in the <span id="S4.p2.1.1.2" class="ltx_text ltx_font_bold">W</span>ild"</span> <span id="S4.p2.1.2" class="ltx_text ltx_font_bold">Bench</span>mark (<span id="S4.p2.1.3" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S4.p2.1.3.1" class="ltx_text ltx_font_upright">Bench</span></span>), which encompasses a wide range of motion types and reference identities. The benchmark consists of 100 driving videos and 200 reference images, where the driving corpus covers human as well as non-human motion categories.
+Human motions are sampled across different body regions (face, upper body, full body), age groups (child, young adult, elderly), and activity categories (e.g., dancing, daily activities), and include both camera-tracked and static-camera sequences. Non-human motions include videos of animals (such as cats, chickens, parrots, monkeys, and orangutans) and animated characters (such as Tom the cat, Jerry the mouse, groundhogs, and cartoon aliens).
+The reference image corpus includes subjects as rich and diverse in types as those in the driving video corpus.
+We also explore multi-subject driving scenarios that have not been investigated in existing works, including many-to-many and one-to-many driving. Consequently, our <span id="S4.p2.1.4" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S4.p2.1.4.1" class="ltx_text ltx_font_upright">Bench</span></span> further includes multi-subject motion videos and multi-subject reference images.
+Finally, after data collecting and filtering, <span id="S4.p2.1.5" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S4.p2.1.5.1" class="ltx_text ltx_font_upright">Bench</span></span> contains 100 driving videos and 200 reference characters.
+Visual examples of the driving video corpus and reference image corpus are shown in Fig. <a href="#S4.F3" title="Figure 3 ‣ 4 AWBench ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3</span></a>.</p>
+</div>
+<figure id="S4.F3" class="ltx_figure"><img src="2601.21716v1/images/fig3-AWbench.png" id="S4.F3.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="598" height="309" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S4.F3.2.1.1" class="ltx_text" style="font-size:90%;">Figure 3</span>: </span><span id="S4.F3.3.2" class="ltx_text" style="font-size:90%;">Visual examples of driving video corpus and reference image corpus.</span></figcaption>
+</figure>
+</section>
+<section id="S5" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">5 </span>Experiments</h2>
+
+<section id="S5.SS1" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">5.1 </span>Implementations</h3>
+
+<div id="S5.SS1.p1" class="ltx_para">
+<p id="S5.SS1.p1.1" class="ltx_p"><span id="S5.SS1.p1.1.1" class="ltx_text ltx_font_bold">Implementation Details.</span>
+To train the pose-based DreamActor-M2, we employ two skeleton augmentation strategies: bone length scaling (<math id="S5.SS1.p1.1.m1" class="ltx_Math" alttext="\mathcal{U}(0.8,1.2)" display="inline" intent=":literal"><semantics><mrow><mi class="ltx_font_mathcaligraphic">𝒰</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mn>0.8</mn><mo>,</mo><mn>1.2</mn><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal{U}(0.8,1.2)</annotation></semantics></math> applied to 30% of samples) and scale normalization. The model is trained on 100,000 web-collected human videos, with clips randomly sampled between 49 and 121 frames. To ensure a seamless pose transition from the reference image to the driving sequence, we mask the driving signals during the initial one-second segment of each training clip and prepend one second of zero frames (devoid of motion signals) at inference. Gemini 2.5 <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">comanici2025gemini</span>]</cite> serves as our (M)LLM for its superior multi-modal reasoning.</p>
+</div>
+<div id="S5.SS1.p2" class="ltx_para">
+<p id="S5.SS1.p2.1" class="ltx_p">For end-to-end DreamActor-M2, we first synthesize large-scale data with diverse reference characters (humans,cartoons,animals) via the pre-trained pose-based model, followed by a two-stage filtering protocol.
+Specifically, an automated stage via Video-Bench <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">han2025video</span>]</cite> filters for videos with average scores above 4.5, followed by manual verification to ensure rigorous motion consistency (between driving and generated videos) and identity preservation (between reference image and generated characters). This pipeline yields 60,000 high-quality video triplets for reliable end-to-end training.</p>
+</div>
+<div id="S5.SS1.p3" class="ltx_para">
+<p id="S5.SS1.p3.1" class="ltx_p">In our experiments, we train all stages for 50,000 training steps, with a batch size of 2.
+The LoRA rank is set to 256. We optimize via AdamW with a learning rate of <math id="S5.SS1.p3.1.m1" class="ltx_Math" alttext="5\times 10^{-5}" display="inline" intent=":literal"><semantics><mrow><mn>5</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">5\times 10^{-5}</annotation></semantics></math> and weight decay of 0.01.</p>
+</div>
+<div id="S5.SS1.p4" class="ltx_para">
+<p id="S5.SS1.p4.1" class="ltx_p"><span id="S5.SS1.p4.1.1" class="ltx_text ltx_font_bold">Evaluation Metrics.</span>
+Most evaluation metrics, such as FID-FVD <cite class="ltx_cite ltx_citemacro_citep">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">balaji2019fid-fvd</span>]</cite>, FVD <cite class="ltx_cite ltx_citemacro_citep">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">unterthiner2018fvd</span>]</cite>, and CD-FVD <cite class="ltx_cite ltx_citemacro_citep">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">ge2024content</span>]</cite>, rely on comparisons with ground-truth videos, which are unavailable in cross-identity animation scenarios. As a result, these metrics fail to accurately reflect model performance. Moreover, prior studies have revealed that these metrics are often inconsistent with human judgment <cite class="ltx_cite ltx_citemacro_citep">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">huang2024vbench</span>]</cite>.
+To address this, we adopt Video-Bench’s human-aligned automatic protocol <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">han2025video</span>]</cite>, focusing on four key perceptual dimensions: <span id="S5.SS1.p4.1.2" class="ltx_text ltx_font_italic">Imaging Quality</span>, <span id="S5.SS1.p4.1.3" class="ltx_text ltx_font_italic">Motion Smoothness</span>, <span id="S5.SS1.p4.1.4" class="ltx_text ltx_font_italic">Temporal Consistency</span>, and <span id="S5.SS1.p4.1.5" class="ltx_text ltx_font_italic">Appearance Consistency</span>. All dimensions (automatic/human evaluation) use a 1–5 scale (1=very poor, 2=poor, 3=moderate, 4=good, 5=excellent), enabling comprehensive, reliable evaluation in real-world scenarios.</p>
+</div>
+<figure id="S5.T1" class="ltx_table">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_table"><span id="S5.T1.28.1.1" class="ltx_text" style="font-size:90%;">Table 1</span>: </span><span id="S5.T1.29.2" class="ltx_text" style="font-size:90%;">Quantitative comparisons with automatic evaluations and human evaluations on <span id="S5.T1.29.2.1" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S5.T1.29.2.1.1" class="ltx_text ltx_font_upright">Bench</span></span>.</span></figcaption>
+<div id="S5.T1.25" class="ltx_inline-block ltx_align_center ltx_transformed_outer" style="width:433.6pt;height:61.4pt;vertical-align:-29.3pt;"><span class="ltx_transformed_inner" style="transform:translate(-172.2pt,24.3pt) scale(0.557408360215276,0.557408360215276) ;">
+<table id="S5.T1.25.25" class="ltx_tabular ltx_align_middle">
+<tr id="S5.T1.25.25.26" class="ltx_tr">
+<td id="S5.T1.25.25.26.1" class="ltx_td ltx_align_left ltx_border_r ltx_border_tt" style="padding-left:3.0pt;padding-right:3.0pt;" rowspan="2"><span id="S5.T1.25.25.26.1.1" class="ltx_text ltx_font_bold">Method</span></td>
+<td id="S5.T1.25.25.26.2" class="ltx_td ltx_align_center ltx_border_r ltx_border_tt" style="padding-left:3.0pt;padding-right:3.0pt;" colspan="4"><span id="S5.T1.25.25.26.2.1" class="ltx_text ltx_font_bold">Automatic Evaluations (Video-Bench)</span></td>
+<td id="S5.T1.25.25.26.3" class="ltx_td ltx_align_center ltx_border_tt" style="padding-left:3.0pt;padding-right:3.0pt;" colspan="3"><span id="S5.T1.25.25.26.3.1" class="ltx_text ltx_font_bold">Human Evaluations</span></td>
+</tr>
+<tr id="S5.T1.7.7.7" class="ltx_tr">
+<td id="S5.T1.1.1.1.1" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.1.1.1.1.2" class="ltx_text"></span><span id="S5.T1.1.1.1.1.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.1.1.1.1.1.1" class="ltx_text">
+<span id="S5.T1.1.1.1.1.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.1.1.1.1.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.1.1.1.1.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Imaging</span></span>
+<span id="S5.T1.1.1.1.1.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.1.1.1.1.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Quality <math id="S5.T1.1.1.1.1.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.1.1.1.1.1.2" class="ltx_text"></span></span>
+</td>
+<td id="S5.T1.2.2.2.2" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.2.2.2.2.2" class="ltx_text"></span><span id="S5.T1.2.2.2.2.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.2.2.2.2.1.1" class="ltx_text">
+<span id="S5.T1.2.2.2.2.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.2.2.2.2.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.2.2.2.2.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Motion</span></span>
+<span id="S5.T1.2.2.2.2.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.2.2.2.2.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Smoothness <math id="S5.T1.2.2.2.2.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.2.2.2.2.1.2" class="ltx_text"></span></span>
+</td>
+<td id="S5.T1.3.3.3.3" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.3.3.3.3.2" class="ltx_text"></span><span id="S5.T1.3.3.3.3.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.3.3.3.3.1.1" class="ltx_text">
+<span id="S5.T1.3.3.3.3.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.3.3.3.3.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.3.3.3.3.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Temporal</span></span>
+<span id="S5.T1.3.3.3.3.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.3.3.3.3.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Consistency <math id="S5.T1.3.3.3.3.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.3.3.3.3.1.2" class="ltx_text"></span></span>
+</td>
+<td id="S5.T1.4.4.4.4" class="ltx_td ltx_align_center ltx_border_r ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.4.4.4.4.2" class="ltx_text"></span><span id="S5.T1.4.4.4.4.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.4.4.4.4.1.1" class="ltx_text">
+<span id="S5.T1.4.4.4.4.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.4.4.4.4.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.4.4.4.4.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Appearance</span></span>
+<span id="S5.T1.4.4.4.4.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.4.4.4.4.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Consistency <math id="S5.T1.4.4.4.4.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.4.4.4.4.1.2" class="ltx_text"></span></span>
+</td>
+<td id="S5.T1.5.5.5.5" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.5.5.5.5.2" class="ltx_text"></span><span id="S5.T1.5.5.5.5.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.5.5.5.5.1.1" class="ltx_text">
+<span id="S5.T1.5.5.5.5.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.5.5.5.5.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.5.5.5.5.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Imaging</span></span>
+<span id="S5.T1.5.5.5.5.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.5.5.5.5.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Quality <math id="S5.T1.5.5.5.5.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.5.5.5.5.1.2" class="ltx_text"></span></span>
+</td>
+<td id="S5.T1.6.6.6.6" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.6.6.6.6.2" class="ltx_text"></span><span id="S5.T1.6.6.6.6.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.6.6.6.6.1.1" class="ltx_text">
+<span id="S5.T1.6.6.6.6.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.6.6.6.6.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.6.6.6.6.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Motion</span></span>
+<span id="S5.T1.6.6.6.6.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.6.6.6.6.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Consistency <math id="S5.T1.6.6.6.6.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.6.6.6.6.1.2" class="ltx_text"></span></span>
+</td>
+<td id="S5.T1.7.7.7.7" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">
+<span id="S5.T1.7.7.7.7.2" class="ltx_text"></span><span id="S5.T1.7.7.7.7.1" class="ltx_text ltx_font_bold"> <span id="S5.T1.7.7.7.7.1.1" class="ltx_text">
+<span id="S5.T1.7.7.7.7.1.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T1.7.7.7.7.1.1.1.2" class="ltx_tr">
+<span id="S5.T1.7.7.7.7.1.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Appearance</span></span>
+<span id="S5.T1.7.7.7.7.1.1.1.1" class="ltx_tr">
+<span id="S5.T1.7.7.7.7.1.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">Consistency <math id="S5.T1.7.7.7.7.1.1.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math></span></span>
+</span></span><span id="S5.T1.7.7.7.7.1.2" class="ltx_text"></span></span>
+</td>
+</tr>
+<tr id="S5.T1.10.10.10" class="ltx_tr">
+<td id="S5.T1.10.10.10.4" class="ltx_td ltx_align_left ltx_border_r ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">Animate-X++ <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">tan2025animate</span>]</cite>
+</td>
+<td id="S5.T1.10.10.10.5" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">3.45</td>
+<td id="S5.T1.10.10.10.6" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">3.42</td>
+<td id="S5.T1.10.10.10.7" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">4.15</td>
+<td id="S5.T1.10.10.10.8" class="ltx_td ltx_align_center ltx_border_r ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">3.21</td>
+<td id="S5.T1.8.8.8.1" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">3.18 <math id="S5.T1.8.8.8.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.23</td>
+<td id="S5.T1.9.9.9.2" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">2.95 <math id="S5.T1.9.9.9.2.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.29</td>
+<td id="S5.T1.10.10.10.3" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">2.86 <math id="S5.T1.10.10.10.3.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.34</td>
+</tr>
+<tr id="S5.T1.13.13.13" class="ltx_tr">
+<td id="S5.T1.13.13.13.4" class="ltx_td ltx_align_left ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;">MTVCrafter <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">ding2025mtvcrafter</span>]</cite>
+</td>
+<td id="S5.T1.13.13.13.5" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.71</td>
+<td id="S5.T1.13.13.13.6" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.81</td>
+<td id="S5.T1.13.13.13.7" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">4.02</td>
+<td id="S5.T1.13.13.13.8" class="ltx_td ltx_align_center ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;">3.53</td>
+<td id="S5.T1.11.11.11.1" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.35 <math id="S5.T1.11.11.11.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.26</td>
+<td id="S5.T1.12.12.12.2" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.26 <math id="S5.T1.12.12.12.2.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.28</td>
+<td id="S5.T1.13.13.13.3" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.07 <math id="S5.T1.13.13.13.3.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.36</td>
+</tr>
+<tr id="S5.T1.16.16.16" class="ltx_tr">
+<td id="S5.T1.16.16.16.4" class="ltx_td ltx_align_left ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;">DreamActor-M1 <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">luo2025dreamactor</span>]</cite>
+</td>
+<td id="S5.T1.16.16.16.5" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">4.17</td>
+<td id="S5.T1.16.16.16.6" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.92</td>
+<td id="S5.T1.16.16.16.7" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">4.21</td>
+<td id="S5.T1.16.16.16.8" class="ltx_td ltx_align_center ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;">4.06</td>
+<td id="S5.T1.14.14.14.1" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.96 <math id="S5.T1.14.14.14.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.21</td>
+<td id="S5.T1.15.15.15.2" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.72 <math id="S5.T1.15.15.15.2.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.26</td>
+<td id="S5.T1.16.16.16.3" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.54 <math id="S5.T1.16.16.16.3.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.31</td>
+</tr>
+<tr id="S5.T1.19.19.19" class="ltx_tr">
+<td id="S5.T1.19.19.19.4" class="ltx_td ltx_align_left ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;">Wan2.2-Animate <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">cheng2025wan</span>]</cite>
+</td>
+<td id="S5.T1.19.19.19.5" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">4.05</td>
+<td id="S5.T1.19.19.19.6" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">4.06</td>
+<td id="S5.T1.19.19.19.7" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">4.17</td>
+<td id="S5.T1.19.19.19.8" class="ltx_td ltx_align_center ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;">3.92</td>
+<td id="S5.T1.17.17.17.1" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.91 <math id="S5.T1.17.17.17.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.20</td>
+<td id="S5.T1.18.18.18.2" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.83 <math id="S5.T1.18.18.18.2.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.25</td>
+<td id="S5.T1.19.19.19.3" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">3.51 <math id="S5.T1.19.19.19.3.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.30</td>
+</tr>
+<tr id="S5.T1.22.22.22" class="ltx_tr">
+<td id="S5.T1.22.22.22.4" class="ltx_td ltx_align_left ltx_border_r ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.22.22.22.4.1" class="ltx_text ltx_font_bold">Ours (Pose-based DreamActor-M2)</span></td>
+<td id="S5.T1.22.22.22.5" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.22.22.22.5.1" class="ltx_text ltx_font_bold">4.68</span></td>
+<td id="S5.T1.22.22.22.6" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.22.22.22.6.1" class="ltx_text ltx_font_bold">4.53</span></td>
+<td id="S5.T1.22.22.22.7" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.22.22.22.7.1" class="ltx_text ltx_font_bold">4.61</span></td>
+<td id="S5.T1.22.22.22.8" class="ltx_td ltx_align_center ltx_border_r ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.22.22.22.8.1" class="ltx_text ltx_font_bold">4.28</span></td>
+<td id="S5.T1.20.20.20.1" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.20.20.20.1.1" class="ltx_text ltx_font_bold">4.23 <math id="S5.T1.20.20.20.1.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.19</span></td>
+<td id="S5.T1.21.21.21.2" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.21.21.21.2.1" class="ltx_text ltx_font_bold">4.18 <math id="S5.T1.21.21.21.2.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.24</span></td>
+<td id="S5.T1.22.22.22.3" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.22.22.22.3.1" class="ltx_text ltx_font_bold">4.12 <math id="S5.T1.22.22.22.3.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.28</span></td>
+</tr>
+<tr id="S5.T1.25.25.25" class="ltx_tr">
+<td id="S5.T1.25.25.25.4" class="ltx_td ltx_align_left ltx_border_bb ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.25.25.25.4.1" class="ltx_text ltx_font_bold">Ours (End-to-End DreamActor-M2)</span></td>
+<td id="S5.T1.25.25.25.5" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.25.25.25.5.1" class="ltx_text ltx_font_bold">4.72</span></td>
+<td id="S5.T1.25.25.25.6" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.25.25.25.6.1" class="ltx_text ltx_font_bold">4.56</span></td>
+<td id="S5.T1.25.25.25.7" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.25.25.25.7.1" class="ltx_text ltx_font_bold">4.69</span></td>
+<td id="S5.T1.25.25.25.8" class="ltx_td ltx_align_center ltx_border_bb ltx_border_r" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.25.25.25.8.1" class="ltx_text ltx_font_bold">4.35</span></td>
+<td id="S5.T1.23.23.23.1" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.23.23.23.1.1" class="ltx_text ltx_font_bold">4.27 <math id="S5.T1.23.23.23.1.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.18</span></td>
+<td id="S5.T1.24.24.24.2" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.24.24.24.2.1" class="ltx_text ltx_font_bold">4.24 <math id="S5.T1.24.24.24.2.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.23</span></td>
+<td id="S5.T1.25.25.25.3" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S5.T1.25.25.25.3.1" class="ltx_text ltx_font_bold">4.20 <math id="S5.T1.25.25.25.3.1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo>±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math> 0.29</span></td>
+</tr>
+</table>
+</span></div>
+</figure>
+<figure id="S5.F4" class="ltx_figure"><img src="2601.21716v1/images/fig4-comparison_with_sota_vis.png" id="S5.F4.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="598" height="336" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S5.F4.3.1.1" class="ltx_text" style="font-size:90%;">Figure 4</span>: </span><span id="S5.F4.4.2" class="ltx_text" style="font-size:90%;">Qualitative comparisons between our method and state-of-the-art approaches on <span id="S5.F4.4.2.1" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S5.F4.4.2.1.1" class="ltx_text ltx_font_upright">Bench</span></span>.</span></figcaption>
+</figure>
+</section>
+<section id="S5.SS2" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">5.2 </span>Quantitative Comparison</h3>
+
+<div id="S5.SS2.p1" class="ltx_para">
+<p id="S5.SS2.p1.1" class="ltx_p"><span id="S5.SS2.p1.1.1" class="ltx_text ltx_font_bold">Automatic evaluations and Human evaluations.</span>
+We evaluate the model’s performance with <span id="S5.SS2.p1.1.2" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S5.SS2.p1.1.2.1" class="ltx_text ltx_font_upright">Bench</span></span> to evaluate performance in more diverse scenarios. This test set comprises 60 human-to-human and 40 human-to-cartoon animation pairs. We compare our method with several recent state-of-the-art visual approaches. Due to the inherent lack of ground-truth in cross-identity tasks, we adopt Video-Bench <cite class="ltx_cite ltx_citemacro_cite">[<span class="ltx_ref ltx_missing_citation ltx_ref_self">han2025video</span>]</cite> for automatic evaluation, focusing on the four key metrics mentioned above. Furthermore, we conduct a user study involving 12 participants, who evaluated 100 randomly selected samples per method on a 5-point scale. As summarized in Tab. <a href="#S5.T1" title="Table 1 ‣ 5.1 Implementations ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a>, our DreamActor-M2 variants outperform all competitors across all automatic metrics, achieving significant improvements in every evaluation dimension.
+This superiority is further mirrored in the human evaluation,</p>
+</div>
+<figure id="S5.F5" class="ltx_figure ltx_align_floatright"><img src="2601.21716v1/x1.png" id="S5.F5.g1" class="ltx_graphics ltx_img_landscape" width="830" height="268" alt="Refer to caption">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span id="S5.F5.2.1.1" class="ltx_text" style="font-size:90%;">Figure 5</span>: </span><span id="S5.F5.3.2" class="ltx_text" style="font-size:90%;">GSB comparison of DreamActor-M2 and other products.</span></figcaption>
+</figure>
+<div id="S5.SS2.p2" class="ltx_para ltx_noindent">
+<p id="S5.SS2.p2.1" class="ltx_p">where our methods surpass existing baselines by a substantial margin. The consistency between the automated metrics and human evaluation further underscores the superior generation quality and robustness of our DreamActor-M2 framework.</p>
+</div>
+<div id="S5.SS2.p3" class="ltx_para">
+<p id="S5.SS2.p3.1" class="ltx_p"><span id="S5.SS2.p3.1.1" class="ltx_text ltx_font_bold">GSB comparison with other products.</span> We conduct a GSB subjective evaluation to compare DreamActor-M2 with mainstream platform-level products based on a same testing dataset. The results in Fig. <a href="#S5.F5" title="Figure 5 ‣ 5.2 Quantitative Comparison ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">5</span></a> show DreamActor-M2 matches the overall performance of Kling 2.6 with a +9.66% GSB lead, and outperforms other products by a significant margin: +43.66% over Kling-O1, +51.43% over Wan2.2-Animate, and +57.04% over the prior DreamActor-M1. These results fully validate the improvements of DreamActor-M2, which delivers competitive and leading subjective performance against industry platform-level products.</p>
+</div>
+<figure id="S5.F6" class="ltx_figure"><img src="2601.21716v1/images/fig6-ablation.png" id="S5.F6.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="598" height="469" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S5.F6.2.1.1" class="ltx_text" style="font-size:90%;">Figure 6</span>: </span><span id="S5.F6.3.2" class="ltx_text" style="font-size:90%;">Qualitative visualization for ablation study.</span></figcaption>
+</figure>
+</section>
+<section id="S5.SS3" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">5.3 </span>Qualitative Results</h3>
+
+<div id="S5.SS3.p1" class="ltx_para">
+<p id="S5.SS3.p1.1" class="ltx_p"><span id="S5.SS3.p1.1.1" class="ltx_text ltx_font_bold">Comparison with State-of-the-arts.</span> Fig. <a href="#S5.F4" title="Figure 4 ‣ 5.1 Implementations ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4</span></a> presents a qualitative comparison across diverse animation scenarios, ranging from standard intra-domain driving to challenging cross-domain transfer and multi-person scenarios. In the first row, DreamActor-M2 demonstrates plausible visual fidelity, maintaining stringent identity preservation and motion alignment where baselines exhibit blurring. The second row highlights its remarkable body shape preservation and faithful motion alignment with driving inputs, outperforming others in capturing fine-grained motion details. In the third row, the accurate generation of the "heart gesture" validates the model’s superior grasp of motion semantics. Furthermore, the fourth row underscores the robustness of our method in one-to-many driving scenarios, a demanding task where competitors typically suffer from severe visual artifacts or structural collapse. Overall, these results demonstrate that DreamActor-M2 excels in handling heterogeneous animation tasks with exceptional identity preservation and motion consistency.</p>
+</div>
+<div id="S5.SS3.p2" class="ltx_para">
+<p id="S5.SS3.p2.1" class="ltx_p"><span id="S5.SS3.p2.1.1" class="ltx_text ltx_font_bold">Visualization for generalization.</span>
+To qualitatively evaluate DreamActor-M2’s generalization, we conduct experiments across four key scenarios as shown in Fig. <a href="#S0.F1" title="Figure 1 ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a>.
+<span id="S5.SS3.p2.1.2" class="ltx_text ltx_font_bold">(1) Shot types</span>: The model demonstrates exceptional cross-morphology mapping. Notably, in <span id="S5.SS3.p2.1.3" class="ltx_text ltx_font_italic">Half2Full</span> tasks, despite the absence of lower-body driving signals, DreamActor-M2 leverages the pre-trained backbone’s generative priors to synthesize plausible lower-body motions while maintaining precise upper-body synchronization.
+<span id="S5.SS3.p2.1.4" class="ltx_text ltx_font_bold">(2) Reference characters</span>: Moving beyond human-centric constraints, our model supports diverse subjects. Fig. <a href="#S0.F1" title="Figure 1 ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a> showcases high-fidelity animation for animals (rabbit), objects (juice bottle), and cartoon characters (Detective Conan, Pikachu).
+<span id="S5.SS3.p2.1.5" class="ltx_text ltx_font_bold">(3) Driving characters</span>: Our end-to-end framework generalizes to non-human motion sources. Fig. <a href="#S0.F1" title="Figure 1 ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a> demonstrates its capacity to process diverse driving signals (e.g., <span id="S5.SS3.p2.1.6" class="ltx_text ltx_font_italic">Animal2Animal</span> and <span id="S5.SS3.p2.1.7" class="ltx_text ltx_font_italic">Cartoon2Cartoon</span>), enabling transfers that transcend traditional human motion priors.
+<span id="S5.SS3.p2.1.8" class="ltx_text ltx_font_bold">(4) Multi-person scenarios</span>: DreamActor-M2 excels in both <span id="S5.SS3.p2.1.9" class="ltx_text ltx_font_italic">One2Multi</span> and <span id="S5.SS3.p2.1.10" class="ltx_text ltx_font_italic">Multi2Multi</span> tasks. It effectively synchronizes motion across multiple distinct characters or maps complex multi-person dynamics to new groups without structural collapse.
+More qualitative results are provided in Fig. <a href="#S8.F7" title="Figure 7 ‣ 8 Ethics considerations ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7</span></a>, Fig. <a href="#S8.F8" title="Figure 8 ‣ 8 Ethics considerations ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">8</span></a>, Fig. <a href="#S8.F9" title="Figure 9 ‣ 8 Ethics considerations ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">9</span></a> and Fig. <a href="#S8.F10" title="Figure 10 ‣ 8 Ethics considerations ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">10</span></a>.</p>
+</div>
+</section>
+<section id="S5.SS4" class="ltx_subsection">
+<h3 class="ltx_title ltx_title_subsection">
+<span class="ltx_tag ltx_tag_subsection">5.4 </span>Ablation Study</h3>
+
+<figure id="S5.T2" class="ltx_table ltx_align_floatright">
+<table id="S5.T2.3" class="ltx_tabular ltx_centering ltx_align_middle">
+<tr id="S5.T2.3.4" class="ltx_tr">
+<td id="S5.T2.3.4.1" class="ltx_td ltx_align_left ltx_border_r ltx_border_tt" style="padding-left:4.0pt;padding-right:4.0pt;" rowspan="2"><span id="S5.T2.3.4.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Method</span></td>
+<td id="S5.T2.3.4.2" class="ltx_td ltx_align_center ltx_border_tt" style="padding-left:4.0pt;padding-right:4.0pt;" colspan="3"><span id="S5.T2.3.4.2.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Human Evaluations</span></td>
+</tr>
+<tr id="S5.T2.3.3" class="ltx_tr">
+<td id="S5.T2.1.1.1" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;">
+<span id="S5.T2.1.1.1.1" class="ltx_text"></span><span id="S5.T2.1.1.1.2" class="ltx_text ltx_font_bold" style="font-size:90%;"> <span id="S5.T2.1.1.1.2.1" class="ltx_text">
+<span id="S5.T2.1.1.1.2.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T2.1.1.1.2.1.1.1" class="ltx_tr">
+<span id="S5.T2.1.1.1.2.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;">Imaging</span></span>
+<span id="S5.T2.1.1.1.2.1.1.2" class="ltx_tr">
+<span id="S5.T2.1.1.1.2.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;">Quality</span></span>
+</span></span> <span id="S5.T2.1.1.1.2.2" class="ltx_text"></span></span><span id="S5.T2.1.1.1.3" class="ltx_text" style="font-size:90%;"> </span><math id="S5.T2.1.1.1.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo mathsize="0.900em" stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math>
+</td>
+<td id="S5.T2.2.2.2" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;">
+<span id="S5.T2.2.2.2.1" class="ltx_text"></span><span id="S5.T2.2.2.2.2" class="ltx_text ltx_font_bold" style="font-size:90%;"> <span id="S5.T2.2.2.2.2.1" class="ltx_text">
+<span id="S5.T2.2.2.2.2.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T2.2.2.2.2.1.1.1" class="ltx_tr">
+<span id="S5.T2.2.2.2.2.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;">Motion</span></span>
+<span id="S5.T2.2.2.2.2.1.1.2" class="ltx_tr">
+<span id="S5.T2.2.2.2.2.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;">Consistency</span></span>
+</span></span> <span id="S5.T2.2.2.2.2.2" class="ltx_text"></span></span><span id="S5.T2.2.2.2.3" class="ltx_text" style="font-size:90%;"> </span><math id="S5.T2.2.2.2.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo mathsize="0.900em" stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math>
+</td>
+<td id="S5.T2.3.3.3" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;">
+<span id="S5.T2.3.3.3.1" class="ltx_text"></span><span id="S5.T2.3.3.3.2" class="ltx_text ltx_font_bold" style="font-size:90%;"> <span id="S5.T2.3.3.3.2.1" class="ltx_text">
+<span id="S5.T2.3.3.3.2.1.1" class="ltx_tabular ltx_align_middle">
+<span id="S5.T2.3.3.3.2.1.1.1" class="ltx_tr">
+<span id="S5.T2.3.3.3.2.1.1.1.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;">Appearance</span></span>
+<span id="S5.T2.3.3.3.2.1.1.2" class="ltx_tr">
+<span id="S5.T2.3.3.3.2.1.1.2.1" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;">Consistency</span></span>
+</span></span> <span id="S5.T2.3.3.3.2.2" class="ltx_text"></span></span><span id="S5.T2.3.3.3.3" class="ltx_text" style="font-size:90%;"> </span><math id="S5.T2.3.3.3.m1" class="ltx_Math" alttext="\uparrow" display="inline" intent=":literal"><semantics><mo mathsize="0.900em" stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math>
+</td>
+</tr>
+<tr id="S5.T2.3.5" class="ltx_tr">
+<td id="S5.T2.3.5.1" class="ltx_td ltx_align_left ltx_border_r ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.5.1.1" class="ltx_text" style="font-size:90%;">Temp-IC</span></td>
+<td id="S5.T2.3.5.2" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.5.2.1" class="ltx_text" style="font-size:90%;">4.12</span></td>
+<td id="S5.T2.3.5.3" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.5.3.1" class="ltx_text" style="font-size:90%;">3.98</span></td>
+<td id="S5.T2.3.5.4" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.5.4.1" class="ltx_text" style="font-size:90%;">4.06</span></td>
+</tr>
+<tr id="S5.T2.3.6" class="ltx_tr">
+<td id="S5.T2.3.6.1" class="ltx_td ltx_align_left ltx_border_r" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.6.1.1" class="ltx_text" style="font-size:90%;">w/o-PoseAug</span></td>
+<td id="S5.T2.3.6.2" class="ltx_td ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.6.2.1" class="ltx_text" style="font-size:90%;">4.15</span></td>
+<td id="S5.T2.3.6.3" class="ltx_td ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.6.3.1" class="ltx_text" style="font-size:90%;">3.80</span></td>
+<td id="S5.T2.3.6.4" class="ltx_td ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.6.4.1" class="ltx_text" style="font-size:90%;">3.92</span></td>
+</tr>
+<tr id="S5.T2.3.7" class="ltx_tr">
+<td id="S5.T2.3.7.1" class="ltx_td ltx_align_left ltx_border_r" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.7.1.1" class="ltx_text" style="font-size:90%;">w/o-TOTG</span></td>
+<td id="S5.T2.3.7.2" class="ltx_td ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.7.2.1" class="ltx_text" style="font-size:90%;">4.21</span></td>
+<td id="S5.T2.3.7.3" class="ltx_td ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.7.3.1" class="ltx_text" style="font-size:90%;">3.85</span></td>
+<td id="S5.T2.3.7.4" class="ltx_td ltx_align_center" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.7.4.1" class="ltx_text" style="font-size:90%;">4.08</span></td>
+</tr>
+<tr id="S5.T2.3.8" class="ltx_tr">
+<td id="S5.T2.3.8.1" class="ltx_td ltx_align_left ltx_border_bb ltx_border_r ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.8.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Ours (Pose-based)</span></td>
+<td id="S5.T2.3.8.2" class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.8.2.1" class="ltx_text ltx_font_bold" style="font-size:90%;">4.23</span></td>
+<td id="S5.T2.3.8.3" class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.8.3.1" class="ltx_text ltx_font_bold" style="font-size:90%;">4.18</span></td>
+<td id="S5.T2.3.8.4" class="ltx_td ltx_align_center ltx_border_bb ltx_border_t" style="padding-left:4.0pt;padding-right:4.0pt;"><span id="S5.T2.3.8.4.1" class="ltx_text ltx_font_bold" style="font-size:90%;">4.12</span></td>
+</tr>
+</table>
+<figcaption class="ltx_caption ltx_centering" style="font-size:90%;"><span class="ltx_tag ltx_tag_table">Table 2: </span>Ablation study on proposed DreamActor-M2 framework.</figcaption>
+</figure>
+<div id="S5.SS4.p1" class="ltx_para">
+<p id="S5.SS4.p1.1" class="ltx_p">We conduct ablation studies to evaluate each core component of DreamActor-M2. First, we compare our spatiotemporal injection approach against the temporal injection method (Temp-IC). As shown in Tab. <a href="#S5.T2" title="Table 2 ‣ 5.4 Ablation Study ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>, DreamActor-M2 yields better overall generation quality. Moreover, as illustrated in Fig. <a href="#S5.F6" title="Figure 6 ‣ 5.2 Quantitative Comparison ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6</span></a> (a), it better preserves intricate structural details—such as hand gestures—underscoring its advantages in spatial fidelity.
+Next, we ablate pose augmentation (w/o-PoseAug) to evaluate its necessity. As shown in Tab. <a href="#S5.T2" title="Table 2 ‣ 5.4 Ablation Study ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a> and Fig. <a href="#S5.F6" title="Figure 6 ‣ 5.2 Quantitative Comparison ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6</span></a>(b), pose augmentation consistently improves generation quality and is crucial for maintaining the reference subject’s original body shape.
+Finally, comparing DreamActor-M2 with a variant lacking target-oriented text guidance (w/o-TOTG) validates the impact of LLM-driven refinement.
+As demonstrated in Tab. <a href="#S5.T2" title="Table 2 ‣ 5.4 Ablation Study ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a> and Fig. <a href="#S5.F6" title="Figure 6 ‣ 5.2 Quantitative Comparison ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6</span></a> (c), injecting target-oriented text information via the LLM yields superior results, enabling DreamActor-M2 to better reconstruct semantically specific motions and preserve character identity. Fig. <a href="#S5.F6" title="Figure 6 ‣ 5.2 Quantitative Comparison ‣ 5 Experiments ‣ DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6</span></a> (d) shows our end-to-end model outperforms the pose-based counterpart in challenging 2D keypoint detection scenarios, including direction ambiguity and hand overlapping.</p>
+</div>
+</section>
+</section>
+<section id="S6" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">6 </span>Conclusion</h2>
+
+<div id="S6.p1" class="ltx_para">
+<p id="S6.p1.1" class="ltx_p">We introduce DreamActor-M2, a universal framework for character animation. At its core is a spatiotemporal in-context learning strategy that integrates motion and reference signals into a unified representation.
+This design not only harnesses the pre-trained backbone’s generative priors, but further facilitates an evolution toward direct end-to-end motion transfer from raw videos, thereby eliminating the need for explicit pose estimation.
+This versatility enables application to increasingly diverse and challenging scenarios.
+Extensive experiments, including benchmarks on our newly curated <span id="S6.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_italic">AW<span id="S6.p1.1.1.1" class="ltx_text ltx_font_upright">Bench</span></span>, demonstrate that DreamActor-M2 establishes a robust and unified paradigm with exceptional fidelity and generalization.</p>
+</div>
+</section>
+<section id="S7" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">7 </span>Limitations and Future Works</h2>
+
+<div id="S7.p1" class="ltx_para">
+<p id="S7.p1.1" class="ltx_p">While DreamActor-M2 demonstrates robust performance across various scenarios, it occasionally struggles with complex interactions, such as two characters rotating around each other. This is primarily attributed to the scarcity of training data featuring motion trajectory crossing. In the future, we plan to curate more diverse datasets with intricate multi-person interactions to further extend the model’s applicability.</p>
+</div>
+</section>
+<section id="S8" class="ltx_section" lang="en">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">8 </span>Ethics considerations</h2>
+
+<div id="S8.p1" class="ltx_para">
+<p id="S8.p1.1" class="ltx_p">In our data and experiments, a number of human-related images and videos are involved. Meanwhile, our framework is capable of implementing human image animation. Human image animation has possible social risks, like being misused to make fake videos.
+The proposed technology could be used to create fake
+videos of people, but existing detection tools can
+spot these fakes. To reduce these risks, clear ethical rules
+and responsible usage guidelines are necessary. We will
+strictly restrict access to our core models and codes to prevent misuse. Images and videos are all from publicly available sources. If there are any concerns, please contact us
+and we will delete it in time.</p>
+</div>
+<div class="ltx_pagination ltx_role_newpage"></div>
+<figure id="S8.F7" class="ltx_figure"><img src="2601.21716v1/x2.png" id="S8.F7.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="747" height="430" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S8.F7.2.1.1" class="ltx_text" style="font-size:90%;">Figure 7</span>: </span><span id="S8.F7.3.2" class="ltx_text" style="font-size:90%;">Qualitative visualization for various shot types.</span></figcaption>
+</figure>
+<figure id="S8.F8" class="ltx_figure"><img src="2601.21716v1/x3.png" id="S8.F8.g1" class="ltx_graphics ltx_centering ltx_img_square" width="747" height="616" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S8.F8.2.1.1" class="ltx_text" style="font-size:90%;">Figure 8</span>: </span><span id="S8.F8.3.2" class="ltx_text" style="font-size:90%;">Qualitative visualization for reference character types.</span></figcaption>
+</figure>
+<figure id="S8.F9" class="ltx_figure"><img src="2601.21716v1/x4.png" id="S8.F9.g1" class="ltx_graphics ltx_centering ltx_img_square" width="747" height="616" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S8.F9.2.1.1" class="ltx_text" style="font-size:90%;">Figure 9</span>: </span><span id="S8.F9.3.2" class="ltx_text" style="font-size:90%;">Qualitative visualization for various driving character types.</span></figcaption>
+</figure>
+<figure id="S8.F10" class="ltx_figure"><img src="2601.21716v1/x5.png" id="S8.F10.g1" class="ltx_graphics ltx_centering ltx_img_landscape" width="747" height="381" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span id="S8.F10.2.1.1" class="ltx_text" style="font-size:90%;">Figure 10</span>: </span><span id="S8.F10.3.2" class="ltx_text" style="font-size:90%;">Qualitative visualization for multi-person settings.</span></figcaption>
+</figure>
+<div class="ltx_pagination ltx_role_newpage"></div>
+<div class="ltx_pagination ltx_role_newpage"></div>
+</section>
+<section id="bib" class="ltx_bibliography" lang="en">
+<h2 class="ltx_title ltx_title_bibliography">References</h2>
+
+<ul id="bib.L1" class="ltx_biblist">
+</ul>
+</section>
+</article>
+</div>
+</div>
+<footer class="arxiv-html-footer">
+  <div class="ltx_page_logo">
+    Experimental support, please
+    <a href="./2601.21716v1/__stdout.txt" class="ltx_ref"
+    target="_blank" rel="nofollow">view the build logs</a>
+    for errors. Generated by
+    <a href="https://math.nist.gov/~BMiller/LaTeXML/" target="_blank" class="ltx_ref ltx_LaTeXML_logo">
+      <span style="letter-spacing: -0.2em; margin-right: 0.1em;">
+        L
+        <span style="font-size: 70%; position: relative; bottom: 2.2pt;">A</span>
+        T
+        <span style="position: relative; bottom: -0.4ex;">E</span>
+      </span>
+      <span class="ltx_font_smallcaps">xml</span>
+      <img alt="[LOGO]"
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==">
+    </a>.
+  </div>
+  <div class="keyboard-glossary">
+    <h2>Instructions for reporting errors</h2>
+    <p>We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:</p>
+    <ul>
+      <li>Click the "Report Issue" <span class="mobile-only">(<svg role="presentation"
+            style="display: inline-block; vertical-align: middle; fill: var(--text-color);" aria-hidden="true"
+            height="1em" viewBox="0 0 640 640">
+            <path
+              d="M224 160C224 107 267 64 320 64C373 64 416 107 416 160L416 163.6C416 179.3 403.3 192 387.6 192L252.5 192C236.8 192 224.1 179.3 224.1 163.6L224.1 160zM569.6 172.8C580.2 186.9 577.3 207 563.2 217.6L465.4 290.9C470.7 299.8 474.7 309.6 477.2 320L576 320C593.7 320 608 334.3 608 352C608 369.7 593.7 384 576 384L480 384L480 416C480 418.6 479.9 421.3 479.8 423.9L563.2 486.4C577.3 497 580.2 517.1 569.6 531.2C559 545.3 538.9 548.2 524.8 537.6L461.7 490.3C438.5 534.5 395.2 566.5 344 574.2L344 344C344 330.7 333.3 320 320 320C306.7 320 296 330.7 296 344L296 574.2C244.8 566.5 201.5 534.5 178.3 490.3L115.2 537.6C101.1 548.2 81 545.3 70.4 531.2C59.8 517.1 62.7 497 76.8 486.4L160.2 423.9C160.1 421.3 160 418.7 160 416L160 384L64 384C46.3 384 32 369.7 32 352C32 334.3 46.3 320 64 320L162.8 320C165.3 309.6 169.3 299.8 174.6 290.9L76.8 217.6C62.7 207 59.8 186.9 70.4 172.8C81 158.7 101.1 155.8 115.2 166.4L224 248C236.3 242.9 249.8 240 264 240L376 240C390.2 240 403.7 242.8 416 248L524.8 166.4C538.9 155.8 559 158.7 569.6 172.8z" />
+          </svg>)</span> button, located in the page header.</li>
+    </ul>
+    <p><strong>Tip:</strong> You can select the relevant text first, to include it in your report.</p>
+    <p>Our team has already identified <a class="ltx_ref" href="https://github.com/arXiv/html_feedback/issues"
+        target="_blank">the following issues</a>. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.</p>
+    <p>Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a <a
+        class="ltx_ref" href="https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML"
+        target="_blank">list of packages that need conversion</a>, and welcome <a class="ltx_ref"
+        href="https://github.com/brucemiller/LaTeXML/issues" target="_blank">developer contributions</a>.</p>
+  </div>
+</footer><footer class="ds-site-footer">
+  <div class="ds-site-footer-grid">
+    <div class="ds-site-footer-main">
+      <div class="ds-site-footer-ack">
+        We gratefully acknowledge support from our <a href="https://info.arxiv.org/about/major_funders.html"><strong>major funders</strong></a>,
+        <a href="https://info.arxiv.org/about/ourmembers.html"><strong>member institutions</strong></a><span class="ack-member-inline" hidden>, <strong></strong></span>,
+        and all contributors.
+      </div>
+      <nav class="ds-site-footer-links" aria-label="Site navigation">
+        <a href="https://info.arxiv.org/about">About</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help">Help</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/contact.html">Contact</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/subscribe.html">Subscribe</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/license/index.html">Copyright</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/policies/privacy_policy.html">Privacy</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/web_accessibility.html">Accessibility</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://status.arxiv.org/" target="_blank" rel="noopener noreferrer">Operational Status<span class="is-sr-only"> (opens in new tab)</span></a>
+      </nav>
+    </div>
+  </div>
+</footer><div id="fixed-buttons-container">
+  <a id="disable-reading-mode-btn" class="header-button" href="javascript:toggleReadingMode();"
+    title="Disable reading mode, show header and footer">
+    <svg role="presentation" height="1.25rem"
+      viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+      <path
+        d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z" />
+    </svg>
+  </a>
+</div></body>
+</html>
+
