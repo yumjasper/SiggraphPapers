@@ -6,7 +6,7 @@
 > 项目页: https://grisoon.github.io/DreamActor-M2/
 > 中文全文翻译：[DreamActor-M2_中文翻译.md](DreamActor-M2_中文翻译.md)
 > 原文链接：[arXiv:2601.21716](https://arxiv.org/abs/2601.21716)、[ACM DOI](https://doi.org/10.1145/3799902.3811114)
-> 本地材料：[links.json](links.json)、论文配图见 `assets/` 目录
+> 本地材料：[原文 PDF](DreamActor-M2_Universal%20Character%20Image%20Animation%20via%20Spatiotemporal%20In-Context%20Learning.pdf)、[项目页 HTML](908094d5cc_page.html)、[links.json](links.json)、论文配图见 `assets/` 目录
 
 ---
 
@@ -196,10 +196,14 @@ AW Bench 测试集：60 组 human-to-human、40 组 human-to-cartoon。
 
 ### 6.3 定性结果
 
+![图4 与当前 SOTA 方法的定性对比](assets/fig4-comparison_with_sota_vis.png)
+
 - Fig. 4：从标准域内驱动到跨域迁移、多人场景。基线在身份保持与运动对齐上出现模糊；本文在体型保持、"比心"这类语义化手势、one-to-many 驱动上明显更稳（基线常出现结构崩坏）。
 - Fig. 1 的四个泛化维度：镜头类型（Half2Full，即缺少下半身驱动信号时靠基座先验合成合理下半身动作并保持上半身同步）、参考角色类型（兔子、果汁瓶、柯南、皮卡丘）、驱动角色类型（Animal2Animal、Cartoon2Cartoon）、多主体（One2Multi、Multi2Multi）。
 
 ### 6.4 消融（Table 2，人工评测）
+
+![图6 消融实验定性可视化](assets/fig6-ablation.png)
 
 | 变体 | 成像质量 | 运动一致性 | 外观一致性 |
 |---|---|---|---|
