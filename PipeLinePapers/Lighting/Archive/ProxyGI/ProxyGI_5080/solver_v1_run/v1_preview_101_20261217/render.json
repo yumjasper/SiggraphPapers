@@ -1,0 +1,30 @@
+{
+  "scene": 101,
+  "resolution": [
+    256,
+    192
+  ],
+  "method": "corrected",
+  "check_cap": 192,
+  "split_cap": 192,
+  "action_counts": [
+    498,
+    78,
+    78,
+    114
+  ],
+  "counts": {
+    "camera_passes": 1,
+    "base_maps": 4,
+    "extra_passes": 1,
+    "extra_maps": 16,
+    "check_calls": 1,
+    "check_blocks": 192,
+    "split_blocks": 192,
+    "split_calls": 1
+  },
+  "checkpoints": {
+    "legacy_sha256": "b81182ffcc7123db1cc79ae0e6ab66de7fb61329f69851fb9c93805b53919a0b",
+    "v1_sha256": "75a67eb1ab845c6652d71698a12e42036d2f6c987a767487a8b6b8c47cfc454c"
+  }
+}

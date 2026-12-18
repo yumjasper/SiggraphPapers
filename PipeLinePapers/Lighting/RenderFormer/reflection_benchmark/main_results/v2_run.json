@@ -1,0 +1,20 @@
+[
+  {
+    "roughness": 0.03,
+    "seconds": 52.76036539999768,
+    "triangles": 2577,
+    "max_allocated_gib": 2.62,
+    "min": 0.0,
+    "max": 0.7685546875,
+    "mean": 0.26397135853767395
+  },
+  {
+    "roughness": 0.12,
+    "seconds": 0.3574887999566272,
+    "triangles": 2577,
+    "max_allocated_gib": 2.633,
+    "min": 0.0,
+    "max": 0.755859375,
+    "mean": 0.2618725001811981
+  }
+]

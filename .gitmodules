@@ -1,0 +1,3 @@
+[submodule "PipeLinePapers/Geometry/Nanite/webgpu-virtual-mesh"]
+	path = PipeLinePapers/Geometry/Nanite/webgpu-virtual-mesh
+	url = https://github.com/ericflo/webgpu-virtual-mesh.git

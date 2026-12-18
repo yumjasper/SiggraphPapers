@@ -1,0 +1,11 @@
+# Verified duplicate copies retained locally after library reorganization
+/Archive/LocalDuplicates/
+
+# Keep historical ProxyGI source, JSON, preview images and small supporting assets.
+# Bulk training data, generated buffers, weights and raw logs stay local.
+/Archive/ProxyGI/ProxyGI_5080/**/labels/
+/Archive/ProxyGI/ProxyGI_5080/**/initial/
+/Archive/ProxyGI/ProxyGI_5080/**/*.npy
+/Archive/ProxyGI/ProxyGI_5080/**/*.npz
+/Archive/ProxyGI/ProxyGI_5080/**/*.pt
+/Archive/ProxyGI/ProxyGI_5080/**/*.log

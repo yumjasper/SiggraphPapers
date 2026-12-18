@@ -1,0 +1,210 @@
+{
+  "0": {
+    "box": {
+      "median_ms": 0.4334399998188019,
+      "p95_ms": 0.7095040082931519,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        103.2314453125,
+        187.0,
+        435
+      ],
+      "leaf_packets": [
+        64.572998046875,
+        129.0,
+        366
+      ],
+      "candidates": [
+        251.720703125,
+        699.0,
+        5194
+      ],
+      "blocked": 1532,
+      "clear": 0,
+      "capped": 0,
+      "unresolved": 2564
+    },
+    "contact": {
+      "median_ms": 1.1141760349273682,
+      "p95_ms": 1.4105279445648193,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        103.2314453125,
+        187.0,
+        435
+      ],
+      "leaf_packets": [
+        64.572998046875,
+        129.0,
+        366
+      ],
+      "candidates": [
+        251.720703125,
+        699.0,
+        5194
+      ],
+      "blocked": 1532,
+      "clear": 23,
+      "capped": 0,
+      "unresolved": 2541
+    }
+  },
+  "128": {
+    "box": {
+      "median_ms": 0.2539840042591095,
+      "p95_ms": 0.3375360071659088,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        94.392578125,
+        128.0,
+        128
+      ],
+      "leaf_packets": [
+        58.509033203125,
+        92.0,
+        112
+      ],
+      "candidates": [
+        218.769775390625,
+        557.0,
+        1815
+      ],
+      "blocked": 1349,
+      "clear": 0,
+      "capped": 987,
+      "unresolved": 1760
+    },
+    "contact": {
+      "median_ms": 0.6667839884757996,
+      "p95_ms": 0.8625919818878174,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        94.392578125,
+        128.0,
+        128
+      ],
+      "leaf_packets": [
+        58.509033203125,
+        92.0,
+        112
+      ],
+      "candidates": [
+        218.769775390625,
+        557.0,
+        1815
+      ],
+      "blocked": 1349,
+      "clear": 23,
+      "capped": 987,
+      "unresolved": 1737
+    }
+  },
+  "256": {
+    "box": {
+      "median_ms": 0.3494719862937927,
+      "p95_ms": 0.5819200277328491,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        102.945068359375,
+        187.0,
+        256
+      ],
+      "leaf_packets": [
+        64.3466796875,
+        129.0,
+        217
+      ],
+      "candidates": [
+        249.33544921875,
+        699.0,
+        3239
+      ],
+      "blocked": 1532,
+      "clear": 0,
+      "capped": 22,
+      "unresolved": 2542
+    },
+    "contact": {
+      "median_ms": 1.0149760246276855,
+      "p95_ms": 1.3471360206604004,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        102.945068359375,
+        187.0,
+        256
+      ],
+      "leaf_packets": [
+        64.3466796875,
+        129.0,
+        217
+      ],
+      "candidates": [
+        249.33544921875,
+        699.0,
+        3239
+      ],
+      "blocked": 1532,
+      "clear": 23,
+      "capped": 22,
+      "unresolved": 2519
+    }
+  },
+  "64": {
+    "box": {
+      "median_ms": 0.1533759981393814,
+      "p95_ms": 0.37993600964546204,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        61.366455078125,
+        64.0,
+        64
+      ],
+      "leaf_packets": [
+        36.70068359375,
+        47.0,
+        54
+      ],
+      "candidates": [
+        132.407958984375,
+        303.25,
+        1059
+      ],
+      "blocked": 165,
+      "clear": 0,
+      "capped": 3335,
+      "unresolved": 596
+    },
+    "contact": {
+      "median_ms": 0.3840320110321045,
+      "p95_ms": 0.44332799315452576,
+      "samples": 41,
+      "launches_per_sample": 1,
+      "packets": [
+        61.366455078125,
+        64.0,
+        64
+      ],
+      "leaf_packets": [
+        36.70068359375,
+        47.0,
+        54
+      ],
+      "candidates": [
+        132.407958984375,
+        303.25,
+        1059
+      ],
+      "blocked": 165,
+      "clear": 21,
+      "capped": 3335,
+      "unresolved": 575
+    }
+  }
+}

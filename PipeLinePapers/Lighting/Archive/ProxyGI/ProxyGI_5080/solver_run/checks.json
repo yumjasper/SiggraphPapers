@@ -1,0 +1,61 @@
+{
+  "held_24": {
+    "learn": {
+      "mae": 0.018879522957528632,
+      "learn_wins": 0,
+      "learned_reduction": 0.0
+    },
+    "edge": {
+      "mae": 0.019168230355717242,
+      "learn_wins": 19,
+      "learned_reduction": 0.015061765892358303
+    },
+    "uniform": {
+      "mae": 0.019788016720364492,
+      "learn_wins": 22,
+      "learned_reduction": 0.04591130964129919
+    },
+    "expected_random": {
+      "mae": 0.01977930287345468,
+      "learn_wins": 24,
+      "learned_reduction": 0.04549098224961301
+    }
+  },
+  "galleries": {
+    "learn": {
+      "mae": 0.019615601748228073,
+      "learn_wins": 0,
+      "learned_reduction": 0.0
+    },
+    "edge": {
+      "mae": 0.01997930184006691,
+      "learn_wins": 2,
+      "learned_reduction": 0.01820384389555918
+    },
+    "uniform": {
+      "mae": 0.021503162570297718,
+      "learn_wins": 2,
+      "learned_reduction": 0.08778061440492146
+    },
+    "expected_random": {
+      "mae": 0.0214772610925138,
+      "learn_wins": 2,
+      "learned_reduction": 0.08668048203477086
+    }
+  },
+  "101": {
+    "negative_selected": 29,
+    "selected": 192,
+    "fraction_of_oracle_gain": 0.8212345535622587
+  },
+  "102": {
+    "negative_selected": 32,
+    "selected": 192,
+    "fraction_of_oracle_gain": 0.6692892686223001
+  },
+  "103": {
+    "negative_selected": 380,
+    "selected": 1024,
+    "fraction_of_oracle_gain": 0.2434814047219556
+  }
+}

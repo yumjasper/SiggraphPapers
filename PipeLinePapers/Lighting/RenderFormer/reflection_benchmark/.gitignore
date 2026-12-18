@@ -1,0 +1,18 @@
+# Local environments, third-party checkout, checkpoints and pilot outputs
+/cache/
+/deps*/
+/studio/
+/weights/
+/results/
+/__pycache__/
+
+# Generated inputs and raw arrays. Keep comparison PNGs, CSVs and reference EXRs.
+/main_results/*.h5
+/main_results/*.npy
+/main_results/*.ply
+/official_repro/*-raw-*/
+/official_repro/*.h5
+/shape_diagnostic/*.h5
+/shape_diagnostic/*.npy
+/shape_diagnostic/*/*.npy
+/shape_diagnostic/*/*.ply

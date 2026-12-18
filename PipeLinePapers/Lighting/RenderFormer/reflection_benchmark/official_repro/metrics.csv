@@ -1,0 +1,7 @@
+scene,model,width,display_psnr_db,display_ssim,mean_abs_8bit,p95_abs_8bit
+cbox,V1.1 Large,512,61.5197,0.999621,0.0364,0.0
+compose-scene,V1.1 Large,512,60.3122,0.99973,0.0351,0.0
+crystals,V1.1 Large,512,60.4503,0.999727,0.0448,0.0
+horse-and-heart,V1.1 Large,512,56.6792,0.999408,0.0679,1.0
+transparent-torus,V2 native 512,512,28.9985,0.96171,4.9817,17.0
+displacement-mapped-cornell-cube,V2 native 512,512,30.4413,0.941747,2.7105,10.0

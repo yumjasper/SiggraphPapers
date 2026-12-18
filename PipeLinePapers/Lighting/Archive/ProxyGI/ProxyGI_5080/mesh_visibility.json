@@ -1,0 +1,2270 @@
+{
+  "device": "NVIDIA GeForce RTX 5080",
+  "cupy": "14.2.0",
+  "cuda": 13020,
+  "archive": "https://graphics.stanford.edu/pub/3Dscanrep/happy/happy_recon.tar.gz",
+  "sha256": "409cd294efbfd8244e15a382b95a9423f153b7776e736c9b09f19ec9d3c10ed0",
+  "units": "ms; triples [mean, p95, maximum]",
+  "limitations": "Kernel only. Query generation, downloads, file parsing, upload, JIT, training, neural rendering and readback excluded.",
+  "plate_checks": {
+    "plate": {
+      "(3, 0)": 0,
+      "(4, 0)": 256,
+      "(4, 1)": 0
+    },
+    "reversed": {
+      "(3, 0)": 0,
+      "(4, 0)": 256,
+      "(4, 1)": 0
+    },
+    "one_missing": {
+      "(3, 0)": 0,
+      "(4, 0)": 0,
+      "(4, 1)": 0
+    },
+    "hole": {
+      "(3, 0)": 0,
+      "(4, 0)": 0,
+      "(4, 1)": 0
+    },
+    "bad_winding": {
+      "(3, 0)": 0,
+      "(4, 0)": 0,
+      "(4, 1)": 0
+    },
+    "nonmanifold": {
+      "(3, 0)": 0,
+      "(4, 0)": 0,
+      "(4, 1)": 0
+    }
+  },
+  "runs": {
+    "_res4": {
+      "faces": 15536,
+      "bytes_geometry": 559296,
+      "bytes_inner_nodes": 12072,
+      "bytes_adjacency": 186432,
+      "levels": [
+        [
+          0,
+          15536
+        ],
+        [
+          0,
+          486
+        ],
+        [
+          486,
+          16
+        ]
+      ],
+      "build": {
+        "median_ms": 0.44815999269485474,
+        "p95_ms": 0.7048319876194,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "build_with_links": {
+        "median_ms": 1.4734400510787964,
+        "p95_ms": 2.086672008037567,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "exterior": {
+        "pairs": 4096,
+        "tests": {
+          "box": {
+            "packets": [
+              129.798828125,
+              354.0,
+              503
+            ],
+            "leaf_packets": [
+              120.2431640625,
+              337.0,
+              486
+            ],
+            "candidates": [
+              2670.900390625,
+              9007.5,
+              15536
+            ],
+            "median_ms": 0.23705600202083588,
+            "p95_ms": 0.40620800852775574,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 0,
+            "cap": 0
+          },
+          "support": {
+            "packets": [
+              22.905517578125,
+              42.0,
+              59
+            ],
+            "leaf_packets": [
+              16.308837890625,
+              33.0,
+              50
+            ],
+            "candidates": [
+              12.591796875,
+              33.0,
+              73
+            ],
+            "median_ms": 0.04390399903059006,
+            "p95_ms": 0.046751998364925385,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              18.08837890625,
+              38.0,
+              53
+            ],
+            "leaf_packets": [
+              12.527587890625,
+              29.0,
+              45
+            ],
+            "candidates": [
+              10.211669921875,
+              30.0,
+              73
+            ],
+            "blocked": 1302,
+            "clear": 878,
+            "capped": 0,
+            "unresolved": 1916,
+            "median_ms": 0.050335999578237534,
+            "p95_ms": 0.05286400020122528,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              18.08837890625,
+              38.0,
+              53
+            ],
+            "leaf_packets": [
+              12.527587890625,
+              29.0,
+              45
+            ],
+            "candidates": [
+              10.211669921875,
+              30.0,
+              73
+            ],
+            "blocked": 1380,
+            "clear": 878,
+            "capped": 0,
+            "unresolved": 1838,
+            "median_ms": 0.08627200126647949,
+            "p95_ms": 0.2051839977502823,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              17.365234375,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              11.92138671875,
+              24.0,
+              28
+            ],
+            "candidates": [
+              9.745361328125,
+              27.0,
+              62
+            ],
+            "blocked": 1317,
+            "clear": 877,
+            "capped": 453,
+            "unresolved": 1449,
+            "median_ms": 0.05676800012588501,
+            "p95_ms": 0.15321600437164307,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              18.08837890625,
+              38.0,
+              53
+            ],
+            "leaf_packets": [
+              12.527587890625,
+              29.0,
+              45
+            ],
+            "candidates": [
+              10.211669921875,
+              30.0,
+              73
+            ],
+            "blocked": 1380,
+            "clear": 878,
+            "capped": 0,
+            "unresolved": 1838,
+            "median_ms": 0.06169600039720535,
+            "p95_ms": 0.09583999961614609,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              18.08837890625,
+              38.0,
+              53
+            ],
+            "leaf_packets": [
+              12.527587890625,
+              29.0,
+              45
+            ],
+            "candidates": [
+              10.211669921875,
+              30.0,
+              73
+            ],
+            "blocked": 1380,
+            "clear": 878,
+            "capped": 0,
+            "unresolved": 1838,
+            "median_ms": 0.06409599632024765,
+            "p95_ms": 0.25705599784851074,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              18.08837890625,
+              38.0,
+              53
+            ],
+            "leaf_packets": [
+              12.527587890625,
+              29.0,
+              45
+            ],
+            "candidates": [
+              10.211669921875,
+              30.0,
+              73
+            ],
+            "blocked": 1380,
+            "clear": 878,
+            "capped": 0,
+            "unresolved": 1838,
+            "median_ms": 0.06307200342416763,
+            "p95_ms": 0.0873280018568039,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              18.08837890625,
+              38.0,
+              53
+            ],
+            "leaf_packets": [
+              12.527587890625,
+              29.0,
+              45
+            ],
+            "candidates": [
+              10.211669921875,
+              30.0,
+              73
+            ],
+            "blocked": 1380,
+            "clear": 878,
+            "capped": 0,
+            "unresolved": 1838,
+            "median_ms": 0.06035200133919716,
+            "p95_ms": 0.06374400109052658,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 64,
+            "triangle_pairs": 994304,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.018624000251293182,
+              "p95_ms": 0.019913600012660026,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 64,
+            "triangle_pairs": 994304,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.017920000478625298,
+              "p95_ms": 0.03718080017715691,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      }
+    },
+    "_res3": {
+      "faces": 67240,
+      "bytes_geometry": 2420640,
+      "bytes_inner_nodes": 52136,
+      "bytes_adjacency": 806880,
+      "levels": [
+        [
+          0,
+          67240
+        ],
+        [
+          0,
+          2102
+        ],
+        [
+          2102,
+          66
+        ],
+        [
+          2168,
+          3
+        ]
+      ],
+      "build": {
+        "median_ms": 0.3811520040035248,
+        "p95_ms": 0.5221279859542847,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "build_with_links": {
+        "median_ms": 1.7603839635849,
+        "p95_ms": 2.5088160037994385,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "exterior": {
+        "pairs": 4096,
+        "tests": {
+          "box": {
+            "packets": [
+              456.37451171875,
+              1373.0,
+              2172
+            ],
+            "leaf_packets": [
+              428.3671875,
+              1312.25,
+              2102
+            ],
+            "candidates": [
+              11164.432373046875,
+              38322.0,
+              67240
+            ],
+            "median_ms": 0.9065279960632324,
+            "p95_ms": 1.1554239988327026,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 0,
+            "cap": 0
+          },
+          "support": {
+            "packets": [
+              33.34619140625,
+              64.0,
+              88
+            ],
+            "leaf_packets": [
+              20.419189453125,
+              44.0,
+              71
+            ],
+            "candidates": [
+              18.043212890625,
+              49.0,
+              116
+            ],
+            "median_ms": 0.059647999703884125,
+            "p95_ms": 0.07475200295448303,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              32.900390625,
+              63.0,
+              88
+            ],
+            "leaf_packets": [
+              20.130126953125,
+              43.25,
+              71
+            ],
+            "candidates": [
+              17.845458984375,
+              48.0,
+              116
+            ],
+            "blocked": 93,
+            "clear": 857,
+            "capped": 0,
+            "unresolved": 3146,
+            "median_ms": 0.08079999685287476,
+            "p95_ms": 0.10838399827480316,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              32.900390625,
+              63.0,
+              88
+            ],
+            "leaf_packets": [
+              20.130126953125,
+              43.25,
+              71
+            ],
+            "candidates": [
+              17.845458984375,
+              48.0,
+              116
+            ],
+            "blocked": 690,
+            "clear": 857,
+            "capped": 0,
+            "unresolved": 2549,
+            "median_ms": 0.09769599884748459,
+            "p95_ms": 0.24905599653720856,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              25.14453125,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              14.816650390625,
+              24.0,
+              27
+            ],
+            "candidates": [
+              13.06787109375,
+              34.0,
+              77
+            ],
+            "blocked": 267,
+            "clear": 852,
+            "capped": 2220,
+            "unresolved": 757,
+            "median_ms": 0.06678400188684464,
+            "p95_ms": 0.08710400015115738,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              32.624267578125,
+              63.0,
+              64
+            ],
+            "leaf_packets": [
+              19.943359375,
+              43.0,
+              54
+            ],
+            "candidates": [
+              17.66015625,
+              48.0,
+              116
+            ],
+            "blocked": 672,
+            "clear": 857,
+            "capped": 177,
+            "unresolved": 2390,
+            "median_ms": 0.08959999680519104,
+            "p95_ms": 0.10329599678516388,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              32.900390625,
+              63.0,
+              88
+            ],
+            "leaf_packets": [
+              20.130126953125,
+              43.25,
+              71
+            ],
+            "candidates": [
+              17.845458984375,
+              48.0,
+              116
+            ],
+            "blocked": 690,
+            "clear": 857,
+            "capped": 0,
+            "unresolved": 2549,
+            "median_ms": 0.09462399780750275,
+            "p95_ms": 0.24966399371623993,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              32.900390625,
+              63.0,
+              88
+            ],
+            "leaf_packets": [
+              20.130126953125,
+              43.25,
+              71
+            ],
+            "candidates": [
+              17.845458984375,
+              48.0,
+              116
+            ],
+            "blocked": 690,
+            "clear": 857,
+            "capped": 0,
+            "unresolved": 2549,
+            "median_ms": 0.09228800237178802,
+            "p95_ms": 0.16211199760437012,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              32.900390625,
+              63.0,
+              88
+            ],
+            "leaf_packets": [
+              20.130126953125,
+              43.25,
+              71
+            ],
+            "candidates": [
+              17.845458984375,
+              48.0,
+              116
+            ],
+            "blocked": 690,
+            "clear": 857,
+            "capped": 0,
+            "unresolved": 2549,
+            "median_ms": 0.09424000233411789,
+            "p95_ms": 0.1645440012216568,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 64,
+            "triangle_pairs": 4303360,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.04713600128889084,
+              "p95_ms": 0.07441280260682104,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 64,
+            "triangle_pairs": 4303360,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.04492799937725067,
+              "p95_ms": 0.04763200059533119,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      }
+    },
+    "_res2": {
+      "faces": 293232,
+      "bytes_geometry": 10556352,
+      "bytes_inner_nodes": 227072,
+      "bytes_adjacency": 3518784,
+      "levels": [
+        [
+          0,
+          293232
+        ],
+        [
+          0,
+          9164
+        ],
+        [
+          9164,
+          287
+        ],
+        [
+          9451,
+          9
+        ]
+      ],
+      "build": {
+        "median_ms": 0.3457280099391937,
+        "p95_ms": 0.7330879867076874,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "build_with_links": {
+        "median_ms": 1.69977605342865,
+        "p95_ms": 2.4413280487060547,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "exterior": {
+        "pairs": 4096,
+        "tests": {
+          "box": {
+            "packets": [
+              1765.114013671875,
+              5652.0,
+              9461
+            ],
+            "leaf_packets": [
+              1679.640869140625,
+              5438.5,
+              9164
+            ],
+            "candidates": [
+              48276.6025390625,
+              166483.0,
+              293232
+            ],
+            "median_ms": 4.052768230438232,
+            "p95_ms": 4.324512004852295,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 0,
+            "cap": 0
+          },
+          "support": {
+            "packets": [
+              46.41259765625,
+              92.0,
+              147
+            ],
+            "leaf_packets": [
+              26.14892578125,
+              59.0,
+              114
+            ],
+            "candidates": [
+              31.517578125,
+              90.0,
+              262
+            ],
+            "median_ms": 0.09040000289678574,
+            "p95_ms": 0.122079998254776,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              46.403076171875,
+              92.0,
+              147
+            ],
+            "leaf_packets": [
+              26.144775390625,
+              59.0,
+              114
+            ],
+            "candidates": [
+              31.5146484375,
+              90.0,
+              262
+            ],
+            "blocked": 1,
+            "clear": 852,
+            "capped": 0,
+            "unresolved": 3243,
+            "median_ms": 0.12428800016641617,
+            "p95_ms": 0.27644801139831543,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              46.403076171875,
+              92.0,
+              147
+            ],
+            "leaf_packets": [
+              26.144775390625,
+              59.0,
+              114
+            ],
+            "candidates": [
+              31.5146484375,
+              90.0,
+              262
+            ],
+            "blocked": 1615,
+            "clear": 852,
+            "capped": 0,
+            "unresolved": 1629,
+            "median_ms": 0.14124800264835358,
+            "p95_ms": 0.15510399639606476,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              26.524658203125,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              13.8671875,
+              22.0,
+              27
+            ],
+            "candidates": [
+              16.615478515625,
+              45.0,
+              116
+            ],
+            "blocked": 137,
+            "clear": 837,
+            "capped": 3020,
+            "unresolved": 102,
+            "median_ms": 0.07407999783754349,
+            "p95_ms": 0.20774400234222412,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              42.064453125,
+              64.0,
+              64
+            ],
+            "leaf_packets": [
+              23.341552734375,
+              42.0,
+              52
+            ],
+            "candidates": [
+              27.8759765625,
+              74.0,
+              171
+            ],
+            "blocked": 1330,
+            "clear": 852,
+            "capped": 998,
+            "unresolved": 916,
+            "median_ms": 0.1098560020327568,
+            "p95_ms": 0.16809600591659546,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              46.381103515625,
+              92.0,
+              128
+            ],
+            "leaf_packets": [
+              26.1298828125,
+              59.0,
+              99
+            ],
+            "candidates": [
+              31.480712890625,
+              90.0,
+              219
+            ],
+            "blocked": 1615,
+            "clear": 852,
+            "capped": 8,
+            "unresolved": 1621,
+            "median_ms": 0.1419840008020401,
+            "p95_ms": 0.28521600365638733,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              46.403076171875,
+              92.0,
+              147
+            ],
+            "leaf_packets": [
+              26.144775390625,
+              59.0,
+              114
+            ],
+            "candidates": [
+              31.5146484375,
+              90.0,
+              262
+            ],
+            "blocked": 1615,
+            "clear": 852,
+            "capped": 0,
+            "unresolved": 1629,
+            "median_ms": 0.1438080072402954,
+            "p95_ms": 0.3107520043849945,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              46.403076171875,
+              92.0,
+              147
+            ],
+            "leaf_packets": [
+              26.144775390625,
+              59.0,
+              114
+            ],
+            "candidates": [
+              31.5146484375,
+              90.0,
+              262
+            ],
+            "blocked": 1615,
+            "clear": 852,
+            "capped": 0,
+            "unresolved": 1629,
+            "median_ms": 0.14524799585342407,
+            "p95_ms": 0.2986240088939667,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 64,
+            "triangle_pairs": 18766848,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.15990400314331055,
+              "p95_ms": 0.17781759500503538,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 64,
+            "triangle_pairs": 18766848,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.160288006067276,
+              "p95_ms": 0.1650912031531334,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      }
+    },
+    "full": {
+      "faces": 1087716,
+      "bytes_geometry": 39157776,
+      "bytes_inner_nodes": 842224,
+      "bytes_adjacency": 13052592,
+      "levels": [
+        [
+          0,
+          1087716
+        ],
+        [
+          0,
+          33992
+        ],
+        [
+          33992,
+          1063
+        ],
+        [
+          35055,
+          34
+        ],
+        [
+          35089,
+          2
+        ]
+      ],
+      "build": {
+        "median_ms": 0.43190398812294006,
+        "p95_ms": 0.6799039840698242,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "build_with_links": {
+        "median_ms": 2.8618879318237305,
+        "p95_ms": 3.2823039293289185,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "exterior": {
+        "pairs": 4096,
+        "tests": {
+          "box": {
+            "packets": [
+              6234.74609375,
+              21044.25,
+              35092
+            ],
+            "leaf_packets": [
+              5977.693359375,
+              20326.5,
+              33992
+            ],
+            "candidates": [
+              181001.04516601562,
+              635387.25,
+              1087716
+            ],
+            "median_ms": 14.934304237365723,
+            "p95_ms": 15.703264236450195,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 0,
+            "cap": 0
+          },
+          "support": {
+            "packets": [
+              60.739990234375,
+              126.0,
+              249
+            ],
+            "leaf_packets": [
+              32.175048828125,
+              77.0,
+              182
+            ],
+            "candidates": [
+              60.98046875,
+              188.0,
+              565
+            ],
+            "median_ms": 0.12678399682044983,
+            "p95_ms": 0.25894400477409363,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              60.6455078125,
+              126.0,
+              249
+            ],
+            "leaf_packets": [
+              32.123779296875,
+              76.25,
+              182
+            ],
+            "candidates": [
+              60.87646484375,
+              188.0,
+              565
+            ],
+            "blocked": 5,
+            "clear": 854,
+            "capped": 0,
+            "unresolved": 3237,
+            "median_ms": 0.17609600722789764,
+            "p95_ms": 0.28012800216674805,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              60.6455078125,
+              126.0,
+              249
+            ],
+            "leaf_packets": [
+              32.123779296875,
+              76.25,
+              182
+            ],
+            "candidates": [
+              60.87646484375,
+              188.0,
+              565
+            ],
+            "blocked": 2162,
+            "clear": 854,
+            "capped": 0,
+            "unresolved": 1080,
+            "median_ms": 0.2415039986371994,
+            "p95_ms": 0.4522239863872528,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              26.85791015625,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              12.68408203125,
+              21.0,
+              25
+            ],
+            "candidates": [
+              23.3466796875,
+              72.25,
+              176
+            ],
+            "blocked": 31,
+            "clear": 823,
+            "capped": 3218,
+            "unresolved": 24,
+            "median_ms": 0.07676800340414047,
+            "p95_ms": 0.29180800914764404,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              47.369140625,
+              64.0,
+              64
+            ],
+            "leaf_packets": [
+              24.266357421875,
+              42.0,
+              53
+            ],
+            "candidates": [
+              44.732421875,
+              122.0,
+              358
+            ],
+            "blocked": 1198,
+            "clear": 853,
+            "capped": 1779,
+            "unresolved": 266,
+            "median_ms": 0.1207360029220581,
+            "p95_ms": 0.2931840121746063,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              59.786865234375,
+              126.0,
+              128
+            ],
+            "leaf_packets": [
+              31.578369140625,
+              75.0,
+              96
+            ],
+            "candidates": [
+              59.69140625,
+              178.0,
+              433
+            ],
+            "blocked": 2130,
+            "clear": 854,
+            "capped": 179,
+            "unresolved": 933,
+            "median_ms": 0.19420799612998962,
+            "p95_ms": 0.430431991815567,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              60.6455078125,
+              126.0,
+              249
+            ],
+            "leaf_packets": [
+              32.123779296875,
+              76.25,
+              182
+            ],
+            "candidates": [
+              60.87646484375,
+              188.0,
+              565
+            ],
+            "blocked": 2162,
+            "clear": 854,
+            "capped": 0,
+            "unresolved": 1080,
+            "median_ms": 0.24246400594711304,
+            "p95_ms": 0.32156801223754883,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              60.6455078125,
+              126.0,
+              249
+            ],
+            "leaf_packets": [
+              32.123779296875,
+              76.25,
+              182
+            ],
+            "candidates": [
+              60.87646484375,
+              188.0,
+              565
+            ],
+            "blocked": 2162,
+            "clear": 854,
+            "capped": 0,
+            "unresolved": 1080,
+            "median_ms": 0.24079999327659607,
+            "p95_ms": 0.3686720132827759,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 64,
+            "triangle_pairs": 69613824,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.5532479882240295,
+              "p95_ms": 0.7843872010707853,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 64,
+            "triangle_pairs": 69613824,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.5881279706954956,
+              "p95_ms": 0.7526976108551025,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      },
+      "large": {
+        "pairs": 4096,
+        "tests": {
+          "support": {
+            "packets": [
+              697.812255859375,
+              1472.0,
+              2409
+            ],
+            "leaf_packets": [
+              626.6220703125,
+              1345.0,
+              2267
+            ],
+            "candidates": [
+              14621.69384765625,
+              32740.5,
+              59422
+            ],
+            "median_ms": 1.2835520505905151,
+            "p95_ms": 1.6111359596252441,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              697.812255859375,
+              1472.0,
+              2409
+            ],
+            "leaf_packets": [
+              626.6220703125,
+              1345.0,
+              2267
+            ],
+            "candidates": [
+              14621.69384765625,
+              32740.5,
+              59422
+            ],
+            "blocked": 0,
+            "clear": 451,
+            "capped": 0,
+            "unresolved": 3645,
+            "median_ms": 3.515872001647949,
+            "p95_ms": 4.025983810424805,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              697.812255859375,
+              1472.0,
+              2409
+            ],
+            "leaf_packets": [
+              626.6220703125,
+              1345.0,
+              2267
+            ],
+            "candidates": [
+              14621.69384765625,
+              32740.5,
+              59422
+            ],
+            "blocked": 12,
+            "clear": 451,
+            "capped": 0,
+            "unresolved": 3633,
+            "median_ms": 3.512223958969116,
+            "p95_ms": 3.8019518852233887,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              29.239501953125,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              19.429931640625,
+              26.0,
+              28
+            ],
+            "candidates": [
+              291.70263671875,
+              620.25,
+              896
+            ],
+            "blocked": 0,
+            "clear": 445,
+            "capped": 3639,
+            "unresolved": 12,
+            "median_ms": 0.14313599467277527,
+            "p95_ms": 0.15087999403476715,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              57.518310546875,
+              64.0,
+              64
+            ],
+            "leaf_packets": [
+              45.0146484375,
+              57.0,
+              59
+            ],
+            "candidates": [
+              848.198974609375,
+              1419.25,
+              1888
+            ],
+            "blocked": 0,
+            "clear": 451,
+            "capped": 3604,
+            "unresolved": 41,
+            "median_ms": 0.28329598903656006,
+            "p95_ms": 0.5273920297622681,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              113.3564453125,
+              128.0,
+              128
+            ],
+            "leaf_packets": [
+              96.073974609375,
+              116.0,
+              121
+            ],
+            "candidates": [
+              2050.8798828125,
+              2990.25,
+              3635
+            ],
+            "blocked": 0,
+            "clear": 451,
+            "capped": 3547,
+            "unresolved": 98,
+            "median_ms": 0.5266559720039368,
+            "p95_ms": 0.9284480214118958,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              222.444580078125,
+              256.0,
+              256
+            ],
+            "leaf_packets": [
+              195.335693359375,
+              236.0,
+              244
+            ],
+            "candidates": [
+              4419.782470703125,
+              6179.25,
+              7195
+            ],
+            "blocked": 1,
+            "clear": 451,
+            "capped": 3420,
+            "unresolved": 224,
+            "median_ms": 0.9201599955558777,
+            "p95_ms": 1.1867519617080688,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              416.981201171875,
+              512.0,
+              512
+            ],
+            "leaf_packets": [
+              371.831787109375,
+              476.0,
+              489
+            ],
+            "candidates": [
+              8580.590576171875,
+              12271.0,
+              13880
+            ],
+            "blocked": 12,
+            "clear": 451,
+            "capped": 2691,
+            "unresolved": 942,
+            "median_ms": 1.505087971687317,
+            "p95_ms": 1.8002560138702393,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 16,
+            "triangle_pairs": 17403456,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.15027199685573578,
+              "p95_ms": 0.28178558945655807,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 16,
+            "triangle_pairs": 17403456,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.16284799575805664,
+              "p95_ms": 0.3484096080064773,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      },
+      "small": {
+        "pairs": 4096,
+        "tests": {
+          "support": {
+            "packets": [
+              52.716796875,
+              107.0,
+              202
+            ],
+            "leaf_packets": [
+              25.322021484375,
+              60.0,
+              137
+            ],
+            "candidates": [
+              13.19384765625,
+              40.25,
+              123
+            ],
+            "median_ms": 0.11129599809646606,
+            "p95_ms": 0.24460799992084503,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              33.37890625,
+              81.25,
+              152
+            ],
+            "leaf_packets": [
+              15.3076171875,
+              43.0,
+              92
+            ],
+            "candidates": [
+              8.65234375,
+              29.25,
+              121
+            ],
+            "blocked": 2034,
+            "clear": 889,
+            "capped": 0,
+            "unresolved": 1173,
+            "median_ms": 0.09334400296211243,
+            "p95_ms": 0.13302400708198547,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              33.37890625,
+              81.25,
+              152
+            ],
+            "leaf_packets": [
+              15.3076171875,
+              43.0,
+              92
+            ],
+            "candidates": [
+              8.65234375,
+              29.25,
+              121
+            ],
+            "blocked": 2114,
+            "clear": 889,
+            "capped": 0,
+            "unresolved": 1093,
+            "median_ms": 0.10412800312042236,
+            "p95_ms": 0.2747200131416321,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              21.888671875,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              9.253173828125,
+              19.0,
+              25
+            ],
+            "candidates": [
+              5.255126953125,
+              17.0,
+              67
+            ],
+            "blocked": 1353,
+            "clear": 849,
+            "capped": 1849,
+            "unresolved": 45,
+            "median_ms": 0.054976001381874084,
+            "p95_ms": 0.0936959981918335,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              31.1142578125,
+              64.0,
+              64
+            ],
+            "leaf_packets": [
+              14.052734375,
+              35.0,
+              51
+            ],
+            "candidates": [
+              7.90869140625,
+              25.0,
+              114
+            ],
+            "blocked": 1969,
+            "clear": 887,
+            "capped": 532,
+            "unresolved": 708,
+            "median_ms": 0.08092799782752991,
+            "p95_ms": 0.09692800045013428,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              33.3544921875,
+              81.25,
+              128
+            ],
+            "leaf_packets": [
+              15.296142578125,
+              43.0,
+              84
+            ],
+            "candidates": [
+              8.64892578125,
+              29.25,
+              118
+            ],
+            "blocked": 2111,
+            "clear": 889,
+            "capped": 10,
+            "unresolved": 1086,
+            "median_ms": 0.10889600217342377,
+            "p95_ms": 0.27401599287986755,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              33.37890625,
+              81.25,
+              152
+            ],
+            "leaf_packets": [
+              15.3076171875,
+              43.0,
+              92
+            ],
+            "candidates": [
+              8.65234375,
+              29.25,
+              121
+            ],
+            "blocked": 2114,
+            "clear": 889,
+            "capped": 0,
+            "unresolved": 1093,
+            "median_ms": 0.10451199859380722,
+            "p95_ms": 0.10784000158309937,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              33.37890625,
+              81.25,
+              152
+            ],
+            "leaf_packets": [
+              15.3076171875,
+              43.0,
+              92
+            ],
+            "candidates": [
+              8.65234375,
+              29.25,
+              121
+            ],
+            "blocked": 2114,
+            "clear": 889,
+            "capped": 0,
+            "unresolved": 1093,
+            "median_ms": 0.10246399790048599,
+            "p95_ms": 0.32393598556518555,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 16,
+            "triangle_pairs": 17403456,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.14927999675273895,
+              "p95_ms": 0.25296321064233773,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 16,
+            "triangle_pairs": 17403456,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.15132799744606018,
+              "p95_ms": 0.4793312147259709,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      },
+      "surface": {
+        "pairs": 4096,
+        "tests": {
+          "support": {
+            "packets": [
+              103.4921875,
+              187.0,
+              435
+            ],
+            "leaf_packets": [
+              64.72509765625,
+              129.0,
+              366
+            ],
+            "candidates": [
+              251.973388671875,
+              699.0,
+              5194
+            ],
+            "median_ms": 0.21398399770259857,
+            "p95_ms": 0.385919988155365,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              103.2314453125,
+              187.0,
+              435
+            ],
+            "leaf_packets": [
+              64.572998046875,
+              129.0,
+              366
+            ],
+            "candidates": [
+              251.720703125,
+              699.0,
+              5194
+            ],
+            "blocked": 17,
+            "clear": 0,
+            "capped": 0,
+            "unresolved": 4079,
+            "median_ms": 0.3484160006046295,
+            "p95_ms": 0.5237759947776794,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              103.2314453125,
+              187.0,
+              435
+            ],
+            "leaf_packets": [
+              64.572998046875,
+              129.0,
+              366
+            ],
+            "candidates": [
+              251.720703125,
+              699.0,
+              5194
+            ],
+            "blocked": 1532,
+            "clear": 0,
+            "capped": 0,
+            "unresolved": 2564,
+            "median_ms": 0.4389120042324066,
+            "p95_ms": 0.6273599863052368,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              31.967041015625,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              17.75244140625,
+              23.0,
+              26
+            ],
+            "candidates": [
+              65.989501953125,
+              159.25,
+              439
+            ],
+            "blocked": 7,
+            "clear": 0,
+            "capped": 4068,
+            "unresolved": 21,
+            "median_ms": 0.0835840031504631,
+            "p95_ms": 0.3101760149002075,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              61.366455078125,
+              64.0,
+              64
+            ],
+            "leaf_packets": [
+              36.70068359375,
+              47.0,
+              54
+            ],
+            "candidates": [
+              132.407958984375,
+              303.25,
+              1059
+            ],
+            "blocked": 165,
+            "clear": 0,
+            "capped": 3335,
+            "unresolved": 596,
+            "median_ms": 0.15574400126934052,
+            "p95_ms": 0.26211199164390564,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              94.392578125,
+              128.0,
+              128
+            ],
+            "leaf_packets": [
+              58.509033203125,
+              92.0,
+              112
+            ],
+            "candidates": [
+              218.769775390625,
+              557.0,
+              1815
+            ],
+            "blocked": 1349,
+            "clear": 0,
+            "capped": 987,
+            "unresolved": 1760,
+            "median_ms": 0.25231999158859253,
+            "p95_ms": 0.4869439899921417,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              102.945068359375,
+              187.0,
+              256
+            ],
+            "leaf_packets": [
+              64.3466796875,
+              129.0,
+              217
+            ],
+            "candidates": [
+              249.33544921875,
+              699.0,
+              3239
+            ],
+            "blocked": 1532,
+            "clear": 0,
+            "capped": 22,
+            "unresolved": 2542,
+            "median_ms": 0.3503040075302124,
+            "p95_ms": 0.5065600275993347,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              103.2314453125,
+              187.0,
+              435
+            ],
+            "leaf_packets": [
+              64.572998046875,
+              129.0,
+              366
+            ],
+            "candidates": [
+              251.720703125,
+              699.0,
+              5194
+            ],
+            "blocked": 1532,
+            "clear": 0,
+            "capped": 0,
+            "unresolved": 2564,
+            "median_ms": 0.43167999386787415,
+            "p95_ms": 0.6227520108222961,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 64,
+            "triangle_pairs": 69613824,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.5530239939689636,
+              "p95_ms": 0.7581408083438872,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 64,
+            "triangle_pairs": 69613824,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 0.5614719986915588,
+              "p95_ms": 0.8866687715053556,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      }
+    },
+    "tiled": {
+      "faces": 4350864,
+      "bytes_geometry": 156631104,
+      "bytes_inner_nodes": 3368488,
+      "bytes_adjacency": 52210368,
+      "levels": [
+        [
+          0,
+          4350864
+        ],
+        [
+          0,
+          135965
+        ],
+        [
+          135965,
+          4249
+        ],
+        [
+          140214,
+          133
+        ],
+        [
+          140347,
+          5
+        ]
+      ],
+      "build": {
+        "median_ms": 1.3525439500808716,
+        "p95_ms": 1.6148319840431213,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "build_with_links": {
+        "median_ms": 14.014368057250977,
+        "p95_ms": 14.416751861572266,
+        "samples": 11,
+        "launches_per_sample": 1
+      },
+      "exterior": {
+        "pairs": 4096,
+        "tests": {
+          "box": {
+            "packets": [
+              18967.711181640625,
+              64175.0,
+              140353
+            ],
+            "leaf_packets": [
+              18260.895263671875,
+              61962.75,
+              135965
+            ],
+            "candidates": [
+              565378.654296875,
+              1945174.5,
+              4350864
+            ],
+            "median_ms": 77.10470581054688,
+            "p95_ms": 85.28502655029297,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 0,
+            "cap": 0
+          },
+          "support": {
+            "packets": [
+              56.095458984375,
+              133.0,
+              229
+            ],
+            "leaf_packets": [
+              27.09228515625,
+              74.0,
+              151
+            ],
+            "candidates": [
+              47.740966796875,
+              163.0,
+              608
+            ],
+            "median_ms": 0.13462400436401367,
+            "p95_ms": 0.30697599053382874,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 1,
+            "cap": 0
+          },
+          "certificate": {
+            "packets": [
+              56.08154296875,
+              133.0,
+              229
+            ],
+            "leaf_packets": [
+              27.084228515625,
+              74.0,
+              151
+            ],
+            "candidates": [
+              47.715087890625,
+              163.0,
+              608
+            ],
+            "blocked": 2,
+            "clear": 1474,
+            "capped": 0,
+            "unresolved": 2620,
+            "median_ms": 0.16847999393939972,
+            "p95_ms": 0.34860798716545105,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 3,
+            "cap": 0
+          },
+          "sheet": {
+            "packets": [
+              56.08154296875,
+              133.0,
+              229
+            ],
+            "leaf_packets": [
+              27.084228515625,
+              74.0,
+              151
+            ],
+            "candidates": [
+              47.715087890625,
+              163.0,
+              608
+            ],
+            "blocked": 1826,
+            "clear": 1474,
+            "capped": 0,
+            "unresolved": 796,
+            "median_ms": 0.2054399996995926,
+            "p95_ms": 0.3763520121574402,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 0
+          },
+          "cap32": {
+            "packets": [
+              24.43896484375,
+              32.0,
+              32
+            ],
+            "leaf_packets": [
+              10.102294921875,
+              20.0,
+              26
+            ],
+            "candidates": [
+              16.290283203125,
+              55.25,
+              157
+            ],
+            "blocked": 5,
+            "clear": 1406,
+            "capped": 2678,
+            "unresolved": 7,
+            "median_ms": 0.07171200215816498,
+            "p95_ms": 0.1313920021057129,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 32
+          },
+          "cap64": {
+            "packets": [
+              42.410888671875,
+              64.0,
+              64
+            ],
+            "leaf_packets": [
+              19.688232421875,
+              39.0,
+              50
+            ],
+            "candidates": [
+              33.739990234375,
+              103.0,
+              206
+            ],
+            "blocked": 831,
+            "clear": 1471,
+            "capped": 1641,
+            "unresolved": 153,
+            "median_ms": 0.1255359947681427,
+            "p95_ms": 0.1311040073633194,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 64
+          },
+          "cap128": {
+            "packets": [
+              54.770751953125,
+              128.0,
+              128
+            ],
+            "leaf_packets": [
+              26.3271484375,
+              69.0,
+              90
+            ],
+            "candidates": [
+              46.19384765625,
+              153.0,
+              434
+            ],
+            "blocked": 1730,
+            "clear": 1474,
+            "capped": 243,
+            "unresolved": 649,
+            "median_ms": 0.1934400051832199,
+            "p95_ms": 0.3417600095272064,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 128
+          },
+          "cap256": {
+            "packets": [
+              56.08154296875,
+              133.0,
+              229
+            ],
+            "leaf_packets": [
+              27.084228515625,
+              74.0,
+              151
+            ],
+            "candidates": [
+              47.715087890625,
+              163.0,
+              608
+            ],
+            "blocked": 1826,
+            "clear": 1474,
+            "capped": 0,
+            "unresolved": 796,
+            "median_ms": 0.2085759937763214,
+            "p95_ms": 0.38016000390052795,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 256
+          },
+          "cap512": {
+            "packets": [
+              56.08154296875,
+              133.0,
+              229
+            ],
+            "leaf_packets": [
+              27.084228515625,
+              74.0,
+              151
+            ],
+            "candidates": [
+              47.715087890625,
+              163.0,
+              608
+            ],
+            "blocked": 1826,
+            "clear": 1474,
+            "capped": 0,
+            "unresolved": 796,
+            "median_ms": 0.21555200219154358,
+            "p95_ms": 0.38998401165008545,
+            "samples": 41,
+            "launches_per_sample": 1,
+            "mode": 4,
+            "cap": 512
+          }
+        },
+        "audit": {
+          "0": {
+            "queries": 64,
+            "triangle_pairs": 278455296,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 13.017888069152832,
+              "p95_ms": 13.713302612304688,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          },
+          "1": {
+            "queries": 64,
+            "triangle_pairs": 278455296,
+            "unequal_words": 0,
+            "flat_kernel": {
+              "median_ms": 13.065888404846191,
+              "p95_ms": 13.325456047058106,
+              "samples": 7,
+              "launches_per_sample": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

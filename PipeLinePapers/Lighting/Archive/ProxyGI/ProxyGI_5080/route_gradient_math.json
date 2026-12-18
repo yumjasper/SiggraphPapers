@@ -1,0 +1,29 @@
+{
+  "valid_plans": 11,
+  "example_gradient": [
+    -0.1227654028927779,
+    0.10428223444247398,
+    -0.08489378023687605,
+    -0.09093306376246235,
+    -0.179313520626068
+  ],
+  "max_finite_diff_error": 1.596577037243918e-11,
+  "path_only_error_l2": 0.08219571413594581,
+  "no_baseline": {
+    "error_l2": 4.163336342344337e-17,
+    "variance_trace": 0.6035003051270887
+  },
+  "state_baseline": {
+    "error_l2": 1.3877787807814457e-17,
+    "variance_trace": 0.19118176439581047
+  },
+  "uncorrected_action_baseline": {
+    "error_l2": 0.1051303022637479,
+    "variance_trace": 0.1160416379418357
+  },
+  "corrected_action_baseline": {
+    "error_l2": 4.163336342344337e-17,
+    "variance_trace": 0.1160416379418357
+  },
+  "adjoint_directional_error": 2.563701606561608e-08
+}

@@ -1,0 +1,404 @@
+{
+  "env": {
+    "device": "NVIDIA GeForce RTX 5080",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "free_mib": 14987.0,
+    "total_mib": 16275.75
+  },
+  "max_fp32_remat_gradient_diff": 0.0,
+  "tests": [
+    {
+      "parameters": 3189985,
+      "tokens": 32768,
+      "width": 256,
+      "depth": 6,
+      "forced": true,
+      "bf16": false,
+      "checkpoint": false,
+      "steps": [
+        {
+          "ms": 847.2912999568507,
+          "forward": {
+            "peak_alloc_mib": 2435.1103515625,
+            "peak_reserved_mib": 2454.0,
+            "current_alloc_mib": 2431.7666015625
+          },
+          "backward": {
+            "peak_alloc_mib": 2591.6201171875,
+            "peak_reserved_mib": 2878.0,
+            "current_alloc_mib": 42.98486328125
+          },
+          "step": {
+            "peak_alloc_mib": 2591.6201171875,
+            "peak_reserved_mib": 2898.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 4.775543212890625,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 75.65729995258152,
+          "forward": {
+            "peak_alloc_mib": 2459.4970703125,
+            "peak_reserved_mib": 2898.0,
+            "current_alloc_mib": 2456.1533203125
+          },
+          "backward": {
+            "peak_alloc_mib": 2616.0068359375,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 2616.0068359375,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 6.588963031768799,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 74.70620004460216,
+          "forward": {
+            "peak_alloc_mib": 2459.4970703125,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 2456.1533203125
+          },
+          "backward": {
+            "peak_alloc_mib": 2616.0068359375,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 2616.0068359375,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 5.828536033630371,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 73.10229993890971,
+          "forward": {
+            "peak_alloc_mib": 2459.4970703125,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 2456.1533203125
+          },
+          "backward": {
+            "peak_alloc_mib": 2616.0068359375,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 2616.0068359375,
+            "peak_reserved_mib": 2902.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 4.699441432952881,
+          "tokens": 32768,
+          "queries": 32768
+        }
+      ],
+      "peak_alloc_mib": 2616.0068359375,
+      "peak_reserved_mib": 2902.0,
+      "median_warm_ms": 74.70620004460216
+    },
+    {
+      "parameters": 3189985,
+      "tokens": 32768,
+      "width": 256,
+      "depth": 6,
+      "forced": true,
+      "bf16": true,
+      "checkpoint": false,
+      "steps": [
+        {
+          "ms": 651.3773000333458,
+          "forward": {
+            "peak_alloc_mib": 1510.19775390625,
+            "peak_reserved_mib": 1560.0,
+            "current_alloc_mib": 1461.39208984375
+          },
+          "backward": {
+            "peak_alloc_mib": 1636.6201171875,
+            "peak_reserved_mib": 1914.0,
+            "current_alloc_mib": 42.98486328125
+          },
+          "step": {
+            "peak_alloc_mib": 1636.6201171875,
+            "peak_reserved_mib": 1934.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 4.775050163269043,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 40.14280007686466,
+          "forward": {
+            "peak_alloc_mib": 1534.58447265625,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 1485.77880859375
+          },
+          "backward": {
+            "peak_alloc_mib": 1661.0068359375,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 1661.0068359375,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 6.584300994873047,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 38.231899961829185,
+          "forward": {
+            "peak_alloc_mib": 1534.58447265625,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 1485.77880859375
+          },
+          "backward": {
+            "peak_alloc_mib": 1661.0068359375,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 1661.0068359375,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 5.819786548614502,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 38.615800091065466,
+          "forward": {
+            "peak_alloc_mib": 1534.58447265625,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 1485.77880859375
+          },
+          "backward": {
+            "peak_alloc_mib": 1661.0068359375,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 1661.0068359375,
+            "peak_reserved_mib": 1938.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 4.694709777832031,
+          "tokens": 32768,
+          "queries": 32768
+        }
+      ],
+      "peak_alloc_mib": 1661.0068359375,
+      "peak_reserved_mib": 1938.0,
+      "median_warm_ms": 38.615800091065466
+    },
+    {
+      "parameters": 3189985,
+      "tokens": 32768,
+      "width": 256,
+      "depth": 6,
+      "forced": true,
+      "bf16": true,
+      "checkpoint": true,
+      "steps": [
+        {
+          "ms": 66.23010011389852,
+          "forward": {
+            "peak_alloc_mib": 293.6337890625,
+            "peak_reserved_mib": 322.0,
+            "current_alloc_mib": 191.39208984375
+          },
+          "backward": {
+            "peak_alloc_mib": 594.1201171875,
+            "peak_reserved_mib": 778.0,
+            "current_alloc_mib": 42.98486328125
+          },
+          "step": {
+            "peak_alloc_mib": 594.1201171875,
+            "peak_reserved_mib": 798.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 4.775050163269043,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 47.72860009688884,
+          "forward": {
+            "peak_alloc_mib": 318.0205078125,
+            "peak_reserved_mib": 798.0,
+            "current_alloc_mib": 215.77880859375
+          },
+          "backward": {
+            "peak_alloc_mib": 618.5068359375,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 618.5068359375,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 6.584300994873047,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 45.8935999777168,
+          "forward": {
+            "peak_alloc_mib": 318.0205078125,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 215.77880859375
+          },
+          "backward": {
+            "peak_alloc_mib": 618.5068359375,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 618.5068359375,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 5.819786548614502,
+          "tokens": 32768,
+          "queries": 32768
+        },
+        {
+          "ms": 47.94770001899451,
+          "forward": {
+            "peak_alloc_mib": 318.0205078125,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 215.77880859375
+          },
+          "backward": {
+            "peak_alloc_mib": 618.5068359375,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 67.37158203125
+          },
+          "step": {
+            "peak_alloc_mib": 618.5068359375,
+            "peak_reserved_mib": 802.0,
+            "current_alloc_mib": 67.3720703125
+          },
+          "loss": 4.694709777832031,
+          "tokens": 32768,
+          "queries": 32768
+        }
+      ],
+      "peak_alloc_mib": 618.5068359375,
+      "peak_reserved_mib": 802.0,
+      "median_warm_ms": 47.72860009688884
+    },
+    {
+      "parameters": 3189985,
+      "tokens": 131072,
+      "width": 256,
+      "depth": 6,
+      "forced": true,
+      "bf16": true,
+      "checkpoint": true,
+      "steps": [
+        {
+          "ms": 187.83309997525066,
+          "forward": {
+            "peak_alloc_mib": 1064.1962890625,
+            "peak_reserved_mib": 1142.0,
+            "current_alloc_mib": 672.54833984375
+          },
+          "backward": {
+            "peak_alloc_mib": 2278.8076171875,
+            "peak_reserved_mib": 2680.0,
+            "current_alloc_mib": 44.15673828125
+          },
+          "step": {
+            "peak_alloc_mib": 2278.8076171875,
+            "peak_reserved_mib": 2696.0,
+            "current_alloc_mib": 68.5439453125
+          },
+          "loss": 4.788403034210205,
+          "tokens": 131072,
+          "queries": 131072
+        },
+        {
+          "ms": 166.51020001154393,
+          "forward": {
+            "peak_alloc_mib": 1088.5830078125,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 696.93505859375
+          },
+          "backward": {
+            "peak_alloc_mib": 2303.1943359375,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 68.54345703125
+          },
+          "step": {
+            "peak_alloc_mib": 2303.1943359375,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 68.5439453125
+          },
+          "loss": 6.687152862548828,
+          "tokens": 131072,
+          "queries": 131072
+        },
+        {
+          "ms": 164.66190002392977,
+          "forward": {
+            "peak_alloc_mib": 1088.5830078125,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 696.93505859375
+          },
+          "backward": {
+            "peak_alloc_mib": 2303.1943359375,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 68.54345703125
+          },
+          "step": {
+            "peak_alloc_mib": 2303.1943359375,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 68.5439453125
+          },
+          "loss": 5.944738864898682,
+          "tokens": 131072,
+          "queries": 131072
+        },
+        {
+          "ms": 164.7570999339223,
+          "forward": {
+            "peak_alloc_mib": 1088.5830078125,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 696.93505859375
+          },
+          "backward": {
+            "peak_alloc_mib": 2303.1943359375,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 68.54345703125
+          },
+          "step": {
+            "peak_alloc_mib": 2303.1943359375,
+            "peak_reserved_mib": 2706.0,
+            "current_alloc_mib": 68.5439453125
+          },
+          "loss": 4.665717601776123,
+          "tokens": 131072,
+          "queries": 131072
+        }
+      ],
+      "peak_alloc_mib": 2303.1943359375,
+      "peak_reserved_mib": 2706.0,
+      "median_warm_ms": 164.7570999339223
+    }
+  ]
+}

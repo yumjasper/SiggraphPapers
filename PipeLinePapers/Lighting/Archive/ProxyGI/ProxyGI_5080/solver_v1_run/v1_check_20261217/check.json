@@ -1,0 +1,366 @@
+{
+  "env": {
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "start_free_bytes": 15715008512,
+    "total_bytes": 17066360832,
+    "policy_bytes": 10000000000,
+    "configured_allocator_limit_bytes": 6979321856
+  },
+  "initialization": {
+    "legacy_sha256": "b81182ffcc7123db1cc79ae0e6ab66de7fb61329f69851fb9c93805b53919a0b",
+    "v1_sha256": null
+  },
+  "exhaustive": {
+    "cases": 64,
+    "corrected_matches_exact": 63,
+    "largest_raw_gain_gap": 4.0
+  },
+  "gpu": [
+    {
+      "seed": 2000,
+      "width": 160,
+      "height": 120,
+      "plans": {
+        "0": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.018623942509293556
+        },
+        "1": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 300,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.016408482566475868
+        },
+        "2": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 300,
+            "split_calls": 1
+          },
+          "mae": 0.017843566834926605
+        },
+        "3": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 300,
+            "split_blocks": 300,
+            "split_calls": 1
+          },
+          "mae": 0.01549567375332117
+        },
+        "mixed": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 150,
+            "split_blocks": 150,
+            "split_calls": 1
+          },
+          "mae": 0.0169278122484684
+        }
+      },
+      "legacy_joint_parity": {
+        "mean": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "seed": 4000,
+      "width": 160,
+      "height": 120,
+      "plans": {
+        "0": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.026707258075475693
+        },
+        "1": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 300,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.026140006259083748
+        },
+        "2": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 300,
+            "split_calls": 1
+          },
+          "mae": 0.024688085541129112
+        },
+        "3": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 300,
+            "split_blocks": 300,
+            "split_calls": 1
+          },
+          "mae": 0.02411426417529583
+        },
+        "mixed": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 150,
+            "split_blocks": 150,
+            "split_calls": 1
+          },
+          "mae": 0.02502712793648243
+        }
+      },
+      "legacy_joint_parity": {
+        "mean": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "seed": 101,
+      "width": 256,
+      "height": 192,
+      "plans": {
+        "0": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.02355281449854374
+        },
+        "1": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 768,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.0214158333837986
+        },
+        "2": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 768,
+            "split_calls": 1
+          },
+          "mae": 0.022582117468118668
+        },
+        "3": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 768,
+            "split_blocks": 768,
+            "split_calls": 1
+          },
+          "mae": 0.0200204998254776
+        },
+        "mixed": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 384,
+            "split_blocks": 384,
+            "split_calls": 1
+          },
+          "mae": 0.02189435251057148
+        }
+      },
+      "legacy_joint_parity": {
+        "mean": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "seed": 103,
+      "width": 512,
+      "height": 512,
+      "plans": {
+        "0": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.02638300321996212
+        },
+        "1": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 4096,
+            "split_blocks": 0,
+            "split_calls": 0
+          },
+          "mae": 0.026069581508636475
+        },
+        "2": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 0,
+            "extra_maps": 0,
+            "check_calls": 0,
+            "check_blocks": 0,
+            "split_blocks": 4096,
+            "split_calls": 1
+          },
+          "mae": 0.02541397511959076
+        },
+        "3": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 4096,
+            "split_blocks": 4096,
+            "split_calls": 1
+          },
+          "mae": 0.025022663176059723
+        },
+        "mixed": {
+          "mean": 0.0,
+          "max": 0.0,
+          "counts": {
+            "camera_passes": 1,
+            "base_maps": 4,
+            "extra_passes": 1,
+            "extra_maps": 16,
+            "check_calls": 1,
+            "check_blocks": 2048,
+            "split_blocks": 2048,
+            "split_calls": 1
+          },
+          "mae": 0.0258726105093956
+        }
+      },
+      "legacy_joint_parity": {
+        "mean": 0.0,
+        "max": 0.0
+      }
+    }
+  ]
+}

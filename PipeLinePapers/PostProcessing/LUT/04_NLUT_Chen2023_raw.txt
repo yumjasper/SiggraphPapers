@@ -1,0 +1,1144 @@
+
+===== PAGE 1 =====
+NLUT: Neural-based 3D Lookup Tables for Video
+Photorealistic Style Transfer
+Yaosen Chen1, Han Yang1, Yuexin Yang1, Yuegen Liu1, Wei Wang1,2∗, Xuming Wen1,2, Chaoping
+Xie1,2
+1Media Intelligence Laboratory, Sobey Digital Technology Co., Ltd
+2Peng Cheng Laboratory
+{chenyaosen, yanhan, yangyuexin, liuyuegen, wangwei, wenxuming, xiechaoping}@sobey.com,
+style image
+content video
+content video
+style image
+stylized video
+stylized video
+Figure 1: Transferring photorealistic style with a style image for the video. Given a content video and a style image, our method is
+able to efficiently generate photorealistic stylized video.
+ABSTRACT
+Video photorealistic style transfer is desired to generate videos with
+a similar photorealistic style to the style image while maintaining
+temporal consistency. However, existing methods obtain stylized
+video sequences by performing frame-by-frame photorealistic style
+transfer, which is inefficient and does not ensure the temporal con-
+sistency of the stylized video. To address this issue, we use neural
+network-based 3D Lookup Tables (LUTs) for the photorealistic
+transfer of videos, achieving a balance between efficiency and effec-
+tiveness. We first train a neural network for generating photorealistic
+stylized 3D LUTs on a large-scale dataset; then, when perform-
+ing photorealistic style transfer for a specific video, we select a
+keyframe and style image in the video as the data source and fine-
+turn the neural network; finally, we query the 3D LUTs generated
+by the fine-tuned neural network for the colors in the video, result-
+ing in a super-fast photorealistic style transfer, even processing 8K
+video takes less than 2 millisecond per frame. The experimental
+results show that our method not only realizes the photorealistic
+style transfer of arbitrary style images but also outperforms the ex-
+isting methods in terms of visual quality and consistency. Project
+page:https://semchan.github.io/NLUT_Project/.
+KEYWORDS
+photorealistic style transfer, 3D lookup tables, neural network
+1
+INTRODUCTION
+The process of video photorealistic style transfer involves producing
+a photorealistic stylized output by rendering a video (known as the
+“content video”) in the visual style of a reference image (known as
+the “style image”). Fig. 1 shows the examples. Video photorealistic
+style transfer has many applications, including film and television
+production, advertising, social media, art exhibitions, and game
+development. Furthermore, adding different photorealistic styles to
+videos can enhance the visual appeal and uniqueness of the content.
+Therefore, this technique has gained significant attention in recent
+years.
+∗,Corresponding author.
+arXiv:2303.09170v2  [cs.CV]  17 Mar 2023
+
+===== PAGE 2 =====
+Previous works have primarily focused on images [4, 7, 9, 12, 14,
+16, 21, 23, 27, 30, 31] or the 3D scenes [2, 3, 10, 22, 34], generating
+photorealistic images by combining content and style images. Al-
+though these methods of focusing images can generate satisfactory
+results for still images, when these methods are applied directly
+to video style transfer with frame-by-frame, they often result in
+color flickering due to structural changes caused by motion. Chen et
+al. [1] proposed an end-to-end network for online video style trans-
+fer, which generates temporally coherent stylized video sequences in
+near real-time. Gao et al. [6] design a multi-instance normalization
+block to learn different style examples and a ConvLSTM module to
+encourage temporal consistency. Deng et al. [5] proposed a multi-
+channel correlation network to fuse exemplar style features and input
+content features for efficient style transfer. Wang et al. [26] use relax-
+ation and regularization to consistent video style transfer. However,
+these methods rely on neural networks for online video process-
+ing, which requires more computing resources and processing time,
+making it difficult to achieve fast video-style transfer.
+3D lookup tables (LUTs) are a high-efficiency method typically
+used for color correction, video enhancement, and retouching [11,
+32]. However, creating a LUT is when an experienced expert adjusts
+various parameters, such as exposure and saturation, with an input
+image to generate an output image. The input and output images are
+then mapped to create the LUT. This process requires an expert’s
+expertise and is time-consuming. Once tuned, the LUTs are fixed and
+not adaptable to different scenes [32]. Some recent studies have used
+neural networks to generate LUTs [20, 28, 29, 32, 33], and some
+progress has been made. Zeng et al. [32] proposed learning image-
+adaptive 3-dimensional lookup tables. Zhang et al. [33] proposed
+the method of adaptively compressed representations for 3D LUT.
+However, these methods can only enhance the input image and
+cannot achieve photorealistic style transfer with a pair of content
+and style images.
+In this paper, we propose a method for generating style 3D lookup
+tables using a neural network, which enables the generation of styl-
+ized LUTs for any style and content images. We apply these stylized
+LUTs to video style transfer, significantly improving the processing
+speed while maintaining the output quality. Even processing 8K
+video takes less than 2ms per frame. Our neural LUT network and
+base LUT are first trained on a large-scale image dataset for photore-
+alistic style transfer. Then, we perform test-time training on specific
+video content keyframes and style images to obtain the stylized LUT
+particular to that content video and style image. Finally, we apply the
+stylized LUT to achieve a photorealistic style transfer for the video.
+We have implemented an automated method for generating stylized
+LUTs for arbitrary style, which can theoretically be applied to any
+video. Leveraging the fast processing capabilities of LUTs, we can
+achieve super-fast video-style transfer with high-quality output. In a
+nutshell, our main contributions are as follows:
+• We propose a method to generate stylized LUT based on a
+neural network. The stylized LUT can achieve ultra-fast video
+photorealistic style transfer and process 8K resolution video
+in real time.
+• We introduce test-time training to fine-tune arbitrary style
+images and content images and realize the LUT generation
+of photorealistic style transfer in seconds.
+• Experiments demonstrate that our method can not only realize
+the transfer of photorealistic video style but also maintain
+high visual quality and consistency.
+2
+RELATED WORK
+Image and video style transfer. Artistic style transfer and photo-
+realistic style transfer are two sub-areas of style transfer. They all
+expect to use the style image as a reference to transform the content
+image into a stylized image similar to the style image but retain the
+content in the content image as much as possible [4, 7, 9, 12, 14, 16,
+21, 23, 27, 30, 31]. Generally, the images created by artistic style
+transfer are more abstract, so the texture and color of the stylized
+image are different from the original content image. On the other
+hand, photorealistic style transfer must retain the texture information
+of the original content image and only change its color to achieve a
+photorealistic effect.
+Some early methods, such as the histogram of the linear filter re-
+sponse and nonparametric sampling, rely on low-level statistical data
+and cannot obtain the semantic structure. Gatys et al. [8] introduced
+neural network deep statistical features for statistics and proposed
+using a gram matrix for constraints, which can have certain semantic
+information. To achieve fast stylization, Avatar [24] and AdaIN [9]
+developed feed-forward neural networks. However, these methods
+cannot realize the transfer of photorealistic style. Although the input
+image is a photograph, it is still an exhibition display of a painting.
+DPST [21] restricts the transformation from input to output to
+local affine transformation in color space to realize photorealistic
+style transfer. To improve efficiency, PhotoWCT [16] and WCT2[31]
+were proposed. An end-to-end model for photorealistic style transfer
+that is both fast and inherently generates photorealistic results has
+been proposed by Xia et al. [27]. Qiao et al. [23] proposed Style-
+Corpus Constrained Learning to relieve the unrealistic artifacts and
+heavy computational cost issues. However, these methods are all for
+images. When applied to video style transfer, color flickering usually
+occurs. The method based on optical flow or temporal constraints is
+applied to video style transfer to make the stylized video not flicker.
+The method proposed by MCCNet [5] can be trained to fuse the style
+features of exemplar and input content features to achieve effective
+style conversion and obtain consistent results. ReReVST [26] is used
+to achieve the consistency of stylized video by jointly considering the
+intrinsic properties of stylization and temporal consistency. However,
+these methods need to process video through the neural network
+during stylization, so they require high computing resources and
+cannot achieve efficient processing.
+LUTs for video processing. 3D lookup tables (LUTs) are ultrafast
+operators for color mapping and are widely used to improve the
+quality of digital images for color correction, video enhancement,
+and retouching [11, 32]. Recently, many methods based on neural
+networks to generate LUTs have been proposed. Image-Adaptive-
+3DLUT [32] use a lightweight CNN weight predictor to predict the
+learned several bases 3D LUTs weights. An adaptive 3D LUT could
+be generated for each input image by fusing the basis of 3D LUTs
+according to the image content. AdaINT [28] proposed adaptive
+intervals learning to achieve a more flexible sampling point allo-
+cation by adapting the non-uniform sampling intervals in the 3D
+color space. SepLUT [29] separates a single color transform into a
+
+===== PAGE 3 =====
+ 
+style image
+VGG
+VGG
+conv1
+conv2
+AdaIN
+conv1
+conv2
+AdaIN
+conv1
+conv2
+AdaIN
+conv1
+conv2
+AdaIN
+AvgPool
+AvgPool
+AvgPool
+AvgPool
+ 
+  
+  
+    
+  
+ 
+Basis 
+LUTs
+3D LUT
+Conv1
+C
+BN1
+Act1
+Conv2
+BN2
+Act2
+Conv3
+BN3
+Classifier
+content features
+style features
+downsample
+downsample
+Reconstruction
+content image
+stylized image
+StyleAdaIN
+Training
+Stylization
+SplattingBlock1
+SplattingBlock2
+SplattingBlock3
+SplattingBlock4
+Figure 2: The structure of neural LUT network. In our network structure, we first extract the features of a pair of down-sampled the
+style image and the content image by the pre-trained VGG model. Then, further feature extraction and fusion of content and style
+features of different scales are performed, respectively. Finally, a classifier is used to predict the weight of the linear combination of
+basis LUTs. The parameters of the basis LUTs are learned simultaneously with the network. Only the content image is needed as
+input during the stylization process, and the reconstructed 3D LUT is used for color query and interpolation to output the stylized
+image.
+cascade of component-independent and component-correlated sub-
+transforms for real-time image enhancement. 4D LUT [20] proposed
+a learnable context-aware 4-dimensional lookup table that achieves
+content-dependent enhancement of different contents in each im-
+age via adaptive learning of photo context. CLUT [33] analyzed
+the inherent compressibility of 3D LUT and proposed an effective
+compressed representation of 3D LUT, which maintains the power-
+ful mapping capability of 3D LUT. These methods explore using a
+neural network to generate LUT, show the powerful ability of LUT
+in image and video processing, and to some extent, replace experts
+to generate LUT manually. However, these methods mainly focus on
+using the LUT generated by the neural network for image enhance-
+ment and cannot achieve the task of photorealistic style transfer of
+the content image according to the style image. We have thoroughly
+studied the method of LUT generation by the neural network and re-
+alized the photorealistic style transfer of content image for arbitrary
+style image as a reference. At the same time, the generated LUT is
+applied to the video to achieve highly efficient video processing.
+3
+OUR APPROACH
+The overview of neural-based 3D lookup tables for video photoreal-
+istic style transfer has been shown in Fig. 3. We first train our neural
+LUT network on large datasets to generate stylized 3D LUTs. Then,
+we perform test-time training on specific content and style images to
+create specific stylized 3D LUT. Finally, the generated stylized 3D
+LUT is used for video photorealistic style transfer. The structure of
+our neural LUT network is shown in Fig. 2. Our method can generate
+stylized 3D LUT of arbitrary style images and content images and be
+more efficient and photorealistic when applied to video processing.
+3.1
+LUT for image processing
+The 3D LUT is typically represented by a three-dimensional array
+denoted as 𝝓∈R3×𝐷𝑥×𝐷𝑦×𝐷𝑧. Under normal conditions 𝐷𝑥, 𝐷𝑦,
+𝐷𝑧are equal to 𝐷. This array represents complex color mapping
+relationships and is widely used in image retouching applications.
+𝝓can be split into three sub-tables corresponding to different chan-
+nels by [𝝓𝑐]𝑐∈𝑟,𝑔,𝑏where 𝝓c ∈R𝐷𝑥×𝐷𝑦×𝐷𝑧. 3D LUT discretizes
+each dimension of the RGB color space into 𝐷bins, resulting in D3
+discrete colors denoted by {(𝑖, 𝑗,𝑘)}𝑖,𝑗,𝑘=1,...,𝐷, and stores the corre-
+sponding mapped color of each of them as (𝝓r
+[i,j,k], 𝝓g
+[i,j,k], 𝝓b
+[i,j,k]),
+where 𝝓r
+[i,j,k] represents the element with [i, j, k] coordinate in 𝝓c.
+Take the input image as 𝐼and the output image as 𝑂, the process
+of generating 𝑂is complex and usually involves sampling the color
+space, calculating the output values at each sampling point, and
+using a 3D interpolation algorithm to interpolate the unsampled
+points in the color space, thus obtaining a continuous and smooth
+mapping function. The color transformation process of 3D LUT can
+
+===== PAGE 4 =====
+Neural LUT 
+Network
+content
+3D LUT
+ 
+ 
+ 
+ 
+Optimization with Style 
+and Content Loss
+ 
+ 
+Neural LUT 
+Network
+style
+content
+3D LUT
+ 
+ 
+3D LUT
+(a)
+(b)
+(c)
+randomly sample style
+randomly sample
+Optimization with Style 
+and Content Loss
+Figure 3: Overview of neural-based 3D lookup tables for video photorealistic style transfer. (a). First, we randomly sample the style
+image and content image on a large-scale image dataset to train a neural LUT Network and the initial 3D LUT; (b). Then we use the
+trained neural LUT network and 3D LUT to conduct tuning training on the content image from the specified video and the specified
+style image to generate an optimal style 3D LUT; (c). Finally, we use the generated style 3D LUT to interpolate and look up the colors
+in the content video to get the stylized video.
+be denoted as follows:
+𝑂= 𝝓(𝐼) ,
+(1)
+CLUT [33] employs learning adaptively compressed represen-
+tations of 3D LUTs for image enhancement. It compressed 𝝓c to
+𝝍c by reducing 𝐷𝑥to 𝑆and 𝐷𝑦× 𝐷𝑧to 𝑊with linear spatial trans-
+formation, in which two utilized transformation matrices denoted
+by M = {Ms ∈RD×S, Mw ∈RW×D2} server as the suitable compres-
+sion schemes for different dimensions. In our work, the default
+value of 𝑆is 32, and the default value of 𝑊also is 32. The 3D LUT
+reconstruction process from CLUT can be conducted as follows:
+𝝓= 𝑓(𝝍, 𝑴) = ℎ([𝑴𝑠𝝍𝑟𝑴𝑤, 𝑴𝑠𝝍𝑔𝑴𝑤, 𝑴𝑠𝝍𝑏𝑴𝑤]) ,
+(2)
+where h denotes a simple reshape procedure from R3×D×D2 to
+R3×D×D×D. Thus Eq. 6 can be further expressed as:
+𝑂= 𝝓(𝐼) = 𝑓(𝝍, 𝑴)(𝐼) ,
+(3)
+3.2
+Neural LUT network for 3D LUT generation
+We have designed a neural network to generate stylized 3D LUTs,
+called neural LUT network, as shown in Fig. 2. The input of the
+neural LUT network is a style image and a content image, and the
+output is a corresponding 3D LUT, which can achieve photorealistic
+style transfer accordingly.
+We downsample the full-size style image 𝐼𝑠
+𝑓and content image
+𝐼𝑐
+𝑓to obtain the corresponding low-resolution style image 𝐼𝑐
+𝑓and
+content image 𝐼𝑐
+𝑙respectively, thus reducing the GPU memory re-
+quirements and computation time consumption. Then we get the
+multi-scale style features {𝐹𝑠
+𝑗}1≤𝑗≤4 and content features {𝐹𝑐
+𝑗}1≤𝑗≤4
+by pre-trained VGG network [25] for feature extraction of style im-
+age and content image respectively.
+Furthermore, we perform convolutional feature extraction on style
+and content features at different feature scales, respectively, and fuse
+them by adaptive instance normalization (AdaIN) [9]. Finally, the
+features after each AdaIN operation are adaptively pooled (Avg-
+Pool) [17] to obtain features of the same dimension. These same
+dimensional features are then concatenated as input to the 𝑐𝑙𝑎𝑠𝑠𝑖𝑓𝑖𝑒𝑟
+for the N-base linear weight prediction of CLUTs.
+In our work, we use a linear combination of the N base of CLUTs,
+which cover different color effects that are required in different
+scenes, to denote the final CLUT:
+𝝍=
+𝑁
+∑︁
+𝑛=1
+𝒘𝑖𝝍𝑖,
+(4)
+where 𝝍𝑖is one of the 𝑁basis CLUTs and 𝒘𝑖is its corresponding
+linear combination weight parameter. It is important to note that
+the parameters of these N-base CLUTs are learned during network
+training.
+Thus, for the neural LUT network, it can be represented as:
+𝑾= {𝒘𝑖}1≤𝑖≤𝑁= 𝑓𝑁𝐿𝑈𝑇(𝐼𝑠
+𝑓, 𝐼𝑐
+𝑓) ,
+(5)
+Specifically, during the inference phase, a stylized CLUT 𝝍𝑠𝑒𝑑
+can be obtained based on the input style image 𝐼𝑠
+𝑓and content image
+𝐼𝑐
+𝑓. Thus, Eq. 6 can be rewritten as:
+𝐼𝑠𝑒𝑑= 𝝓𝑠𝑒𝑑(𝐼𝑐
+𝑓) = 𝑓(𝝍𝑠𝑒𝑑, 𝑴)(𝐼𝑐
+𝑓) ,
+(6)
+3.3
+Loss function
+Similar to AdaIN [9], we define our content loss 𝐿𝑐and style loss
+𝐿𝑠. We use the pre-trained VGG model to extract the feature maps
+of the content, style, and stylized images, respectively. For the style
+loss, defined as:
+𝐿𝑠=
+4
+∑︁
+𝑖=1
+||𝜇(𝐹𝑖
+𝑠) −𝜇(𝐹𝑖
+𝑠𝑒𝑑)||2 + ||𝜎(𝐹𝑖
+𝑠) −𝜎(𝐹𝑖
+𝑠𝑒𝑑)||2 ,
+(7)
+where 𝐹𝑖denotes the 𝑖-th layer of the feature map extracted by the
+pre-trained VGG model, 𝜇() and 𝜎() denote a layer in VGG used to
+compute the means and variances, respectively. For content loss, we
+only use the last layer of the feature maps extracted by the pre-trained
+VGG model :
+𝐿𝑐= ||(𝐹4
+𝑠) −(𝐹4
+𝑠𝑒𝑑)||2 ,
+(8)
+To ensure the generated 3D LUT has the smooth color mapping
+and surfaces, we follow [32] smooth and monotonicity regularization
+constraints to define regularization losses 𝑅𝑠, 𝑅𝑚. Our overall loss
+is the weighted summation of style loss 𝐿𝑠, content loss 𝐿𝑐and
+regularization loss:
+𝐿= 𝜆𝑠𝐿𝑠+ 𝜆𝑐𝐿𝑐+ 𝜆𝑟
+𝑠𝑅𝑠+ 𝜆𝑟
+𝑚𝑅𝑚,
+(9)
+where 𝜆𝑠, 𝜆𝑐, 𝜆𝑟𝑠and 𝜆𝑟𝑚are hyper-parameters controlling weights
+of their corresponding loss terms.
+
+===== PAGE 5 =====
+3.4
+Training strategies
+As shown in Fig. 3, we first train the neural LUT network and the
+base CLUT on a large-scale image dataset MS-COCO [19], where
+both style images and content images are generated by random
+sampling, and then trained by constraining the style loss and content
+loss. Then we extract the keyframe from the specific video as the
+content image and use the specified style image for model fine-
+tuning. Since the specific style image and the content video need
+to be re-trained in order to get the corresponding style LUT during
+the test, we refer to this stage as the “test-time training”. We use the
+fine-tuning network to generate the style 3D LUT. Finally, we use
+the generated style 3D LUT to interpolate and lookup the colors in
+the content video to get the stylized video.
+4
+EXPERIMENTS
+We have done the qualitative and quantitative evaluation tests for our
+method and also comparisons with the state-of-the-art stylization
+methods for image and video, respectively. In our training stage,
+we use the Adam optimizer with a batch size of 6 to optimize the
+neural LUT network and basis CLUTs for 350k iterations; in our
+fine-tuning training stage, we use the Adam [13] optimizer with a
+batch size of 8 to optimize the neural LUT network for about 20
+iterations (less in 30 seconds). The learning rate is 10−4. We use
+images in the MS-COCO [19] as the reference style images in the
+training stage. The pair of content and style images are bilinearly
+resized to the size of 256 × 256 in our training stage. All experiments
+are performed on a single NVIDIA TITAN RTX GPU. The videos
+for testing are collected from 𝑝𝑖𝑥𝑎𝑏𝑎𝑦1 and 𝑝𝑒𝑥𝑒𝑙𝑠2, and the length
+of each video has 6 seconds with 25 fps.
+4.1
+Qualitative results
+Photorealistic style transfers with videos. We compare our method
+with image-based approaches (AdaIN [9] and PCA [4]), as well as
+video-based approaches (MCCNet [5], ReReVST [26]), and report
+in Fig. 4. Obviously, our approach not only achieves a photoreal-
+istic style transfer of the video in terms of visual effects but also
+preserves the details of the video content better than other methods.
+For example, in the video of “city", our method can see the texture
+of distant buildings more clearly than other methods. This is due to
+the fact that 3D LUT inherently has migration to color, and we have
+implemented 3D LUT generation using neural networks.
+Photorealistic style transfers with images. In Fig. 5, we qualita-
+tively compare the photorealistic style transfer results generated by
+PCA [4], AdaIN [9], DTP [12], MCCNet [5] and ReReVST [26].
+The resolution of the content image we tested is 1000 × 667. Since
+DTP [12] needs to resize the image to 256 × 256 when inputting to
+the network, the results we obtained during the test were upsam-
+pled back to the original resolution. Our results not only realize the
+transfer of photorealistic style but also hardly lose the quality of the
+content image. AdaIN, DTP, MCC, and ReReVST all lose quality.
+For example, the snow mountain behind the house in AdaIN is al-
+most more artistic, while the mountain in the distance in ReReVST
+is almost invisible. Compared to PCA, we don’t seem to have much
+1https://pixabay.com/videos
+2https://www.pexels.com/
+Table 1: Short-range consistency. We compare the short-range
+consistency using warping error(↓). Best results are highlighted.
+Method
+city
+girl
+kelly
+monkey
+pedestrian
+sunset
+Average
+AdaIN
+0.0019
+0.0004
+0.0044
+0.0012
+0.0023
+0.0020
+0.0025
+MCCNet
+0.0033
+0.0003
+0.0024
+0.0007
+0.0019
+0.0015
+0.0016
+ReReVST
+0.0010
+0.0002
+0.0015
+0.0014
+0.0013
+0.0009
+0.0013
+PCA
+0.0011
+0.0002
+0.0010
+0.0009
+0.0021
+0.0022
+0.0015
+Ours
+0.0008
+0.0001
+0.0008
+0.0006
+0.0015
+0.0015
+0.0011
+Table 2: Long-range consistency. We compare the long-range
+consistency using warping error(↓). Best results are highlighted.
+Method
+city
+girl
+kelly
+monkey
+pedestrian
+sunset
+Average
+AdaIN
+0.0047
+0.0029
+0.0096
+0.0028
+0.0057
+0.0025
+0.0052
+MCCNet
+0.0075
+0.0046
+0.0055
+0.0020
+0.0045
+0.0015
+0.0034
+ReReVST
+0.0028
+0.0032
+0.0078
+0.0032
+0.0032
+0.0027
+0.0042
+PCA
+0.0062
+0.0039
+0.0077
+0.0102
+0.0118
+0.0017
+0.0078
+Ours
+0.0030
+0.0018
+0.0044
+0.0018
+0.0035
+0.0005
+0.0026
+Table 3: Efficiency comparison. We compare the efficiency at
+various resolutions using “millisecond per image"(↓). Best re-
+sults are highlighted.
+Method
+512
+HD
+FHD
+QHD
+2000
+4K
+5K
+8K
+AdaIN
+36.28
+118.32
+255.19
+412.26
+444.68
+1025.05
+1832.61
+OOM
+MCCNet
+63.83
+209.81
+465.52
+807.26
+913.65
+2045.06
+OOM
+OOM
+ReReVST
+29.58
+101.25
+221.86
+409.54
+471.02
+980.15
+OOM
+OOM
+PCA
+65.76
+74.50
+101.99
+186.81
+198.48
+381.22
+669.99
+OOM
+Ours
+0.05
+0.05
+0.10
+0.19
+0.27
+0.43
+0.76
+1.72
+difference in vision, but we have speed and memory consumption
+advantages in video stylization.
+4.2
+Quantitative results
+Consistency measurement. We measure the short and long-term
+consistency using the warped Learned Perceptual Image Patch Simi-
+larity (LPIPS) metric [35]. We use the measurement implemented
+from [15]. The consistency score formulates as follows:
+𝐸(𝑂𝑖,𝑂𝑗) = 𝐿𝑃𝐼𝑃𝑆(𝑂𝑖, 𝑀𝑖,𝑗,𝑊𝑖,𝑗(𝑂𝑗))
+(10)
+where 𝑊is the warping function and 𝑀is the warping mask. When
+calculating the average distance across spatial dimensions in [35],
+only pixels within the mask 𝑀𝑖,𝑗are taken. We compute the evalua-
+tion values on 8 videos from 𝑝𝑖𝑥𝑎𝑏𝑎𝑦and 𝑝𝑒𝑥𝑒𝑙𝑠. We use interval
+of 5 frames (𝑂𝑖,𝑂𝑖+5) and 35 (𝑂𝑖,𝑂𝑖+35) for short and long-range
+consistency calculation. The short- and long-range consistency com-
+parisons are shown in Tab. 1 and Tab. 2, respectively. Our method
+outperforms other methods by a significant margin.
+Efficiency comparison. We compare the efficiency at various res-
+olutions using “millisecond per image". We have tested on various
+resolutions: 512 × 512 (512), 1280 × 720 (HD), 1920 × 1080 (FHD),
+2560×1440 (QHD), 2000×2000 (2000), 3840×2160 (4K), 5120×2880
+(5K), and 7680 × 4320 (8K). We used the official code provided by
+the comparison method and tested it on the same computer using a
+single NVIDIA TIATAN RTX GPU with 24GB RAM. As shown in
+Tab. 3, our method is extremely fast and is much faster than other
+methods. Even at 8𝐾resolution, it only takes less than 2 millisec-
+onds. This is because other methods require the forward operation
+of the neural network when performing the video style transfer. We
+
+===== PAGE 6 =====
+Ours
+AdaIN
+MCCNet
+ReReTV
+PCA
+Content video & 
+Style image
+Figure 4: Qualitative comparisons with photorealistic style videos. We compare the stylized results of 8 videos collected from 𝑝𝑖𝑥𝑎𝑏𝑎𝑦
+and 𝑝𝑒𝑥𝑒𝑙𝑠. Our method stylizes scenes with more precise details and competitive stylization quality.
+
+===== PAGE 7 =====
+PCA
+AdaIN
+Ours
+DTP
+ReReVST
+MCC
+Content
+Style
+Figure 5: Qualitative comparisons with images. Compared to others, our model generates realistic results while successfully transfer-
+ring both global and local style information and preserving structure.
+4302.36 
+11021.56 
+12291.28 
+11668.00 
+189.84 
+0.00
+5000.00
+10000.00
+15000.00
+AdaIN
+MCCNet
+ReReVST
+PCA
+Ours
+GPU Memory,MB
+Figure 6: GPU memory usage comparison for 4K video.
+N=80
+N=120
+N=800
+N=1000
+N=0
+N=10
+N=20
+Ours
+DTP
+Ours-no-
+pre-training
+Figure 7: Test-time training comparisons with DTP [12]. The
+top is the process of our test-time process; the middle is the pro-
+cess of our method without pre-training on a large dataset for
+tuning; the bottom is the process of DTP [12] test-time training.
+only need to query the color of the input image and perform trilin-
+ear interpolation by the generated stylized 3D LUT, without any
+convolution operation, when we perform video style transfer.
+GPU memory usage comparison. In Fig. 6, we compare the GPU
+memory occupation of various methods when processing 4K video.
+Since our method only needs stylized 3DLUT for video processing,
+the occupation of video memory in the stylized video is also very
+small compared with other methods.
+User study. A user study is conducted to compare our method’s
+stylization and consistent quality with other state-of-the-art methods.
+We stylize 8 videos with different methods (AdaIN [9], MCCNet [5],
+PCA [4], and ReReVST [26]) and invite 20 participants. First, we
+showed the participants a style image, the content video, and two
+stylized videos generated by our method and a compared method.
+Then we recorded the number of participants’ evaluation votes on
+100%
+50%
+0%
+100%
+50%
+0%
+0.0
+17.5
+75.4
+25.6
+88.1
+11.9
+0.6
+4.4
+7.5
+1.3
+99.4
+95.6
+92.5
+98.7
+AdaIN
+MCCNet
+PCA
+ReReVST
+Ours
+(b) Consistency
+(a) Photorealistic Stylization 
+100.0
+82.5
+Figure 8: User study. Our results win more preferences both in
+the photorealistic stylization and consistency quality.
+the photorealistic stylization and consistency of the stylized videos.
+We collected 1280 (for each method being compared, 20 participants
+asked questions about 2 aspects of 8 videos) votes for each evaluating
+indicator and presented the result in Fig. 8 in the form of the boxplot.
+Our method is outstanding in terms of photorealistic stylization and
+consistency.
+4.3
+Ablation study
+The impact of pre-training for test-time training stage. The net-
+work trained on large datasets has better generalization performance
+when generating LUTs. The basis LUTs can also better represent
+different colors. We have verified this idea and compared it to the
+training process used by the DTP [12]. For a fair comparison, we
+set the batch size to 2 when training our network and DTP. Fig. 7
+compares the training process. The result of our photorealistic style
+transfer is perfect when the number of iterations reaches 10. This
+process takes less than 15 seconds. Even when we reach the default
+number of iterations (20), it takes no more than 30 seconds. However,
+to achieve a comparable style transfer result, DTP needs nearly 1000
+iterations, which takes more than 200 seconds. Suppose we do not
+use the pre-training model to initialize the test-time training. In that
+
+===== PAGE 8 =====
+case, this process may require nearly 80 iterations (as shown in the
+middle of Fig. 7), but this is still less than the training iterations of
+DTP. Therefore, it is effective to use the pre-training of the neural
+LUT network on a large dataset.
+  = 
+  = 
+   =  
+       
+  = 
+  = 
+content
+style
+   =  
+         
+Figure 9: The impact of hyper-parameters controlling weights
+of the loss. The upper shows the impact of style and content loss
+controlling weights, and the lower shows the impact of regular-
+ization loss controlling weight.
+The impact of hyper-parameters controlling weights of the loss.
+The weight of style loss, content loss, and regularization loss affects
+the result of video stylization. When we fixed the iteration number of
+test-time training to 20, we changed different loss weight parameters
+to experiment. The experimental results are shown in Fig. 9. It can
+be seen from the figure that the relative weight of style loss and
+content loss has a great impact on the result: If we fix the weight of
+regularization loss, the bigger the style loss, the more the stylized
+video color is biased toward the style image; on the contrary, it
+prefers the content image. When the weight of style loss and content
+loss is fixed, the change of regularization loss has little effect on the
+result. The reason may be that the 3D LUT has converged well due
+to the regulation loss during the pre-training of the large dataset, and
+the shorter iteration number has little effect on the results during the
+test-time training.
+Basis CLUTs with upgrading
+Basis CLUTs without upgrading
+Figure 10: The impact of the basis CLUTs upgrading in test-
+time training stage.
+The impact of the basis CLUTs upgrading in test-time training
+stage. We have a wide range of color representation capabilities be-
+cause our initial CLUTs parameters are trained from large datasets.
+Nevertheless, we found in the experiment that in the test-time train-
+ing stage, if we continue to update the parameters of basis CLUTs,
+the effect of photorealistic style transfer is better than that of optimiz-
+ing without updating the parameters of CLUTs. Fig. 10 compares
+the two situations with the stylized images generated under the same
+iterations (20) and the same batch size (2). The left figure updates
+the basis CLUTs in test-time training, while the right figure does not.
+The reason for this may be that the parameters of the basis CLUTs
+continue to be optimized in the test-time training stage. On the other
+hand, the reason may be that it is more targeted to continue to op-
+timize the parameters of the basis CLUTs in the test time training
+stage.
+style
+content
+style
+  = 
+  = 
+  = 
+  = 
+Figure 11: Color spots. Increasing the constraint of content loss
+during test time training will avoid this defect.
+Limitations. LUT will cause color spots to appear in the processing
+of transition pixels. This defect can occur especially when process-
+ing blurred, cloudy, and other scenes. Therefore, our method also
+has such defects. One way to avoid it is to increase the constraint of
+content loss during test-time training, which will make the learned
+style LUT more inclined to content image, thus reducing the possi-
+bility of color spots. Fig.11 shows the defects and the effect of the
+workaround.
+5
+CONCLUSION
+We present a super fast photorealistic style transfer method for video.
+We build a neural network to generate a stylized 3D LUT. The goal is
+to realize fast photorealistic style transfer for video. Specifically, we
+train the neural network that produces 3D LUT on a large dataset and
+then fine-tune it in test-time training to generate a stylized 3D LUT
+of a specific style image and video content. Although our method
+needs fine-tuning when used, it is more effective than other methods
+and is super fast in video processing. For example, it can process 8K
+video in less than 2 milliseconds. In the future, we will explore ways
+to generate 3D LUTs in arbitrary styles even more quickly.
+ACKNOWLEDGEMENTS
+We sincerely appreciate all participants in the user study.
+
+===== PAGE 9 =====
+REFERENCES
+[1] Dongdong Chen, Jing Liao, Lu Yuan, Nenghai Yu, and Gang Hua. 2017. Co-
+herent online video style transfer. In Proceedings of the IEEE/CVF International
+Conference on Computer Vision (ICCV). 1105–1114.
+[2] Yaosen Chen, Qi Yuan, Zhiqiang Li, Yuegen Liu Wei Wang Chaoping Xie, Xuming
+Wen, and Qien Yu. 2022. UPST-NeRF: Universal Photorealistic Style Transfer of
+Neural Radiance Fields for 3D Scene. arXiv preprint arXiv:2208.07059 (2022).
+[3] Pei-Ze Chiang, Meng-Shiun Tsai, Hung-Yu Tseng, Wei-Sheng Lai, and Wei-Chen
+Chiu. 2022. Stylizing 3D scene via implicit representation and HyperNetwork. In
+Proceedings of the IEEE/CVF Winter Conference on Applications of Computer
+Vision. 1475–1484.
+[4] Tai-Yin Chiu and Danna Gurari. 2022. PCA-based knowledge distillation to-
+wards lightweight and content-style balanced photorealistic style transfer models.
+In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
+Recognition. 7844–7853.
+[5] Yingying Deng, Fan Tang, Weiming Dong, haibin Huang, Ma chongyang, and
+Changsheng Xu. 2021. Arbitrary Video Style Transfer via Multi-Channel Correla-
+tion. In AAAI.
+[6] Wei Gao, Yijun Li, Yihang Yin, and Ming-Hsuan Yang. 2020. Fast video multi-
+style transfer. In Proceedings of the IEEE/CVF Winter Conference on Applications
+of Computer Vision (WACV). 3222–3230.
+[7] Leon A Gatys, Alexander S Ecker, and Matthias Bethge. 2015. A neural algorithm
+of artistic style. Nature Communications (2015).
+[8] Leon A Gatys, Alexander S Ecker, and Matthias Bethge. 2016. Image style transfer
+using convolutional neural networks. In Proceedings of the IEEE conference on
+computer vision and pattern recognition. 2414–2423.
+[9] Xun Huang and Serge Belongie. 2017. Arbitrary style transfer in real-time with
+adaptive instance normalization. In Proceedings of the IEEE/CVF International
+Conference on Computer Vision (ICCV). 1501–1510.
+[10] Yi-Hua Huang, Yue He, Yu-Jie Yuan, Yu-Kun Lai, and Lin Gao. 2022. Styl-
+izedNeRF: consistent 3D scene stylization as stylized NeRF via 2D-3D mutual
+learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and
+Pattern Recognition. 18342–18352.
+[11] Hakki Can Karaimer and Michael S Brown. 2016. A software platform for
+manipulating the camera imaging pipeline. In Computer Vision–ECCV 2016:
+14th European Conference, Amsterdam, The Netherlands, October 11–14, 2016,
+Proceedings, Part I 14. Springer, 429–444.
+[12] Sunwoo Kim, Soohyun Kim, and Seungryong Kim. 2022. Deep translation prior:
+Test-time training for photorealistic style transfer. In Proceedings of the AAAI
+Conference on Artificial Intelligence, Vol. 36. 1183–1191.
+[13] Diederik P Kingma and Jimmy Ba. 2014. Adam: A method for stochastic opti-
+mization. arXiv preprint arXiv:1412.6980 (2014).
+[14] Nicholas Kolkin, Jason Salavon, and Gregory Shakhnarovich. 2019. Style transfer
+by relaxed optimal transport and self-similarity. In Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition. 10051–10060.
+[15] Wei-Sheng Lai, Jia-Bin Huang, Oliver Wang, Eli Shechtman, Ersin Yumer, and
+Ming-Hsuan Yang. 2018. Learning blind video temporal consistency. In Proceed-
+ings of the European conference on computer vision (ECCV). 170–185.
+[16] Yijun Li, Ming-Yu Liu, Xueting Li, Ming-Hsuan Yang, and Jan Kautz. 2018. A
+closed-form solution to photorealistic image stylization. In Proceedings of the
+European Conference on Computer Vision (ECCV). 453–468.
+[17] Min Lin, Qiang Chen, and Shuicheng Yan. 2013. Network in network. arXiv
+preprint arXiv:1312.4400 (2013).
+[18] Shanchuan Lin, Linjie Yang, Imran Saleemi, and Soumyadip Sengupta. 2022.
+Robust high-resolution video matting with temporal guidance. In Proceedings of
+the IEEE/CVF Winter Conference on Applications of Computer Vision. 238–247.
+[19] T. Y. Lin, M. Maire, S. Belongie, J. Hays, and C. L. Zitnick. 2014. Microsoft
+COCO: Common Objects in Context. Springer International Publishing (2014).
+[20] Chengxu Liu, Huan Yang, Jianlong Fu, and Xueming Qian. 2022. 4D LUT:
+Learnable Context-Aware 4D Lookup Table for Image Enhancement. arXiv
+preprint arXiv:2209.01749 (2022).
+[21] Fujun Luan, Sylvain Paris, Eli Shechtman, and Kavita Bala. 2017. Deep photo
+style transfer. In Proceedings of the IEEE conference on computer vision and
+pattern recognition. 4990–4998.
+[22] Thu Nguyen-Phuoc, Feng Liu, and Lei Xiao. 2022. SNeRF: Stylized Neural
+Implicit Representations for 3D Scenes. arXiv preprint arXiv:2207.02363 (2022).
+[23] Yingxu Qiao, Jiabao Cui, Fuxian Huang, Hongmin Liu, Cuizhu Bao, and Xi Li.
+2021. Efficient style-corpus constrained learning for photorealistic style transfer.
+IEEE Transactions on Image Processing 30 (2021), 3154–3166.
+[24] Lu Sheng, Ziyi Lin, Jing Shao, and Xiaogang Wang. 2018. Avatar-net: Multi-scale
+zero-shot style transfer by feature decoration. In Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (CVPR). 8242–8250.
+[25] Karen Simonyan and Andrew Zisserman. 2015. Very deep convolutional networks
+for large-scale image recognition. In ICLR.
+[26] Wenjing Wang, Shuai Yang, Jizheng Xu, and Jiaying Liu. 2020. Consistent video
+style transfer via relaxation and regularization. IEEE Transactions on Image
+Processing 29 (2020), 9125–9139.
+[27] Xide Xia, Meng Zhang, Tianfan Xue, Zheng Sun, Hui Fang, Brian Kulis, and
+Jiawen Chen. 2020. Joint bilateral learning for real-time universal photorealistic
+style transfer. In European Conference on Computer Vision. Springer, 327–342.
+[28] Canqian Yang, Meiguang Jin, Xu Jia, Yi Xu, and Ying Chen. 2022. AdaInt:
+learning adaptive intervals for 3D lookup tables on real-time image enhancement.
+In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
+Recognition. 17522–17531.
+[29] Canqian Yang, Meiguang Jin, Yi Xu, Rui Zhang, Ying Chen, and Huaida Liu.
+2022. SepLUT: Separable Image-Adaptive Lookup Tables for Real-Time Image
+Enhancement. In Computer Vision–ECCV 2022: 17th European Conference, Tel
+Aviv, Israel, October 23–27, 2022, Proceedings, Part XVIII. Springer, 201–217.
+[30] Jihyeong Yoo and Qifeng Chen. 2021. Sinir: Efficient general image manipula-
+tion with single image reconstruction. In International Conference on Machine
+Learning. PMLR, 12040–12050.
+[31] Jaejun Yoo, Youngjung Uh, Sanghyuk Chun, Byeongkyu Kang, and Jung-Woo Ha.
+2019. Photorealistic style transfer via wavelet transforms. In Proceedings of the
+IEEE/CVF International Conference on Computer Vision (ICCV). 9036–9045.
+[32] Hui Zeng, Jianrui Cai, Lida Li, Zisheng Cao, and Lei Zhang. 2020. Learning
+image-adaptive 3d lookup tables for high performance photo enhancement in
+real-time. IEEE Transactions on Pattern Analysis and Machine Intelligence 44, 4
+(2020), 2058–2073.
+[33] Fengyi Zhang, Hui Zeng, Tianjun Zhang, and Lin Zhang. 2022. CLUT-Net:
+Learning Adaptively Compressed Representations of 3DLUTs for Lightweight
+Image Enhancement. In Proceedings of the 30th ACM International Conference
+on Multimedia. 6493–6501.
+[34] Kai Zhang, Nick Kolkin, Sai Bi, Fujun Luan, Zexiang Xu, Eli Shechtman,
+and Noah Snavely. 2022.
+ARF: Artistic Radiance Fields.
+arXiv preprint
+arXiv:2206.06360 (2022).
+[35] Richard Zhang, Phillip Isola, Alexei A Efros, Eli Shechtman, and Oliver Wang.
+2018. The unreasonable effectiveness of deep features as a perceptual metric. In
+Proceedings of the IEEE conference on computer vision and pattern recognition
+(CVPR). 586–595.
+
+===== PAGE 10 =====
+A
+DETAILED CONFIGURATION OF NEURAL
+LUT NETWORK
+Tab. 4, and 5 are the detailed configurations of the neural networks
+used in our framework of neural LUT network which shown in
+Fig.2. Relevant abbreviations are defined as follows: OP refers to
+Operation, IN refers to number of the Input channels of the fea-
+tures, OUT refers to number of the Output channels of the features
+and ACT refers to the Activation function. In Tab. 4, AdaIN is the
+Adaptive Instance Normalization defined in [9]:
+𝐴𝑑𝑎𝐼𝑁(𝑥,𝑦) = 𝜎(𝑦)(𝑥−𝜇(𝑥)
+𝜎(𝑥)
+) + 𝜇(𝑦)
+(11)
+where 𝜇(𝑥) and 𝜇(𝑦) denote the mean value of the content and
+style feature map respectively; 𝜎(𝑥) and 𝜎(𝑦) denote the variance
+value of the content and style feature map respectively.
+Table 4: Detailed configuration of StyleAdaIN.
+Layers
+OP
+IN
+OUT
+ACT
+SplattingBlock1
+conv1
+64
+64
+tanh
+conv1
+64
+256
+tanh
+AdaIN
+256
+256
+-
+SplattingBlock2
+conv1
+128
+128
+tanh
+conv2
+128
+256
+tanh
+AdaIN
+256
+256
+-
+SplattingBlock3
+conv1
+256
+256
+tanh
+conv2
+256
+256
+tanh
+AdaIN
+256
+256
+-
+SplattingBlock4
+conv1
+512
+512
+tanh
+conv2
+512
+256
+tanh
+AdaIN
+256
+256
+-
+Table 5: Detailed configuration of Clasifier.
+Layers
+OP
+IN
+OUT
+ACT
+Conv1
+Conv
+1024
+512
+tanh
+Conv2
+Conv
+512
+1024
+tanh
+Conv3
+Conv
+1024
+512
+tanh
+Conv4
+Conv
+512
+2048
+-
+B
+THE VISUALIZATION OF 3DLUT
+PARAMETERS
+To better understand the effect of 3DLUT parameters pre-training on
+large-scale datasets and test-time training in specific content image
+and style image, we show the visualization results of 3DLUT after
+reconstruction in Fig. 12. On the left is the 3DLUT in its initial state,
+in the middle is the 3DLUT trained on a large dataset, and on the
+right is the 3DLUT trained on a specific style image and a content
+image. Although it cannot replace the status of all LUTs, at least it
+can be seen from the figure that the parameters of the 3DLUT have
+changed after the test-time training.
+C
+ADDITIONAL VISUAL RESULTS
+Fig. 13 shows the application of our method in the task of skin color
+transfer. We first use the RobustVideoMatting [18] to pick out the
+portrait from the content image, then transfer the color from the style
+image to the human image, and finally paste the transferred portrait
+back to the background of the content image. From the figure, we
+can see that the girl’s face in the stylized image becomes lighter
+according to the style image. This proves that our method also has
+potential applications in skin color transfer.
+Fig. 14, 15, 16 and 17 shows more photorealistic stylization
+results with different style images on the night, pedestrian, stream,
+and sunset videos.
+[IMAGE fig_p10_01.png @p10 171x122]
+[IMAGE fig_p10_02.png @p10 151x122]
+Figure 12: The visualization of 3DLUT parameters. On the left
+is the 3DLUT in its initial state, in the middle is the 3DLUT
+trained on a large dataset, and on the right is the 3DLUT
+trained on a specific style image and a content image.
+Figure 13: Photorealistic stylization results for skin color trans-
+fer. The left is the original content image; the upper part in the
+middle is the style image, the lower part in the middle is the
+human transparent mask of the original content image; and
+the right part is the image after skin color transfer using our
+method.
+
+===== PAGE 11 =====
+Content video
+Style images
+Figure 14: Photorealistic stylization results with different style images on the night video.
+
+===== PAGE 12 =====
+Content video
+Style images
+Figure 15: Photorealistic stylization results with different style images on the pedestrian video.
+
+===== PAGE 13 =====
+Content video
+Style images
+Figure 16: Photorealistic stylization results with different style images on the stream video.
+
+===== PAGE 14 =====
+Content video
+Style images
+Figure 17: Photorealistic stylization results with different style images on the sunset video.
